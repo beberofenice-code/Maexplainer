@@ -25,7 +25,13 @@
     "turkmenistan":{ "name": "Turkmenistan",    "adm0_a3": "TKM", "fill": "#2E9E5B", "tint": "rgba(46, 158, 91, 0.55)", "border": "#FFFFFF", "glow": "rgba(160, 211, 181, 0.90)" },
     "iran":     { "name": "Iran",            "adm0_a3": "IRN", "fill": "#D9465F", "tint": "rgba(217, 70, 95, 0.55)", "border": "#FFFFFF", "glow": "rgba(237, 171, 183, 0.90)" },
     "azerbaijan":{ "name": "Azerbaijan",      "adm0_a3": "AZE", "fill": "#3E8EDE", "tint": "rgba(62, 142, 222, 0.55)", "border": "#FFFFFF", "glow": "rgba(168, 204, 240, 0.90)" },
-    "germany":  { "name": "Germany",         "adm0_a3": "DEU", "fill": "#F06CA8", "tint": "rgba(240, 108, 168, 0.55)", "border": "#FFFFFF", "glow": "rgba(248, 188, 215, 0.90)" }
+    "germany":  { "name": "Germany",         "adm0_a3": "DEU", "fill": "#F06CA8", "tint": "rgba(240, 108, 168, 0.55)", "border": "#FFFFFF", "glow": "rgba(248, 188, 215, 0.90)" },
+    "zambia":   { "name": "Zambia",          "adm0_a3": "ZMB", "fill": "#1F9D55", "tint": "rgba(31, 157, 85, 0.55)",   "border": "#FFFFFF", "glow": "rgba(110, 235, 160, 0.90)" },
+    "zimbabwe": { "name": "Zimbabwe",        "adm0_a3": "ZWE", "fill": "#E09619", "tint": "rgba(224, 150, 25, 0.55)",  "border": "#FFFFFF", "glow": "rgba(255, 210, 110, 0.90)" },
+    "botswana": { "name": "Botswana",        "adm0_a3": "BWA", "fill": "#2B9FD9", "tint": "rgba(43, 159, 217, 0.55)",  "border": "#FFFFFF", "glow": "rgba(130, 215, 255, 0.90)" },
+    "namibia":  { "name": "Namibia",         "adm0_a3": "NAM", "fill": "#D63B48", "tint": "rgba(214, 59, 72, 0.55)",   "border": "#FFFFFF", "glow": "rgba(250, 145, 155, 0.90)" },
+    "angola":   { "name": "Angola",          "adm0_a3": "AGO", "fill": "#E05A2B", "tint": "rgba(224, 90, 43, 0.55)",   "border": "#FFFFFF", "glow": "rgba(255, 165, 125, 0.90)" },
+    "mozambique":{ "name": "Mozambique",     "adm0_a3": "MOZ", "fill": "#7E57C2", "tint": "rgba(126, 87, 194, 0.55)",  "border": "#FFFFFF", "glow": "rgba(195, 165, 245, 0.90)" }
   },
   "territories": {
     "llivia":         { "name": "Llívia",                     "parent": "spain", "type": "enclave" },
@@ -37,7 +43,8 @@
   "overlays": {
     "nyc_size_overlay": { "name": "NYC true-scale overlay", "fill": "#2A9BB0", "tint": "rgba(42, 155, 176, 0.55)", "border": "#FFFFFF", "glow": "rgba(120, 220, 240, 0.90)" },
     "highlight":        { "name": "Highlight yellow",       "fill": "#FFE600", "tint": "rgba(255, 230, 0, 0.55)",  "border": "#FFE600", "glow": "rgba(255, 230, 0, 0.90)" },
-    "caspian_water":    { "name": "Caspian water body",     "fill": "#19C3E6", "tint": "rgba(25, 195, 230, 0.55)", "border": "#FFFFFF", "glow": "rgba(130, 235, 255, 0.90)" }
+    "caspian_water":    { "name": "Caspian water body",     "fill": "#19C3E6", "tint": "rgba(25, 195, 230, 0.55)", "border": "#FFFFFF", "glow": "rgba(130, 235, 255, 0.90)" },
+    "zambezi_water":    { "name": "Zambezi river water",    "fill": "#19C3E6", "tint": "rgba(25, 195, 230, 0.55)", "border": "#FFFFFF", "glow": "rgba(130, 235, 255, 0.90)" }
   },
   "sovereign_codes": {
     "ESP": "spain",
@@ -47,7 +54,8 @@
     "AND": "andorra",
     "GB1": "uk",
     "GBR": "uk",
-    "MAR": "morocco", "RUS": "russia", "KAZ": "kazakhstan", "TKM": "turkmenistan", "IRN": "iran", "AZE": "azerbaijan", "DEU": "germany"
+    "MAR": "morocco", "RUS": "russia", "KAZ": "kazakhstan", "TKM": "turkmenistan", "IRN": "iran", "AZE": "azerbaijan", "DEU": "germany",
+    "ZMB": "zambia", "ZWE": "zimbabwe", "BWA": "botswana", "NAM": "namibia", "AGO": "angola", "MOZ": "mozambique"
   },
   "adm0_overrides": {
     "GIB": "gibraltar"

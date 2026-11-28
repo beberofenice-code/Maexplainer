@@ -1,0 +1,897 @@
+[
+ {
+  "word": "On",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "word": "the",
+  "start": 0.2,
+  "end": 0.24
+ },
+ {
+  "word": "border",
+  "start": 0.32,
+  "end": 0.64
+ },
+ {
+  "word": "of",
+  "start": 0.72,
+  "end": 0.8
+ },
+ {
+  "word": "Zambia",
+  "start": 0.88,
+  "end": 1.36
+ },
+ {
+  "word": "and",
+  "start": 1.44,
+  "end": 1.52
+ },
+ {
+  "word": "Zimbabwe,",
+  "start": 1.6,
+  "end": 2.56
+ },
+ {
+  "word": "a",
+  "start": 2.64,
+  "end": 2.72
+ },
+ {
+  "word": "mile-wide",
+  "start": 2.8,
+  "end": 3.36
+ },
+ {
+  "word": "river",
+  "start": 3.44,
+  "end": 3.76
+ },
+ {
+  "word": "suddenly",
+  "start": 3.92,
+  "end": 4.32
+ },
+ {
+  "word": "falls",
+  "start": 4.48,
+  "end": 4.8
+ },
+ {
+  "word": "off",
+  "start": 4.88,
+  "end": 5.04
+ },
+ {
+  "word": "the",
+  "start": 5.12,
+  "end": 5.2
+ },
+ {
+  "word": "edge",
+  "start": 5.28,
+  "end": 5.36
+ },
+ {
+  "word": "of",
+  "start": 5.44,
+  "end": 5.52
+ },
+ {
+  "word": "the",
+  "start": 5.56,
+  "end": 5.6
+ },
+ {
+  "word": "earth.",
+  "start": 5.68,
+  "end": 6.28
+ },
+ {
+  "word": "This",
+  "start": 6.56,
+  "end": 6.96
+ },
+ {
+  "word": "is",
+  "start": 7.04,
+  "end": 7.12
+ },
+ {
+  "word": "the",
+  "start": 7.2,
+  "end": 7.28
+ },
+ {
+  "word": "Zambezi,",
+  "start": 7.32,
+  "end": 8.32
+ },
+ {
+  "word": "Africa's",
+  "start": 8.4,
+  "end": 8.96
+ },
+ {
+  "word": "fourth-longest",
+  "start": 9.04,
+  "end": 9.76
+ },
+ {
+  "word": "river.",
+  "start": 9.84,
+  "end": 10.64
+ },
+ {
+  "word": "It",
+  "start": 10.72,
+  "end": 10.8
+ },
+ {
+  "word": "flows",
+  "start": 10.88,
+  "end": 11.2
+ },
+ {
+  "word": "over",
+  "start": 11.36,
+  "end": 11.52
+ },
+ {
+  "word": "two",
+  "start": 11.6,
+  "end": 11.68
+ },
+ {
+  "word": "thousand",
+  "start": 11.76,
+  "end": 12.16
+ },
+ {
+  "word": "five",
+  "start": 12.32,
+  "end": 12.48
+ },
+ {
+  "word": "hundred",
+  "start": 12.56,
+  "end": 12.8
+ },
+ {
+  "word": "kilometers",
+  "start": 12.88,
+  "end": 13.52
+ },
+ {
+  "word": "through",
+  "start": 13.64,
+  "end": 13.76
+ },
+ {
+  "word": "six",
+  "start": 13.84,
+  "end": 14.08
+ },
+ {
+  "word": "countries:",
+  "start": 14.36,
+  "end": 15.04
+ },
+ {
+  "word": "Zambia,",
+  "start": 15.12,
+  "end": 15.84
+ },
+ {
+  "word": "Angola,",
+  "start": 15.92,
+  "end": 16.72
+ },
+ {
+  "word": "Namibia,",
+  "start": 16.84,
+  "end": 17.6
+ },
+ {
+  "word": "Botswana,",
+  "start": 17.72,
+  "end": 18.56
+ },
+ {
+  "word": "Zimbabwe,",
+  "start": 18.6,
+  "end": 19.44
+ },
+ {
+  "word": "and",
+  "start": 19.52,
+  "end": 19.6
+ },
+ {
+  "word": "Mozambique.",
+  "start": 19.64,
+  "end": 20.8
+ },
+ {
+  "word": "Long",
+  "start": 20.88,
+  "end": 21.04
+ },
+ {
+  "word": "before",
+  "start": 21.12,
+  "end": 21.36
+ },
+ {
+  "word": "explorers",
+  "start": 21.52,
+  "end": 22.0
+ },
+ {
+  "word": "named",
+  "start": 22.08,
+  "end": 22.24
+ },
+ {
+  "word": "it",
+  "start": 22.28,
+  "end": 22.32
+ },
+ {
+  "word": "Victoria",
+  "start": 22.4,
+  "end": 22.88
+ },
+ {
+  "word": "Falls,",
+  "start": 23.04,
+  "end": 23.76
+ },
+ {
+  "word": "locals",
+  "start": 23.84,
+  "end": 24.16
+ },
+ {
+  "word": "called",
+  "start": 24.24,
+  "end": 24.4
+ },
+ {
+  "word": "it",
+  "start": 24.48,
+  "end": 24.56
+ },
+ {
+  "word": "Mosi-oa-Tunya,",
+  "start": 24.8,
+  "end": 26.16
+ },
+ {
+  "word": "the",
+  "start": 26.24,
+  "end": 26.32
+ },
+ {
+  "word": "smoke",
+  "start": 26.44,
+  "end": 26.72
+ },
+ {
+  "word": "that",
+  "start": 26.8,
+  "end": 26.96
+ },
+ {
+  "word": "thunders.",
+  "start": 27.04,
+  "end": 28.08
+ },
+ {
+  "word": "Its",
+  "start": 28.2,
+  "end": 28.32
+ },
+ {
+  "word": "curtain",
+  "start": 28.4,
+  "end": 28.64
+ },
+ {
+  "word": "stretches",
+  "start": 28.72,
+  "end": 29.2
+ },
+ {
+  "word": "one",
+  "start": 29.28,
+  "end": 29.36
+ },
+ {
+  "word": "point",
+  "start": 29.52,
+  "end": 29.76
+ },
+ {
+  "word": "seven",
+  "start": 29.88,
+  "end": 30.0
+ },
+ {
+  "word": "kilometers",
+  "start": 30.16,
+  "end": 30.64
+ },
+ {
+  "word": "wide,",
+  "start": 30.72,
+  "end": 31.28
+ },
+ {
+  "word": "dropping",
+  "start": 31.36,
+  "end": 31.68
+ },
+ {
+  "word": "over",
+  "start": 31.84,
+  "end": 32.0
+ },
+ {
+  "word": "one",
+  "start": 32.08,
+  "end": 32.24
+ },
+ {
+  "word": "hundred",
+  "start": 32.32,
+  "end": 32.56
+ },
+ {
+  "word": "meters,",
+  "start": 32.64,
+  "end": 33.28
+ },
+ {
+  "word": "twice",
+  "start": 33.36,
+  "end": 33.6
+ },
+ {
+  "word": "the",
+  "start": 33.68,
+  "end": 33.76
+ },
+ {
+  "word": "height",
+  "start": 33.84,
+  "end": 33.92
+ },
+ {
+  "word": "of",
+  "start": 33.96,
+  "end": 34.0
+ },
+ {
+  "word": "Niagara.",
+  "start": 34.08,
+  "end": 35.12
+ },
+ {
+  "word": "From",
+  "start": 35.2,
+  "end": 35.28
+ },
+ {
+  "word": "above,",
+  "start": 35.36,
+  "end": 36.0
+ },
+ {
+  "word": "the",
+  "start": 36.08,
+  "end": 36.16
+ },
+ {
+  "word": "canyon",
+  "start": 36.2,
+  "end": 36.56
+ },
+ {
+  "word": "looks",
+  "start": 36.64,
+  "end": 36.8
+ },
+ {
+  "word": "like",
+  "start": 36.88,
+  "end": 36.96
+ },
+ {
+  "word": "a",
+  "start": 37.08,
+  "end": 37.2
+ },
+ {
+  "word": "giant",
+  "start": 37.24,
+  "end": 37.52
+ },
+ {
+  "word": "lightning",
+  "start": 37.68,
+  "end": 38.0
+ },
+ {
+  "word": "bolt.",
+  "start": 38.08,
+  "end": 38.88
+ },
+ {
+  "word": "Over",
+  "start": 39.04,
+  "end": 39.2
+ },
+ {
+  "word": "hundreds",
+  "start": 39.28,
+  "end": 39.6
+ },
+ {
+  "word": "of",
+  "start": 39.68,
+  "end": 39.84
+ },
+ {
+  "word": "thousands",
+  "start": 39.92,
+  "end": 40.24
+ },
+ {
+  "word": "of",
+  "start": 40.32,
+  "end": 40.4
+ },
+ {
+  "word": "years,",
+  "start": 40.48,
+  "end": 41.04
+ },
+ {
+  "word": "the",
+  "start": 41.08,
+  "end": 41.12
+ },
+ {
+  "word": "river",
+  "start": 41.2,
+  "end": 41.52
+ },
+ {
+  "word": "carved",
+  "start": 41.6,
+  "end": 41.84
+ },
+ {
+  "word": "through",
+  "start": 41.92,
+  "end": 42.16
+ },
+ {
+  "word": "soft",
+  "start": 42.32,
+  "end": 42.48
+ },
+ {
+  "word": "cracks",
+  "start": 42.56,
+  "end": 42.88
+ },
+ {
+  "word": "in",
+  "start": 42.92,
+  "end": 42.96
+ },
+ {
+  "word": "volcanic",
+  "start": 43.04,
+  "end": 43.52
+ },
+ {
+  "word": "rock,",
+  "start": 43.6,
+  "end": 44.16
+ },
+ {
+  "word": "leaving",
+  "start": 44.2,
+  "end": 44.48
+ },
+ {
+  "word": "behind",
+  "start": 44.56,
+  "end": 44.96
+ },
+ {
+  "word": "eight",
+  "start": 45.04,
+  "end": 45.2
+ },
+ {
+  "word": "zigzagging",
+  "start": 45.36,
+  "end": 45.92
+ },
+ {
+  "word": "gorges,",
+  "start": 45.96,
+  "end": 46.64
+ },
+ {
+  "word": "and",
+  "start": 46.68,
+  "end": 46.72
+ },
+ {
+  "word": "a",
+  "start": 46.8,
+  "end": 46.88
+ },
+ {
+  "word": "lush",
+  "start": 46.96,
+  "end": 47.2
+ },
+ {
+  "word": "rainforest",
+  "start": 47.28,
+  "end": 47.92
+ },
+ {
+  "word": "fed",
+  "start": 48.0,
+  "end": 48.24
+ },
+ {
+  "word": "only",
+  "start": 48.32,
+  "end": 48.56
+ },
+ {
+  "word": "by",
+  "start": 48.64,
+  "end": 48.72
+ },
+ {
+  "word": "spray.",
+  "start": 48.8,
+  "end": 49.76
+ },
+ {
+  "word": "Right",
+  "start": 49.84,
+  "end": 50.0
+ },
+ {
+  "word": "across",
+  "start": 50.08,
+  "end": 50.32
+ },
+ {
+  "word": "the",
+  "start": 50.4,
+  "end": 50.48
+ },
+ {
+  "word": "second",
+  "start": 50.56,
+  "end": 50.8
+ },
+ {
+  "word": "gorge",
+  "start": 50.88,
+  "end": 51.2
+ },
+ {
+  "word": "hangs",
+  "start": 51.28,
+  "end": 51.52
+ },
+ {
+  "word": "the",
+  "start": 51.6,
+  "end": 51.68
+ },
+ {
+  "word": "nineteen-oh-five",
+  "start": 51.76,
+  "end": 52.56
+ },
+ {
+  "word": "Victoria",
+  "start": 52.64,
+  "end": 53.12
+ },
+ {
+  "word": "Falls",
+  "start": 53.28,
+  "end": 53.52
+ },
+ {
+  "word": "Bridge,",
+  "start": 53.6,
+  "end": 54.24
+ },
+ {
+  "word": "linking",
+  "start": 54.36,
+  "end": 54.56
+ },
+ {
+  "word": "Zambia's",
+  "start": 54.64,
+  "end": 55.12
+ },
+ {
+  "word": "Livingstone",
+  "start": 55.2,
+  "end": 55.84
+ },
+ {
+  "word": "to",
+  "start": 55.92,
+  "end": 56.0
+ },
+ {
+  "word": "Zimbabwe's",
+  "start": 56.04,
+  "end": 56.72
+ },
+ {
+  "word": "Victoria",
+  "start": 56.96,
+  "end": 57.2
+ },
+ {
+  "word": "Falls",
+  "start": 57.36,
+  "end": 57.6
+ },
+ {
+  "word": "town.",
+  "start": 57.68,
+  "end": 58.56
+ },
+ {
+  "word": "And",
+  "start": 58.64,
+  "end": 58.72
+ },
+ {
+  "word": "seventy",
+  "start": 58.8,
+  "end": 59.08
+ },
+ {
+  "word": "kilometers",
+  "start": 59.12,
+  "end": 59.6
+ },
+ {
+  "word": "upstream,",
+  "start": 59.68,
+  "end": 60.48
+ },
+ {
+  "word": "four",
+  "start": 60.6,
+  "end": 60.72
+ },
+ {
+  "word": "countries",
+  "start": 60.88,
+  "end": 61.28
+ },
+ {
+  "word": "nearly",
+  "start": 61.44,
+  "end": 61.68
+ },
+ {
+  "word": "touch",
+  "start": 61.84,
+  "end": 62.08
+ },
+ {
+  "word": "at",
+  "start": 62.16,
+  "end": 62.24
+ },
+ {
+  "word": "a",
+  "start": 62.32,
+  "end": 62.4
+ },
+ {
+  "word": "single",
+  "start": 62.56,
+  "end": 62.72
+ },
+ {
+  "word": "point",
+  "start": 62.8,
+  "end": 63.04
+ },
+ {
+  "word": "in",
+  "start": 63.12,
+  "end": 63.16
+ },
+ {
+  "word": "the",
+  "start": 63.2,
+  "end": 63.24
+ },
+ {
+  "word": "river.",
+  "start": 63.28,
+  "end": 63.92
+ },
+ {
+  "word": "Zambia,",
+  "start": 64.24,
+  "end": 64.96
+ },
+ {
+  "word": "Zimbabwe,",
+  "start": 65.04,
+  "end": 65.92
+ },
+ {
+  "word": "Botswana,",
+  "start": 66.04,
+  "end": 66.64
+ },
+ {
+  "word": "and",
+  "start": 66.68,
+  "end": 66.72
+ },
+ {
+  "word": "Namibia",
+  "start": 66.8,
+  "end": 67.36
+ },
+ {
+  "word": "all",
+  "start": 67.52,
+  "end": 67.76
+ },
+ {
+  "word": "meet",
+  "start": 67.84,
+  "end": 68.08
+ },
+ {
+  "word": "right",
+  "start": 68.24,
+  "end": 68.4
+ },
+ {
+  "word": "here,",
+  "start": 68.48,
+  "end": 69.12
+ },
+ {
+  "word": "the",
+  "start": 69.2,
+  "end": 69.28
+ },
+ {
+  "word": "closest",
+  "start": 69.36,
+  "end": 69.76
+ },
+ {
+  "word": "thing",
+  "start": 69.84,
+  "end": 69.92
+ },
+ {
+  "word": "on",
+  "start": 70.0,
+  "end": 70.08
+ },
+ {
+  "word": "earth",
+  "start": 70.16,
+  "end": 70.4
+ },
+ {
+  "word": "to",
+  "start": 70.48,
+  "end": 70.56
+ },
+ {
+  "word": "a",
+  "start": 70.64,
+  "end": 70.8
+ },
+ {
+  "word": "four-country",
+  "start": 70.92,
+  "end": 71.44
+ },
+ {
+  "word": "border.",
+  "start": 71.52,
+  "end": 72.4
+ },
+ {
+  "word": "All",
+  "start": 72.52,
+  "end": 72.64
+ },
+ {
+  "word": "shaped",
+  "start": 72.72,
+  "end": 73.04
+ },
+ {
+  "word": "by",
+  "start": 73.12,
+  "end": 73.2
+ },
+ {
+  "word": "the",
+  "start": 73.28,
+  "end": 73.36
+ },
+ {
+  "word": "same",
+  "start": 73.44,
+  "end": 73.68
+ },
+ {
+  "word": "river",
+  "start": 73.76,
+  "end": 74.08
+ },
+ {
+  "word": "that",
+  "start": 74.16,
+  "end": 74.4
+ },
+ {
+  "word": "vanishes",
+  "start": 74.48,
+  "end": 74.96
+ },
+ {
+  "word": "into",
+  "start": 75.04,
+  "end": 75.2
+ },
+ {
+  "word": "the",
+  "start": 75.28,
+  "end": 75.36
+ },
+ {
+  "word": "smoke",
+  "start": 75.44,
+  "end": 75.76
+ },
+ {
+  "word": "that",
+  "start": 75.84,
+  "end": 76.0
+ },
+ {
+  "word": "thunders.",
+  "start": 76.04,
+  "end": 76.88
+ }
+]

@@ -1,0 +1,1282 @@
+{
+ "fps": 30,
+ "total_s": 78.164,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 6.74,
+   "vo_start": 0.3,
+   "vo_end": 6.58
+  },
+  {
+   "id": "zambezi",
+   "start": 6.74,
+   "end": 21.06,
+   "vo_start": 6.86,
+   "vo_end": 21.1
+  },
+  {
+   "id": "smoke",
+   "start": 21.06,
+   "end": 35.38,
+   "vo_start": 21.18,
+   "vo_end": 35.42
+  },
+  {
+   "id": "zigzag",
+   "start": 35.38,
+   "end": 50.02,
+   "vo_start": 35.5,
+   "vo_end": 50.06
+  },
+  {
+   "id": "bridge",
+   "start": 50.02,
+   "end": 64.42,
+   "vo_start": 50.14,
+   "vo_end": 64.22
+  },
+  {
+   "id": "quadripoint",
+   "start": 64.42,
+   "end": 78.164,
+   "vo_start": 64.54,
+   "vo_end": 77.18
+  }
+ ],
+ "words": [
+  {
+   "word": "On",
+   "start": 0.3,
+   "end": 0.46,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 0.5,
+   "end": 0.54,
+   "scene": "hook"
+  },
+  {
+   "word": "border",
+   "start": 0.62,
+   "end": 0.94,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 1.02,
+   "end": 1.1,
+   "scene": "hook"
+  },
+  {
+   "word": "Zambia",
+   "start": 1.18,
+   "end": 1.66,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 1.74,
+   "end": 1.82,
+   "scene": "hook"
+  },
+  {
+   "word": "Zimbabwe,",
+   "start": 1.9,
+   "end": 2.86,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 2.94,
+   "end": 3.02,
+   "scene": "hook"
+  },
+  {
+   "word": "mile-wide",
+   "start": 3.1,
+   "end": 3.66,
+   "scene": "hook"
+  },
+  {
+   "word": "river",
+   "start": 3.74,
+   "end": 4.06,
+   "scene": "hook"
+  },
+  {
+   "word": "suddenly",
+   "start": 4.22,
+   "end": 4.62,
+   "scene": "hook"
+  },
+  {
+   "word": "falls",
+   "start": 4.78,
+   "end": 5.1,
+   "scene": "hook"
+  },
+  {
+   "word": "off",
+   "start": 5.18,
+   "end": 5.34,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 5.42,
+   "end": 5.5,
+   "scene": "hook"
+  },
+  {
+   "word": "edge",
+   "start": 5.58,
+   "end": 5.66,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 5.74,
+   "end": 5.82,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 5.86,
+   "end": 5.9,
+   "scene": "hook"
+  },
+  {
+   "word": "earth.",
+   "start": 5.98,
+   "end": 6.58,
+   "scene": "hook"
+  },
+  {
+   "word": "This",
+   "start": 6.86,
+   "end": 7.26,
+   "scene": "zambezi"
+  },
+  {
+   "word": "is",
+   "start": 7.34,
+   "end": 7.42,
+   "scene": "zambezi"
+  },
+  {
+   "word": "the",
+   "start": 7.5,
+   "end": 7.58,
+   "scene": "zambezi"
+  },
+  {
+   "word": "Zambezi,",
+   "start": 7.62,
+   "end": 8.62,
+   "scene": "zambezi"
+  },
+  {
+   "word": "Africa's",
+   "start": 8.7,
+   "end": 9.26,
+   "scene": "zambezi"
+  },
+  {
+   "word": "fourth-longest",
+   "start": 9.34,
+   "end": 10.06,
+   "scene": "zambezi"
+  },
+  {
+   "word": "river.",
+   "start": 10.14,
+   "end": 10.94,
+   "scene": "zambezi"
+  },
+  {
+   "word": "It",
+   "start": 11.02,
+   "end": 11.1,
+   "scene": "zambezi"
+  },
+  {
+   "word": "flows",
+   "start": 11.18,
+   "end": 11.5,
+   "scene": "zambezi"
+  },
+  {
+   "word": "over",
+   "start": 11.66,
+   "end": 11.82,
+   "scene": "zambezi"
+  },
+  {
+   "word": "two",
+   "start": 11.9,
+   "end": 11.98,
+   "scene": "zambezi"
+  },
+  {
+   "word": "thousand",
+   "start": 12.06,
+   "end": 12.46,
+   "scene": "zambezi"
+  },
+  {
+   "word": "five",
+   "start": 12.62,
+   "end": 12.78,
+   "scene": "zambezi"
+  },
+  {
+   "word": "hundred",
+   "start": 12.86,
+   "end": 13.1,
+   "scene": "zambezi"
+  },
+  {
+   "word": "kilometers",
+   "start": 13.18,
+   "end": 13.82,
+   "scene": "zambezi"
+  },
+  {
+   "word": "through",
+   "start": 13.94,
+   "end": 14.06,
+   "scene": "zambezi"
+  },
+  {
+   "word": "six",
+   "start": 14.14,
+   "end": 14.38,
+   "scene": "zambezi"
+  },
+  {
+   "word": "countries:",
+   "start": 14.66,
+   "end": 15.34,
+   "scene": "zambezi"
+  },
+  {
+   "word": "Zambia,",
+   "start": 15.42,
+   "end": 16.14,
+   "scene": "zambezi"
+  },
+  {
+   "word": "Angola,",
+   "start": 16.22,
+   "end": 17.02,
+   "scene": "zambezi"
+  },
+  {
+   "word": "Namibia,",
+   "start": 17.14,
+   "end": 17.9,
+   "scene": "zambezi"
+  },
+  {
+   "word": "Botswana,",
+   "start": 18.02,
+   "end": 18.86,
+   "scene": "zambezi"
+  },
+  {
+   "word": "Zimbabwe,",
+   "start": 18.9,
+   "end": 19.74,
+   "scene": "zambezi"
+  },
+  {
+   "word": "and",
+   "start": 19.82,
+   "end": 19.9,
+   "scene": "zambezi"
+  },
+  {
+   "word": "Mozambique.",
+   "start": 19.94,
+   "end": 21.1,
+   "scene": "zambezi"
+  },
+  {
+   "word": "Long",
+   "start": 21.18,
+   "end": 21.34,
+   "scene": "smoke"
+  },
+  {
+   "word": "before",
+   "start": 21.42,
+   "end": 21.66,
+   "scene": "smoke"
+  },
+  {
+   "word": "explorers",
+   "start": 21.82,
+   "end": 22.3,
+   "scene": "smoke"
+  },
+  {
+   "word": "named",
+   "start": 22.38,
+   "end": 22.54,
+   "scene": "smoke"
+  },
+  {
+   "word": "it",
+   "start": 22.58,
+   "end": 22.62,
+   "scene": "smoke"
+  },
+  {
+   "word": "Victoria",
+   "start": 22.7,
+   "end": 23.18,
+   "scene": "smoke"
+  },
+  {
+   "word": "Falls,",
+   "start": 23.34,
+   "end": 24.06,
+   "scene": "smoke"
+  },
+  {
+   "word": "locals",
+   "start": 24.14,
+   "end": 24.46,
+   "scene": "smoke"
+  },
+  {
+   "word": "called",
+   "start": 24.54,
+   "end": 24.7,
+   "scene": "smoke"
+  },
+  {
+   "word": "it",
+   "start": 24.78,
+   "end": 24.86,
+   "scene": "smoke"
+  },
+  {
+   "word": "Mosi-oa-Tunya,",
+   "start": 25.1,
+   "end": 26.46,
+   "scene": "smoke"
+  },
+  {
+   "word": "the",
+   "start": 26.54,
+   "end": 26.62,
+   "scene": "smoke"
+  },
+  {
+   "word": "smoke",
+   "start": 26.74,
+   "end": 27.02,
+   "scene": "smoke"
+  },
+  {
+   "word": "that",
+   "start": 27.1,
+   "end": 27.26,
+   "scene": "smoke"
+  },
+  {
+   "word": "thunders.",
+   "start": 27.34,
+   "end": 28.38,
+   "scene": "smoke"
+  },
+  {
+   "word": "Its",
+   "start": 28.5,
+   "end": 28.62,
+   "scene": "smoke"
+  },
+  {
+   "word": "curtain",
+   "start": 28.7,
+   "end": 28.94,
+   "scene": "smoke"
+  },
+  {
+   "word": "stretches",
+   "start": 29.02,
+   "end": 29.5,
+   "scene": "smoke"
+  },
+  {
+   "word": "one",
+   "start": 29.58,
+   "end": 29.66,
+   "scene": "smoke"
+  },
+  {
+   "word": "point",
+   "start": 29.82,
+   "end": 30.06,
+   "scene": "smoke"
+  },
+  {
+   "word": "seven",
+   "start": 30.18,
+   "end": 30.3,
+   "scene": "smoke"
+  },
+  {
+   "word": "kilometers",
+   "start": 30.46,
+   "end": 30.94,
+   "scene": "smoke"
+  },
+  {
+   "word": "wide,",
+   "start": 31.02,
+   "end": 31.58,
+   "scene": "smoke"
+  },
+  {
+   "word": "dropping",
+   "start": 31.66,
+   "end": 31.98,
+   "scene": "smoke"
+  },
+  {
+   "word": "over",
+   "start": 32.14,
+   "end": 32.3,
+   "scene": "smoke"
+  },
+  {
+   "word": "one",
+   "start": 32.38,
+   "end": 32.54,
+   "scene": "smoke"
+  },
+  {
+   "word": "hundred",
+   "start": 32.62,
+   "end": 32.86,
+   "scene": "smoke"
+  },
+  {
+   "word": "meters,",
+   "start": 32.94,
+   "end": 33.58,
+   "scene": "smoke"
+  },
+  {
+   "word": "twice",
+   "start": 33.66,
+   "end": 33.9,
+   "scene": "smoke"
+  },
+  {
+   "word": "the",
+   "start": 33.98,
+   "end": 34.06,
+   "scene": "smoke"
+  },
+  {
+   "word": "height",
+   "start": 34.14,
+   "end": 34.22,
+   "scene": "smoke"
+  },
+  {
+   "word": "of",
+   "start": 34.26,
+   "end": 34.3,
+   "scene": "smoke"
+  },
+  {
+   "word": "Niagara.",
+   "start": 34.38,
+   "end": 35.42,
+   "scene": "smoke"
+  },
+  {
+   "word": "From",
+   "start": 35.5,
+   "end": 35.58,
+   "scene": "zigzag"
+  },
+  {
+   "word": "above,",
+   "start": 35.66,
+   "end": 36.3,
+   "scene": "zigzag"
+  },
+  {
+   "word": "the",
+   "start": 36.38,
+   "end": 36.46,
+   "scene": "zigzag"
+  },
+  {
+   "word": "canyon",
+   "start": 36.5,
+   "end": 36.86,
+   "scene": "zigzag"
+  },
+  {
+   "word": "looks",
+   "start": 36.94,
+   "end": 37.1,
+   "scene": "zigzag"
+  },
+  {
+   "word": "like",
+   "start": 37.18,
+   "end": 37.26,
+   "scene": "zigzag"
+  },
+  {
+   "word": "a",
+   "start": 37.38,
+   "end": 37.5,
+   "scene": "zigzag"
+  },
+  {
+   "word": "giant",
+   "start": 37.54,
+   "end": 37.82,
+   "scene": "zigzag"
+  },
+  {
+   "word": "lightning",
+   "start": 37.98,
+   "end": 38.3,
+   "scene": "zigzag"
+  },
+  {
+   "word": "bolt.",
+   "start": 38.38,
+   "end": 39.18,
+   "scene": "zigzag"
+  },
+  {
+   "word": "Over",
+   "start": 39.34,
+   "end": 39.5,
+   "scene": "zigzag"
+  },
+  {
+   "word": "hundreds",
+   "start": 39.58,
+   "end": 39.9,
+   "scene": "zigzag"
+  },
+  {
+   "word": "of",
+   "start": 39.98,
+   "end": 40.14,
+   "scene": "zigzag"
+  },
+  {
+   "word": "thousands",
+   "start": 40.22,
+   "end": 40.54,
+   "scene": "zigzag"
+  },
+  {
+   "word": "of",
+   "start": 40.62,
+   "end": 40.7,
+   "scene": "zigzag"
+  },
+  {
+   "word": "years,",
+   "start": 40.78,
+   "end": 41.34,
+   "scene": "zigzag"
+  },
+  {
+   "word": "the",
+   "start": 41.38,
+   "end": 41.42,
+   "scene": "zigzag"
+  },
+  {
+   "word": "river",
+   "start": 41.5,
+   "end": 41.82,
+   "scene": "zigzag"
+  },
+  {
+   "word": "carved",
+   "start": 41.9,
+   "end": 42.14,
+   "scene": "zigzag"
+  },
+  {
+   "word": "through",
+   "start": 42.22,
+   "end": 42.46,
+   "scene": "zigzag"
+  },
+  {
+   "word": "soft",
+   "start": 42.62,
+   "end": 42.78,
+   "scene": "zigzag"
+  },
+  {
+   "word": "cracks",
+   "start": 42.86,
+   "end": 43.18,
+   "scene": "zigzag"
+  },
+  {
+   "word": "in",
+   "start": 43.22,
+   "end": 43.26,
+   "scene": "zigzag"
+  },
+  {
+   "word": "volcanic",
+   "start": 43.34,
+   "end": 43.82,
+   "scene": "zigzag"
+  },
+  {
+   "word": "rock,",
+   "start": 43.9,
+   "end": 44.46,
+   "scene": "zigzag"
+  },
+  {
+   "word": "leaving",
+   "start": 44.5,
+   "end": 44.78,
+   "scene": "zigzag"
+  },
+  {
+   "word": "behind",
+   "start": 44.86,
+   "end": 45.26,
+   "scene": "zigzag"
+  },
+  {
+   "word": "eight",
+   "start": 45.34,
+   "end": 45.5,
+   "scene": "zigzag"
+  },
+  {
+   "word": "zigzagging",
+   "start": 45.66,
+   "end": 46.22,
+   "scene": "zigzag"
+  },
+  {
+   "word": "gorges,",
+   "start": 46.26,
+   "end": 46.94,
+   "scene": "zigzag"
+  },
+  {
+   "word": "and",
+   "start": 46.98,
+   "end": 47.02,
+   "scene": "zigzag"
+  },
+  {
+   "word": "a",
+   "start": 47.1,
+   "end": 47.18,
+   "scene": "zigzag"
+  },
+  {
+   "word": "lush",
+   "start": 47.26,
+   "end": 47.5,
+   "scene": "zigzag"
+  },
+  {
+   "word": "rainforest",
+   "start": 47.58,
+   "end": 48.22,
+   "scene": "zigzag"
+  },
+  {
+   "word": "fed",
+   "start": 48.3,
+   "end": 48.54,
+   "scene": "zigzag"
+  },
+  {
+   "word": "only",
+   "start": 48.62,
+   "end": 48.86,
+   "scene": "zigzag"
+  },
+  {
+   "word": "by",
+   "start": 48.94,
+   "end": 49.02,
+   "scene": "zigzag"
+  },
+  {
+   "word": "spray.",
+   "start": 49.1,
+   "end": 50.06,
+   "scene": "zigzag"
+  },
+  {
+   "word": "Right",
+   "start": 50.14,
+   "end": 50.3,
+   "scene": "bridge"
+  },
+  {
+   "word": "across",
+   "start": 50.38,
+   "end": 50.62,
+   "scene": "bridge"
+  },
+  {
+   "word": "the",
+   "start": 50.7,
+   "end": 50.78,
+   "scene": "bridge"
+  },
+  {
+   "word": "second",
+   "start": 50.86,
+   "end": 51.1,
+   "scene": "bridge"
+  },
+  {
+   "word": "gorge",
+   "start": 51.18,
+   "end": 51.5,
+   "scene": "bridge"
+  },
+  {
+   "word": "hangs",
+   "start": 51.58,
+   "end": 51.82,
+   "scene": "bridge"
+  },
+  {
+   "word": "the",
+   "start": 51.9,
+   "end": 51.98,
+   "scene": "bridge"
+  },
+  {
+   "word": "nineteen-oh-five",
+   "start": 52.06,
+   "end": 52.86,
+   "scene": "bridge"
+  },
+  {
+   "word": "Victoria",
+   "start": 52.94,
+   "end": 53.42,
+   "scene": "bridge"
+  },
+  {
+   "word": "Falls",
+   "start": 53.58,
+   "end": 53.82,
+   "scene": "bridge"
+  },
+  {
+   "word": "Bridge,",
+   "start": 53.9,
+   "end": 54.54,
+   "scene": "bridge"
+  },
+  {
+   "word": "linking",
+   "start": 54.66,
+   "end": 54.86,
+   "scene": "bridge"
+  },
+  {
+   "word": "Zambia's",
+   "start": 54.94,
+   "end": 55.42,
+   "scene": "bridge"
+  },
+  {
+   "word": "Livingstone",
+   "start": 55.5,
+   "end": 56.14,
+   "scene": "bridge"
+  },
+  {
+   "word": "to",
+   "start": 56.22,
+   "end": 56.3,
+   "scene": "bridge"
+  },
+  {
+   "word": "Zimbabwe's",
+   "start": 56.34,
+   "end": 57.02,
+   "scene": "bridge"
+  },
+  {
+   "word": "Victoria",
+   "start": 57.26,
+   "end": 57.5,
+   "scene": "bridge"
+  },
+  {
+   "word": "Falls",
+   "start": 57.66,
+   "end": 57.9,
+   "scene": "bridge"
+  },
+  {
+   "word": "town.",
+   "start": 57.98,
+   "end": 58.86,
+   "scene": "bridge"
+  },
+  {
+   "word": "And",
+   "start": 58.94,
+   "end": 59.02,
+   "scene": "bridge"
+  },
+  {
+   "word": "seventy",
+   "start": 59.1,
+   "end": 59.38,
+   "scene": "bridge"
+  },
+  {
+   "word": "kilometers",
+   "start": 59.42,
+   "end": 59.9,
+   "scene": "bridge"
+  },
+  {
+   "word": "upstream,",
+   "start": 59.98,
+   "end": 60.78,
+   "scene": "bridge"
+  },
+  {
+   "word": "four",
+   "start": 60.9,
+   "end": 61.02,
+   "scene": "bridge"
+  },
+  {
+   "word": "countries",
+   "start": 61.18,
+   "end": 61.58,
+   "scene": "bridge"
+  },
+  {
+   "word": "nearly",
+   "start": 61.74,
+   "end": 61.98,
+   "scene": "bridge"
+  },
+  {
+   "word": "touch",
+   "start": 62.14,
+   "end": 62.38,
+   "scene": "bridge"
+  },
+  {
+   "word": "at",
+   "start": 62.46,
+   "end": 62.54,
+   "scene": "bridge"
+  },
+  {
+   "word": "a",
+   "start": 62.62,
+   "end": 62.7,
+   "scene": "bridge"
+  },
+  {
+   "word": "single",
+   "start": 62.86,
+   "end": 63.02,
+   "scene": "bridge"
+  },
+  {
+   "word": "point",
+   "start": 63.1,
+   "end": 63.34,
+   "scene": "bridge"
+  },
+  {
+   "word": "in",
+   "start": 63.42,
+   "end": 63.46,
+   "scene": "bridge"
+  },
+  {
+   "word": "the",
+   "start": 63.5,
+   "end": 63.54,
+   "scene": "bridge"
+  },
+  {
+   "word": "river.",
+   "start": 63.58,
+   "end": 64.22,
+   "scene": "bridge"
+  },
+  {
+   "word": "Zambia,",
+   "start": 64.54,
+   "end": 65.26,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "Zimbabwe,",
+   "start": 65.34,
+   "end": 66.22,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "Botswana,",
+   "start": 66.34,
+   "end": 66.94,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "and",
+   "start": 66.98,
+   "end": 67.02,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "Namibia",
+   "start": 67.1,
+   "end": 67.66,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "all",
+   "start": 67.82,
+   "end": 68.06,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "meet",
+   "start": 68.14,
+   "end": 68.38,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "right",
+   "start": 68.54,
+   "end": 68.7,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "here,",
+   "start": 68.78,
+   "end": 69.42,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "the",
+   "start": 69.5,
+   "end": 69.58,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "closest",
+   "start": 69.66,
+   "end": 70.06,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "thing",
+   "start": 70.14,
+   "end": 70.22,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "on",
+   "start": 70.3,
+   "end": 70.38,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "earth",
+   "start": 70.46,
+   "end": 70.7,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "to",
+   "start": 70.78,
+   "end": 70.86,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "a",
+   "start": 70.94,
+   "end": 71.1,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "four-country",
+   "start": 71.22,
+   "end": 71.74,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "border.",
+   "start": 71.82,
+   "end": 72.7,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "All",
+   "start": 72.82,
+   "end": 72.94,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "shaped",
+   "start": 73.02,
+   "end": 73.34,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "by",
+   "start": 73.42,
+   "end": 73.5,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "the",
+   "start": 73.58,
+   "end": 73.66,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "same",
+   "start": 73.74,
+   "end": 73.98,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "river",
+   "start": 74.06,
+   "end": 74.38,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "that",
+   "start": 74.46,
+   "end": 74.7,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "vanishes",
+   "start": 74.78,
+   "end": 75.26,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "into",
+   "start": 75.34,
+   "end": 75.5,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "the",
+   "start": 75.58,
+   "end": 75.66,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "smoke",
+   "start": 75.74,
+   "end": 76.06,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "that",
+   "start": 76.14,
+   "end": 76.3,
+   "scene": "quadripoint"
+  },
+  {
+   "word": "thunders.",
+   "start": 76.34,
+   "end": 77.18,
+   "scene": "quadripoint"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 0.62,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "paper_slide",
+   "t": 3.74,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 5.58,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 6.74,
+   "gain_db": -4.0,
+   "scene": "zambezi",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 21.06,
+   "gain_db": -4.0,
+   "scene": "smoke",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 28.7,
+   "gain_db": -6.0,
+   "scene": "smoke",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "paper_slide",
+   "t": 29.02,
+   "gain_db": -6.0,
+   "scene": "smoke",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 35.38,
+   "gain_db": -4.0,
+   "scene": "zigzag",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 37.98,
+   "gain_db": -6.0,
+   "scene": "zigzag",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "paper_slide",
+   "t": 47.58,
+   "gain_db": -6.0,
+   "scene": "zigzag",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 50.02,
+   "gain_db": -4.0,
+   "scene": "bridge",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 52.06,
+   "gain_db": -6.0,
+   "scene": "bridge",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 55.5,
+   "gain_db": -6.0,
+   "scene": "bridge",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 55.75,
+   "gain_db": -6.0,
+   "scene": "bridge",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 56.34,
+   "gain_db": -6.0,
+   "scene": "bridge",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "paper_slide",
+   "t": 59.1,
+   "gain_db": -6.0,
+   "scene": "bridge",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 62.86,
+   "gain_db": -6.0,
+   "scene": "bridge",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 64.42,
+   "gain_db": -4.0,
+   "scene": "quadripoint",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 68.14,
+   "gain_db": -6.0,
+   "scene": "quadripoint",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 73.74,
+   "gain_db": -5.0,
+   "scene": "quadripoint",
+   "source": "mode_cut"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.2,
+  "true_peak_dbfs": -1.4,
+  "target_lufs": -15
+ }
+}
