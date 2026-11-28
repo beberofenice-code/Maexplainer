@@ -1,0 +1,86 @@
+{
+ "video": "/home/user/Maexplainer/projects/heracleion/out/heracleion.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "62.20s (timeline 0.00->62.20s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.1 LUFS (target -15), true peak -1.2 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.2 dBFS"
+  },
+  {
+   "check": "color hook/heracleion (tint over imagery)",
+   "ok": true,
+   "detail": "#1A8D9D hue Δ3° vs locked #19C3E6 (probe 0)"
+  },
+  {
+   "check": "color legend/egypt (hatch)",
+   "ok": true,
+   "detail": "got #E2B13B vs locked #E3B23C (ΔRGB 2, probe 0)"
+  },
+  {
+   "check": "color legend/greece (hatch)",
+   "ok": true,
+   "detail": "got #2E6BC9 vs locked #2F6FD0 (ΔRGB 8, probe 1)"
+  },
+  {
+   "check": "color port/heracleion (highlight)",
+   "ok": true,
+   "detail": "skipped: only 55px on screen"
+  },
+  {
+   "check": "color sinking/heracleion (tint over imagery)",
+   "ok": true,
+   "detail": "#1A8D9D hue Δ3° vs locked #19C3E6 (probe 0)"
+  },
+  {
+   "check": "color discovery/heracleion (tint over imagery)",
+   "ok": true,
+   "detail": "#1B8E9E hue Δ3° vs locked #19C3E6 (probe 2)"
+  },
+  {
+   "check": "color treasures/heracleion (hatch)",
+   "ok": true,
+   "detail": "got #18C0E5 vs locked #19C3E6 (ΔRGB 3, probe 0)"
+  },
+  {
+   "check": "color outro/heracleion (highlight)",
+   "ok": true,
+   "detail": "skipped: only 71px on screen"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [61, 61, 56, 57, 61, 24, 62]"
+  }
+ ]
+}
