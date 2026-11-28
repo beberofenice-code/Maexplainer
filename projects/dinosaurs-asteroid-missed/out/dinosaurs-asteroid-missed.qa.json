@@ -1,0 +1,106 @@
+{
+ "video": "/home/user/Maexplainer/projects/dinosaurs-asteroid-missed/out/dinosaurs-asteroid-missed.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "67.56s (timeline 0.00->67.56s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.2 LUFS (target -15), true peak -1.1 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.1 dBFS"
+  },
+  {
+   "check": "color tanis/mexico (hatch)",
+   "ok": true,
+   "detail": "got #2CA84E vs locked #2DA84F (ΔRGB 1, probe 0)"
+  },
+  {
+   "check": "color tanis/usa (hatch)",
+   "ok": true,
+   "detail": "skipped: only 0px on screen"
+  },
+  {
+   "check": "color continents/usa (hatch)",
+   "ok": true,
+   "detail": "skipped: only 0px on screen"
+  },
+  {
+   "check": "color continents/argentina (hatch)",
+   "ok": true,
+   "detail": "skipped: only 72px on screen"
+  },
+  {
+   "check": "color continents/uk (hatch)",
+   "ok": true,
+   "detail": "skipped: only 38px on screen"
+  },
+  {
+   "check": "color continents/morocco (hatch)",
+   "ok": true,
+   "detail": "skipped: only 58px on screen"
+  },
+  {
+   "check": "color continents/mongolia (hatch)",
+   "ok": true,
+   "detail": "skipped: only 56px on screen"
+  },
+  {
+   "check": "color continents/australia (hatch)",
+   "ok": true,
+   "detail": "got #9856CB vs locked #9B59D0 (ΔRGB 7, probe 3)"
+  },
+  {
+   "check": "color continents/antarctica (hatch)",
+   "ok": true,
+   "detail": "skipped: only 83px on screen"
+  },
+  {
+   "check": "color humans/ethiopia (tint over imagery)",
+   "ok": true,
+   "detail": "#C29833 hue Δ3° vs locked #E3B21C (probe 2)"
+  },
+  {
+   "check": "color humans/kenya (tint over imagery)",
+   "ok": true,
+   "detail": "#C05F48 hue Δ8° vs locked #C8372D (probe 1)"
+  },
+  {
+   "check": "color humans/tanzania (tint over imagery)",
+   "ok": true,
+   "detail": "#397F53 hue Δ19° vs locked #1FA37A (probe 2)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [60, 53, 39, 26, 92, 53]"
+  }
+ ]
+}

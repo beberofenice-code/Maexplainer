@@ -257,6 +257,12 @@ def simplify_line(pts, tol):
     keep = [False] * len(pts)
     keep[0] = keep[-1] = True
     stack = [(0, len(pts) - 1)]
+    if pts[0][0] == pts[-1][0] and pts[0][1] == pts[-1][1]:
+        # closed ring: the start->end baseline has zero length, so split at the farthest vertex
+        x0, y0 = pts[0]
+        far = max(range(1, len(pts) - 1), key=lambda i: (pts[i][0] - x0) ** 2 + (pts[i][1] - y0) ** 2)
+        keep[far] = True
+        stack = [(0, far), (far, len(pts) - 1)]
     while stack:
         a, b = stack.pop()
         ax, ay = pts[a]
@@ -349,6 +355,8 @@ def build_geo(sb, paths):
             log(f"  !! could not resolve feature '{spec['id']}' ({src})")
             report.append((spec["id"], "MISSING"))
             continue
+        if spec.get("simplify_deg") and geom["type"] in ("Polygon", "MultiPolygon", "LineString", "MultiLineString"):
+            geom = map_rings(geom, lambda r: simplify_line(r, spec["simplify_deg"]))
         geom = round_geom(rewind(geom))
         ck = resolve_color_key(spec, props, colors)
         feats.append({
@@ -362,6 +370,7 @@ def build_geo(sb, paths):
     feats = inherit_enclave_parts(feats, colors, report)
 
     tol = sb["geo"].get("context_simplify_deg", 0.004)
+    min_pts = sb["geo"].get("context_simplify_min_points", 400)
     for code in sb["geo"].get("context", []):
         f = ne_country(code)
         if not f:
@@ -369,7 +378,7 @@ def build_geo(sb, paths):
             continue
         # reuse the storyboard feature when it exists, so context borders also get precise enclave parts
         same = next((x for x in feats if x["properties"].get("adm0_a3") == code and x["properties"].get("source") == "natural_earth_10m"), None)
-        g = map_rings(same["geometry"] if same else f["geometry"], lambda r: simplify_line(r, tol) if len(r) > 400 else r)
+        g = map_rings(same["geometry"] if same else f["geometry"], lambda r: simplify_line(r, tol) if len(r) > min_pts else r)
         g = round_geom(rewind(g), 5)
         feats.append({
             "type": "Feature",

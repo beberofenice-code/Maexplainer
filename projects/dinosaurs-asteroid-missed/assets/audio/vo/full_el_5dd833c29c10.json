@@ -1,0 +1,827 @@
+[
+ {
+  "word": "Sixty-six",
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "word": "million",
+  "start": 0.8,
+  "end": 1.12
+ },
+ {
+  "word": "years",
+  "start": 1.2,
+  "end": 1.44
+ },
+ {
+  "word": "ago,",
+  "start": 1.6,
+  "end": 2.08
+ },
+ {
+  "word": "a",
+  "start": 2.12,
+  "end": 2.16
+ },
+ {
+  "word": "rock",
+  "start": 2.24,
+  "end": 2.56
+ },
+ {
+  "word": "ten",
+  "start": 2.64,
+  "end": 2.8
+ },
+ {
+  "word": "kilometers",
+  "start": 2.96,
+  "end": 3.44
+ },
+ {
+  "word": "wide",
+  "start": 3.6,
+  "end": 3.92
+ },
+ {
+  "word": "slammed",
+  "start": 4.0,
+  "end": 4.4
+ },
+ {
+  "word": "into",
+  "start": 4.48,
+  "end": 4.64
+ },
+ {
+  "word": "Mexico",
+  "start": 4.72,
+  "end": 5.2
+ },
+ {
+  "word": "and",
+  "start": 5.36,
+  "end": 5.6
+ },
+ {
+  "word": "ended",
+  "start": 5.76,
+  "end": 5.92
+ },
+ {
+  "word": "the",
+  "start": 6.0,
+  "end": 6.08
+ },
+ {
+  "word": "age",
+  "start": 6.16,
+  "end": 6.32
+ },
+ {
+  "word": "of",
+  "start": 6.4,
+  "end": 6.44
+ },
+ {
+  "word": "dinosaurs.",
+  "start": 6.48,
+  "end": 7.28
+ },
+ {
+  "word": "But",
+  "start": 7.76,
+  "end": 7.92
+ },
+ {
+  "word": "what",
+  "start": 8.0,
+  "end": 8.08
+ },
+ {
+  "word": "if",
+  "start": 8.12,
+  "end": 8.16
+ },
+ {
+  "word": "it",
+  "start": 8.2,
+  "end": 8.24
+ },
+ {
+  "word": "had",
+  "start": 8.32,
+  "end": 8.4
+ },
+ {
+  "word": "missed?",
+  "start": 8.48,
+  "end": 8.96
+ },
+ {
+  "word": "The",
+  "start": 9.36,
+  "end": 9.44
+ },
+ {
+  "word": "scar",
+  "start": 9.6,
+  "end": 9.76
+ },
+ {
+  "word": "is",
+  "start": 9.84,
+  "end": 9.92
+ },
+ {
+  "word": "still",
+  "start": 10.04,
+  "end": 10.16
+ },
+ {
+  "word": "there,",
+  "start": 10.24,
+  "end": 10.8
+ },
+ {
+  "word": "buried",
+  "start": 10.92,
+  "end": 11.2
+ },
+ {
+  "word": "under",
+  "start": 11.32,
+  "end": 11.44
+ },
+ {
+  "word": "the",
+  "start": 11.48,
+  "end": 11.52
+ },
+ {
+  "word": "Yucatán.",
+  "start": 11.6,
+  "end": 12.4
+ },
+ {
+  "word": "The",
+  "start": 12.64,
+  "end": 12.72
+ },
+ {
+  "word": "Chicxulub",
+  "start": 12.8,
+  "end": 13.28
+ },
+ {
+  "word": "crater",
+  "start": 13.36,
+  "end": 13.68
+ },
+ {
+  "word": "is",
+  "start": 13.76,
+  "end": 13.84
+ },
+ {
+  "word": "one",
+  "start": 14.0,
+  "end": 14.08
+ },
+ {
+  "word": "hundred",
+  "start": 14.16,
+  "end": 14.4
+ },
+ {
+  "word": "eighty",
+  "start": 14.56,
+  "end": 14.76
+ },
+ {
+  "word": "kilometers",
+  "start": 14.8,
+  "end": 15.36
+ },
+ {
+  "word": "wide,",
+  "start": 15.44,
+  "end": 16.0
+ },
+ {
+  "word": "and",
+  "start": 16.08,
+  "end": 16.16
+ },
+ {
+  "word": "a",
+  "start": 16.2,
+  "end": 16.24
+ },
+ {
+  "word": "ring",
+  "start": 16.32,
+  "end": 16.48
+ },
+ {
+  "word": "of",
+  "start": 16.52,
+  "end": 16.56
+ },
+ {
+  "word": "sinkholes",
+  "start": 16.72,
+  "end": 17.2
+ },
+ {
+  "word": "called",
+  "start": 17.28,
+  "end": 17.52
+ },
+ {
+  "word": "cenotes",
+  "start": 17.6,
+  "end": 18.24
+ },
+ {
+  "word": "still",
+  "start": 18.4,
+  "end": 18.64
+ },
+ {
+  "word": "traces",
+  "start": 18.72,
+  "end": 19.12
+ },
+ {
+  "word": "its",
+  "start": 19.24,
+  "end": 19.36
+ },
+ {
+  "word": "rim.",
+  "start": 19.52,
+  "end": 20.0
+ },
+ {
+  "word": "Within",
+  "start": 20.32,
+  "end": 20.56
+ },
+ {
+  "word": "an",
+  "start": 20.64,
+  "end": 20.72
+ },
+ {
+  "word": "hour,",
+  "start": 20.88,
+  "end": 21.28
+ },
+ {
+  "word": "molten",
+  "start": 21.36,
+  "end": 21.68
+ },
+ {
+  "word": "glass",
+  "start": 21.76,
+  "end": 22.16
+ },
+ {
+  "word": "rained",
+  "start": 22.24,
+  "end": 22.56
+ },
+ {
+  "word": "down",
+  "start": 22.64,
+  "end": 22.8
+ },
+ {
+  "word": "on",
+  "start": 22.88,
+  "end": 22.96
+ },
+ {
+  "word": "Tanis,",
+  "start": 23.12,
+  "end": 23.6
+ },
+ {
+  "word": "North",
+  "start": 23.72,
+  "end": 23.84
+ },
+ {
+  "word": "Dakota,",
+  "start": 23.92,
+  "end": 24.56
+ },
+ {
+  "word": "three",
+  "start": 24.64,
+  "end": 24.8
+ },
+ {
+  "word": "thousand",
+  "start": 24.96,
+  "end": 25.28
+ },
+ {
+  "word": "kilometers",
+  "start": 25.44,
+  "end": 25.92
+ },
+ {
+  "word": "away.",
+  "start": 26.08,
+  "end": 26.32
+ },
+ {
+  "word": "Three",
+  "start": 26.8,
+  "end": 27.12
+ },
+ {
+  "word": "out",
+  "start": 27.2,
+  "end": 27.28
+ },
+ {
+  "word": "of",
+  "start": 27.32,
+  "end": 27.36
+ },
+ {
+  "word": "every",
+  "start": 27.52,
+  "end": 27.76
+ },
+ {
+  "word": "four",
+  "start": 27.92,
+  "end": 28.08
+ },
+ {
+  "word": "species",
+  "start": 28.16,
+  "end": 28.56
+ },
+ {
+  "word": "on",
+  "start": 28.64,
+  "end": 28.72
+ },
+ {
+  "word": "Earth",
+  "start": 28.8,
+  "end": 29.12
+ },
+ {
+  "word": "vanished.",
+  "start": 29.36,
+  "end": 30.2
+ },
+ {
+  "word": "If",
+  "start": 30.48,
+  "end": 30.56
+ },
+ {
+  "word": "it",
+  "start": 30.6,
+  "end": 30.64
+ },
+ {
+  "word": "had",
+  "start": 30.72,
+  "end": 30.8
+ },
+ {
+  "word": "missed,",
+  "start": 30.88,
+  "end": 31.52
+ },
+ {
+  "word": "dinosaurs",
+  "start": 31.6,
+  "end": 32.16
+ },
+ {
+  "word": "would",
+  "start": 32.24,
+  "end": 32.32
+ },
+ {
+  "word": "have",
+  "start": 32.4,
+  "end": 32.48
+ },
+ {
+  "word": "kept",
+  "start": 32.6,
+  "end": 32.72
+ },
+ {
+  "word": "ruling",
+  "start": 32.8,
+  "end": 33.12
+ },
+ {
+  "word": "every",
+  "start": 33.28,
+  "end": 33.52
+ },
+ {
+  "word": "continent:",
+  "start": 33.6,
+  "end": 34.48
+ },
+ {
+  "word": "North",
+  "start": 34.6,
+  "end": 34.72
+ },
+ {
+  "word": "America,",
+  "start": 35.0,
+  "end": 35.52
+ },
+ {
+  "word": "South",
+  "start": 35.6,
+  "end": 35.76
+ },
+ {
+  "word": "America,",
+  "start": 35.84,
+  "end": 36.56
+ },
+ {
+  "word": "Europe,",
+  "start": 36.64,
+  "end": 37.2
+ },
+ {
+  "word": "Africa,",
+  "start": 37.28,
+  "end": 38.0
+ },
+ {
+  "word": "Asia,",
+  "start": 38.2,
+  "end": 38.56
+ },
+ {
+  "word": "Australia,",
+  "start": 38.88,
+  "end": 39.52
+ },
+ {
+  "word": "even",
+  "start": 39.64,
+  "end": 39.76
+ },
+ {
+  "word": "Antarctica,",
+  "start": 39.88,
+  "end": 40.64
+ },
+ {
+  "word": "which",
+  "start": 40.72,
+  "end": 40.8
+ },
+ {
+  "word": "was",
+  "start": 40.88,
+  "end": 40.96
+ },
+ {
+  "word": "covered",
+  "start": 41.08,
+  "end": 41.2
+ },
+ {
+  "word": "in",
+  "start": 41.28,
+  "end": 41.36
+ },
+ {
+  "word": "forest",
+  "start": 41.44,
+  "end": 41.76
+ },
+ {
+  "word": "back",
+  "start": 41.84,
+  "end": 42.0
+ },
+ {
+  "word": "then.",
+  "start": 42.08,
+  "end": 42.6
+ },
+ {
+  "word": "Our",
+  "start": 42.88,
+  "end": 43.04
+ },
+ {
+  "word": "mammal",
+  "start": 43.08,
+  "end": 43.36
+ },
+ {
+  "word": "ancestors",
+  "start": 43.52,
+  "end": 44.0
+ },
+ {
+  "word": "were",
+  "start": 44.08,
+  "end": 44.16
+ },
+ {
+  "word": "mostly",
+  "start": 44.36,
+  "end": 44.56
+ },
+ {
+  "word": "shrew-sized,",
+  "start": 44.64,
+  "end": 45.6
+ },
+ {
+  "word": "hiding",
+  "start": 45.68,
+  "end": 45.84
+ },
+ {
+  "word": "in",
+  "start": 45.92,
+  "end": 45.96
+ },
+ {
+  "word": "the",
+  "start": 46.0,
+  "end": 46.08
+ },
+ {
+  "word": "dark.",
+  "start": 46.16,
+  "end": 46.56
+ },
+ {
+  "word": "With",
+  "start": 46.88,
+  "end": 47.04
+ },
+ {
+  "word": "dinosaurs",
+  "start": 47.16,
+  "end": 47.6
+ },
+ {
+  "word": "in",
+  "start": 47.64,
+  "end": 47.68
+ },
+ {
+  "word": "charge,",
+  "start": 47.76,
+  "end": 48.24
+ },
+ {
+  "word": "they",
+  "start": 48.32,
+  "end": 48.4
+ },
+ {
+  "word": "may",
+  "start": 48.48,
+  "end": 48.56
+ },
+ {
+  "word": "never",
+  "start": 48.68,
+  "end": 48.8
+ },
+ {
+  "word": "have",
+  "start": 48.84,
+  "end": 48.88
+ },
+ {
+  "word": "grown",
+  "start": 48.96,
+  "end": 49.2
+ },
+ {
+  "word": "big.",
+  "start": 49.28,
+  "end": 49.84
+ },
+ {
+  "word": "No",
+  "start": 50.08,
+  "end": 50.24
+ },
+ {
+  "word": "apes,",
+  "start": 50.32,
+  "end": 50.88
+ },
+ {
+  "word": "no",
+  "start": 50.96,
+  "end": 51.04
+ },
+ {
+  "word": "toolmakers",
+  "start": 51.12,
+  "end": 51.68
+ },
+ {
+  "word": "at",
+  "start": 51.76,
+  "end": 51.84
+ },
+ {
+  "word": "Olduvai",
+  "start": 51.96,
+  "end": 52.32
+ },
+ {
+  "word": "Gorge,",
+  "start": 52.4,
+  "end": 52.96
+ },
+ {
+  "word": "and",
+  "start": 53.04,
+  "end": 53.12
+ },
+ {
+  "word": "no",
+  "start": 53.2,
+  "end": 53.36
+ },
+ {
+  "word": "humans",
+  "start": 53.44,
+  "end": 53.84
+ },
+ {
+  "word": "walking",
+  "start": 53.92,
+  "end": 54.16
+ },
+ {
+  "word": "out",
+  "start": 54.24,
+  "end": 54.32
+ },
+ {
+  "word": "of",
+  "start": 54.36,
+  "end": 54.4
+ },
+ {
+  "word": "Africa.",
+  "start": 54.48,
+  "end": 55.28
+ },
+ {
+  "word": "But",
+  "start": 55.6,
+  "end": 55.68
+ },
+ {
+  "word": "dinosaurs",
+  "start": 55.8,
+  "end": 56.32
+ },
+ {
+  "word": "never",
+  "start": 56.4,
+  "end": 56.64
+ },
+ {
+  "word": "fully",
+  "start": 56.8,
+  "end": 57.04
+ },
+ {
+  "word": "vanished.",
+  "start": 57.12,
+  "end": 57.68
+ },
+ {
+  "word": "Over",
+  "start": 58.0,
+  "end": 58.24
+ },
+ {
+  "word": "ten",
+  "start": 58.32,
+  "end": 58.48
+ },
+ {
+  "word": "thousand",
+  "start": 58.64,
+  "end": 58.96
+ },
+ {
+  "word": "species",
+  "start": 59.04,
+  "end": 59.44
+ },
+ {
+  "word": "of",
+  "start": 59.52,
+  "end": 59.6
+ },
+ {
+  "word": "birds",
+  "start": 59.68,
+  "end": 60.0
+ },
+ {
+  "word": "are",
+  "start": 60.04,
+  "end": 60.08
+ },
+ {
+  "word": "their",
+  "start": 60.16,
+  "end": 60.32
+ },
+ {
+  "word": "living",
+  "start": 60.44,
+  "end": 60.56
+ },
+ {
+  "word": "descendants.",
+  "start": 60.68,
+  "end": 61.28
+ },
+ {
+  "word": "One",
+  "start": 61.84,
+  "end": 62.0
+ },
+ {
+  "word": "rock,",
+  "start": 62.08,
+  "end": 62.64
+ },
+ {
+  "word": "landing",
+  "start": 62.84,
+  "end": 63.04
+ },
+ {
+  "word": "right",
+  "start": 63.12,
+  "end": 63.28
+ },
+ {
+  "word": "here,",
+  "start": 63.36,
+  "end": 63.92
+ },
+ {
+  "word": "decided",
+  "start": 64.04,
+  "end": 64.48
+ },
+ {
+  "word": "whose",
+  "start": 64.64,
+  "end": 64.88
+ },
+ {
+  "word": "planet",
+  "start": 64.96,
+  "end": 65.28
+ },
+ {
+  "word": "this",
+  "start": 65.36,
+  "end": 65.52
+ },
+ {
+  "word": "would",
+  "start": 65.6,
+  "end": 65.68
+ },
+ {
+  "word": "be.",
+  "start": 65.76,
+  "end": 66.24
+ }
+]
