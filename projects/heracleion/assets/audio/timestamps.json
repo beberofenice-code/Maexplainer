@@ -1,0 +1,1142 @@
+{
+ "fps": 30,
+ "total_s": 62.205,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 7.26,
+   "vo_start": 0.3,
+   "vo_end": 7.26
+  },
+  {
+   "id": "legend",
+   "start": 7.26,
+   "end": 16.82,
+   "vo_start": 7.38,
+   "vo_end": 16.86
+  },
+  {
+   "id": "port",
+   "start": 16.82,
+   "end": 27.14,
+   "vo_start": 16.94,
+   "vo_end": 27.18
+  },
+  {
+   "id": "sinking",
+   "start": 27.14,
+   "end": 37.86,
+   "vo_start": 27.26,
+   "vo_end": 37.9
+  },
+  {
+   "id": "discovery",
+   "start": 37.86,
+   "end": 45.3,
+   "vo_start": 37.98,
+   "vo_end": 45.34
+  },
+  {
+   "id": "treasures",
+   "start": 45.3,
+   "end": 54.287,
+   "vo_start": 45.42,
+   "vo_end": 54.353
+  },
+  {
+   "id": "outro",
+   "start": 54.287,
+   "end": 62.205,
+   "vo_start": 54.407,
+   "vo_end": 61.18
+  }
+ ],
+ "words": [
+  {
+   "word": "Six",
+   "start": 0.3,
+   "end": 0.62,
+   "scene": "hook"
+  },
+  {
+   "word": "kilometres",
+   "start": 0.7,
+   "end": 1.26,
+   "scene": "hook"
+  },
+  {
+   "word": "off",
+   "start": 1.34,
+   "end": 1.5,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 1.54,
+   "end": 1.58,
+   "scene": "hook"
+  },
+  {
+   "word": "coast",
+   "start": 1.66,
+   "end": 1.9,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 1.94,
+   "end": 1.98,
+   "scene": "hook"
+  },
+  {
+   "word": "Egypt,",
+   "start": 2.14,
+   "end": 2.86,
+   "scene": "hook"
+  },
+  {
+   "word": "under",
+   "start": 3.02,
+   "end": 3.18,
+   "scene": "hook"
+  },
+  {
+   "word": "ten",
+   "start": 3.26,
+   "end": 3.42,
+   "scene": "hook"
+  },
+  {
+   "word": "metres",
+   "start": 3.5,
+   "end": 3.82,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 3.9,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "water,",
+   "start": 4.06,
+   "end": 4.78,
+   "scene": "hook"
+  },
+  {
+   "word": "lies",
+   "start": 4.86,
+   "end": 5.1,
+   "scene": "hook"
+  },
+  {
+   "word": "an",
+   "start": 5.14,
+   "end": 5.18,
+   "scene": "hook"
+  },
+  {
+   "word": "entire",
+   "start": 5.26,
+   "end": 5.82,
+   "scene": "hook"
+  },
+  {
+   "word": "lost",
+   "start": 5.98,
+   "end": 6.3,
+   "scene": "hook"
+  },
+  {
+   "word": "city.",
+   "start": 6.38,
+   "end": 7.26,
+   "scene": "hook"
+  },
+  {
+   "word": "For",
+   "start": 7.38,
+   "end": 7.5,
+   "scene": "legend"
+  },
+  {
+   "word": "two",
+   "start": 7.58,
+   "end": 7.66,
+   "scene": "legend"
+  },
+  {
+   "word": "thousand",
+   "start": 7.74,
+   "end": 8.14,
+   "scene": "legend"
+  },
+  {
+   "word": "years",
+   "start": 8.22,
+   "end": 8.62,
+   "scene": "legend"
+  },
+  {
+   "word": "it",
+   "start": 8.78,
+   "end": 8.86,
+   "scene": "legend"
+  },
+  {
+   "word": "was",
+   "start": 8.98,
+   "end": 9.1,
+   "scene": "legend"
+  },
+  {
+   "word": "only",
+   "start": 9.18,
+   "end": 9.42,
+   "scene": "legend"
+  },
+  {
+   "word": "a",
+   "start": 9.5,
+   "end": 9.54,
+   "scene": "legend"
+  },
+  {
+   "word": "legend.",
+   "start": 9.58,
+   "end": 10.26,
+   "scene": "legend"
+  },
+  {
+   "word": "The",
+   "start": 10.54,
+   "end": 10.7,
+   "scene": "legend"
+  },
+  {
+   "word": "Greek",
+   "start": 10.82,
+   "end": 10.94,
+   "scene": "legend"
+  },
+  {
+   "word": "historian",
+   "start": 11.14,
+   "end": 11.58,
+   "scene": "legend"
+  },
+  {
+   "word": "Herodotus",
+   "start": 11.7,
+   "end": 12.38,
+   "scene": "legend"
+  },
+  {
+   "word": "wrote",
+   "start": 12.46,
+   "end": 12.62,
+   "scene": "legend"
+  },
+  {
+   "word": "of",
+   "start": 12.66,
+   "end": 12.7,
+   "scene": "legend"
+  },
+  {
+   "word": "a",
+   "start": 12.74,
+   "end": 12.78,
+   "scene": "legend"
+  },
+  {
+   "word": "great",
+   "start": 12.86,
+   "end": 13.18,
+   "scene": "legend"
+  },
+  {
+   "word": "port",
+   "start": 13.34,
+   "end": 13.5,
+   "scene": "legend"
+  },
+  {
+   "word": "at",
+   "start": 13.58,
+   "end": 13.66,
+   "scene": "legend"
+  },
+  {
+   "word": "the",
+   "start": 13.74,
+   "end": 13.82,
+   "scene": "legend"
+  },
+  {
+   "word": "mouth",
+   "start": 13.94,
+   "end": 14.06,
+   "scene": "legend"
+  },
+  {
+   "word": "of",
+   "start": 14.1,
+   "end": 14.14,
+   "scene": "legend"
+  },
+  {
+   "word": "the",
+   "start": 14.18,
+   "end": 14.22,
+   "scene": "legend"
+  },
+  {
+   "word": "Nile,",
+   "start": 14.3,
+   "end": 15.02,
+   "scene": "legend"
+  },
+  {
+   "word": "but",
+   "start": 15.1,
+   "end": 15.18,
+   "scene": "legend"
+  },
+  {
+   "word": "nobody",
+   "start": 15.34,
+   "end": 15.66,
+   "scene": "legend"
+  },
+  {
+   "word": "could",
+   "start": 15.74,
+   "end": 15.82,
+   "scene": "legend"
+  },
+  {
+   "word": "find",
+   "start": 15.9,
+   "end": 16.14,
+   "scene": "legend"
+  },
+  {
+   "word": "it.",
+   "start": 16.22,
+   "end": 16.86,
+   "scene": "legend"
+  },
+  {
+   "word": "Before",
+   "start": 16.94,
+   "end": 17.26,
+   "scene": "port"
+  },
+  {
+   "word": "Alexandria",
+   "start": 17.34,
+   "end": 18.14,
+   "scene": "port"
+  },
+  {
+   "word": "was",
+   "start": 18.22,
+   "end": 18.3,
+   "scene": "port"
+  },
+  {
+   "word": "even",
+   "start": 18.46,
+   "end": 18.62,
+   "scene": "port"
+  },
+  {
+   "word": "founded,",
+   "start": 18.66,
+   "end": 19.38,
+   "scene": "port"
+  },
+  {
+   "word": "this",
+   "start": 19.42,
+   "end": 19.58,
+   "scene": "port"
+  },
+  {
+   "word": "was",
+   "start": 19.7,
+   "end": 19.82,
+   "scene": "port"
+  },
+  {
+   "word": "Egypt's",
+   "start": 19.9,
+   "end": 20.3,
+   "scene": "port"
+  },
+  {
+   "word": "main",
+   "start": 20.38,
+   "end": 20.62,
+   "scene": "port"
+  },
+  {
+   "word": "gateway",
+   "start": 20.7,
+   "end": 21.1,
+   "scene": "port"
+  },
+  {
+   "word": "to",
+   "start": 21.14,
+   "end": 21.18,
+   "scene": "port"
+  },
+  {
+   "word": "the",
+   "start": 21.22,
+   "end": 21.26,
+   "scene": "port"
+  },
+  {
+   "word": "Mediterranean.",
+   "start": 21.34,
+   "end": 22.54,
+   "scene": "port"
+  },
+  {
+   "word": "Every",
+   "start": 22.62,
+   "end": 22.94,
+   "scene": "port"
+  },
+  {
+   "word": "Greek",
+   "start": 23.1,
+   "end": 23.26,
+   "scene": "port"
+  },
+  {
+   "word": "ship",
+   "start": 23.34,
+   "end": 23.58,
+   "scene": "port"
+  },
+  {
+   "word": "sailing",
+   "start": 23.66,
+   "end": 23.98,
+   "scene": "port"
+  },
+  {
+   "word": "into",
+   "start": 24.1,
+   "end": 24.22,
+   "scene": "port"
+  },
+  {
+   "word": "Egypt",
+   "start": 24.42,
+   "end": 24.62,
+   "scene": "port"
+  },
+  {
+   "word": "had",
+   "start": 24.7,
+   "end": 24.78,
+   "scene": "port"
+  },
+  {
+   "word": "to",
+   "start": 24.86,
+   "end": 24.94,
+   "scene": "port"
+  },
+  {
+   "word": "stop",
+   "start": 25.02,
+   "end": 25.26,
+   "scene": "port"
+  },
+  {
+   "word": "here",
+   "start": 25.42,
+   "end": 25.58,
+   "scene": "port"
+  },
+  {
+   "word": "and",
+   "start": 25.66,
+   "end": 25.74,
+   "scene": "port"
+  },
+  {
+   "word": "pay",
+   "start": 25.82,
+   "end": 25.9,
+   "scene": "port"
+  },
+  {
+   "word": "its",
+   "start": 25.98,
+   "end": 26.06,
+   "scene": "port"
+  },
+  {
+   "word": "taxes.",
+   "start": 26.14,
+   "end": 27.18,
+   "scene": "port"
+  },
+  {
+   "word": "Then,",
+   "start": 27.26,
+   "end": 27.78,
+   "scene": "sinking"
+  },
+  {
+   "word": "around",
+   "start": 27.82,
+   "end": 28.06,
+   "scene": "sinking"
+  },
+  {
+   "word": "the",
+   "start": 28.14,
+   "end": 28.22,
+   "scene": "sinking"
+  },
+  {
+   "word": "second",
+   "start": 28.38,
+   "end": 28.54,
+   "scene": "sinking"
+  },
+  {
+   "word": "century",
+   "start": 28.62,
+   "end": 28.94,
+   "scene": "sinking"
+  },
+  {
+   "word": "BC,",
+   "start": 29.02,
+   "end": 29.82,
+   "scene": "sinking"
+  },
+  {
+   "word": "the",
+   "start": 29.9,
+   "end": 29.98,
+   "scene": "sinking"
+  },
+  {
+   "word": "ground",
+   "start": 30.14,
+   "end": 30.3,
+   "scene": "sinking"
+  },
+  {
+   "word": "gave",
+   "start": 30.38,
+   "end": 30.54,
+   "scene": "sinking"
+  },
+  {
+   "word": "way.",
+   "start": 30.62,
+   "end": 31.58,
+   "scene": "sinking"
+  },
+  {
+   "word": "Earthquakes",
+   "start": 31.66,
+   "end": 32.06,
+   "scene": "sinking"
+  },
+  {
+   "word": "and",
+   "start": 32.1,
+   "end": 32.14,
+   "scene": "sinking"
+  },
+  {
+   "word": "floods",
+   "start": 32.3,
+   "end": 32.7,
+   "scene": "sinking"
+  },
+  {
+   "word": "turned",
+   "start": 32.78,
+   "end": 32.94,
+   "scene": "sinking"
+  },
+  {
+   "word": "the",
+   "start": 33.02,
+   "end": 33.1,
+   "scene": "sinking"
+  },
+  {
+   "word": "soft",
+   "start": 33.18,
+   "end": 33.5,
+   "scene": "sinking"
+  },
+  {
+   "word": "Nile",
+   "start": 33.58,
+   "end": 33.82,
+   "scene": "sinking"
+  },
+  {
+   "word": "mud",
+   "start": 33.9,
+   "end": 34.06,
+   "scene": "sinking"
+  },
+  {
+   "word": "to",
+   "start": 34.14,
+   "end": 34.22,
+   "scene": "sinking"
+  },
+  {
+   "word": "liquid,",
+   "start": 34.3,
+   "end": 35.02,
+   "scene": "sinking"
+  },
+  {
+   "word": "and",
+   "start": 35.1,
+   "end": 35.18,
+   "scene": "sinking"
+  },
+  {
+   "word": "the",
+   "start": 35.26,
+   "end": 35.34,
+   "scene": "sinking"
+  },
+  {
+   "word": "whole",
+   "start": 35.42,
+   "end": 35.66,
+   "scene": "sinking"
+  },
+  {
+   "word": "city",
+   "start": 35.74,
+   "end": 36.14,
+   "scene": "sinking"
+  },
+  {
+   "word": "slid",
+   "start": 36.22,
+   "end": 36.46,
+   "scene": "sinking"
+  },
+  {
+   "word": "beneath",
+   "start": 36.5,
+   "end": 36.7,
+   "scene": "sinking"
+  },
+  {
+   "word": "the",
+   "start": 36.78,
+   "end": 36.86,
+   "scene": "sinking"
+  },
+  {
+   "word": "waves.",
+   "start": 37.06,
+   "end": 37.9,
+   "scene": "sinking"
+  },
+  {
+   "word": "Then",
+   "start": 37.98,
+   "end": 38.06,
+   "scene": "discovery"
+  },
+  {
+   "word": "in",
+   "start": 38.14,
+   "end": 38.22,
+   "scene": "discovery"
+  },
+  {
+   "word": "two",
+   "start": 38.3,
+   "end": 38.38,
+   "scene": "discovery"
+  },
+  {
+   "word": "thousand,",
+   "start": 38.54,
+   "end": 39.26,
+   "scene": "discovery"
+  },
+  {
+   "word": "French",
+   "start": 39.34,
+   "end": 39.58,
+   "scene": "discovery"
+  },
+  {
+   "word": "archaeologist",
+   "start": 39.66,
+   "end": 40.54,
+   "scene": "discovery"
+  },
+  {
+   "word": "Franck",
+   "start": 40.7,
+   "end": 40.94,
+   "scene": "discovery"
+  },
+  {
+   "word": "Goddio",
+   "start": 41.02,
+   "end": 41.58,
+   "scene": "discovery"
+  },
+  {
+   "word": "finally",
+   "start": 41.66,
+   "end": 42.06,
+   "scene": "discovery"
+  },
+  {
+   "word": "found",
+   "start": 42.18,
+   "end": 42.3,
+   "scene": "discovery"
+  },
+  {
+   "word": "it,",
+   "start": 42.38,
+   "end": 42.86,
+   "scene": "discovery"
+  },
+  {
+   "word": "by",
+   "start": 42.94,
+   "end": 43.1,
+   "scene": "discovery"
+  },
+  {
+   "word": "sweeping",
+   "start": 43.18,
+   "end": 43.5,
+   "scene": "discovery"
+  },
+  {
+   "word": "the",
+   "start": 43.58,
+   "end": 43.66,
+   "scene": "discovery"
+  },
+  {
+   "word": "seabed",
+   "start": 43.74,
+   "end": 44.06,
+   "scene": "discovery"
+  },
+  {
+   "word": "with",
+   "start": 44.14,
+   "end": 44.22,
+   "scene": "discovery"
+  },
+  {
+   "word": "sonar.",
+   "start": 44.3,
+   "end": 45.34,
+   "scene": "discovery"
+  },
+  {
+   "word": "Since",
+   "start": 45.42,
+   "end": 45.66,
+   "scene": "treasures"
+  },
+  {
+   "word": "then,",
+   "start": 45.74,
+   "end": 46.22,
+   "scene": "treasures"
+  },
+  {
+   "word": "divers",
+   "start": 46.34,
+   "end": 46.62,
+   "scene": "treasures"
+  },
+  {
+   "word": "have",
+   "start": 46.7,
+   "end": 46.78,
+   "scene": "treasures"
+  },
+  {
+   "word": "uncovered",
+   "start": 46.86,
+   "end": 47.26,
+   "scene": "treasures"
+  },
+  {
+   "word": "more",
+   "start": 47.34,
+   "end": 47.42,
+   "scene": "treasures"
+  },
+  {
+   "word": "than",
+   "start": 47.5,
+   "end": 47.66,
+   "scene": "treasures"
+  },
+  {
+   "word": "sixty",
+   "start": 47.74,
+   "end": 48.06,
+   "scene": "treasures"
+  },
+  {
+   "word": "shipwrecks,",
+   "start": 48.14,
+   "end": 49.18,
+   "scene": "treasures"
+  },
+  {
+   "word": "seven",
+   "start": 49.26,
+   "end": 49.42,
+   "scene": "treasures"
+  },
+  {
+   "word": "hundred",
+   "start": 49.58,
+   "end": 49.82,
+   "scene": "treasures"
+  },
+  {
+   "word": "anchors,",
+   "start": 49.9,
+   "end": 50.62,
+   "scene": "treasures"
+  },
+  {
+   "word": "and",
+   "start": 50.7,
+   "end": 50.86,
+   "scene": "treasures"
+  },
+  {
+   "word": "giant",
+   "start": 50.94,
+   "end": 51.34,
+   "scene": "treasures"
+  },
+  {
+   "word": "granite",
+   "start": 51.42,
+   "end": 51.74,
+   "scene": "treasures"
+  },
+  {
+   "word": "statues",
+   "start": 51.82,
+   "end": 52.38,
+   "scene": "treasures"
+  },
+  {
+   "word": "over",
+   "start": 52.46,
+   "end": 52.7,
+   "scene": "treasures"
+  },
+  {
+   "word": "five",
+   "start": 52.82,
+   "end": 52.94,
+   "scene": "treasures"
+  },
+  {
+   "word": "metres",
+   "start": 53.02,
+   "end": 53.34,
+   "scene": "treasures"
+  },
+  {
+   "word": "tall.",
+   "start": 53.38,
+   "end": 54.353,
+   "scene": "treasures"
+  },
+  {
+   "word": "And",
+   "start": 54.407,
+   "end": 54.46,
+   "scene": "outro"
+  },
+  {
+   "word": "yet",
+   "start": 54.58,
+   "end": 54.7,
+   "scene": "outro"
+  },
+  {
+   "word": "only",
+   "start": 54.78,
+   "end": 55.02,
+   "scene": "outro"
+  },
+  {
+   "word": "about",
+   "start": 55.1,
+   "end": 55.42,
+   "scene": "outro"
+  },
+  {
+   "word": "five",
+   "start": 55.54,
+   "end": 55.66,
+   "scene": "outro"
+  },
+  {
+   "word": "percent",
+   "start": 55.74,
+   "end": 56.14,
+   "scene": "outro"
+  },
+  {
+   "word": "of",
+   "start": 56.18,
+   "end": 56.22,
+   "scene": "outro"
+  },
+  {
+   "word": "it",
+   "start": 56.3,
+   "end": 56.38,
+   "scene": "outro"
+  },
+  {
+   "word": "has",
+   "start": 56.46,
+   "end": 56.54,
+   "scene": "outro"
+  },
+  {
+   "word": "been",
+   "start": 56.62,
+   "end": 56.7,
+   "scene": "outro"
+  },
+  {
+   "word": "explored.",
+   "start": 56.86,
+   "end": 57.78,
+   "scene": "outro"
+  },
+  {
+   "word": "The",
+   "start": 57.82,
+   "end": 57.98,
+   "scene": "outro"
+  },
+  {
+   "word": "rest",
+   "start": 58.1,
+   "end": 58.22,
+   "scene": "outro"
+  },
+  {
+   "word": "of",
+   "start": 58.26,
+   "end": 58.3,
+   "scene": "outro"
+  },
+  {
+   "word": "Heracleion",
+   "start": 58.38,
+   "end": 59.1,
+   "scene": "outro"
+  },
+  {
+   "word": "is",
+   "start": 59.18,
+   "end": 59.26,
+   "scene": "outro"
+  },
+  {
+   "word": "still",
+   "start": 59.34,
+   "end": 59.58,
+   "scene": "outro"
+  },
+  {
+   "word": "down",
+   "start": 59.66,
+   "end": 59.9,
+   "scene": "outro"
+  },
+  {
+   "word": "there,",
+   "start": 60.18,
+   "end": 60.5,
+   "scene": "outro"
+  },
+  {
+   "word": "waiting.",
+   "start": 60.54,
+   "end": 61.18,
+   "scene": "outro"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "paper_slide",
+   "t": 5.26,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 6.38,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 7.26,
+   "gain_db": -4.0,
+   "scene": "legend",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 13.34,
+   "gain_db": -6.0,
+   "scene": "legend",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 15.34,
+   "gain_db": -6.0,
+   "scene": "legend",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 16.82,
+   "gain_db": -4.0,
+   "scene": "port",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 17.34,
+   "gain_db": -6.0,
+   "scene": "port",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 19.42,
+   "gain_db": -6.0,
+   "scene": "port",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 23.34,
+   "gain_db": -6.0,
+   "scene": "port",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 25.94,
+   "gain_db": -6.0,
+   "scene": "port",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 27.14,
+   "gain_db": -4.0,
+   "scene": "sinking",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 37.06,
+   "gain_db": -6.0,
+   "scene": "sinking",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 37.86,
+   "gain_db": -4.0,
+   "scene": "discovery",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 42.18,
+   "gain_db": -6.0,
+   "scene": "discovery",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 45.3,
+   "gain_db": -4.0,
+   "scene": "treasures",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 54.287,
+   "gain_db": -4.0,
+   "scene": "outro",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 58.1,
+   "gain_db": -6.0,
+   "scene": "outro",
+   "source": "QuestionMarks"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15
+ }
+}

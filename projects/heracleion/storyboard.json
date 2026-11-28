@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "meta": {
+    "slug": "heracleion",
+    "title": "Heracleion: The Lost City Under the Sea",
+    "fps": 30, "width": 1080, "height": 1920,
+    "lufs": -15, "max_tile_zoom": 18,
+    "voice": { "provider": "auto", "continuous": true, "elevenlabs_voice": "Brian", "elevenlabs_model": "eleven_v4",
+               "stability": 0.5, "similarity_boost": 0.8, "style": 0.3, "edge_voice": "en-US-AndrewNeural", "edge_rate": "+6%" },
+    "music": { "enabled": false, "bpm": 112, "bed_db": -25, "duck_db": -9 },
+    "subtitles": { "max_words": 3, "y_pct": 76 }
+  },
+  "geo": {
+    "context": ["EGY", "GRC", "TUR", "LBY", "ISR", "PSX", "JOR", "SAU", "CYP", "CYN", "SDN", "ITA", "SYR", "LBN", "ALB", "MKD", "BGR", "TUN", "MLT"],
+    "context_simplify_deg": 0.004,
+    "features": [
+      { "id": "egypt", "source": "natural_earth", "adm0_a3": "EGY", "label": [30.5, 27.0] },
+      { "id": "greece", "source": "natural_earth", "adm0_a3": "GRC", "label": [22.0, 39.5] },
+      { "id": "heracleion", "source": "inline", "color": "sunken_city", "name": "Thonis-Heracleion (submerged)", "label": [30.129, 31.313],
+        "_note": "Approximate ~3.5 km² footprint of the submerged city around 31°18'46\"N 30°07'44\"E (Abu Qir Bay).",
+        "type": "Polygon",
+        "coordinates": [[[30.1185, 31.3195], [30.1260, 31.3222], [30.1345, 31.3215], [30.1402, 31.3170], [30.1408, 31.3100], [30.1372, 31.3046], [30.1300, 31.3030], [30.1220, 31.3042], [30.1168, 31.3090], [30.1160, 31.3150], [30.1185, 31.3195]]] }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook", "mode": "satellite",
+      "narration": "Six kilometres off the coast of Egypt, under ten metres of water, lies an entire lost city.",
+      "min_duration_s": 5.5, "tail_s": 0.3, "transition_sfx": null,
+      "camera": [
+        { "t": 0, "center": [30.6, 30.6], "zoom": 6.6, "pitch": 0, "bearing": 0 },
+        { "at_word": "coast", "center": [30.11, 31.29], "zoom": 10.4, "pitch": 16, "bearing": -4, "easing": "easeInOutCubic" },
+        { "at_word": "lost", "center": [30.129, 31.306], "zoom": 12.7, "pitch": 28, "bearing": -8, "easing": "easeInOutCubic" },
+        { "t": 9.0, "center": [30.129, 31.307], "zoom": 12.9, "pitch": 30, "bearing": -6, "easing": "linear" }
+      ],
+      "layers": [
+        { "feature": "egypt", "style": "tint", "t": 0.2, "until_word": "water" },
+        { "feature": "heracleion", "style": "highlight", "at_word": "lost", "width": 4 }
+      ],
+      "elements": [
+        { "type": "HookTitle", "t": 0.25, "accent": "Heracleion", "text": "The city under the sea", "y_pct": 14, "until_word": "ten" },
+        { "type": "StatBadge", "at_word": "ten", "at_pct": [50, 16], "text": "~10 m underwater", "label": "Abu Qir Bay, Egypt", "size": 60, "until_word": "lost", "sfx": null },
+        { "type": "CalloutArrow", "at_word": "entire", "from_pct": [80, 28], "to": [30.131, 31.318], "curve": -0.35, "label": "a whole city" },
+        { "type": "QuestionMarks", "at_word": "city", "at": [30.129, 31.313], "count": 3, "radius": 190, "sfx": "pop_marimba" }
+      ],
+      "sfx": [{ "name": "whoosh_deep", "t": 0.0, "gain_db": -2 }]
+    },
+    {
+      "id": "legend", "mode": "dark_cutaway",
+      "narration": "For two thousand years it was only a legend. The Greek historian Herodotus wrote of a great port at the mouth of the Nile, but nobody could find it.",
+      "min_duration_s": 8.0, "tail_s": 0.3,
+      "camera": [
+        { "t": 0, "center": [27.0, 34.2], "zoom": 4.55, "pitch": 0, "bearing": 0 },
+        { "at_word": "mouth", "center": [29.6, 32.0], "zoom": 5.6, "pitch": 0, "bearing": 0, "easing": "easeInOutCubic" },
+        { "t": 14.0, "center": [29.7, 31.9], "zoom": 5.75, "pitch": 0, "bearing": 0, "easing": "linear" }
+      ],
+      "layers": [
+        { "feature": "egypt", "style": "hatch", "t": 0.2, "lift": 10 },
+        { "feature": "greece", "style": "hatch", "at_word": "Greek", "lift": 10 }
+      ],
+      "elements": [
+        { "type": "Label", "at_word": "legend", "at_pct": [50, 13], "text": "Only a legend", "size": 64, "text_color": "#FFE600", "until_word": "Greek" },
+        { "type": "StatBadge", "at_word": "Herodotus", "at_pct": [50, 14], "text": "Herodotus", "label": "Greek historian, c. 450 BC", "size": 60, "until_word": "nobody", "sfx": null },
+        { "type": "Label", "at_word": "Greek", "at": [22.2, 39.3], "text": "Greece", "size": 44, "sfx": null, "until_word": "mouth" },
+        { "type": "CalloutArrow", "at_word": "port", "from_pct": [78, 34], "to": [30.13, 31.31], "curve": -0.3, "label": "a great port" },
+        { "type": "Label", "at_word": "Nile", "at": [31.2, 29.6], "text": "Egypt", "size": 46, "sfx": null },
+        { "type": "QuestionMarks", "at_word": "nobody", "at": [30.13, 31.31], "count": 3, "radius": 150 }
+      ]
+    },
+    {
+      "id": "port", "mode": "satellite",
+      "narration": "Before Alexandria was even founded, this was Egypt's main gateway to the Mediterranean. Every Greek ship sailing into Egypt had to stop here and pay its taxes.",
+      "min_duration_s": 8.0,
+      "camera": [
+        { "t": 0, "center": [30.03, 31.25], "zoom": 9.7, "pitch": 14, "bearing": 0 },
+        { "at_word": "gateway", "center": [30.06, 31.27], "zoom": 9.9, "pitch": 18, "bearing": 0, "easing": "linear" },
+        { "at_word": "Every", "center": [26.8, 34.6], "zoom": 5.2, "pitch": 10, "bearing": 0, "easing": "easeInOutCubic" },
+        { "at_word": "stop", "center": [30.12, 31.3], "zoom": 10.8, "pitch": 20, "bearing": -4, "easing": "easeInOutCubic" },
+        { "t": 14.0, "center": [30.12, 31.3], "zoom": 11.0, "pitch": 22, "bearing": -2, "easing": "linear" }
+      ],
+      "layers": [
+        { "feature": "heracleion", "style": "highlight", "t": 0, "width": 4 },
+        { "feature": "greece", "style": "tint", "at_word": "Greek", "until_word": "stop" },
+        { "feature": "egypt", "style": "tint", "at_word": "Greek", "until_word": "stop" }
+      ],
+      "elements": [
+        { "type": "HotspotPin", "at_word": "Alexandria", "at": [29.918, 31.2], "label": "Alexandria", "label_size": 40, "size": 0.75, "until_word": "Every" },
+        { "type": "StatBadge", "at_word": "founded", "at_pct": [50, 16], "text": "Founded 331 BC", "label": "Alexandria came later", "size": 58, "until_word": "this", "sfx": null },
+        { "type": "HotspotPin", "at_word": "this", "at": [30.129, 31.313], "label": "Heracleion", "label_size": 44, "until_word": "Every" },
+        { "type": "StatBadge", "at_word": "gateway", "at_pct": [50, 16], "text": "Egypt's main port", "label": "on the Mediterranean", "size": 58, "until_word": "Every", "sfx": null },
+        { "type": "TravelArc", "at_word": "ship", "from": [23.73, 37.98], "to": [30.129, 31.313], "height": 0.3, "draw_s": 1.4, "label": "Athens → Heracleion", "until_word": "stop" },
+        { "type": "StatBadge", "at_word": "taxes", "offset": -0.2, "at_pct": [50, 16], "text": "10% tax", "label": "on Greek imports", "size": 62 }
+      ]
+    },
+    {
+      "id": "sinking", "mode": "satellite",
+      "narration": "Then, around the second century BC, the ground gave way. Earthquakes and floods turned the soft Nile mud to liquid, and the whole city slid beneath the waves.",
+      "min_duration_s": 8.0,
+      "camera": [
+        { "t": 0, "center": [30.129, 31.31], "zoom": 12.3, "pitch": 24, "bearing": 0 },
+        { "at_word": "liquid", "center": [30.129, 31.311], "zoom": 13.1, "pitch": 30, "bearing": -10, "easing": "linear" },
+        { "at_word": "waves", "center": [30.098, 31.312], "zoom": 11.6, "pitch": 18, "bearing": 0, "easing": "easeInOutCubic" },
+        { "t": 14.0, "center": [30.098, 31.312], "zoom": 11.75, "pitch": 18, "bearing": 0, "easing": "linear" }
+      ],
+      "layers": [
+        { "feature": "heracleion", "style": "tint", "t": 0, "until_word": "slid" },
+        { "feature": "heracleion", "style": "highlight", "at_word": "slid", "width": 5 }
+      ],
+      "elements": [
+        { "type": "StatBadge", "at_word": "second", "at_pct": [50, 16], "text": "2nd century BC", "label": "the city goes under", "size": 60, "until_word": "Earthquakes", "sfx": null },
+        { "type": "Label", "at_word": "Earthquakes", "at_pct": [50, 14], "text": "Earthquakes + floods", "size": 60, "until_word": "liquid" },
+        { "type": "Label", "at_word": "liquid", "at_pct": [50, 14], "text": "Mud turns to liquid", "size": 60, "text_color": "#FFE600", "until_word": "waves" },
+        { "type": "QuestionMarks", "at_word": "ground", "at": [30.129, 31.313], "count": 2, "radius": 220, "until_word": "liquid", "sfx": null },
+        { "type": "DistanceRuler", "at_word": "waves", "from": [30.063, 31.322], "to": [30.129, 31.313], "label_offset": 80 }
+      ]
+    },
+    {
+      "id": "discovery", "mode": "satellite",
+      "narration": "Then in two thousand, French archaeologist Franck Goddio finally found it, by sweeping the seabed with sonar.",
+      "min_duration_s": 6.0,
+      "camera": [
+        { "t": 0, "center": [30.11, 31.31], "zoom": 11.2, "pitch": 14, "bearing": 0 },
+        { "at_word": "found", "center": [30.129, 31.31], "zoom": 12.6, "pitch": 26, "bearing": -6, "easing": "easeInOutCubic" },
+        { "t": 10.0, "center": [30.13, 31.31], "zoom": 12.8, "pitch": 28, "bearing": -4, "easing": "linear" }
+      ],
+      "layers": [
+        { "feature": "heracleion", "style": "highlight", "at_word": "found", "width": 5 }
+      ],
+      "elements": [
+        { "type": "StatBadge", "at_word": "two", "at_pct": [50, 16], "value": 2000, "label": "rediscovered", "size": 70, "until_word": "French", "sfx": null },
+        { "type": "StatBadge", "at_word": "French", "at_pct": [50, 16], "text": "Franck Goddio", "label": "French underwater archaeologist", "size": 60, "until_word": "sonar", "sfx": null },
+        { "type": "HotspotPin", "at_word": "found", "at": [30.129, 31.313], "label": "Heracleion", "label_size": 44 },
+        { "type": "Label", "at_word": "sonar", "at_pct": [50, 14], "text": "Found by sonar", "size": 60, "text_color": "#FFE600" }
+      ]
+    },
+    {
+      "id": "treasures", "mode": "dark_cutaway",
+      "narration": "Since then, divers have uncovered more than sixty shipwrecks, seven hundred anchors, and giant granite statues over five metres tall.",
+      "min_duration_s": 7.0, "tail_s": 0.3,
+      "camera": [
+        { "t": 0, "center": [30.11, 31.3], "zoom": 11.6, "pitch": 0, "bearing": 0 },
+        { "t": 12.0, "center": [30.12, 31.3], "zoom": 11.9, "pitch": 0, "bearing": 0, "easing": "linear" }
+      ],
+      "layers": [
+        { "feature": "heracleion", "style": "hatch", "t": 0.2, "lift": 12 }
+      ],
+      "elements": [
+        { "type": "Counter", "label": "shipwrecks", "y_pct": 12, "at_word": "divers", "steps": [{ "at_word": "divers", "value": 0 }, { "at_word": "sixty", "value": 64 }], "sfx": null },
+        { "type": "StatBadge", "at_word": "seven", "at_pct": [50, 34], "value": 700, "label": "anchors", "size": 62, "sfx": null },
+        { "type": "StatBadge", "at_word": "five", "at_pct": [50, 52], "value": 5.4, "decimals": 1, "suffix": " m", "label": "granite statues", "size": 62, "sfx": null },
+        { "type": "Label", "at_word": "Since", "at": [30.06, 31.335], "text": "Abu Qir", "size": 40, "sfx": null }
+      ]
+    },
+    {
+      "id": "outro", "mode": "satellite",
+      "narration": "And yet only about five percent of it has been explored. The rest of Heracleion is still down there, waiting.",
+      "min_duration_s": 6.5, "tail_s": 1.2,
+      "camera": [
+        { "t": 0, "center": [30.129, 31.31], "zoom": 13.0, "pitch": 30, "bearing": -6 },
+        { "at_word": "rest", "center": [30.12, 31.3], "zoom": 11.4, "pitch": 20, "bearing": 0, "easing": "easeInOutCubic" },
+        { "t": 12.0, "center": [30.12, 31.29], "zoom": 11.0, "pitch": 18, "bearing": 0, "easing": "linear" }
+      ],
+      "layers": [
+        { "feature": "heracleion", "style": "highlight", "t": 0, "width": 5 }
+      ],
+      "elements": [
+        { "type": "StatBadge", "at_word": "five", "at_pct": [50, 16], "value": 5, "prefix": "≈ ", "suffix": "%", "label": "explored so far", "size": 70, "until_word": "rest", "sfx": null },
+        { "type": "QuestionMarks", "at_word": "rest", "at": [30.129, 31.313], "count": 3, "radius": 160 },
+        { "type": "HookTitle", "at_word": "still", "accent": "Heracleion", "text": "is still waiting", "y_pct": 14 }
+      ]
+    }
+  ]
+}

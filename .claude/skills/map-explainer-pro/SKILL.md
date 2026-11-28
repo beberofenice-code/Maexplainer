@@ -43,6 +43,7 @@ Read `templates/spain-borders/storyboard.json` first and copy its pacing. Rules:
 - Micro-geography (enclaves, islands, cities): `source: osm` + `osm: "R123"/"W456"` → Overpass, then Nominatim lookup/search, then `fallback_coordinates`. If OSM only has a point, trace an `inline` polygon from imagery (see the Peñón in the template).
 - Coarse Natural Earth parts/holes for an enclave are **replaced by the precise child geometry** automatically (parent and neighbours stay seamless).
 - Tiles are planned from the camera path itself (timing-independent), so they can be fetched before audio. `--scenes 1-2` limits tiles for a test; `--dry-run` prints the plan. Typical: 3–5k tiles, ~60 MB, < 30 s.
+- **Offshore subjects** (sunken cities, reefs, islands): Esri swaps open sea for a flat dark mask with stepped edges from z12 up. Run `python3 $SK/scripts/fill_sea_mask.py projects/<slug>/assets/tiles /tmp/<slug>-tiles-orig` after fetching to fill it from z11 imagery, then check stills.
 - Set `MXP_NO_OVERPASS=1` if Overpass is blocked (sandboxed networks) to skip straight to Nominatim.
 
 ## Stage 4 — audio
