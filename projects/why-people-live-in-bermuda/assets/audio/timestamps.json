@@ -1,0 +1,1335 @@
+{
+ "fps": 30,
+ "total_s": 63.299,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 8.66,
+   "vo_start": 0.3,
+   "vo_end": 8.5
+  },
+  {
+   "id": "isolation",
+   "start": 8.66,
+   "end": 17.54,
+   "vo_start": 8.78,
+   "vo_end": 17.38
+  },
+  {
+   "id": "roofs",
+   "start": 17.54,
+   "end": 25.46,
+   "vo_start": 17.66,
+   "vo_end": 25.3
+  },
+  {
+   "id": "rules",
+   "start": 25.46,
+   "end": 34.1,
+   "vo_start": 25.58,
+   "vo_end": 33.66
+  },
+  {
+   "id": "reinsurance",
+   "start": 34.1,
+   "end": 41.46,
+   "vo_start": 34.22,
+   "vo_end": 41.3
+  },
+  {
+   "id": "rich",
+   "start": 41.46,
+   "end": 54.58,
+   "vo_start": 41.58,
+   "vo_end": 54.38
+  },
+  {
+   "id": "finale",
+   "start": 54.58,
+   "end": 63.299,
+   "vo_start": 54.7,
+   "vo_end": 62.22
+  }
+ ],
+ "words": [
+  {
+   "word": "This",
+   "start": 0.3,
+   "end": 0.54,
+   "scene": "hook"
+  },
+  {
+   "word": "tiny",
+   "start": 0.62,
+   "end": 0.94,
+   "scene": "hook"
+  },
+  {
+   "word": "island",
+   "start": 1.1,
+   "end": 1.42,
+   "scene": "hook"
+  },
+  {
+   "word": "has",
+   "start": 1.54,
+   "end": 1.66,
+   "scene": "hook"
+  },
+  {
+   "word": "no",
+   "start": 1.74,
+   "end": 1.9,
+   "scene": "hook"
+  },
+  {
+   "word": "rivers,",
+   "start": 1.98,
+   "end": 2.7,
+   "scene": "hook"
+  },
+  {
+   "word": "no",
+   "start": 2.78,
+   "end": 2.94,
+   "scene": "hook"
+  },
+  {
+   "word": "oil,",
+   "start": 3.02,
+   "end": 3.66,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 3.78,
+   "end": 3.9,
+   "scene": "hook"
+  },
+  {
+   "word": "barely",
+   "start": 4.02,
+   "end": 4.38,
+   "scene": "hook"
+  },
+  {
+   "word": "any",
+   "start": 4.5,
+   "end": 4.62,
+   "scene": "hook"
+  },
+  {
+   "word": "farmland.",
+   "start": 4.7,
+   "end": 5.74,
+   "scene": "hook"
+  },
+  {
+   "word": "Yet",
+   "start": 5.82,
+   "end": 5.9,
+   "scene": "hook"
+  },
+  {
+   "word": "its",
+   "start": 6.02,
+   "end": 6.14,
+   "scene": "hook"
+  },
+  {
+   "word": "people",
+   "start": 6.22,
+   "end": 6.54,
+   "scene": "hook"
+  },
+  {
+   "word": "are",
+   "start": 6.66,
+   "end": 6.78,
+   "scene": "hook"
+  },
+  {
+   "word": "some",
+   "start": 6.86,
+   "end": 6.94,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 6.98,
+   "end": 7.02,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 7.1,
+   "end": 7.18,
+   "scene": "hook"
+  },
+  {
+   "word": "richest",
+   "start": 7.34,
+   "end": 7.66,
+   "scene": "hook"
+  },
+  {
+   "word": "on",
+   "start": 7.74,
+   "end": 7.82,
+   "scene": "hook"
+  },
+  {
+   "word": "Earth.",
+   "start": 7.9,
+   "end": 8.5,
+   "scene": "hook"
+  },
+  {
+   "word": "Bermuda",
+   "start": 8.78,
+   "end": 9.26,
+   "scene": "isolation"
+  },
+  {
+   "word": "is",
+   "start": 9.34,
+   "end": 9.42,
+   "scene": "isolation"
+  },
+  {
+   "word": "a",
+   "start": 9.5,
+   "end": 9.58,
+   "scene": "isolation"
+  },
+  {
+   "word": "dot",
+   "start": 9.7,
+   "end": 9.82,
+   "scene": "isolation"
+  },
+  {
+   "word": "in",
+   "start": 9.9,
+   "end": 9.98,
+   "scene": "isolation"
+  },
+  {
+   "word": "the",
+   "start": 10.02,
+   "end": 10.06,
+   "scene": "isolation"
+  },
+  {
+   "word": "Atlantic,",
+   "start": 10.34,
+   "end": 10.86,
+   "scene": "isolation"
+  },
+  {
+   "word": "over",
+   "start": 10.98,
+   "end": 11.1,
+   "scene": "isolation"
+  },
+  {
+   "word": "a",
+   "start": 11.18,
+   "end": 11.26,
+   "scene": "isolation"
+  },
+  {
+   "word": "thousand",
+   "start": 11.34,
+   "end": 11.74,
+   "scene": "isolation"
+  },
+  {
+   "word": "kilometres",
+   "start": 11.86,
+   "end": 12.3,
+   "scene": "isolation"
+  },
+  {
+   "word": "from",
+   "start": 12.38,
+   "end": 12.46,
+   "scene": "isolation"
+  },
+  {
+   "word": "North",
+   "start": 12.54,
+   "end": 12.62,
+   "scene": "isolation"
+  },
+  {
+   "word": "Carolina,",
+   "start": 12.7,
+   "end": 13.58,
+   "scene": "isolation"
+  },
+  {
+   "word": "and",
+   "start": 13.7,
+   "end": 13.82,
+   "scene": "isolation"
+  },
+  {
+   "word": "still",
+   "start": 13.98,
+   "end": 14.14,
+   "scene": "isolation"
+  },
+  {
+   "word": "British,",
+   "start": 14.22,
+   "end": 14.86,
+   "scene": "isolation"
+  },
+  {
+   "word": "five",
+   "start": 14.94,
+   "end": 15.1,
+   "scene": "isolation"
+  },
+  {
+   "word": "and",
+   "start": 15.18,
+   "end": 15.22,
+   "scene": "isolation"
+  },
+  {
+   "word": "a",
+   "start": 15.26,
+   "end": 15.3,
+   "scene": "isolation"
+  },
+  {
+   "word": "half",
+   "start": 15.34,
+   "end": 15.5,
+   "scene": "isolation"
+  },
+  {
+   "word": "thousand",
+   "start": 15.58,
+   "end": 15.98,
+   "scene": "isolation"
+  },
+  {
+   "word": "kilometres",
+   "start": 16.06,
+   "end": 16.54,
+   "scene": "isolation"
+  },
+  {
+   "word": "from",
+   "start": 16.62,
+   "end": 16.7,
+   "scene": "isolation"
+  },
+  {
+   "word": "London.",
+   "start": 16.78,
+   "end": 17.38,
+   "scene": "isolation"
+  },
+  {
+   "word": "With",
+   "start": 17.66,
+   "end": 17.82,
+   "scene": "roofs"
+  },
+  {
+   "word": "no",
+   "start": 17.9,
+   "end": 18.06,
+   "scene": "roofs"
+  },
+  {
+   "word": "rivers",
+   "start": 18.14,
+   "end": 18.38,
+   "scene": "roofs"
+  },
+  {
+   "word": "or",
+   "start": 18.42,
+   "end": 18.46,
+   "scene": "roofs"
+  },
+  {
+   "word": "lakes,",
+   "start": 18.54,
+   "end": 19.18,
+   "scene": "roofs"
+  },
+  {
+   "word": "the",
+   "start": 19.26,
+   "end": 19.3,
+   "scene": "roofs"
+  },
+  {
+   "word": "law",
+   "start": 19.34,
+   "end": 19.58,
+   "scene": "roofs"
+  },
+  {
+   "word": "says",
+   "start": 19.66,
+   "end": 19.9,
+   "scene": "roofs"
+  },
+  {
+   "word": "every",
+   "start": 19.98,
+   "end": 20.22,
+   "scene": "roofs"
+  },
+  {
+   "word": "house",
+   "start": 20.3,
+   "end": 20.62,
+   "scene": "roofs"
+  },
+  {
+   "word": "needs",
+   "start": 20.7,
+   "end": 20.86,
+   "scene": "roofs"
+  },
+  {
+   "word": "a",
+   "start": 20.9,
+   "end": 20.94,
+   "scene": "roofs"
+  },
+  {
+   "word": "white",
+   "start": 21.02,
+   "end": 21.26,
+   "scene": "roofs"
+  },
+  {
+   "word": "stepped",
+   "start": 21.34,
+   "end": 21.58,
+   "scene": "roofs"
+  },
+  {
+   "word": "roof",
+   "start": 21.66,
+   "end": 21.98,
+   "scene": "roofs"
+  },
+  {
+   "word": "that",
+   "start": 22.3,
+   "end": 22.46,
+   "scene": "roofs"
+  },
+  {
+   "word": "catches",
+   "start": 22.54,
+   "end": 22.86,
+   "scene": "roofs"
+  },
+  {
+   "word": "the",
+   "start": 22.94,
+   "end": 22.98,
+   "scene": "roofs"
+  },
+  {
+   "word": "rain",
+   "start": 23.02,
+   "end": 23.34,
+   "scene": "roofs"
+  },
+  {
+   "word": "and",
+   "start": 23.5,
+   "end": 23.66,
+   "scene": "roofs"
+  },
+  {
+   "word": "pours",
+   "start": 23.74,
+   "end": 23.9,
+   "scene": "roofs"
+  },
+  {
+   "word": "it",
+   "start": 23.98,
+   "end": 24.06,
+   "scene": "roofs"
+  },
+  {
+   "word": "into",
+   "start": 24.18,
+   "end": 24.3,
+   "scene": "roofs"
+  },
+  {
+   "word": "a",
+   "start": 24.34,
+   "end": 24.38,
+   "scene": "roofs"
+  },
+  {
+   "word": "tank",
+   "start": 24.46,
+   "end": 24.62,
+   "scene": "roofs"
+  },
+  {
+   "word": "below.",
+   "start": 24.7,
+   "end": 25.3,
+   "scene": "roofs"
+  },
+  {
+   "word": "With",
+   "start": 25.58,
+   "end": 25.74,
+   "scene": "rules"
+  },
+  {
+   "word": "nothing",
+   "start": 25.82,
+   "end": 26.14,
+   "scene": "rules"
+  },
+  {
+   "word": "to",
+   "start": 26.22,
+   "end": 26.3,
+   "scene": "rules"
+  },
+  {
+   "word": "dig",
+   "start": 26.38,
+   "end": 26.46,
+   "scene": "rules"
+  },
+  {
+   "word": "up,",
+   "start": 26.54,
+   "end": 27.02,
+   "scene": "rules"
+  },
+  {
+   "word": "Bermuda",
+   "start": 27.06,
+   "end": 27.5,
+   "scene": "rules"
+  },
+  {
+   "word": "sells",
+   "start": 27.54,
+   "end": 27.74,
+   "scene": "rules"
+  },
+  {
+   "word": "something",
+   "start": 27.9,
+   "end": 28.06,
+   "scene": "rules"
+  },
+  {
+   "word": "else:",
+   "start": 28.14,
+   "end": 28.94,
+   "scene": "rules"
+  },
+  {
+   "word": "rules.",
+   "start": 29.02,
+   "end": 29.82,
+   "scene": "rules"
+  },
+  {
+   "word": "No",
+   "start": 30.14,
+   "end": 30.38,
+   "scene": "rules"
+  },
+  {
+   "word": "personal",
+   "start": 30.46,
+   "end": 30.86,
+   "scene": "rules"
+  },
+  {
+   "word": "income",
+   "start": 30.94,
+   "end": 31.26,
+   "scene": "rules"
+  },
+  {
+   "word": "tax",
+   "start": 31.34,
+   "end": 31.66,
+   "scene": "rules"
+  },
+  {
+   "word": "pulled",
+   "start": 31.74,
+   "end": 31.9,
+   "scene": "rules"
+  },
+  {
+   "word": "in",
+   "start": 31.98,
+   "end": 32.06,
+   "scene": "rules"
+  },
+  {
+   "word": "thousands",
+   "start": 32.22,
+   "end": 32.62,
+   "scene": "rules"
+  },
+  {
+   "word": "of",
+   "start": 32.7,
+   "end": 32.74,
+   "scene": "rules"
+  },
+  {
+   "word": "global",
+   "start": 32.78,
+   "end": 33.02,
+   "scene": "rules"
+  },
+  {
+   "word": "companies.",
+   "start": 33.1,
+   "end": 33.66,
+   "scene": "rules"
+  },
+  {
+   "word": "Its",
+   "start": 34.22,
+   "end": 34.38,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "capital,",
+   "start": 34.46,
+   "end": 35.1,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "Hamilton,",
+   "start": 35.38,
+   "end": 35.98,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "became",
+   "start": 36.06,
+   "end": 36.3,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "a",
+   "start": 36.34,
+   "end": 36.38,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "world",
+   "start": 36.54,
+   "end": 36.78,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "hub",
+   "start": 36.86,
+   "end": 37.02,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "of",
+   "start": 37.06,
+   "end": 37.1,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "reinsurance,",
+   "start": 37.18,
+   "end": 38.3,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "the",
+   "start": 38.38,
+   "end": 38.46,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "firms",
+   "start": 38.54,
+   "end": 38.86,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "that",
+   "start": 38.94,
+   "end": 39.02,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "insure",
+   "start": 39.14,
+   "end": 39.42,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "insurers",
+   "start": 39.58,
+   "end": 40.06,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "against",
+   "start": 40.14,
+   "end": 40.38,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "hurricanes.",
+   "start": 40.46,
+   "end": 41.3,
+   "scene": "reinsurance"
+  },
+  {
+   "word": "The",
+   "start": 41.58,
+   "end": 41.66,
+   "scene": "rich"
+  },
+  {
+   "word": "result:",
+   "start": 41.9,
+   "end": 42.62,
+   "scene": "rich"
+  },
+  {
+   "word": "over",
+   "start": 42.74,
+   "end": 42.86,
+   "scene": "rich"
+  },
+  {
+   "word": "a",
+   "start": 42.94,
+   "end": 43.02,
+   "scene": "rich"
+  },
+  {
+   "word": "hundred",
+   "start": 43.1,
+   "end": 43.34,
+   "scene": "rich"
+  },
+  {
+   "word": "and",
+   "start": 43.42,
+   "end": 43.58,
+   "scene": "rich"
+  },
+  {
+   "word": "forty",
+   "start": 43.66,
+   "end": 43.86,
+   "scene": "rich"
+  },
+  {
+   "word": "thousand",
+   "start": 43.98,
+   "end": 44.3,
+   "scene": "rich"
+  },
+  {
+   "word": "dollars",
+   "start": 44.38,
+   "end": 44.62,
+   "scene": "rich"
+  },
+  {
+   "word": "per",
+   "start": 44.7,
+   "end": 44.78,
+   "scene": "rich"
+  },
+  {
+   "word": "person,",
+   "start": 44.86,
+   "end": 45.74,
+   "scene": "rich"
+  },
+  {
+   "word": "way",
+   "start": 45.9,
+   "end": 46.06,
+   "scene": "rich"
+  },
+  {
+   "word": "more",
+   "start": 46.14,
+   "end": 46.3,
+   "scene": "rich"
+  },
+  {
+   "word": "than",
+   "start": 46.38,
+   "end": 46.46,
+   "scene": "rich"
+  },
+  {
+   "word": "the",
+   "start": 46.5,
+   "end": 46.54,
+   "scene": "rich"
+  },
+  {
+   "word": "United",
+   "start": 46.7,
+   "end": 46.86,
+   "scene": "rich"
+  },
+  {
+   "word": "States.",
+   "start": 46.94,
+   "end": 47.62,
+   "scene": "rich"
+  },
+  {
+   "word": "But",
+   "start": 47.9,
+   "end": 48.06,
+   "scene": "rich"
+  },
+  {
+   "word": "nearly",
+   "start": 48.1,
+   "end": 48.38,
+   "scene": "rich"
+  },
+  {
+   "word": "everything",
+   "start": 48.54,
+   "end": 48.86,
+   "scene": "rich"
+  },
+  {
+   "word": "is",
+   "start": 48.94,
+   "end": 49.02,
+   "scene": "rich"
+  },
+  {
+   "word": "shipped",
+   "start": 49.1,
+   "end": 49.34,
+   "scene": "rich"
+  },
+  {
+   "word": "in,",
+   "start": 49.42,
+   "end": 49.98,
+   "scene": "rich"
+  },
+  {
+   "word": "so",
+   "start": 50.06,
+   "end": 50.22,
+   "scene": "rich"
+  },
+  {
+   "word": "life",
+   "start": 50.3,
+   "end": 50.54,
+   "scene": "rich"
+  },
+  {
+   "word": "costs",
+   "start": 50.62,
+   "end": 50.9,
+   "scene": "rich"
+  },
+  {
+   "word": "a",
+   "start": 50.94,
+   "end": 51.02,
+   "scene": "rich"
+  },
+  {
+   "word": "fortune,",
+   "start": 51.1,
+   "end": 51.9,
+   "scene": "rich"
+  },
+  {
+   "word": "and",
+   "start": 51.98,
+   "end": 52.06,
+   "scene": "rich"
+  },
+  {
+   "word": "each",
+   "start": 52.14,
+   "end": 52.3,
+   "scene": "rich"
+  },
+  {
+   "word": "household",
+   "start": 52.38,
+   "end": 52.86,
+   "scene": "rich"
+  },
+  {
+   "word": "gets",
+   "start": 52.94,
+   "end": 53.1,
+   "scene": "rich"
+  },
+  {
+   "word": "just",
+   "start": 53.26,
+   "end": 53.42,
+   "scene": "rich"
+  },
+  {
+   "word": "one",
+   "start": 53.5,
+   "end": 53.66,
+   "scene": "rich"
+  },
+  {
+   "word": "car.",
+   "start": 53.74,
+   "end": 54.38,
+   "scene": "rich"
+  },
+  {
+   "word": "So",
+   "start": 54.7,
+   "end": 54.86,
+   "scene": "finale"
+  },
+  {
+   "word": "people",
+   "start": 55.02,
+   "end": 55.18,
+   "scene": "finale"
+  },
+  {
+   "word": "don't",
+   "start": 55.26,
+   "end": 55.42,
+   "scene": "finale"
+  },
+  {
+   "word": "live",
+   "start": 55.5,
+   "end": 55.58,
+   "scene": "finale"
+  },
+  {
+   "word": "in",
+   "start": 55.62,
+   "end": 55.66,
+   "scene": "finale"
+  },
+  {
+   "word": "Bermuda",
+   "start": 55.74,
+   "end": 56.14,
+   "scene": "finale"
+  },
+  {
+   "word": "for",
+   "start": 56.22,
+   "end": 56.3,
+   "scene": "finale"
+  },
+  {
+   "word": "what's",
+   "start": 56.38,
+   "end": 56.62,
+   "scene": "finale"
+  },
+  {
+   "word": "under",
+   "start": 56.74,
+   "end": 56.86,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 56.9,
+   "end": 56.94,
+   "scene": "finale"
+  },
+  {
+   "word": "ground,",
+   "start": 57.02,
+   "end": 57.66,
+   "scene": "finale"
+  },
+  {
+   "word": "but",
+   "start": 57.74,
+   "end": 57.82,
+   "scene": "finale"
+  },
+  {
+   "word": "for",
+   "start": 57.9,
+   "end": 57.98,
+   "scene": "finale"
+  },
+  {
+   "word": "what's",
+   "start": 58.06,
+   "end": 58.3,
+   "scene": "finale"
+  },
+  {
+   "word": "written",
+   "start": 58.38,
+   "end": 58.62,
+   "scene": "finale"
+  },
+  {
+   "word": "in",
+   "start": 58.66,
+   "end": 58.7,
+   "scene": "finale"
+  },
+  {
+   "word": "its",
+   "start": 58.78,
+   "end": 58.86,
+   "scene": "finale"
+  },
+  {
+   "word": "laws.",
+   "start": 58.94,
+   "end": 59.66,
+   "scene": "finale"
+  },
+  {
+   "word": "And",
+   "start": 59.9,
+   "end": 59.98,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 60.06,
+   "end": 60.1,
+   "scene": "finale"
+  },
+  {
+   "word": "pink",
+   "start": 60.14,
+   "end": 60.38,
+   "scene": "finale"
+  },
+  {
+   "word": "sand",
+   "start": 60.46,
+   "end": 60.7,
+   "scene": "finale"
+  },
+  {
+   "word": "beaches",
+   "start": 60.78,
+   "end": 61.1,
+   "scene": "finale"
+  },
+  {
+   "word": "don't",
+   "start": 61.18,
+   "end": 61.34,
+   "scene": "finale"
+  },
+  {
+   "word": "hurt",
+   "start": 61.42,
+   "end": 61.58,
+   "scene": "finale"
+  },
+  {
+   "word": "either.",
+   "start": 61.74,
+   "end": 62.22,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 3.02,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 4.7,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 5.82,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 7.34,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 8.66,
+   "gain_db": -4.0,
+   "scene": "isolation",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 9.7,
+   "gain_db": -6.0,
+   "scene": "isolation",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "paper_slide",
+   "t": 11.34,
+   "gain_db": -6.0,
+   "scene": "isolation",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 14.22,
+   "gain_db": -6.0,
+   "scene": "isolation",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 15.34,
+   "gain_db": -6.0,
+   "scene": "isolation",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 17.54,
+   "gain_db": -4.0,
+   "scene": "roofs",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 19.34,
+   "gain_db": -6.0,
+   "scene": "roofs",
+   "source": "StatBadge"
+  },
+  {
+   "name": "paper_slide",
+   "t": 21.22,
+   "gain_db": -6.0,
+   "scene": "roofs",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 23.02,
+   "gain_db": -6.0,
+   "scene": "roofs",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 25.46,
+   "gain_db": -4.0,
+   "scene": "rules",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 25.82,
+   "gain_db": -6.0,
+   "scene": "rules",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 30.46,
+   "gain_db": -6.0,
+   "scene": "rules",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 31.74,
+   "gain_db": -6.0,
+   "scene": "rules",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 32.22,
+   "gain_db": -6.0,
+   "scene": "rules",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 32.22,
+   "gain_db": -6.0,
+   "scene": "rules",
+   "source": "Counter.step"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 32.78,
+   "gain_db": -6.0,
+   "scene": "rules",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 32.78,
+   "gain_db": -6.0,
+   "scene": "rules",
+   "source": "Counter.step"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 33.08,
+   "gain_db": -6.0,
+   "scene": "rules",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 33.1,
+   "gain_db": -6.0,
+   "scene": "rules",
+   "source": "Counter.step"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 34.1,
+   "gain_db": -4.0,
+   "scene": "reinsurance",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 35.78,
+   "gain_db": -6.0,
+   "scene": "reinsurance",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 37.18,
+   "gain_db": -6.0,
+   "scene": "reinsurance",
+   "source": "StatBadge"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 40.46,
+   "gain_db": -6.0,
+   "scene": "reinsurance",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 41.46,
+   "gain_db": -4.0,
+   "scene": "rich",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 43.1,
+   "gain_db": -6.0,
+   "scene": "rich",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 46.7,
+   "gain_db": -6.0,
+   "scene": "rich",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 51.1,
+   "gain_db": -6.0,
+   "scene": "rich",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 52.38,
+   "gain_db": -6.0,
+   "scene": "rich",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 54.58,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 60.78,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HotspotPin"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

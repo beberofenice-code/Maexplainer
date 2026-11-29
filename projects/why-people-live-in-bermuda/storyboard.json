@@ -1,0 +1,957 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "why-people-live-in-bermuda",
+  "title": "Why People Live in Bermuda 🤯 Rich Island With No Resources",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 18,
+  "voice": {
+   "provider": "auto",
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%",
+   "continuous": true
+  },
+  "music": {
+   "enabled": false,
+   "bpm": 112,
+   "bed_db": -25,
+   "duck_db": -9
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 76
+  },
+  "story_style": "modern-geography",
+  "schema_version": 2,
+  "colors": {
+   "priority": [
+    "united_states",
+    "united_kingdom"
+   ]
+  }
+ },
+ "geo": {
+  "context": [
+   "USA",
+   "CAN",
+   "MEX",
+   "CUB",
+   "BHS",
+   "HTI",
+   "DOM",
+   "PRI",
+   "JAM",
+   "GBR",
+   "IRL",
+   "FRA",
+   "ESP",
+   "PRT",
+   "BEL",
+   "NLD",
+   "DEU",
+   "CHE",
+   "ITA",
+   "MAR",
+   "DZA",
+   "ISL",
+   "GRL",
+   "BMU",
+   "AUT",
+   "LUX",
+   "DNK",
+   "NOR",
+   "SWE",
+   "POL",
+   "CZE",
+   "MRT",
+   "ESH",
+   "TUN",
+   "LBY"
+  ],
+  "features": [
+   {
+    "id": "united_kingdom",
+    "source": "natural_earth",
+    "adm0_a3": "GBR",
+    "label": [
+     -1.6,
+     52.6
+    ]
+   },
+   {
+    "id": "united_states",
+    "source": "natural_earth",
+    "adm0_a3": "USA",
+    "label": [
+     -98.5,
+     39.5
+    ]
+   },
+   {
+    "id": "bermuda",
+    "source": "natural_earth",
+    "adm0_a3": "BMU",
+    "parent": "united_kingdom",
+    "label": [
+     -64.76,
+     32.31
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "transition_sfx": null,
+   "show_context_borders": false,
+   "narration": "This tiny island has no rivers, no oil, and barely any farmland. Yet its people are some of the richest on Earth.",
+   "min_duration_s": 6.5,
+   "tail_s": 0.4,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -64.9,
+      32.6
+     ],
+     "zoom": 6.2,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 2.4,
+     "center": [
+      -64.76,
+      32.31
+     ],
+     "zoom": 10.3,
+     "pitch": 18,
+     "bearing": -20,
+     "easing": "easeOutQuart"
+    },
+    {
+     "t": 9.0,
+     "center": [
+      -64.76,
+      32.31
+     ],
+     "zoom": 10.42,
+     "pitch": 24,
+     "bearing": -26,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "bermuda",
+     "style": "tint",
+     "at_word": "island",
+     "offset": 0.2
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.15,
+     "accent": "Bermuda",
+     "text": "Rich With No Resources",
+     "y_pct": 15,
+     "until_word": "rivers",
+     "until_offset": 0.2
+    },
+    {
+     "type": "Label",
+     "at_word": "rivers",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "✕ NO RIVERS",
+     "size": 62,
+     "text_color": "#FF4A4A"
+    },
+    {
+     "type": "Label",
+     "at_word": "oil",
+     "at_pct": [
+      50,
+      21
+     ],
+     "text": "✕ NO OIL",
+     "size": 62,
+     "text_color": "#FF4A4A",
+     "sfx": "pop_marimba"
+    },
+    {
+     "type": "Label",
+     "at_word": "farmland",
+     "at_pct": [
+      50,
+      27
+     ],
+     "text": "✕ NO FARMS",
+     "size": 62,
+     "text_color": "#FF4A4A",
+     "sfx": "pop_marimba",
+     "until_word": "richest"
+    },
+    {
+     "type": "QuestionMarks",
+     "at_word": "Yet",
+     "at": [
+      -64.76,
+      32.31
+     ],
+     "count": 3,
+     "radius": 230
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "richest",
+     "at_pct": [
+      50,
+      62
+     ],
+     "text": "Top 5 richest on Earth",
+     "label": "GDP per person",
+     "size": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "t": 0.0,
+     "gain_db": -2
+    }
+   ]
+  },
+  {
+   "id": "isolation",
+   "mode": "dark_cutaway",
+   "narration": "Bermuda is a dot in the Atlantic, over a thousand kilometres from North Carolina, and still British, five and a half thousand kilometres from London.",
+   "min_duration_s": 8.0,
+   "tail_s": 0.45,
+   "show_context_borders": true,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -70.2,
+      34.2
+     ],
+     "zoom": 4.35,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Carolina",
+     "offset": 0.6,
+     "center": [
+      -70.2,
+      34.2
+     ],
+     "zoom": 4.4,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    },
+    {
+     "at_word": "British",
+     "center": [
+      -38,
+      41.5
+     ],
+     "zoom": 2.95,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 12,
+     "center": [
+      -37,
+      42
+     ],
+     "zoom": 3.0,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "bermuda",
+     "style": "flat",
+     "t": 0
+    },
+    {
+     "feature": "united_states",
+     "style": "hatch",
+     "at_word": "North",
+     "lift": 10
+    },
+    {
+     "feature": "united_kingdom",
+     "style": "hatch",
+     "at_word": "British",
+     "lift": 10
+    }
+   ],
+   "elements": [
+    {
+     "type": "HotspotPin",
+     "at_word": "dot",
+     "at": [
+      -64.76,
+      32.31
+     ],
+     "label": "Bermuda",
+     "label_size": 44,
+     "size": 0.85
+    },
+    {
+     "type": "Label",
+     "at_word": "Atlantic",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "ATLANTIC OCEAN",
+     "size": 56,
+     "text_color": "#19C3E6",
+     "until_word": "British",
+     "sfx": null
+    },
+    {
+     "type": "DistanceRuler",
+     "at_word": "thousand",
+     "from": [
+      -64.76,
+      32.31
+     ],
+     "to": [
+      -75.53,
+      35.25
+     ],
+     "label": "1,046 km (650 mi)",
+     "label_offset": 80,
+     "until_word": "British"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Carolina",
+     "at": [
+      -75.53,
+      35.25
+     ],
+     "label": "North Carolina",
+     "label_size": 36,
+     "size": 0.7,
+     "until_word": "British",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "British",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "British Overseas Territory",
+     "label": "since 1612",
+     "size": 52
+    },
+    {
+     "type": "TravelArc",
+     "at_word": "half",
+     "from": [
+      -64.76,
+      32.31
+     ],
+     "to": [
+      -0.1276,
+      51.5072
+     ],
+     "label": "5,554 km",
+     "height": 0.25,
+     "draw_s": 1.1
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "London",
+     "at": [
+      -0.1276,
+      51.5072
+     ],
+     "label": "London",
+     "label_size": 40,
+     "size": 0.75,
+     "sfx": null
+    }
+   ]
+  },
+  {
+   "id": "roofs",
+   "mode": "satellite",
+   "show_context_borders": false,
+   "narration": "With no rivers or lakes, the law says every house needs a white stepped roof that catches the rain and pours it into a tank below.",
+   "min_duration_s": 7.5,
+   "tail_s": 0.45,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -64.775,
+      32.3
+     ],
+     "zoom": 12.8,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "house",
+     "center": [
+      -64.7725,
+      32.3015
+     ],
+     "zoom": 17.2,
+     "pitch": 30,
+     "bearing": -12,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 11,
+     "center": [
+      -64.7725,
+      32.3015
+     ],
+     "zoom": 17.5,
+     "pitch": 32,
+     "bearing": -4,
+     "easing": "linear"
+    }
+   ],
+   "layers": [],
+   "elements": [
+    {
+     "type": "Label",
+     "at_word": "rivers",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "0 RIVERS · 0 LAKES",
+     "size": 60,
+     "text_color": "#FF4A4A",
+     "until_word": "law"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "law",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "Required by law",
+     "label": "every house catches its own water",
+     "size": 58,
+     "until_word": "rain"
+    },
+    {
+     "type": "CalloutArrow",
+     "at_word": "white",
+     "offset": 0.2,
+     "from_pct": [
+      40,
+      62
+     ],
+     "to": [
+      -64.7725,
+      32.3015
+     ],
+     "curve": 0.3,
+     "label": "Stepped limestone roof",
+     "gap": 18
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "rain",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "Rain → Roof → Tank",
+     "label": "water tank under every home",
+     "size": 58,
+     "sfx": "chime_reveal"
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "mode": "dark_cutaway",
+   "show_context_borders": true,
+   "narration": "With nothing to dig up, Bermuda sells something else: rules. No personal income tax pulled in thousands of global companies.",
+   "min_duration_s": 7.0,
+   "tail_s": 0.45,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -40,
+      42
+     ],
+     "zoom": 3.0,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 10,
+     "center": [
+      -41,
+      41.5
+     ],
+     "zoom": 3.1,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "bermuda",
+     "style": "flat",
+     "t": 0
+    },
+    {
+     "feature": "united_states",
+     "style": "hatch",
+     "t": 0,
+     "lift": 8
+    },
+    {
+     "feature": "united_kingdom",
+     "style": "hatch",
+     "t": 0,
+     "lift": 8
+    }
+   ],
+   "elements": [
+    {
+     "type": "HotspotPin",
+     "t": 0.1,
+     "at": [
+      -64.76,
+      32.31
+     ],
+     "label": "Bermuda",
+     "label_size": 40,
+     "size": 0.8,
+     "sfx": null
+    },
+    {
+     "type": "QuestionMarks",
+     "at_word": "nothing",
+     "at": [
+      -64.76,
+      32.31
+     ],
+     "count": 3,
+     "radius": 120,
+     "until_word": "rules"
+    },
+    {
+     "type": "Label",
+     "at_word": "rules",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "IT SELLS RULES",
+     "size": 70,
+     "text_color": "#FFE600",
+     "until_word": "pulled"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "personal",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "0% personal income tax",
+     "size": 58,
+     "until_word": "thousands"
+    },
+    {
+     "type": "TravelArc",
+     "variant": "trade",
+     "at_word": "pulled",
+     "from": [
+      -74.006,
+      40.713
+     ],
+     "to": [
+      -64.76,
+      32.31
+     ],
+     "height": 0.3,
+     "draw_s": 0.8
+    },
+    {
+     "type": "TravelArc",
+     "variant": "trade",
+     "at_word": "thousands",
+     "from": [
+      -0.1276,
+      51.5072
+     ],
+     "to": [
+      -64.76,
+      32.31
+     ],
+     "height": 0.25,
+     "draw_s": 0.9
+    },
+    {
+     "type": "TravelArc",
+     "variant": "trade",
+     "at_word": "global",
+     "from": [
+      8.54,
+      47.37
+     ],
+     "to": [
+      -64.76,
+      32.31
+     ],
+     "height": 0.22,
+     "draw_s": 0.9
+    },
+    {
+     "type": "TravelArc",
+     "variant": "trade",
+     "at_word": "global",
+     "offset": 0.3,
+     "from": [
+      -79.38,
+      43.65
+     ],
+     "to": [
+      -64.76,
+      32.31
+     ],
+     "height": 0.3,
+     "draw_s": 0.8
+    },
+    {
+     "type": "Counter",
+     "at_word": "thousands",
+     "label": "companies registered",
+     "y_pct": 15,
+     "steps": [
+      {
+       "at_word": "thousands",
+       "value": 1000
+      },
+      {
+       "at_word": "global",
+       "value": 8000
+      },
+      {
+       "at_word": "companies",
+       "value": 15000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reinsurance",
+   "mode": "satellite",
+   "show_context_borders": false,
+   "narration": "Its capital, Hamilton, became a world hub of reinsurance, the firms that insure insurers against hurricanes.",
+   "min_duration_s": 6.5,
+   "tail_s": 0.45,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -64.76,
+      32.31
+     ],
+     "zoom": 10.4,
+     "pitch": 14,
+     "bearing": -10
+    },
+    {
+     "at_word": "Hamilton",
+     "center": [
+      -64.7833,
+      32.2935
+     ],
+     "zoom": 15.3,
+     "pitch": 28,
+     "bearing": -6,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 9,
+     "center": [
+      -64.7833,
+      32.2935
+     ],
+     "zoom": 15.6,
+     "pitch": 30,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [],
+   "elements": [
+    {
+     "type": "HotspotPin",
+     "at_word": "Hamilton",
+     "offset": 0.4,
+     "at": [
+      -64.7833,
+      32.2935
+     ],
+     "label": "Hamilton",
+     "label_size": 46,
+     "size": 0.9
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "reinsurance",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "World reinsurance hub",
+     "label": "insuring the insurers",
+     "size": 56,
+     "until_word": "hurricanes"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "hurricanes",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "Hurricane risk = big business",
+     "size": 50,
+     "sfx": "ui_alert_ping"
+    }
+   ]
+  },
+  {
+   "id": "rich",
+   "mode": "dark_cutaway",
+   "show_context_borders": false,
+   "narration": "The result: over a hundred and forty thousand dollars per person, way more than the United States. But nearly everything is shipped in, so life costs a fortune, and each household gets just one car.",
+   "min_duration_s": 10.0,
+   "tail_s": 0.45,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -64.765,
+      32.31
+     ],
+     "zoom": 10.7,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 14,
+     "center": [
+      -64.765,
+      32.31
+     ],
+     "zoom": 10.95,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "bermuda",
+     "style": "hatch",
+     "t": 0,
+     "lift": 16
+    }
+   ],
+   "elements": [
+    {
+     "type": "StatBadge",
+     "at_word": "hundred",
+     "at_pct": [
+      50,
+      15
+     ],
+     "value": 142855,
+     "prefix": "$",
+     "label": "GDP per person · Bermuda",
+     "size": 70,
+     "until_word": "shipped"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "United",
+     "at_pct": [
+      50,
+      62
+     ],
+     "value": 85810,
+     "prefix": "$",
+     "label": "United States",
+     "color": "united_states",
+     "size": 56,
+     "until_word": "shipped"
+    },
+    {
+     "type": "Label",
+     "at_word": "shipped",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "📦 ~ALL GOODS IMPORTED",
+     "size": 54,
+     "text_color": "#FFFFFF",
+     "until_word": "household"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "fortune",
+     "at_pct": [
+      50,
+      62
+     ],
+     "text": "One of the priciest places on Earth",
+     "size": 46,
+     "until_word": "household"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "household",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "1 car per household",
+     "label": "tourists can't rent one",
+     "size": 62,
+     "sfx": "chime_reveal"
+    }
+   ]
+  },
+  {
+   "id": "finale",
+   "mode": "satellite",
+   "show_context_borders": false,
+   "narration": "So people don't live in Bermuda for what's under the ground, but for what's written in its laws. And the pink sand beaches don't hurt either.",
+   "min_duration_s": 8.0,
+   "tail_s": 1.3,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -64.76,
+      32.31
+     ],
+     "zoom": 10.35,
+     "pitch": 20,
+     "bearing": -20
+    },
+    {
+     "at_word": "pink",
+     "center": [
+      -64.8195,
+      32.2545
+     ],
+     "zoom": 16.6,
+     "pitch": 30,
+     "bearing": -8,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 12,
+     "center": [
+      -64.8195,
+      32.2545
+     ],
+     "zoom": 16.9,
+     "pitch": 32,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "bermuda",
+     "style": "tint",
+     "t": 0,
+     "until_word": "ground"
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at_word": "ground",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "✕ WHAT'S UNDERGROUND",
+     "size": 54,
+     "text_color": "#FF4A4A",
+     "until_word": "written"
+    },
+    {
+     "type": "Label",
+     "at_word": "written",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "✓ WHAT'S IN ITS LAWS",
+     "size": 58,
+     "text_color": "#3DDC84",
+     "until_word": "pink"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "beaches",
+     "at": [
+      -64.8195,
+      32.2545
+     ],
+     "label": "Horseshoe Bay",
+     "label_size": 42,
+     "size": 0.85
+    },
+    {
+     "type": "HookTitle",
+     "at_word": "hurt",
+     "accent": "Bermuda",
+     "text": "Rich by Design",
+     "y_pct": 15,
+     "size": 66
+    }
+   ]
+  }
+ ]
+}
