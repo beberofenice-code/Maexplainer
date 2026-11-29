@@ -188,9 +188,14 @@ def main():
                     score = float(np.linalg.norm(got - exp))
                 else:
                     got = np.median(patch, axis=0)
-                    he, _, _ = hue_deg(exp)
+                    he, se, _ = hue_deg(exp)
                     hg, sg, _ = hue_deg(got)
-                    score = min(abs(he - hg), 360 - abs(he - hg)) + (0 if sg > 0.15 else 999)
+                    if se < 0.15:
+                        # achromatic locked color (white/grey flags, e.g. Greenland): hue is undefined,
+                        # so require a neutral-looking fill instead (saturation 0.3 maps to the 30 limit)
+                        score = sg * 100
+                    else:
+                        score = min(abs(he - hg), 360 - abs(he - hg)) + (0 if sg > 0.15 else 999)
                 if best is None or score < best[0]:
                     best = (score, got, k)
             if best is None:

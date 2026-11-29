@@ -1,0 +1,927 @@
+[
+ {
+  "word": "This",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "is",
+  "start": 0.32,
+  "end": 0.4
+ },
+ {
+  "word": "Greenland,",
+  "start": 0.48,
+  "end": 1.36
+ },
+ {
+  "word": "the",
+  "start": 1.44,
+  "end": 1.52
+ },
+ {
+  "word": "largest",
+  "start": 1.6,
+  "end": 2.0
+ },
+ {
+  "word": "island",
+  "start": 2.08,
+  "end": 2.4
+ },
+ {
+  "word": "on",
+  "start": 2.48,
+  "end": 2.56
+ },
+ {
+  "word": "Earth,",
+  "start": 2.72,
+  "end": 3.28
+ },
+ {
+  "word": "fifty",
+  "start": 3.36,
+  "end": 3.68
+ },
+ {
+  "word": "times",
+  "start": 3.76,
+  "end": 4.08
+ },
+ {
+  "word": "bigger",
+  "start": 4.32,
+  "end": 4.48
+ },
+ {
+  "word": "than",
+  "start": 4.56,
+  "end": 4.64
+ },
+ {
+  "word": "Denmark.",
+  "start": 4.72,
+  "end": 5.48
+ },
+ {
+  "word": "So",
+  "start": 5.76,
+  "end": 5.92
+ },
+ {
+  "word": "why",
+  "start": 6.0,
+  "end": 6.16
+ },
+ {
+  "word": "does",
+  "start": 6.24,
+  "end": 6.32
+ },
+ {
+  "word": "tiny",
+  "start": 6.4,
+  "end": 6.64
+ },
+ {
+  "word": "Denmark",
+  "start": 6.8,
+  "end": 7.2
+ },
+ {
+  "word": "own",
+  "start": 7.28,
+  "end": 7.44
+ },
+ {
+  "word": "it?",
+  "start": 7.52,
+  "end": 7.68
+ },
+ {
+  "word": "Around",
+  "start": 8.16,
+  "end": 8.48
+ },
+ {
+  "word": "nine",
+  "start": 8.56,
+  "end": 8.64
+ },
+ {
+  "word": "eighty-five,",
+  "start": 8.72,
+  "end": 9.6
+ },
+ {
+  "word": "Erik",
+  "start": 9.64,
+  "end": 9.84
+ },
+ {
+  "word": "the",
+  "start": 9.92,
+  "end": 10.0
+ },
+ {
+  "word": "Red,",
+  "start": 10.08,
+  "end": 10.64
+ },
+ {
+  "word": "a",
+  "start": 10.72,
+  "end": 10.8
+ },
+ {
+  "word": "Viking",
+  "start": 10.84,
+  "end": 11.2
+ },
+ {
+  "word": "exiled",
+  "start": 11.28,
+  "end": 11.68
+ },
+ {
+  "word": "for",
+  "start": 11.76,
+  "end": 11.84
+ },
+ {
+  "word": "murder,",
+  "start": 11.92,
+  "end": 12.64
+ },
+ {
+  "word": "sailed",
+  "start": 12.72,
+  "end": 13.04
+ },
+ {
+  "word": "west",
+  "start": 13.12,
+  "end": 13.28
+ },
+ {
+  "word": "from",
+  "start": 13.36,
+  "end": 13.44
+ },
+ {
+  "word": "Iceland",
+  "start": 13.6,
+  "end": 14.08
+ },
+ {
+  "word": "and",
+  "start": 14.16,
+  "end": 14.24
+ },
+ {
+  "word": "found",
+  "start": 14.32,
+  "end": 14.48
+ },
+ {
+  "word": "a",
+  "start": 14.56,
+  "end": 14.64
+ },
+ {
+  "word": "giant",
+  "start": 14.8,
+  "end": 15.12
+ },
+ {
+  "word": "sheet",
+  "start": 15.2,
+  "end": 15.36
+ },
+ {
+  "word": "of",
+  "start": 15.4,
+  "end": 15.44
+ },
+ {
+  "word": "ice.",
+  "start": 15.52,
+  "end": 16.08
+ },
+ {
+  "word": "His",
+  "start": 16.32,
+  "end": 16.48
+ },
+ {
+  "word": "pitch?",
+  "start": 16.56,
+  "end": 17.2
+ },
+ {
+  "word": "Let's",
+  "start": 17.44,
+  "end": 17.6
+ },
+ {
+  "word": "call",
+  "start": 17.68,
+  "end": 17.76
+ },
+ {
+  "word": "it",
+  "start": 17.84,
+  "end": 17.92
+ },
+ {
+  "word": "Greenland.",
+  "start": 18.0,
+  "end": 18.64
+ },
+ {
+  "word": "People",
+  "start": 18.8,
+  "end": 19.12
+ },
+ {
+  "word": "will",
+  "start": 19.2,
+  "end": 19.28
+ },
+ {
+  "word": "love",
+  "start": 19.52,
+  "end": 19.68
+ },
+ {
+  "word": "it!",
+  "start": 19.8,
+  "end": 20.16
+ },
+ {
+  "word": "By",
+  "start": 20.4,
+  "end": 20.56
+ },
+ {
+  "word": "twelve",
+  "start": 20.64,
+  "end": 20.8
+ },
+ {
+  "word": "sixty-one,",
+  "start": 20.96,
+  "end": 21.76
+ },
+ {
+  "word": "the",
+  "start": 21.84,
+  "end": 21.88
+ },
+ {
+  "word": "Norse",
+  "start": 21.92,
+  "end": 22.16
+ },
+ {
+  "word": "settlers",
+  "start": 22.24,
+  "end": 22.64
+ },
+ {
+  "word": "belonged",
+  "start": 22.72,
+  "end": 23.0
+ },
+ {
+  "word": "to",
+  "start": 23.04,
+  "end": 23.12
+ },
+ {
+  "word": "Norway.",
+  "start": 23.2,
+  "end": 23.68
+ },
+ {
+  "word": "Then",
+  "start": 24.16,
+  "end": 24.32
+ },
+ {
+  "word": "Norway",
+  "start": 24.4,
+  "end": 24.72
+ },
+ {
+  "word": "teamed",
+  "start": 24.8,
+  "end": 25.04
+ },
+ {
+  "word": "up",
+  "start": 25.08,
+  "end": 25.12
+ },
+ {
+  "word": "with",
+  "start": 25.2,
+  "end": 25.28
+ },
+ {
+  "word": "Denmark,",
+  "start": 25.36,
+  "end": 26.08
+ },
+ {
+  "word": "and",
+  "start": 26.16,
+  "end": 26.24
+ },
+ {
+  "word": "for",
+  "start": 26.36,
+  "end": 26.48
+ },
+ {
+  "word": "four",
+  "start": 26.6,
+  "end": 26.72
+ },
+ {
+  "word": "centuries,",
+  "start": 26.8,
+  "end": 27.6
+ },
+ {
+  "word": "both",
+  "start": 27.72,
+  "end": 27.84
+ },
+ {
+  "word": "were",
+  "start": 27.92,
+  "end": 28.0
+ },
+ {
+  "word": "ruled",
+  "start": 28.08,
+  "end": 28.32
+ },
+ {
+  "word": "from",
+  "start": 28.4,
+  "end": 28.48
+ },
+ {
+  "word": "Copenhagen.",
+  "start": 28.56,
+  "end": 29.2
+ },
+ {
+  "word": "In",
+  "start": 29.68,
+  "end": 29.76
+ },
+ {
+  "word": "eighteen",
+  "start": 29.88,
+  "end": 30.08
+ },
+ {
+  "word": "fourteen,",
+  "start": 30.24,
+  "end": 30.96
+ },
+ {
+  "word": "Denmark",
+  "start": 31.04,
+  "end": 31.44
+ },
+ {
+  "word": "lost",
+  "start": 31.56,
+  "end": 31.68
+ },
+ {
+  "word": "a",
+  "start": 31.76,
+  "end": 31.84
+ },
+ {
+  "word": "war",
+  "start": 31.96,
+  "end": 32.08
+ },
+ {
+  "word": "on",
+  "start": 32.12,
+  "end": 32.16
+ },
+ {
+  "word": "Napoleon's",
+  "start": 32.24,
+  "end": 32.8
+ },
+ {
+  "word": "side",
+  "start": 32.96,
+  "end": 33.12
+ },
+ {
+  "word": "and",
+  "start": 33.44,
+  "end": 33.6
+ },
+ {
+  "word": "had",
+  "start": 33.68,
+  "end": 33.76
+ },
+ {
+  "word": "to",
+  "start": 33.84,
+  "end": 33.92
+ },
+ {
+  "word": "hand",
+  "start": 34.04,
+  "end": 34.16
+ },
+ {
+  "word": "Norway",
+  "start": 34.28,
+  "end": 34.56
+ },
+ {
+  "word": "to",
+  "start": 34.6,
+  "end": 34.64
+ },
+ {
+  "word": "Sweden.",
+  "start": 34.72,
+  "end": 35.36
+ },
+ {
+  "word": "But",
+  "start": 35.6,
+  "end": 35.68
+ },
+ {
+  "word": "the",
+  "start": 35.76,
+  "end": 35.84
+ },
+ {
+  "word": "king",
+  "start": 35.92,
+  "end": 36.08
+ },
+ {
+  "word": "had",
+  "start": 36.16,
+  "end": 36.32
+ },
+ {
+  "word": "one",
+  "start": 36.4,
+  "end": 36.56
+ },
+ {
+  "word": "condition:",
+  "start": 36.64,
+  "end": 37.6
+ },
+ {
+  "word": "Fine,",
+  "start": 37.68,
+  "end": 38.24
+ },
+ {
+  "word": "take",
+  "start": 38.32,
+  "end": 38.48
+ },
+ {
+  "word": "Norway.",
+  "start": 38.56,
+  "end": 39.28
+ },
+ {
+  "word": "The",
+  "start": 39.36,
+  "end": 39.44
+ },
+ {
+  "word": "islands",
+  "start": 39.52,
+  "end": 39.92
+ },
+ {
+  "word": "stay",
+  "start": 40.04,
+  "end": 40.16
+ },
+ {
+  "word": "with",
+  "start": 40.24,
+  "end": 40.32
+ },
+ {
+  "word": "me!",
+  "start": 40.4,
+  "end": 40.72
+ },
+ {
+  "word": "So",
+  "start": 41.28,
+  "end": 41.44
+ },
+ {
+  "word": "Norway",
+  "start": 41.52,
+  "end": 41.84
+ },
+ {
+  "word": "went",
+  "start": 41.92,
+  "end": 42.0
+ },
+ {
+  "word": "to",
+  "start": 42.08,
+  "end": 42.16
+ },
+ {
+  "word": "Sweden,",
+  "start": 42.24,
+  "end": 42.96
+ },
+ {
+  "word": "but",
+  "start": 43.04,
+  "end": 43.12
+ },
+ {
+  "word": "Greenland,",
+  "start": 43.2,
+  "end": 43.84
+ },
+ {
+  "word": "Iceland",
+  "start": 43.92,
+  "end": 44.4
+ },
+ {
+  "word": "and",
+  "start": 44.48,
+  "end": 44.56
+ },
+ {
+  "word": "the",
+  "start": 44.64,
+  "end": 44.72
+ },
+ {
+  "word": "Faroes",
+  "start": 44.8,
+  "end": 45.28
+ },
+ {
+  "word": "stayed",
+  "start": 45.44,
+  "end": 45.68
+ },
+ {
+  "word": "Danish.",
+  "start": 45.76,
+  "end": 46.44
+ },
+ {
+  "word": "In",
+  "start": 46.72,
+  "end": 46.8
+ },
+ {
+  "word": "nineteen",
+  "start": 46.88,
+  "end": 47.2
+ },
+ {
+  "word": "thirty-one,",
+  "start": 47.28,
+  "end": 48.08
+ },
+ {
+  "word": "Norway",
+  "start": 48.16,
+  "end": 48.48
+ },
+ {
+  "word": "tried",
+  "start": 48.56,
+  "end": 48.72
+ },
+ {
+  "word": "to",
+  "start": 48.76,
+  "end": 48.8
+ },
+ {
+  "word": "grab",
+  "start": 48.88,
+  "end": 49.12
+ },
+ {
+  "word": "East",
+  "start": 49.2,
+  "end": 49.36
+ },
+ {
+  "word": "Greenland",
+  "start": 49.44,
+  "end": 49.76
+ },
+ {
+  "word": "back.",
+  "start": 49.84,
+  "end": 50.44
+ },
+ {
+  "word": "Denmark",
+  "start": 50.72,
+  "end": 51.12
+ },
+ {
+  "word": "sued,",
+  "start": 51.2,
+  "end": 51.76
+ },
+ {
+  "word": "and",
+  "start": 51.8,
+  "end": 51.84
+ },
+ {
+  "word": "the",
+  "start": 51.88,
+  "end": 51.92
+ },
+ {
+  "word": "world",
+  "start": 52.0,
+  "end": 52.24
+ },
+ {
+  "word": "court",
+  "start": 52.36,
+  "end": 52.48
+ },
+ {
+  "word": "said:",
+  "start": 52.6,
+  "end": 52.8
+ },
+ {
+  "word": "Nope.",
+  "start": 53.2,
+  "end": 53.84
+ },
+ {
+  "word": "It's",
+  "start": 53.88,
+  "end": 54.0
+ },
+ {
+  "word": "Danish.",
+  "start": 54.08,
+  "end": 54.84
+ },
+ {
+  "word": "Then",
+  "start": 55.12,
+  "end": 55.28
+ },
+ {
+  "word": "America",
+  "start": 55.52,
+  "end": 55.76
+ },
+ {
+  "word": "came",
+  "start": 55.84,
+  "end": 56.0
+ },
+ {
+  "word": "shopping.",
+  "start": 56.08,
+  "end": 56.56
+ },
+ {
+  "word": "In",
+  "start": 56.96,
+  "end": 57.12
+ },
+ {
+  "word": "nineteen",
+  "start": 57.2,
+  "end": 57.52
+ },
+ {
+  "word": "forty-six,",
+  "start": 57.6,
+  "end": 58.4
+ },
+ {
+  "word": "Truman",
+  "start": 58.48,
+  "end": 58.8
+ },
+ {
+  "word": "offered",
+  "start": 58.88,
+  "end": 59.12
+ },
+ {
+  "word": "a",
+  "start": 59.2,
+  "end": 59.36
+ },
+ {
+  "word": "hundred",
+  "start": 59.4,
+  "end": 59.6
+ },
+ {
+  "word": "million",
+  "start": 59.76,
+  "end": 60.0
+ },
+ {
+  "word": "dollars",
+  "start": 60.08,
+  "end": 60.32
+ },
+ {
+  "word": "in",
+  "start": 60.4,
+  "end": 60.48
+ },
+ {
+  "word": "gold.",
+  "start": 60.56,
+  "end": 60.96
+ },
+ {
+  "word": "Denmark",
+  "start": 61.44,
+  "end": 61.84
+ },
+ {
+  "word": "said",
+  "start": 61.96,
+  "end": 62.08
+ },
+ {
+  "word": "no.",
+  "start": 62.16,
+  "end": 62.48
+ },
+ {
+  "word": "Trump",
+  "start": 63.04,
+  "end": 63.28
+ },
+ {
+  "word": "tried",
+  "start": 63.36,
+  "end": 63.6
+ },
+ {
+  "word": "in",
+  "start": 63.68,
+  "end": 63.76
+ },
+ {
+  "word": "twenty",
+  "start": 63.84,
+  "end": 64.0
+ },
+ {
+  "word": "nineteen",
+  "start": 64.08,
+  "end": 64.56
+ },
+ {
+  "word": "and",
+  "start": 64.72,
+  "end": 64.88
+ },
+ {
+  "word": "twenty",
+  "start": 65.0,
+  "end": 65.12
+ },
+ {
+  "word": "twenty-five.",
+  "start": 65.2,
+  "end": 66.24
+ },
+ {
+  "word": "Still",
+  "start": 66.32,
+  "end": 66.56
+ },
+ {
+  "word": "no.",
+  "start": 66.64,
+  "end": 66.96
+ },
+ {
+  "word": "Today,",
+  "start": 67.52,
+  "end": 68.16
+ },
+ {
+  "word": "Greenland",
+  "start": 68.24,
+  "end": 68.64
+ },
+ {
+  "word": "mostly",
+  "start": 68.84,
+  "end": 69.04
+ },
+ {
+  "word": "rules",
+  "start": 69.12,
+  "end": 69.28
+ },
+ {
+  "word": "itself,",
+  "start": 69.36,
+  "end": 70.08
+ },
+ {
+  "word": "and",
+  "start": 70.12,
+  "end": 70.16
+ },
+ {
+  "word": "can",
+  "start": 70.24,
+  "end": 70.4
+ },
+ {
+  "word": "vote",
+  "start": 70.48,
+  "end": 70.64
+ },
+ {
+  "word": "for",
+  "start": 70.68,
+  "end": 70.72
+ },
+ {
+  "word": "independence",
+  "start": 70.8,
+  "end": 71.44
+ },
+ {
+  "word": "anytime.",
+  "start": 71.6,
+  "end": 72.48
+ },
+ {
+  "word": "So",
+  "start": 72.8,
+  "end": 72.96
+ },
+ {
+  "word": "Denmark",
+  "start": 73.04,
+  "end": 73.52
+ },
+ {
+  "word": "owns",
+  "start": 73.6,
+  "end": 73.84
+ },
+ {
+  "word": "Greenland...",
+  "start": 73.96,
+  "end": 74.8
+ },
+ {
+  "word": "for",
+  "start": 74.88,
+  "end": 74.96
+ },
+ {
+  "word": "now.",
+  "start": 75.04,
+  "end": 75.6
+ }
+]

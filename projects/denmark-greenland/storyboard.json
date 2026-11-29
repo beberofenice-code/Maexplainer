@@ -1,0 +1,1332 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "denmark-greenland",
+  "title": "Why Denmark Owns Greenland",
+  "story_style": "history-comedy",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 9,
+  "voice": {
+   "provider": "auto",
+   "continuous": true,
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.4,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%"
+  },
+  "music": {
+   "enabled": true,
+   "bed": "epic_playful_history",
+   "bpm": 104,
+   "bed_db": -24,
+   "duck_db": -6
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 80
+  },
+  "colors": {
+   "priority": [
+    "denmark",
+    "greenland",
+    "sweden"
+   ],
+   "overrides": {
+    "norway": "secondary"
+   }
+  }
+ },
+ "geo": {
+  "context": [
+   "GRL",
+   "ISL",
+   "NOR",
+   "SWE",
+   "DNK",
+   "FRO",
+   "FIN",
+   "GBR",
+   "IRL",
+   "CAN",
+   "USA",
+   "DEU",
+   "NLD",
+   "POL",
+   "EST",
+   "LVA",
+   "LTU",
+   "RUS",
+   "BEL",
+   "FRA"
+  ],
+  "context_simplify_deg": 0.02,
+  "features": [
+   {
+    "id": "greenland",
+    "source": "natural_earth",
+    "adm0_a3": "GRL",
+    "label": [
+     -42,
+     72
+    ]
+   },
+   {
+    "id": "denmark",
+    "source": "natural_earth",
+    "adm0_a3": "DNK",
+    "label": [
+     9.2,
+     56.2
+    ]
+   },
+   {
+    "id": "iceland",
+    "source": "natural_earth",
+    "adm0_a3": "ISL",
+    "label": [
+     -18.5,
+     64.9
+    ]
+   },
+   {
+    "id": "norway",
+    "source": "natural_earth",
+    "adm0_a3": "NOR",
+    "label": [
+     9.5,
+     61.5
+    ]
+   },
+   {
+    "id": "sweden",
+    "source": "natural_earth",
+    "adm0_a3": "SWE",
+    "label": [
+     15.5,
+     62.5
+    ]
+   },
+   {
+    "id": "united_states",
+    "source": "natural_earth",
+    "adm0_a3": "USA",
+    "label": [
+     -98,
+     39
+    ]
+   },
+   {
+    "id": "greenland_norse",
+    "source": "inline",
+    "country": "norway",
+    "clip_to": [
+     "GRL"
+    ],
+    "label": [
+     -42,
+     72
+    ],
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75,
+       58
+      ],
+      [
+       -10,
+       58
+      ],
+      [
+       -10,
+       84
+      ],
+      [
+       -75,
+       84
+      ],
+      [
+       -75,
+       58
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "greenland_danish",
+    "source": "inline",
+    "country": "denmark",
+    "clip_to": [
+     "GRL"
+    ],
+    "label": [
+     -42,
+     72
+    ],
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75,
+       58
+      ],
+      [
+       -10,
+       58
+      ],
+      [
+       -10,
+       84
+      ],
+      [
+       -75,
+       84
+      ],
+      [
+       -75,
+       58
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "norway_dk",
+    "source": "inline",
+    "country": "denmark",
+    "clip_to": [
+     "NOR"
+    ],
+    "label": [
+     9.5,
+     61.5
+    ],
+    "_note": "mainland Norway as part of Denmark-Norway",
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4,
+       57.5
+      ],
+      [
+       32,
+       57.5
+      ],
+      [
+       32,
+       71.5
+      ],
+      [
+       4,
+       71.5
+      ],
+      [
+       4,
+       57.5
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "danish_isles",
+    "source": "inline",
+    "country": "denmark",
+    "clip_to": [
+     "ISL",
+     "FRO"
+    ],
+    "label": [
+     -18.5,
+     64.9
+    ],
+    "_note": "Iceland + Faroes kept by Denmark in 1814",
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -25,
+        63
+       ],
+       [
+        -13,
+        63
+       ],
+       [
+        -13,
+        67
+       ],
+       [
+        -25,
+        67
+       ],
+       [
+        -25,
+        63
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -7.8,
+        61.3
+       ],
+       [
+        -6.2,
+        61.3
+       ],
+       [
+        -6.2,
+        62.5
+       ],
+       [
+        -7.8,
+        62.5
+       ],
+       [
+        -7.8,
+        61.3
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "erik_red_land",
+    "source": "inline",
+    "country": "norway",
+    "clip_to": [
+     "GRL"
+    ],
+    "label": [
+     -24,
+     73.5
+    ],
+    "_note": "Norway's 1931 claim, 71d30'N-75d40'N on the east coast",
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -32,
+       71.5
+      ],
+      [
+       -17,
+       71.5
+      ],
+      [
+       -17,
+       75.67
+      ],
+      [
+       -32,
+       75.67
+      ],
+      [
+       -32,
+       71.5
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "transition_sfx": null,
+   "narration": "This is Greenland, the largest island on Earth, fifty times bigger than Denmark. So why does tiny Denmark own it?",
+   "tail_s": 0.3,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -28,
+      68
+     ],
+     "zoom": 2.3,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 2.0,
+     "center": [
+      -30,
+      68.5
+     ],
+     "zoom": 2.55,
+     "pitch": 12,
+     "bearing": -2,
+     "easing": "easeOutQuart"
+    },
+    {
+     "t": 9.0,
+     "center": [
+      -30,
+      68.5
+     ],
+     "zoom": 2.65,
+     "pitch": 16,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "greenland",
+     "style": "highlight",
+     "at_word": "Greenland",
+     "width": 4,
+     "until_word": "fifty"
+    },
+    {
+     "feature": "greenland",
+     "style": "tint",
+     "at_word": "fifty"
+    },
+    {
+     "feature": "denmark",
+     "style": "highlight",
+     "at_word": "Denmark",
+     "width": 4
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.2,
+     "accent": "Greenland",
+     "text": "World's largest island",
+     "y_pct": 13,
+     "until_word": "fifty"
+    },
+    {
+     "type": "HookBigStat",
+     "value": 50,
+     "suffix": "×",
+     "text": "bigger than Denmark",
+     "at_word": "fifty",
+     "y_pct": 22,
+     "size": 230,
+     "until_word": "So"
+    },
+    {
+     "type": "Label",
+     "at": [
+      10,
+      58.6
+     ],
+     "text": "Denmark",
+     "size": 48,
+     "at_word": "Denmark",
+     "sfx": null
+    },
+    {
+     "type": "TrueScaleCityCompare",
+     "feature": "denmark",
+     "target": [
+      -41,
+      72.5
+     ],
+     "color": "denmark",
+     "at_word": "bigger",
+     "offset": 0.2,
+     "until_word": "So"
+    },
+    {
+     "type": "HookTitle",
+     "at_word": "So",
+     "accent": "Why",
+     "text": "does Denmark own it?",
+     "y_pct": 13
+    },
+    {
+     "type": "QuestionMarks",
+     "at_word": "tiny",
+     "at": [
+      10,
+      56
+     ],
+     "count": 3,
+     "radius": 110,
+     "sfx": "pop_marimba"
+    }
+   ]
+  },
+  {
+   "id": "viking",
+   "mode": "parchment",
+   "mode_at": [
+    {
+     "at_word": "His",
+     "mode": "cutaway"
+    }
+   ],
+   "narration": "Around nine eighty-five, Erik the Red, a Viking exiled for murder, sailed west from Iceland and found a giant sheet of ice. His pitch? Let's call it Greenland. People will love it!",
+   "dialogue": [
+    {
+     "text": "Let's call it Greenland. People will love it!",
+     "speaker": "erik",
+     "country": "norway",
+     "pitch": -3
+    }
+   ],
+   "cutaway": {
+    "backdrop": "fleet",
+    "panels": 1,
+    "drift": 12
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -30,
+      65.2
+     ],
+     "zoom": 3.55,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "sailed",
+     "center": [
+      -36,
+      64.2
+     ],
+     "zoom": 3.75,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "iceland",
+     "at_word": "Iceland"
+    },
+    {
+     "feature": "greenland_norse",
+     "at_word": "giant"
+    }
+   ],
+   "elements": [
+    {
+     "type": "DateStamp",
+     "text": "c. 985",
+     "at_word": "Around",
+     "until_word": "His",
+     "y_pct": 13
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      -18.6,
+      64.9
+     ],
+     "text": "Iceland",
+     "at_word": "Iceland",
+     "until_word": "His",
+     "size": 54
+    },
+    {
+     "type": "TravelArc",
+     "from": [
+      -22.0,
+      64.2
+     ],
+     "to": [
+      -45.5,
+      61.15
+     ],
+     "at_word": "sailed",
+     "draw_s": 1.6,
+     "color": "highlight",
+     "until_word": "His"
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      -45.5,
+      61.15
+     ],
+     "text": "Brattahlíð",
+     "date": "985",
+     "pin": true,
+     "at_word": "giant",
+     "until_word": "His",
+     "size": 50
+    },
+    {
+     "type": "CharacterPuppet",
+     "id": "erik",
+     "speaker": "erik",
+     "country": "norway",
+     "at_pct": [
+      50,
+      78
+     ],
+     "scale": 1.7,
+     "hair": "long",
+     "hair_color": "#C2401F",
+     "beard": true,
+     "expression": "smug",
+     "pose": "point",
+     "prop": "banner",
+     "emblem": "cross",
+     "at_word": "His",
+     "offset": 0.05
+    },
+    {
+     "type": "RpgStatCard",
+     "title": "ERIK THE RED",
+     "subtitle": "Viking · exiled twice",
+     "country": "norway",
+     "at_pct": [
+      50,
+      25
+     ],
+     "at_word": "pitch",
+     "width": 860,
+     "until_word": "love",
+     "stats": [
+      {
+       "icon": "sword",
+       "label": "Exiles",
+       "value": 2
+      },
+      {
+       "icon": "people",
+       "label": "Settlers",
+       "value": 500
+      },
+      {
+       "icon": "star",
+       "label": "Marketing",
+       "value": 100
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "union",
+   "mode": "parchment",
+   "narration": "By twelve sixty-one, the Norse settlers belonged to Norway. Then Norway teamed up with Denmark, and for four centuries, both were ruled from Copenhagen.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -22,
+      67
+     ],
+     "zoom": 2.75,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Copenhagen",
+     "center": [
+      -12,
+      64
+     ],
+     "zoom": 2.85,
+     "pitch": 10,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "greenland_norse",
+     "t": 0,
+     "until_word": "four",
+     "until_offset": 0.9
+    },
+    {
+     "feature": "norway",
+     "at_word": "Norway",
+     "until_word": "four",
+     "until_offset": 0.4
+    },
+    {
+     "feature": "denmark",
+     "at_word": "Denmark"
+    }
+   ],
+   "elements": [
+    {
+     "type": "DateStamp",
+     "text": "1261",
+     "t": 0.1,
+     "until_word": "Then",
+     "y_pct": 13
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      12,
+      65
+     ],
+     "text": "Norway",
+     "at_word": "Norway",
+     "until_word": "four",
+     "size": 56
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      9.3,
+      56.0
+     ],
+     "text": "Denmark",
+     "at_word": "Denmark",
+     "until_word": "four",
+     "size": 44,
+     "sfx": null
+    },
+    {
+     "type": "TerritoryConquestWipe",
+     "feature": "norway_dk",
+     "from": "norway",
+     "to": "denmark",
+     "at_word": "four",
+     "duration_s": 1.3,
+     "direction_deg": 270
+    },
+    {
+     "type": "TerritoryConquestWipe",
+     "feature": "greenland_danish",
+     "from": "norway",
+     "to": "denmark",
+     "at_word": "four",
+     "offset": 0.3,
+     "duration_s": 1.6,
+     "direction_deg": 180,
+     "sfx": null
+    },
+    {
+     "type": "EraLabel",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "Denmark–Norway",
+     "date": "1380–1814",
+     "tone": "gold",
+     "at_word": "four",
+     "size": 60,
+     "sfx": null
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      12.57,
+      55.68
+     ],
+     "text": "Copenhagen",
+     "pin": true,
+     "at_word": "Copenhagen",
+     "size": 46
+    }
+   ]
+  },
+  {
+   "id": "kiel",
+   "mode": "cutaway",
+   "narration": "In eighteen fourteen, Denmark lost a war on Napoleon's side and had to hand Norway to Sweden. But the king had one condition: Fine, take Norway. The islands stay with me!",
+   "dialogue": [
+    {
+     "text": "Fine, take Norway. The islands stay with me!",
+     "speaker": "dk_king",
+     "country": "denmark",
+     "pitch": -1
+    }
+   ],
+   "cutaway": {
+    "backdrop": "court",
+    "panels": 2,
+    "start_panel": 0,
+    "pans": [
+     {
+      "at_word": "Sweden",
+      "panel": 1
+     },
+     {
+      "at_word": "condition",
+      "panel": 0,
+      "duration_s": 0.3
+     }
+    ]
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      10.1,
+      54.3
+     ],
+     "zoom": 6,
+     "pitch": 0,
+     "bearing": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "EraLabel",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "Treaty of Kiel",
+     "date": "1814",
+     "tone": "white",
+     "at_word": "eighteen",
+     "size": 60
+    },
+    {
+     "type": "CharacterPuppet",
+     "country": "denmark",
+     "panel": 0,
+     "at_pct": [
+      50,
+      80
+     ],
+     "scale": 1.6,
+     "headwear": "crown",
+     "hair": "short",
+     "hair_color": "#D8D2C4",
+     "expression": "worried",
+     "pose": "shrug",
+     "emblem": "cross",
+     "t": 0.1,
+     "until_word": "condition"
+    },
+    {
+     "type": "CharacterPuppet",
+     "speaker": "dk_king",
+     "country": "denmark",
+     "panel": 0,
+     "at_pct": [
+      50,
+      80
+     ],
+     "scale": 1.6,
+     "headwear": "crown",
+     "hair": "short",
+     "hair_color": "#D8D2C4",
+     "expression": "smug",
+     "pose": "point",
+     "prop": "scroll",
+     "emblem": "cross",
+     "at_word": "condition",
+     "sfx": null
+    },
+    {
+     "type": "CharacterPuppet",
+     "country": "sweden",
+     "panel": 1,
+     "at_pct": [
+      50,
+      80
+     ],
+     "scale": 1.6,
+     "headwear": "crown",
+     "hair": "short",
+     "hair_color": "#3B2A1A",
+     "expression": "happy",
+     "pose": "raise",
+     "prop": "sword",
+     "facing": "left",
+     "at_word": "Sweden"
+    }
+   ]
+  },
+  {
+   "id": "kept",
+   "mode": "parchment",
+   "transition": "dip",
+   "narration": "So Norway went to Sweden, but Greenland, Iceland and the Faroes stayed Danish.",
+   "min_duration_s": 5.5,
+   "tail_s": 0.4,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -15,
+      66
+     ],
+     "zoom": 2.75,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 6.0,
+     "center": [
+      -17,
+      66.5
+     ],
+     "zoom": 2.85,
+     "pitch": 8,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "denmark",
+     "t": 0
+    },
+    {
+     "feature": "greenland_danish",
+     "t": 0
+    },
+    {
+     "feature": "danish_isles",
+     "t": 0
+    },
+    {
+     "feature": "sweden",
+     "t": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "TerritoryConquestWipe",
+     "feature": "norway_dk",
+     "from": "denmark",
+     "to": "sweden",
+     "at_word": "Norway",
+     "duration_s": 1.4,
+     "direction_deg": 180
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      -42,
+      73
+     ],
+     "text": "Greenland",
+     "at_word": "Greenland",
+     "size": 56,
+     "sfx": null
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      -18.6,
+      65.6
+     ],
+     "text": "Iceland",
+     "at_word": "Iceland",
+     "size": 42,
+     "sfx": null
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      -7,
+      61.2
+     ],
+     "text": "Faroes",
+     "pin": true,
+     "at_word": "Faroes",
+     "size": 38,
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "Danish",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "Still Danish",
+     "label": "kept by the Treaty of Kiel",
+     "color": "denmark",
+     "size": 62
+    }
+   ]
+  },
+  {
+   "id": "court",
+   "mode": "strategy_hud",
+   "narration": "In nineteen thirty-one, Norway tried to grab East Greenland back. Denmark sued, and the world court said: Nope. It's Danish.",
+   "dialogue": [
+    {
+     "text": "Nope. It's Danish.",
+     "speaker": "court",
+     "country": "netherlands",
+     "pitch": 2
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -38,
+      71.5
+     ],
+     "zoom": 2.95,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "East",
+     "center": [
+      -30,
+      72.5
+     ],
+     "zoom": 3.35,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "greenland_danish",
+     "t": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "StrategyHud",
+     "player": "denmark",
+     "date": [
+      1931,
+      7,
+      10
+     ],
+     "days_per_s": 82,
+     "resources": {
+      "gold": 640,
+      "men": 3100,
+      "prestige": 42
+     },
+     "minimap": {
+      "center": [
+       -20,
+       66
+      ],
+      "zoom": 1.6
+     },
+     "t": 0
+    },
+    {
+     "type": "TerritoryConquestWipe",
+     "feature": "erik_red_land",
+     "from": "denmark",
+     "to": "norway",
+     "at_word": "grab",
+     "duration_s": 0.9,
+     "direction_deg": 0,
+     "until_word": "Nope"
+    },
+    {
+     "type": "NotificationToast",
+     "country": "norway",
+     "title": "TERRITORY CLAIMED",
+     "text": "Norway occupies East Greenland",
+     "tone": "bad",
+     "at_word": "grab",
+     "until_word": "sued",
+     "y_pct": 14
+    },
+    {
+     "type": "StrategyChat",
+     "at_word": "sued",
+     "zoom_at_word": "Nope",
+     "zoom_offset": -0.05,
+     "messages": [
+      {
+       "from": "DENMARK",
+       "country": "denmark",
+       "text": "see you in court",
+       "at_word": "sued"
+      },
+      {
+       "from": "NORWAY",
+       "country": "norway",
+       "text": "ok :(",
+       "at_word": "world"
+      },
+      {
+       "from": "WORLD COURT",
+       "country": "netherlands",
+       "text": "Nope. It's Danish.",
+       "at_word": "Nope"
+      }
+     ],
+     "until_word": "Danish"
+    },
+    {
+     "type": "TerritoryConquestWipe",
+     "feature": "erik_red_land",
+     "from": "norway",
+     "to": "denmark",
+     "at_word": "Nope",
+     "duration_s": 0.9,
+     "direction_deg": 180,
+     "sfx": "border_flip"
+    },
+    {
+     "type": "NotificationToast",
+     "country": "denmark",
+     "title": "COURT RULING · 1933",
+     "text": "East Greenland belongs to Denmark",
+     "at_word": "Danish",
+     "y_pct": 14
+    }
+   ]
+  },
+  {
+   "id": "usa",
+   "mode": "dark_tactical",
+   "narration": "Then America came shopping. In nineteen forty-six, Truman offered a hundred million dollars in gold. Denmark said no. Trump tried in twenty nineteen and twenty twenty-five. Still no.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -58,
+      56
+     ],
+     "zoom": 2.15,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Trump",
+     "center": [
+      -50,
+      62
+     ],
+     "zoom": 2.35,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "united_states",
+     "at_word": "America"
+    },
+    {
+     "feature": "greenland",
+     "t": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "AlertBanner",
+     "tag": "OFFER",
+     "text": "USA wants to buy Greenland",
+     "at_word": "America",
+     "until_word": "forty",
+     "y_pct": 13
+    },
+    {
+     "type": "TravelArc",
+     "variant": "trade",
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -51.72,
+      64.18
+     ],
+     "at_word": "offered",
+     "draw_s": 1.4,
+     "color": "united_states",
+     "until_word": "Trump"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "hundred",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "$100,000,000 in gold",
+     "label": "Truman's offer · 1946",
+     "color": "united_states",
+     "size": 58,
+     "until_word": "Trump"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "at_word": "Truman",
+     "until_word": "Trump",
+     "label_size": 38,
+     "size": 0.7,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at": [
+      -42,
+      71
+     ],
+     "text": "NO.",
+     "size": 110,
+     "text_color": "#FF3B3B",
+     "at_word": "said",
+     "until_word": "Trump"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "Trump",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "2019 · 2025",
+     "label": "asked again",
+     "color": "united_states",
+     "size": 64,
+     "until_word": "Still"
+    },
+    {
+     "type": "HookTitle",
+     "at_word": "Still",
+     "accent": "Still",
+     "text": "no.",
+     "y_pct": 14
+    }
+   ]
+  },
+  {
+   "id": "today",
+   "mode": "satellite",
+   "narration": "Today, Greenland mostly rules itself, and can vote for independence anytime. So Denmark owns Greenland... for now.",
+   "tail_s": 1.3,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -51.6,
+      64.2
+     ],
+     "zoom": 8.6,
+     "pitch": 28,
+     "bearing": -6
+    },
+    {
+     "at_word": "vote",
+     "center": [
+      -51.0,
+      64.6
+     ],
+     "zoom": 7.6,
+     "pitch": 22,
+     "bearing": -3,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "So",
+     "center": [
+      -38,
+      70.5
+     ],
+     "zoom": 2.75,
+     "pitch": 10,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "now",
+     "offset": 1.5,
+     "center": [
+      -38,
+      70.5
+     ],
+     "zoom": 2.85,
+     "pitch": 12,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "greenland",
+     "style": "highlight",
+     "at_word": "So",
+     "width": 5
+    }
+   ],
+   "elements": [
+    {
+     "type": "HotspotPin",
+     "at": [
+      -51.72,
+      64.18
+     ],
+     "label": "Nuuk",
+     "t": 0.3,
+     "until_word": "So"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "rules",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "Self-rule since 2009",
+     "label": "Denmark: defense & foreign policy",
+     "color": "greenland",
+     "size": 56,
+     "until_word": "independence"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "independence",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "Independence?",
+     "label": "Greenlanders decide",
+     "color": "greenland",
+     "size": 66,
+     "until_word": "So"
+    },
+    {
+     "type": "FlagFight",
+     "left": "denmark",
+     "right": "greenland",
+     "at_pct": [
+      50,
+      60
+     ],
+     "scale": 1.3,
+     "gap": 150,
+     "at_word": "So",
+     "until_word": "now",
+     "clashes": 3
+    },
+    {
+     "type": "HookTitle",
+     "at_word": "owns",
+     "accent": "Danish…",
+     "text": "for now.",
+     "y_pct": 14
+    }
+   ]
+  }
+ ]
+}
