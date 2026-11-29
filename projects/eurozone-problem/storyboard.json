@@ -436,45 +436,39 @@
     },
     {
      "feature": "denmark",
-     "style": "highlight",
+     "style": "flat",
      "at_word": "six",
-     "offset": 0.05,
-     "width": 4
+     "offset": 0.05
     },
     {
      "feature": "sweden",
-     "style": "highlight",
+     "style": "flat",
      "at_word": "six",
-     "offset": 0.13,
-     "width": 4
+     "offset": 0.13
     },
     {
      "feature": "poland",
-     "style": "highlight",
+     "style": "flat",
      "at_word": "six",
-     "offset": 0.21000000000000002,
-     "width": 4
+     "offset": 0.21000000000000002
     },
     {
      "feature": "czechia",
-     "style": "highlight",
+     "style": "flat",
      "at_word": "six",
-     "offset": 0.29,
-     "width": 4
+     "offset": 0.29
     },
     {
      "feature": "hungary",
-     "style": "highlight",
+     "style": "flat",
      "at_word": "six",
-     "offset": 0.37,
-     "width": 4
+     "offset": 0.37
     },
     {
      "feature": "romania",
-     "style": "highlight",
+     "style": "flat",
      "at_word": "six",
-     "offset": 0.45,
-     "width": 4
+     "offset": 0.45
     }
    ],
    "elements": [
@@ -1154,12 +1148,6 @@
     },
     {
      "feature": "latvia",
-     "style": "flat",
-     "t": 0,
-     "opacity": 0.55
-    },
-    {
-     "feature": "estonia",
      "style": "flat",
      "t": 0,
      "opacity": 0.55
