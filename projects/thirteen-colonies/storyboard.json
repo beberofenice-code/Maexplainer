@@ -1,0 +1,1190 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "thirteen-colonies",
+    "title": "Why 13 Colonies Declared Independence: How Britain Lost America",
+    "story_style": "history-comedy",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 9,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.4,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": true,
+      "bed": "epic_playful_history",
+      "bpm": 104,
+      "bed_db": -24,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 80
+    },
+    "colors": {
+      "priority": [
+        "british_empire",
+        "united_states",
+        "kingdom_of_france"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "USA",
+      "CAN",
+      "MEX",
+      "CUB",
+      "BHS",
+      "GBR",
+      "IRL",
+      "FRA",
+      "ESP",
+      "PRT",
+      "BEL",
+      "NLD",
+      "LUX",
+      "DEU",
+      "CHE",
+      "ITA",
+      "AND",
+      "MCO"
+    ],
+    "features": [
+      {
+        "id": "colonies_british",
+        "source": "inline",
+        "country": "british_empire",
+        "clip_to": [
+          "USA"
+        ],
+        "label": [
+          -77.5,
+          37.6
+        ],
+        "_note": "The Thirteen Colonies, east of the 1763 Proclamation Line (Maine was part of Massachusetts) - simplified",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -67.0,
+              47.4
+            ],
+            [
+              -69.2,
+              47.4
+            ],
+            [
+              -71.5,
+              45.0
+            ],
+            [
+              -74.7,
+              45.0
+            ],
+            [
+              -76.3,
+              44.2
+            ],
+            [
+              -79.0,
+              43.3
+            ],
+            [
+              -79.8,
+              42.5
+            ],
+            [
+              -80.52,
+              42.3
+            ],
+            [
+              -80.52,
+              39.7
+            ],
+            [
+              -81.6,
+              38.4
+            ],
+            [
+              -82.6,
+              37.2
+            ],
+            [
+              -83.7,
+              36.0
+            ],
+            [
+              -84.4,
+              34.9
+            ],
+            [
+              -85.0,
+              32.5
+            ],
+            [
+              -84.9,
+              30.7
+            ],
+            [
+              -81.5,
+              30.7
+            ],
+            [
+              -80.4,
+              30.2
+            ],
+            [
+              -76.5,
+              33.2
+            ],
+            [
+              -74.6,
+              35.2
+            ],
+            [
+              -73.0,
+              38.8
+            ],
+            [
+              -69.4,
+              40.9
+            ],
+            [
+              -65.8,
+              43.6
+            ],
+            [
+              -66.9,
+              44.8
+            ],
+            [
+              -67.0,
+              47.4
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "colonies_usa",
+        "source": "inline",
+        "country": "united_states",
+        "clip_to": [
+          "USA"
+        ],
+        "label": [
+          -77.5,
+          37.6
+        ],
+        "_note": "same outline, after 1776",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -67.0,
+              47.4
+            ],
+            [
+              -69.2,
+              47.4
+            ],
+            [
+              -71.5,
+              45.0
+            ],
+            [
+              -74.7,
+              45.0
+            ],
+            [
+              -76.3,
+              44.2
+            ],
+            [
+              -79.0,
+              43.3
+            ],
+            [
+              -79.8,
+              42.5
+            ],
+            [
+              -80.52,
+              42.3
+            ],
+            [
+              -80.52,
+              39.7
+            ],
+            [
+              -81.6,
+              38.4
+            ],
+            [
+              -82.6,
+              37.2
+            ],
+            [
+              -83.7,
+              36.0
+            ],
+            [
+              -84.4,
+              34.9
+            ],
+            [
+              -85.0,
+              32.5
+            ],
+            [
+              -84.9,
+              30.7
+            ],
+            [
+              -81.5,
+              30.7
+            ],
+            [
+              -80.4,
+              30.2
+            ],
+            [
+              -76.5,
+              33.2
+            ],
+            [
+              -74.6,
+              35.2
+            ],
+            [
+              -73.0,
+              38.8
+            ],
+            [
+              -69.4,
+              40.9
+            ],
+            [
+              -65.8,
+              43.6
+            ],
+            [
+              -66.9,
+              44.8
+            ],
+            [
+              -67.0,
+              47.4
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "new_france",
+        "source": "inline",
+        "country": "kingdom_of_france",
+        "clip_to": [
+          "CAN"
+        ],
+        "label": [
+          -72.5,
+          47.8
+        ],
+        "_note": "French Canada / Province of Quebec ceded in 1763 - simplified",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.0,
+              41.5
+            ],
+            [
+              -84.0,
+              49.5
+            ],
+            [
+              -75.0,
+              51.0
+            ],
+            [
+              -62.0,
+              51.4
+            ],
+            [
+              -57.0,
+              51.6
+            ],
+            [
+              -60.5,
+              47.6
+            ],
+            [
+              -64.2,
+              46.2
+            ],
+            [
+              -66.9,
+              45.1
+            ],
+            [
+              -71.5,
+              45.0
+            ],
+            [
+              -74.7,
+              45.0
+            ],
+            [
+              -76.5,
+              43.6
+            ],
+            [
+              -79.0,
+              43.2
+            ],
+            [
+              -82.5,
+              42.0
+            ],
+            [
+              -84.0,
+              41.5
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "great_britain",
+        "source": "inline",
+        "country": "british_empire",
+        "clip_to": [
+          "GBR"
+        ],
+        "label": [
+          -1.6,
+          52.6
+        ],
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.5,
+              49.7
+            ],
+            [
+              2.2,
+              49.7
+            ],
+            [
+              2.2,
+              61.0
+            ],
+            [
+              -8.5,
+              61.0
+            ],
+            [
+              -8.5,
+              49.7
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "france",
+        "source": "inline",
+        "country": "kingdom_of_france",
+        "clip_to": [
+          "FRA"
+        ],
+        "label": [
+          2.4,
+          46.9
+        ],
+        "_note": "metropolitan France only",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5.6,
+              41.2
+            ],
+            [
+              10.0,
+              41.2
+            ],
+            [
+              10.0,
+              51.6
+            ],
+            [
+              -5.6,
+              51.6
+            ],
+            [
+              -5.6,
+              41.2
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "Thirteen little colonies versus the mightiest empire on Earth. So how did Britain lose America?",
+      "tail_s": 0.3,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -75.5,
+            40.0
+          ],
+          "zoom": 4.0,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 2.2,
+          "center": [
+            -76.0,
+            39.2
+          ],
+          "zoom": 4.7,
+          "pitch": 18,
+          "bearing": -3,
+          "easing": "easeOutQuart"
+        },
+        {
+          "t": 7.0,
+          "center": [
+            -76.2,
+            39.0
+          ],
+          "zoom": 4.85,
+          "pitch": 20,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "colonies_british",
+          "style": "tint",
+          "at_word": "colonies"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookBigStat",
+          "value": 13,
+          "text": "colonies vs. 1 empire",
+          "at_word": "Thirteen",
+          "offset": -0.1,
+          "y_pct": 22,
+          "size": 260
+        },
+        {
+          "type": "FlagFight",
+          "left": "british_empire",
+          "right": "united_states",
+          "at_pct": [
+            50,
+            64
+          ],
+          "scale": 1.55,
+          "gap": 165,
+          "at_word": "versus",
+          "until_word": "how",
+          "clashes": 4,
+          "brawl": true
+        },
+        {
+          "type": "Label",
+          "at": [
+            -77.6,
+            37.4
+          ],
+          "text": "13 Colonies",
+          "size": 58,
+          "at_word": "how"
+        },
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            66
+          ],
+          "text": "?",
+          "size": 120,
+          "at_word": "lose",
+          "sfx": "pop_marimba"
+        }
+      ]
+    },
+    {
+      "id": "seven_years_1763",
+      "mode": "parchment",
+      "mode_at": [
+        {
+          "at_word": "So",
+          "mode": "cutaway"
+        }
+      ],
+      "narration": "1763: Britain wins the Seven Years' War and grabs French Canada. But the war cost a fortune. So King George says: Relax, the colonies can pay for it.",
+      "dialogue": [
+        {
+          "text": "Relax, the colonies can pay for it.",
+          "speaker": "george",
+          "country": "british_empire",
+          "pitch": -2
+        }
+      ],
+      "cutaway": {
+        "backdrop": "parliament",
+        "panels": 1,
+        "drift": 10
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -73.5,
+            42.5
+          ],
+          "zoom": 3.9,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Canada",
+          "center": [
+            -72.5,
+            44.5
+          ],
+          "zoom": 4.2,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "So",
+          "center": [
+            -72.5,
+            44.6
+          ],
+          "zoom": 4.3,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "colonies_british",
+          "t": 0.1
+        },
+        {
+          "feature": "new_france",
+          "t": 0.1
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1763",
+          "t": 0.1,
+          "until_word": "fortune",
+          "y_pct": 13
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "new_france",
+          "from": "kingdom_of_france",
+          "to": "british_empire",
+          "at_word": "grabs",
+          "duration_s": 1.6,
+          "direction_deg": 270,
+          "until_word": "So"
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -71.21,
+            46.81
+          ],
+          "text": "Québec",
+          "date": "1763",
+          "pin": true,
+          "at_word": "Canada",
+          "until_word": "So",
+          "size": 56
+        },
+        {
+          "type": "HookBigStat",
+          "value": 133,
+          "prefix": "£",
+          "suffix": "M",
+          "text": "of war debt",
+          "at_word": "fortune",
+          "offset": -0.15,
+          "until_word": "So",
+          "y_pct": 20,
+          "size": 200
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "george",
+          "speaker": "george",
+          "country": "british_empire",
+          "at_pct": [
+            50,
+            76
+          ],
+          "scale": 1.75,
+          "headwear": "crown",
+          "hair": "long",
+          "hair_color": "#ECE8E0",
+          "expression": "smug",
+          "pose": "point",
+          "emblem": "cross",
+          "at_word": "So",
+          "offset": 0.1
+        }
+      ]
+    },
+    {
+      "id": "taxes",
+      "mode": "strategy_hud",
+      "narration": "Stamp Act. Sugar Act. Tea Act. But the colonists had zero seats in Parliament. No taxation without representation!",
+      "dialogue": [
+        {
+          "text": "No taxation without representation!",
+          "speaker": "colonist",
+          "country": "united_states",
+          "pitch": 3
+        }
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -75.3,
+            43.4
+          ],
+          "zoom": 4.6,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 9,
+          "center": [
+            -75.5,
+            43.2
+          ],
+          "zoom": 4.8,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "colonies_british",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "StrategyHud",
+          "player": "british_empire",
+          "date": [
+            1765,
+            3,
+            22
+          ],
+          "days_per_s": 120,
+          "resources": {
+            "gold": -133,
+            "men": 45000,
+            "prestige": 88
+          },
+          "minimap": {
+            "center": [
+              -40.0,
+              45.0
+            ],
+            "zoom": 1.2
+          },
+          "t": 0
+        },
+        {
+          "type": "NotificationToast",
+          "country": "british_empire",
+          "title": "NEW TAX",
+          "text": "Stamp Act: tax on every paper",
+          "tone": "bad",
+          "at_word": "Stamp",
+          "until_word": "Sugar",
+          "y_pct": 14
+        },
+        {
+          "type": "NotificationToast",
+          "country": "british_empire",
+          "title": "NEW TAX",
+          "text": "Sugar Act: tax on molasses",
+          "tone": "bad",
+          "at_word": "Sugar",
+          "until_word": "Tea",
+          "y_pct": 14
+        },
+        {
+          "type": "NotificationToast",
+          "country": "british_empire",
+          "title": "NEW TAX",
+          "text": "Tea Act: tax on tea. Obviously.",
+          "tone": "bad",
+          "at_word": "Tea",
+          "until_word": "colonists",
+          "y_pct": 14
+        },
+        {
+          "type": "NationHealthBar",
+          "y_pct": 14,
+          "width": 640,
+          "at_word": "colonists",
+          "bars": [
+            {
+              "country": "united_states",
+              "label": "Colonial loyalty",
+              "value": 100,
+              "to": 12,
+              "at_word": "zero"
+            }
+          ]
+        },
+        {
+          "type": "StrategyChat",
+          "at_word": "seats",
+          "zoom_at_word": "No",
+          "zoom_offset": -0.05,
+          "messages": [
+            {
+              "from": "COLONIES",
+              "country": "united_states",
+              "text": "do we get a vote?",
+              "at_word": "seats"
+            },
+            {
+              "from": "BRITAIN",
+              "country": "british_empire",
+              "text": "lol no",
+              "at_word": "Parliament"
+            },
+            {
+              "from": "COLONIES",
+              "country": "united_states",
+              "text": "NO TAXATION WITHOUT REPRESENTATION",
+              "at_word": "No"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tea_party",
+      "mode": "cutaway",
+      "narration": "In 1773, angry Bostonians dumped three hundred and forty-two chests of British tea into the harbour.",
+      "cutaway": {
+        "backdrop": "fleet",
+        "panels": 1,
+        "drift": 12
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -71.05,
+            42.36
+          ],
+          "zoom": 6,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Boston",
+          "date": "1773",
+          "tone": "white",
+          "at_word": "1773",
+          "until_word": "three"
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "united_states",
+          "at_pct": [
+            32,
+            82
+          ],
+          "scale": 1.4,
+          "headwear": "hood",
+          "expression": "angry",
+          "pose": "raise",
+          "enter": "drop",
+          "at_word": "angry"
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "united_states",
+          "at_pct": [
+            70,
+            84
+          ],
+          "scale": 1.45,
+          "headwear": "peasant_scarf",
+          "beard": true,
+          "expression": "smug",
+          "pose": "hold",
+          "prop": "scroll",
+          "enter": "slide",
+          "at_word": "dumped"
+        },
+        {
+          "type": "HookBigStat",
+          "value": 342,
+          "text": "chests of tea. splash.",
+          "at_word": "three",
+          "offset": -0.1,
+          "y_pct": 22,
+          "size": 240
+        }
+      ]
+    },
+    {
+      "id": "declaration",
+      "mode": "cutaway",
+      "narration": "Britain sent in the redcoats. The colonies replied with a breakup letter: on July fourth, 1776, they declared independence.",
+      "cutaway": {
+        "backdrop": "battlefield",
+        "panels": 2,
+        "start_panel": 0,
+        "time_of_day": "day",
+        "pans": [
+          {
+            "at_word": "colonies",
+            "panel": 1
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -75.15,
+            39.95
+          ],
+          "zoom": 6,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "CharacterPuppet",
+          "country": "british_empire",
+          "panel": 0,
+          "at_pct": [
+            30,
+            80
+          ],
+          "scale": 1.3,
+          "headwear": "knight_helmet",
+          "expression": "angry",
+          "prop": "sword",
+          "pose": "raise",
+          "at_word": "redcoats"
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "british_empire",
+          "panel": 0,
+          "at_pct": [
+            70,
+            82
+          ],
+          "scale": 1.35,
+          "headwear": "knight_helmet",
+          "expression": "determined",
+          "prop": "sword",
+          "pose": "swing",
+          "at_word": "redcoats",
+          "offset": 0.2,
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "united_states",
+          "panel": 1,
+          "at_pct": [
+            50,
+            84
+          ],
+          "scale": 1.55,
+          "headwear": "peasant_scarf",
+          "hair": "short",
+          "expression": "smug",
+          "pose": "hold",
+          "prop": "scroll",
+          "facing": "left",
+          "at_word": "colonies"
+        },
+        {
+          "type": "DateStamp",
+          "text": "4 July 1776",
+          "at_word": "July",
+          "until_word": "declared",
+          "y_pct": 13
+        },
+        {
+          "type": "RpgStatCard",
+          "title": "UNITED STATES",
+          "subtitle": "New nation · age 0",
+          "country": "united_states",
+          "at_pct": [
+            50,
+            28
+          ],
+          "at_word": "declared",
+          "width": 880,
+          "stats": [
+            {
+              "icon": "shield",
+              "label": "Navy",
+              "value": 0
+            },
+            {
+              "icon": "coin",
+              "label": "Money",
+              "value": 0
+            },
+            {
+              "icon": "star",
+              "label": "Attitude",
+              "value": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saratoga_france",
+      "mode": "parchment",
+      "narration": "At Saratoga, the rebels actually won. And France, still salty about Canada, happily joined the war.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -73.9,
+            42.4
+          ],
+          "zoom": 5.6,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "France",
+          "center": [
+            -73.8,
+            42.5
+          ],
+          "zoom": 5.75,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        },
+        {
+          "at_word": "Canada",
+          "center": [
+            -38.0,
+            44.0
+          ],
+          "zoom": 2.75,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "colonies_usa",
+          "t": 0
+        },
+        {
+          "feature": "great_britain",
+          "t": 0
+        },
+        {
+          "feature": "france",
+          "at_word": "France"
+        }
+      ],
+      "elements": [
+        {
+          "type": "EraLabel",
+          "at": [
+            -73.64,
+            43.0
+          ],
+          "text": "Saratoga",
+          "date": "1777",
+          "pin": true,
+          "at_word": "Saratoga",
+          "until_word": "France",
+          "size": 60
+        },
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            26
+          ],
+          "text": "Rebels win!",
+          "size": 72,
+          "at_word": "won",
+          "until_word": "France"
+        },
+        {
+          "type": "NotificationToast",
+          "country": "kingdom_of_france",
+          "title": "WAR DECLARED",
+          "text": "France has joined the rebels",
+          "tone": "bad",
+          "at_word": "joined",
+          "y_pct": 14
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -1.5,
+            46.5
+          ],
+          "to": [
+            -75.0,
+            38.5
+          ],
+          "height": 0.35,
+          "draw_s": 1.4,
+          "color": "kingdom_of_france",
+          "at_word": "happily"
+        }
+      ]
+    },
+    {
+      "id": "yorktown",
+      "mode": "parchment",
+      "narration": "In 1781, a French fleet trapped the British army at Yorktown. Britain surrendered. Thirteen colonies, one brand new country.",
+      "transition": "dip",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -76.2,
+            37.6
+          ],
+          "zoom": 6.2,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Yorktown",
+          "center": [
+            -76.5,
+            37.24
+          ],
+          "zoom": 8.0,
+          "pitch": 18,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "Thirteen",
+          "center": [
+            -75.5,
+            39.3
+          ],
+          "zoom": 4.55,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "colonies_british",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1781",
+          "t": 0.1,
+          "until_word": "Yorktown",
+          "y_pct": 13
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "colonies_british",
+          "from": "british_empire",
+          "to": "united_states",
+          "at_word": "surrendered",
+          "duration_s": 1.5,
+          "direction_deg": 0,
+          "offset": -0.4
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -76.507,
+            37.238
+          ],
+          "text": "Yorktown",
+          "date": "1781",
+          "pin": true,
+          "at_word": "Yorktown",
+          "until_word": "Thirteen",
+          "size": 60
+        },
+        {
+          "type": "HookBigStat",
+          "value": 13,
+          "text": "colonies. one new country.",
+          "at_word": "Thirteen",
+          "y_pct": 24,
+          "size": 240,
+          "count": false
+        }
+      ]
+    }
+  ]
+}

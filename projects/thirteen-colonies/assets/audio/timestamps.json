@@ -1,0 +1,1250 @@
+{
+ "fps": 30,
+ "total_s": 60.71,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 7.22,
+   "vo_start": 0.3,
+   "vo_end": 6.9
+  },
+  {
+   "id": "seven_years_1763",
+   "start": 7.22,
+   "end": 19.14,
+   "vo_start": 7.34,
+   "vo_end": 18.86
+  },
+  {
+   "id": "taxes",
+   "start": 19.14,
+   "end": 27.86,
+   "vo_start": 19.26,
+   "vo_end": 27.82
+  },
+  {
+   "id": "tea_party",
+   "start": 27.86,
+   "end": 34.98,
+   "vo_start": 27.98,
+   "vo_end": 34.78
+  },
+  {
+   "id": "declaration",
+   "start": 34.98,
+   "end": 43.94,
+   "vo_start": 35.1,
+   "vo_end": 43.9
+  },
+  {
+   "id": "saratoga_france",
+   "start": 43.94,
+   "end": 51.14,
+   "vo_start": 44.06,
+   "vo_end": 51.1
+  },
+  {
+   "id": "yorktown",
+   "start": 51.14,
+   "end": 60.71,
+   "vo_start": 51.26,
+   "vo_end": 60.14
+  }
+ ],
+ "words": [
+  {
+   "word": "Thirteen",
+   "start": 0.3,
+   "end": 0.86,
+   "scene": "hook"
+  },
+  {
+   "word": "little",
+   "start": 1.02,
+   "end": 1.18,
+   "scene": "hook"
+  },
+  {
+   "word": "colonies",
+   "start": 1.26,
+   "end": 1.82,
+   "scene": "hook"
+  },
+  {
+   "word": "versus",
+   "start": 2.06,
+   "end": 2.38,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 2.46,
+   "end": 2.54,
+   "scene": "hook"
+  },
+  {
+   "word": "mightiest",
+   "start": 2.7,
+   "end": 3.1,
+   "scene": "hook"
+  },
+  {
+   "word": "empire",
+   "start": 3.18,
+   "end": 3.58,
+   "scene": "hook"
+  },
+  {
+   "word": "on",
+   "start": 3.66,
+   "end": 3.82,
+   "scene": "hook"
+  },
+  {
+   "word": "Earth.",
+   "start": 3.98,
+   "end": 4.42,
+   "scene": "hook"
+  },
+  {
+   "word": "So",
+   "start": 4.7,
+   "end": 4.86,
+   "scene": "hook"
+  },
+  {
+   "word": "how",
+   "start": 4.94,
+   "end": 5.1,
+   "scene": "hook"
+  },
+  {
+   "word": "did",
+   "start": 5.18,
+   "end": 5.26,
+   "scene": "hook"
+  },
+  {
+   "word": "Britain",
+   "start": 5.34,
+   "end": 5.58,
+   "scene": "hook"
+  },
+  {
+   "word": "lose",
+   "start": 5.74,
+   "end": 5.9,
+   "scene": "hook"
+  },
+  {
+   "word": "America?",
+   "start": 6.18,
+   "end": 6.9,
+   "scene": "hook"
+  },
+  {
+   "word": "1763:",
+   "start": 7.34,
+   "end": 9.1,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "Britain",
+   "start": 9.34,
+   "end": 9.42,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "wins",
+   "start": 9.66,
+   "end": 9.74,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "the",
+   "start": 9.82,
+   "end": 9.9,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "Seven",
+   "start": 10.14,
+   "end": 10.22,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "Years'",
+   "start": 10.38,
+   "end": 10.54,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "War",
+   "start": 10.86,
+   "end": 10.94,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "and",
+   "start": 11.1,
+   "end": 11.18,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "grabs",
+   "start": 11.26,
+   "end": 11.5,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "French",
+   "start": 11.74,
+   "end": 11.94,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "Canada.",
+   "start": 12.14,
+   "end": 12.7,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "But",
+   "start": 12.78,
+   "end": 12.82,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "the",
+   "start": 12.86,
+   "end": 13.02,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "war",
+   "start": 13.18,
+   "end": 13.34,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "cost",
+   "start": 13.58,
+   "end": 13.66,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "a",
+   "start": 13.74,
+   "end": 13.82,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "fortune.",
+   "start": 14.3,
+   "end": 14.78,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "So",
+   "start": 14.86,
+   "end": 14.94,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "King",
+   "start": 15.1,
+   "end": 15.18,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "George",
+   "start": 15.5,
+   "end": 15.66,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "says:",
+   "start": 15.82,
+   "end": 16.14,
+   "scene": "seven_years_1763"
+  },
+  {
+   "word": "Relax,",
+   "start": 16.38,
+   "end": 17.02,
+   "scene": "seven_years_1763",
+   "style": "line",
+   "speaker": "george",
+   "speaker_country": "british_empire",
+   "pitch": -2
+  },
+  {
+   "word": "the",
+   "start": 17.1,
+   "end": 17.26,
+   "scene": "seven_years_1763",
+   "style": "line",
+   "speaker": "george",
+   "speaker_country": "british_empire",
+   "pitch": -2
+  },
+  {
+   "word": "colonies",
+   "start": 17.42,
+   "end": 17.62,
+   "scene": "seven_years_1763",
+   "style": "line",
+   "speaker": "george",
+   "speaker_country": "british_empire",
+   "pitch": -2
+  },
+  {
+   "word": "can",
+   "start": 17.66,
+   "end": 17.74,
+   "scene": "seven_years_1763",
+   "style": "line",
+   "speaker": "george",
+   "speaker_country": "british_empire",
+   "pitch": -2
+  },
+  {
+   "word": "pay",
+   "start": 17.82,
+   "end": 17.98,
+   "scene": "seven_years_1763",
+   "style": "line",
+   "speaker": "george",
+   "speaker_country": "british_empire",
+   "pitch": -2
+  },
+  {
+   "word": "for",
+   "start": 18.06,
+   "end": 18.14,
+   "scene": "seven_years_1763",
+   "style": "line",
+   "speaker": "george",
+   "speaker_country": "british_empire",
+   "pitch": -2
+  },
+  {
+   "word": "it.",
+   "start": 18.22,
+   "end": 18.86,
+   "scene": "seven_years_1763",
+   "style": "line",
+   "speaker": "george",
+   "speaker_country": "british_empire",
+   "pitch": -2
+  },
+  {
+   "word": "Stamp",
+   "start": 19.26,
+   "end": 19.34,
+   "scene": "taxes"
+  },
+  {
+   "word": "Act.",
+   "start": 19.58,
+   "end": 19.98,
+   "scene": "taxes"
+  },
+  {
+   "word": "Sugar",
+   "start": 20.3,
+   "end": 20.38,
+   "scene": "taxes"
+  },
+  {
+   "word": "Act.",
+   "start": 20.62,
+   "end": 21.02,
+   "scene": "taxes"
+  },
+  {
+   "word": "Tea",
+   "start": 21.1,
+   "end": 21.26,
+   "scene": "taxes"
+  },
+  {
+   "word": "Act.",
+   "start": 21.58,
+   "end": 22.14,
+   "scene": "taxes"
+  },
+  {
+   "word": "But",
+   "start": 22.22,
+   "end": 22.3,
+   "scene": "taxes"
+  },
+  {
+   "word": "the",
+   "start": 22.38,
+   "end": 22.46,
+   "scene": "taxes"
+  },
+  {
+   "word": "colonists",
+   "start": 22.7,
+   "end": 23.02,
+   "scene": "taxes"
+  },
+  {
+   "word": "had",
+   "start": 23.1,
+   "end": 23.26,
+   "scene": "taxes"
+  },
+  {
+   "word": "zero",
+   "start": 23.58,
+   "end": 23.66,
+   "scene": "taxes"
+  },
+  {
+   "word": "seats",
+   "start": 23.74,
+   "end": 23.98,
+   "scene": "taxes"
+  },
+  {
+   "word": "in",
+   "start": 24.06,
+   "end": 24.14,
+   "scene": "taxes"
+  },
+  {
+   "word": "Parliament.",
+   "start": 24.22,
+   "end": 25.02,
+   "scene": "taxes"
+  },
+  {
+   "word": "No",
+   "start": 25.18,
+   "end": 25.34,
+   "scene": "taxes",
+   "style": "line",
+   "speaker": "colonist",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "taxation",
+   "start": 25.66,
+   "end": 26.06,
+   "scene": "taxes",
+   "style": "line",
+   "speaker": "colonist",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "without",
+   "start": 26.38,
+   "end": 26.86,
+   "scene": "taxes",
+   "style": "line",
+   "speaker": "colonist",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "representation!",
+   "start": 27.34,
+   "end": 27.82,
+   "scene": "taxes",
+   "style": "line",
+   "speaker": "colonist",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "In",
+   "start": 27.98,
+   "end": 28.06,
+   "scene": "tea_party"
+  },
+  {
+   "word": "1773,",
+   "start": 28.14,
+   "end": 29.86,
+   "scene": "tea_party"
+  },
+  {
+   "word": "angry",
+   "start": 29.98,
+   "end": 30.14,
+   "scene": "tea_party"
+  },
+  {
+   "word": "Bostonians",
+   "start": 30.62,
+   "end": 30.94,
+   "scene": "tea_party"
+  },
+  {
+   "word": "dumped",
+   "start": 31.1,
+   "end": 31.26,
+   "scene": "tea_party"
+  },
+  {
+   "word": "three",
+   "start": 31.42,
+   "end": 31.5,
+   "scene": "tea_party"
+  },
+  {
+   "word": "hundred",
+   "start": 31.58,
+   "end": 31.82,
+   "scene": "tea_party"
+  },
+  {
+   "word": "and",
+   "start": 31.98,
+   "end": 32.06,
+   "scene": "tea_party"
+  },
+  {
+   "word": "forty-two",
+   "start": 32.14,
+   "end": 32.54,
+   "scene": "tea_party"
+  },
+  {
+   "word": "chests",
+   "start": 32.62,
+   "end": 32.82,
+   "scene": "tea_party"
+  },
+  {
+   "word": "of",
+   "start": 32.86,
+   "end": 32.94,
+   "scene": "tea_party"
+  },
+  {
+   "word": "British",
+   "start": 33.18,
+   "end": 33.26,
+   "scene": "tea_party"
+  },
+  {
+   "word": "tea",
+   "start": 33.42,
+   "end": 33.5,
+   "scene": "tea_party"
+  },
+  {
+   "word": "into",
+   "start": 33.66,
+   "end": 33.7,
+   "scene": "tea_party"
+  },
+  {
+   "word": "the",
+   "start": 33.74,
+   "end": 33.82,
+   "scene": "tea_party"
+  },
+  {
+   "word": "harbour.",
+   "start": 33.9,
+   "end": 34.78,
+   "scene": "tea_party"
+  },
+  {
+   "word": "Britain",
+   "start": 35.1,
+   "end": 35.18,
+   "scene": "declaration"
+  },
+  {
+   "word": "sent",
+   "start": 35.42,
+   "end": 35.46,
+   "scene": "declaration"
+  },
+  {
+   "word": "in",
+   "start": 35.5,
+   "end": 35.58,
+   "scene": "declaration"
+  },
+  {
+   "word": "the",
+   "start": 35.62,
+   "end": 35.66,
+   "scene": "declaration"
+  },
+  {
+   "word": "redcoats.",
+   "start": 35.9,
+   "end": 36.78,
+   "scene": "declaration"
+  },
+  {
+   "word": "The",
+   "start": 36.86,
+   "end": 36.94,
+   "scene": "declaration"
+  },
+  {
+   "word": "colonies",
+   "start": 37.18,
+   "end": 37.42,
+   "scene": "declaration"
+  },
+  {
+   "word": "replied",
+   "start": 37.5,
+   "end": 37.9,
+   "scene": "declaration"
+  },
+  {
+   "word": "with",
+   "start": 37.98,
+   "end": 38.02,
+   "scene": "declaration"
+  },
+  {
+   "word": "a",
+   "start": 38.06,
+   "end": 38.18,
+   "scene": "declaration"
+  },
+  {
+   "word": "breakup",
+   "start": 38.3,
+   "end": 38.46,
+   "scene": "declaration"
+  },
+  {
+   "word": "letter:",
+   "start": 38.7,
+   "end": 39.26,
+   "scene": "declaration"
+  },
+  {
+   "word": "on",
+   "start": 39.34,
+   "end": 39.42,
+   "scene": "declaration"
+  },
+  {
+   "word": "July",
+   "start": 39.74,
+   "end": 39.9,
+   "scene": "declaration"
+  },
+  {
+   "word": "fourth,",
+   "start": 40.06,
+   "end": 40.46,
+   "scene": "declaration"
+  },
+  {
+   "word": "1776,",
+   "start": 40.54,
+   "end": 42.1,
+   "scene": "declaration"
+  },
+  {
+   "word": "they",
+   "start": 42.14,
+   "end": 42.22,
+   "scene": "declaration"
+  },
+  {
+   "word": "declared",
+   "start": 42.46,
+   "end": 42.78,
+   "scene": "declaration"
+  },
+  {
+   "word": "independence.",
+   "start": 42.94,
+   "end": 43.9,
+   "scene": "declaration"
+  },
+  {
+   "word": "At",
+   "start": 44.06,
+   "end": 44.14,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "Saratoga,",
+   "start": 44.22,
+   "end": 45.06,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "the",
+   "start": 45.1,
+   "end": 45.18,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "rebels",
+   "start": 45.34,
+   "end": 45.7,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "actually",
+   "start": 45.9,
+   "end": 45.98,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "won.",
+   "start": 46.3,
+   "end": 46.78,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "And",
+   "start": 46.94,
+   "end": 47.02,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "France,",
+   "start": 47.5,
+   "end": 47.86,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "still",
+   "start": 47.98,
+   "end": 48.06,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "salty",
+   "start": 48.14,
+   "end": 48.5,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "about",
+   "start": 48.62,
+   "end": 48.7,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "Canada,",
+   "start": 49.1,
+   "end": 49.5,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "happily",
+   "start": 49.58,
+   "end": 50.02,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "joined",
+   "start": 50.14,
+   "end": 50.18,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "the",
+   "start": 50.22,
+   "end": 50.3,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "war.",
+   "start": 50.54,
+   "end": 51.1,
+   "scene": "saratoga_france"
+  },
+  {
+   "word": "In",
+   "start": 51.26,
+   "end": 51.34,
+   "scene": "yorktown"
+  },
+  {
+   "word": "1781,",
+   "start": 51.42,
+   "end": 52.7,
+   "scene": "yorktown"
+  },
+  {
+   "word": "a",
+   "start": 52.78,
+   "end": 52.86,
+   "scene": "yorktown"
+  },
+  {
+   "word": "French",
+   "start": 53.1,
+   "end": 53.18,
+   "scene": "yorktown"
+  },
+  {
+   "word": "fleet",
+   "start": 53.5,
+   "end": 53.58,
+   "scene": "yorktown"
+  },
+  {
+   "word": "trapped",
+   "start": 53.66,
+   "end": 53.9,
+   "scene": "yorktown"
+  },
+  {
+   "word": "the",
+   "start": 53.94,
+   "end": 53.98,
+   "scene": "yorktown"
+  },
+  {
+   "word": "British",
+   "start": 54.22,
+   "end": 54.3,
+   "scene": "yorktown"
+  },
+  {
+   "word": "army",
+   "start": 54.46,
+   "end": 54.58,
+   "scene": "yorktown"
+  },
+  {
+   "word": "at",
+   "start": 54.62,
+   "end": 54.7,
+   "scene": "yorktown"
+  },
+  {
+   "word": "Yorktown.",
+   "start": 54.94,
+   "end": 55.74,
+   "scene": "yorktown"
+  },
+  {
+   "word": "Britain",
+   "start": 56.06,
+   "end": 56.1,
+   "scene": "yorktown"
+  },
+  {
+   "word": "surrendered.",
+   "start": 56.14,
+   "end": 57.18,
+   "scene": "yorktown"
+  },
+  {
+   "word": "Thirteen",
+   "start": 57.26,
+   "end": 57.66,
+   "scene": "yorktown"
+  },
+  {
+   "word": "colonies,",
+   "start": 57.98,
+   "end": 58.62,
+   "scene": "yorktown"
+  },
+  {
+   "word": "one",
+   "start": 58.86,
+   "end": 58.94,
+   "scene": "yorktown"
+  },
+  {
+   "word": "brand",
+   "start": 59.18,
+   "end": 59.26,
+   "scene": "yorktown"
+  },
+  {
+   "word": "new",
+   "start": 59.34,
+   "end": 59.42,
+   "scene": "yorktown"
+  },
+  {
+   "word": "country.",
+   "start": 59.82,
+   "end": 60.14,
+   "scene": "yorktown"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "chime_reveal",
+   "t": 0.2,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 2.06,
+   "gain_db": -10.0,
+   "scene": "hook",
+   "source": "FlagFight.charge"
+  },
+  {
+   "name": "sword_clash",
+   "t": 2.46,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 2.82,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 3.18,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 3.54,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "paper_slide",
+   "t": 3.9,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagFight.brawl"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 5.74,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "Label"
+  },
+  {
+   "name": "whip_pan",
+   "t": 7.22,
+   "gain_db": -4.0,
+   "scene": "seven_years_1763",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 7.32,
+   "gain_db": -6.0,
+   "scene": "seven_years_1763",
+   "source": "DateStamp"
+  },
+  {
+   "name": "border_flip",
+   "t": 11.51,
+   "gain_db": -6.0,
+   "scene": "seven_years_1763",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 12.14,
+   "gain_db": -6.0,
+   "scene": "seven_years_1763",
+   "source": "EraLabel"
+  },
+  {
+   "name": "paper_slide",
+   "t": 12.31,
+   "gain_db": -10.0,
+   "scene": "seven_years_1763",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 14.15,
+   "gain_db": -6.0,
+   "scene": "seven_years_1763",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 14.86,
+   "gain_db": -5.0,
+   "scene": "seven_years_1763",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 14.96,
+   "gain_db": -6.0,
+   "scene": "seven_years_1763",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 19.14,
+   "gain_db": -4.0,
+   "scene": "taxes",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 19.14,
+   "gain_db": -6.0,
+   "scene": "taxes",
+   "source": "StrategyHud"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 19.26,
+   "gain_db": -6.0,
+   "scene": "taxes",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 20.3,
+   "gain_db": -6.0,
+   "scene": "taxes",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 21.1,
+   "gain_db": -6.0,
+   "scene": "taxes",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 23.58,
+   "gain_db": -6.0,
+   "scene": "taxes",
+   "source": "HealthBar.change"
+  },
+  {
+   "name": "chat_pop",
+   "t": 23.74,
+   "gain_db": -6.0,
+   "scene": "taxes",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "chat_pop",
+   "t": 24.22,
+   "gain_db": -6.0,
+   "scene": "taxes",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 25.13,
+   "gain_db": -6.0,
+   "scene": "taxes",
+   "source": "StrategyChat.zoom"
+  },
+  {
+   "name": "chat_pop",
+   "t": 25.18,
+   "gain_db": -6.0,
+   "scene": "taxes",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 27.86,
+   "gain_db": -4.0,
+   "scene": "tea_party",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 28.14,
+   "gain_db": -6.0,
+   "scene": "tea_party",
+   "source": "EraLabel"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 29.98,
+   "gain_db": -6.0,
+   "scene": "tea_party",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 31.1,
+   "gain_db": -6.0,
+   "scene": "tea_party",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 31.32,
+   "gain_db": -6.0,
+   "scene": "tea_party",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 34.98,
+   "gain_db": -4.0,
+   "scene": "declaration",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 35.9,
+   "gain_db": -6.0,
+   "scene": "declaration",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 37.18,
+   "gain_db": -4.0,
+   "scene": "declaration",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 37.18,
+   "gain_db": -6.0,
+   "scene": "declaration",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "paper_slide",
+   "t": 39.74,
+   "gain_db": -6.0,
+   "scene": "declaration",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 42.46,
+   "gain_db": -6.0,
+   "scene": "declaration",
+   "source": "RpgStatCard"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 42.81,
+   "gain_db": -8.0,
+   "scene": "declaration",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 43.26,
+   "gain_db": -8.0,
+   "scene": "declaration",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 43.71,
+   "gain_db": -8.0,
+   "scene": "declaration",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 43.94,
+   "gain_db": -4.0,
+   "scene": "saratoga_france",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 44.22,
+   "gain_db": -6.0,
+   "scene": "saratoga_france",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 49.58,
+   "gain_db": -6.0,
+   "scene": "saratoga_france",
+   "source": "TravelArc"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 50.14,
+   "gain_db": -6.0,
+   "scene": "saratoga_france",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "whip_pan",
+   "t": 51.14,
+   "gain_db": -4.0,
+   "scene": "yorktown",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 51.24,
+   "gain_db": -6.0,
+   "scene": "yorktown",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 54.94,
+   "gain_db": -6.0,
+   "scene": "yorktown",
+   "source": "EraLabel"
+  },
+  {
+   "name": "border_flip",
+   "t": 55.99,
+   "gain_db": -6.0,
+   "scene": "yorktown",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 56.74,
+   "gain_db": -10.0,
+   "scene": "yorktown",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 57.26,
+   "gain_db": -6.0,
+   "scene": "yorktown",
+   "source": "HookBigStat"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "history-comedy",
+  "music_bed": "epic_playful_history"
+ }
+}

@@ -149,6 +149,9 @@ export const NationFlagArt: React.FC<{ nation: string; colors: string[] }> = ({ 
       );
     case "united_kingdom":
     case "uk":
+    case "british_empire":
+    case "great_britain":
+    case "kingdom_of_great_britain":
       return <FlagArt code="GB" />;
     case "france":
       return <FlagArt code="FR" />;
