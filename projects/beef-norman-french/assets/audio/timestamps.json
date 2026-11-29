@@ -1,0 +1,1187 @@
+{
+ "fps": 30,
+ "total_s": 54.678,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.14,
+   "vo_start": 0.3,
+   "vo_end": 4.98
+  },
+  {
+   "id": "conquest_1066",
+   "start": 5.14,
+   "end": 14.9,
+   "vo_start": 5.26,
+   "vo_end": 14.7
+  },
+  {
+   "id": "new_bosses",
+   "start": 14.9,
+   "end": 22.34,
+   "vo_start": 15.02,
+   "vo_end": 22.14
+  },
+  {
+   "id": "fields",
+   "start": 22.34,
+   "end": 28.34,
+   "vo_start": 22.46,
+   "vo_end": 28.18
+  },
+  {
+   "id": "castle",
+   "start": 28.34,
+   "end": 37.22,
+   "vo_start": 28.46,
+   "vo_end": 36.78
+  },
+  {
+   "id": "the_split",
+   "start": 37.22,
+   "end": 46.66,
+   "vo_start": 37.34,
+   "vo_end": 46.3
+  },
+  {
+   "id": "finale",
+   "start": 46.66,
+   "end": 54.678,
+   "vo_start": 46.78,
+   "vo_end": 54.06
+  }
+ ],
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.3,
+   "end": 0.54,
+   "scene": "hook"
+  },
+  {
+   "word": "do",
+   "start": 0.58,
+   "end": 0.62,
+   "scene": "hook"
+  },
+  {
+   "word": "we",
+   "start": 0.7,
+   "end": 0.78,
+   "scene": "hook"
+  },
+  {
+   "word": "raise",
+   "start": 0.86,
+   "end": 1.02,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 1.1,
+   "end": 1.18,
+   "scene": "hook"
+  },
+  {
+   "word": "cow,",
+   "start": 1.26,
+   "end": 1.9,
+   "scene": "hook"
+  },
+  {
+   "word": "but",
+   "start": 1.98,
+   "end": 2.06,
+   "scene": "hook"
+  },
+  {
+   "word": "eat",
+   "start": 2.18,
+   "end": 2.3,
+   "scene": "hook"
+  },
+  {
+   "word": "beef?",
+   "start": 2.38,
+   "end": 2.98,
+   "scene": "hook"
+  },
+  {
+   "word": "Blame",
+   "start": 3.26,
+   "end": 3.58,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 3.66,
+   "end": 3.74,
+   "scene": "hook"
+  },
+  {
+   "word": "French",
+   "start": 3.9,
+   "end": 4.06,
+   "scene": "hook"
+  },
+  {
+   "word": "invasion.",
+   "start": 4.14,
+   "end": 4.98,
+   "scene": "hook"
+  },
+  {
+   "word": "In",
+   "start": 5.26,
+   "end": 5.5,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "1066,",
+   "start": 5.58,
+   "end": 6.86,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "William,",
+   "start": 7.1,
+   "end": 7.5,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "Duke",
+   "start": 7.58,
+   "end": 7.74,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "of",
+   "start": 7.78,
+   "end": 7.82,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "Normandy,",
+   "start": 7.9,
+   "end": 8.7,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "crossed",
+   "start": 8.78,
+   "end": 9.1,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "the",
+   "start": 9.18,
+   "end": 9.26,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "Channel",
+   "start": 9.46,
+   "end": 9.66,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "and",
+   "start": 9.78,
+   "end": 9.9,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "beat",
+   "start": 9.98,
+   "end": 10.06,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "the",
+   "start": 10.14,
+   "end": 10.22,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "English",
+   "start": 10.38,
+   "end": 10.54,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "at",
+   "start": 10.58,
+   "end": 10.62,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "Hastings.",
+   "start": 10.7,
+   "end": 11.74,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "Then",
+   "start": 11.82,
+   "end": 11.9,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "he",
+   "start": 11.98,
+   "end": 12.06,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "said:",
+   "start": 12.18,
+   "end": 12.38,
+   "scene": "conquest_1066"
+  },
+  {
+   "word": "England?",
+   "start": 12.78,
+   "end": 13.66,
+   "scene": "conquest_1066",
+   "style": "line",
+   "speaker": "william",
+   "speaker_country": "normandy",
+   "pitch": -2
+  },
+  {
+   "word": "Mine",
+   "start": 13.82,
+   "end": 13.98,
+   "scene": "conquest_1066",
+   "style": "line",
+   "speaker": "william",
+   "speaker_country": "normandy",
+   "pitch": -2
+  },
+  {
+   "word": "now.",
+   "start": 14.18,
+   "end": 14.7,
+   "scene": "conquest_1066",
+   "style": "line",
+   "speaker": "william",
+   "speaker_country": "normandy",
+   "pitch": -2
+  },
+  {
+   "word": "Overnight,",
+   "start": 15.02,
+   "end": 15.74,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "the",
+   "start": 15.82,
+   "end": 15.86,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "lords,",
+   "start": 15.9,
+   "end": 16.54,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "the",
+   "start": 16.58,
+   "end": 16.62,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "judges",
+   "start": 16.7,
+   "end": 17.18,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "and",
+   "start": 17.34,
+   "end": 17.5,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "the",
+   "start": 17.58,
+   "end": 17.62,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "royal",
+   "start": 17.66,
+   "end": 17.9,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "court",
+   "start": 17.98,
+   "end": 18.3,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "all",
+   "start": 18.46,
+   "end": 18.62,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "spoke",
+   "start": 18.7,
+   "end": 18.94,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "French.",
+   "start": 19.02,
+   "end": 19.7,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "English?",
+   "start": 19.98,
+   "end": 20.62,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "That",
+   "start": 20.78,
+   "end": 20.94,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "was",
+   "start": 21.02,
+   "end": 21.1,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "for",
+   "start": 21.18,
+   "end": 21.26,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "peasants.",
+   "start": 21.34,
+   "end": 22.14,
+   "scene": "new_bosses"
+  },
+  {
+   "word": "Out",
+   "start": 22.46,
+   "end": 22.62,
+   "scene": "fields"
+  },
+  {
+   "word": "in",
+   "start": 22.7,
+   "end": 22.74,
+   "scene": "fields"
+  },
+  {
+   "word": "the",
+   "start": 22.78,
+   "end": 22.86,
+   "scene": "fields"
+  },
+  {
+   "word": "fields,",
+   "start": 22.94,
+   "end": 23.5,
+   "scene": "fields"
+  },
+  {
+   "word": "English",
+   "start": 23.66,
+   "end": 23.82,
+   "scene": "fields"
+  },
+  {
+   "word": "peasants",
+   "start": 23.98,
+   "end": 24.3,
+   "scene": "fields"
+  },
+  {
+   "word": "raised",
+   "start": 24.38,
+   "end": 24.62,
+   "scene": "fields"
+  },
+  {
+   "word": "the",
+   "start": 24.7,
+   "end": 24.74,
+   "scene": "fields"
+  },
+  {
+   "word": "animals.",
+   "start": 24.78,
+   "end": 25.46,
+   "scene": "fields"
+  },
+  {
+   "word": "They",
+   "start": 25.66,
+   "end": 25.82,
+   "scene": "fields"
+  },
+  {
+   "word": "called",
+   "start": 25.9,
+   "end": 25.98,
+   "scene": "fields"
+  },
+  {
+   "word": "them",
+   "start": 26.06,
+   "end": 26.14,
+   "scene": "fields"
+  },
+  {
+   "word": "cow,",
+   "start": 26.3,
+   "end": 26.86,
+   "scene": "fields"
+  },
+  {
+   "word": "pig",
+   "start": 27.02,
+   "end": 27.18,
+   "scene": "fields"
+  },
+  {
+   "word": "and",
+   "start": 27.34,
+   "end": 27.42,
+   "scene": "fields"
+  },
+  {
+   "word": "sheep.",
+   "start": 27.58,
+   "end": 28.18,
+   "scene": "fields"
+  },
+  {
+   "word": "But",
+   "start": 28.46,
+   "end": 28.54,
+   "scene": "castle"
+  },
+  {
+   "word": "the",
+   "start": 28.62,
+   "end": 28.7,
+   "scene": "castle"
+  },
+  {
+   "word": "meat",
+   "start": 28.78,
+   "end": 29.02,
+   "scene": "castle"
+  },
+  {
+   "word": "went",
+   "start": 29.06,
+   "end": 29.1,
+   "scene": "castle"
+  },
+  {
+   "word": "up",
+   "start": 29.18,
+   "end": 29.26,
+   "scene": "castle"
+  },
+  {
+   "word": "to",
+   "start": 29.34,
+   "end": 29.38,
+   "scene": "castle"
+  },
+  {
+   "word": "the",
+   "start": 29.42,
+   "end": 29.5,
+   "scene": "castle"
+  },
+  {
+   "word": "castle,",
+   "start": 29.58,
+   "end": 30.22,
+   "scene": "castle"
+  },
+  {
+   "word": "where",
+   "start": 30.3,
+   "end": 30.38,
+   "scene": "castle"
+  },
+  {
+   "word": "Norman",
+   "start": 30.46,
+   "end": 30.78,
+   "scene": "castle"
+  },
+  {
+   "word": "lords",
+   "start": 30.86,
+   "end": 31.1,
+   "scene": "castle"
+  },
+  {
+   "word": "ate",
+   "start": 31.18,
+   "end": 31.34,
+   "scene": "castle"
+  },
+  {
+   "word": "it,",
+   "start": 31.42,
+   "end": 31.74,
+   "scene": "castle"
+  },
+  {
+   "word": "and",
+   "start": 31.82,
+   "end": 31.98,
+   "scene": "castle"
+  },
+  {
+   "word": "named",
+   "start": 32.1,
+   "end": 32.22,
+   "scene": "castle"
+  },
+  {
+   "word": "it",
+   "start": 32.26,
+   "end": 32.3,
+   "scene": "castle"
+  },
+  {
+   "word": "in",
+   "start": 32.38,
+   "end": 32.46,
+   "scene": "castle"
+  },
+  {
+   "word": "French:",
+   "start": 32.54,
+   "end": 33.42,
+   "scene": "castle"
+  },
+  {
+   "word": "boeuf,",
+   "start": 33.5,
+   "end": 34.14,
+   "scene": "castle"
+  },
+  {
+   "word": "porc,",
+   "start": 34.26,
+   "end": 34.7,
+   "scene": "castle"
+  },
+  {
+   "word": "mouton.",
+   "start": 34.74,
+   "end": 35.26,
+   "scene": "castle"
+  },
+  {
+   "word": "More",
+   "start": 35.74,
+   "end": 35.9,
+   "scene": "castle",
+   "style": "line",
+   "speaker": "lord",
+   "speaker_country": "normandy",
+   "pitch": 3
+  },
+  {
+   "word": "boeuf,",
+   "start": 35.98,
+   "end": 36.26,
+   "scene": "castle",
+   "style": "line",
+   "speaker": "lord",
+   "speaker_country": "normandy",
+   "pitch": 3
+  },
+  {
+   "word": "please!",
+   "start": 36.3,
+   "end": 36.78,
+   "scene": "castle",
+   "style": "line",
+   "speaker": "lord",
+   "speaker_country": "normandy",
+   "pitch": 3
+  },
+  {
+   "word": "So",
+   "start": 37.34,
+   "end": 37.42,
+   "scene": "the_split"
+  },
+  {
+   "word": "the",
+   "start": 37.5,
+   "end": 37.58,
+   "scene": "the_split"
+  },
+  {
+   "word": "animal",
+   "start": 37.66,
+   "end": 37.98,
+   "scene": "the_split"
+  },
+  {
+   "word": "in",
+   "start": 38.02,
+   "end": 38.06,
+   "scene": "the_split"
+  },
+  {
+   "word": "the",
+   "start": 38.1,
+   "end": 38.14,
+   "scene": "the_split"
+  },
+  {
+   "word": "field",
+   "start": 38.22,
+   "end": 38.46,
+   "scene": "the_split"
+  },
+  {
+   "word": "stayed",
+   "start": 38.54,
+   "end": 38.78,
+   "scene": "the_split"
+  },
+  {
+   "word": "English,",
+   "start": 38.98,
+   "end": 39.42,
+   "scene": "the_split"
+  },
+  {
+   "word": "but",
+   "start": 39.5,
+   "end": 39.58,
+   "scene": "the_split"
+  },
+  {
+   "word": "the",
+   "start": 39.66,
+   "end": 39.74,
+   "scene": "the_split"
+  },
+  {
+   "word": "meat",
+   "start": 39.82,
+   "end": 39.98,
+   "scene": "the_split"
+  },
+  {
+   "word": "on",
+   "start": 40.02,
+   "end": 40.06,
+   "scene": "the_split"
+  },
+  {
+   "word": "the",
+   "start": 40.14,
+   "end": 40.18,
+   "scene": "the_split"
+  },
+  {
+   "word": "plate",
+   "start": 40.22,
+   "end": 40.54,
+   "scene": "the_split"
+  },
+  {
+   "word": "stayed",
+   "start": 40.58,
+   "end": 40.78,
+   "scene": "the_split"
+  },
+  {
+   "word": "French.",
+   "start": 40.86,
+   "end": 41.42,
+   "scene": "the_split"
+  },
+  {
+   "word": "Cow",
+   "start": 41.9,
+   "end": 42.14,
+   "scene": "the_split"
+  },
+  {
+   "word": "became",
+   "start": 42.22,
+   "end": 42.54,
+   "scene": "the_split"
+  },
+  {
+   "word": "beef.",
+   "start": 42.62,
+   "end": 43.1,
+   "scene": "the_split"
+  },
+  {
+   "word": "Pig",
+   "start": 43.5,
+   "end": 43.74,
+   "scene": "the_split"
+  },
+  {
+   "word": "became",
+   "start": 43.82,
+   "end": 44.06,
+   "scene": "the_split"
+  },
+  {
+   "word": "pork.",
+   "start": 44.22,
+   "end": 44.62,
+   "scene": "the_split"
+  },
+  {
+   "word": "Sheep",
+   "start": 45.1,
+   "end": 45.42,
+   "scene": "the_split"
+  },
+  {
+   "word": "became",
+   "start": 45.5,
+   "end": 45.74,
+   "scene": "the_split"
+  },
+  {
+   "word": "mutton.",
+   "start": 45.82,
+   "end": 46.3,
+   "scene": "the_split"
+  },
+  {
+   "word": "Around",
+   "start": 46.78,
+   "end": 47.18,
+   "scene": "finale"
+  },
+  {
+   "word": "ten",
+   "start": 47.26,
+   "end": 47.42,
+   "scene": "finale"
+  },
+  {
+   "word": "thousand",
+   "start": 47.58,
+   "end": 47.9,
+   "scene": "finale"
+  },
+  {
+   "word": "French",
+   "start": 48.06,
+   "end": 48.3,
+   "scene": "finale"
+  },
+  {
+   "word": "words",
+   "start": 48.38,
+   "end": 48.7,
+   "scene": "finale"
+  },
+  {
+   "word": "slipped",
+   "start": 48.74,
+   "end": 48.94,
+   "scene": "finale"
+  },
+  {
+   "word": "into",
+   "start": 49.02,
+   "end": 49.18,
+   "scene": "finale"
+  },
+  {
+   "word": "English",
+   "start": 49.26,
+   "end": 49.5,
+   "scene": "finale"
+  },
+  {
+   "word": "this",
+   "start": 49.58,
+   "end": 49.74,
+   "scene": "finale"
+  },
+  {
+   "word": "way.",
+   "start": 49.86,
+   "end": 50.06,
+   "scene": "finale"
+  },
+  {
+   "word": "So",
+   "start": 50.54,
+   "end": 50.62,
+   "scene": "finale"
+  },
+  {
+   "word": "next",
+   "start": 50.7,
+   "end": 50.86,
+   "scene": "finale"
+  },
+  {
+   "word": "time",
+   "start": 50.94,
+   "end": 51.1,
+   "scene": "finale"
+  },
+  {
+   "word": "you",
+   "start": 51.18,
+   "end": 51.26,
+   "scene": "finale"
+  },
+  {
+   "word": "order",
+   "start": 51.38,
+   "end": 51.5,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 51.54,
+   "end": 51.58,
+   "scene": "finale"
+  },
+  {
+   "word": "beef",
+   "start": 51.66,
+   "end": 51.82,
+   "scene": "finale"
+  },
+  {
+   "word": "burger,",
+   "start": 51.9,
+   "end": 52.46,
+   "scene": "finale"
+  },
+  {
+   "word": "you're",
+   "start": 52.54,
+   "end": 52.7,
+   "scene": "finale"
+  },
+  {
+   "word": "speaking",
+   "start": 52.78,
+   "end": 53.02,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 53.1,
+   "end": 53.14,
+   "scene": "finale"
+  },
+  {
+   "word": "little",
+   "start": 53.18,
+   "end": 53.34,
+   "scene": "finale"
+  },
+  {
+   "word": "French.",
+   "start": 53.42,
+   "end": 54.06,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 3.26,
+   "gain_db": -10.0,
+   "scene": "hook",
+   "source": "FlagFight.charge"
+  },
+  {
+   "name": "sword_clash",
+   "t": 3.66,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 3.99,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "sword_clash",
+   "t": 4.02,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 4.38,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 4.74,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "paper_slide",
+   "t": 5.1,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagFight.brawl"
+  },
+  {
+   "name": "whip_pan",
+   "t": 5.14,
+   "gain_db": -4.0,
+   "scene": "conquest_1066",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 5.24,
+   "gain_db": -6.0,
+   "scene": "conquest_1066",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 7.9,
+   "gain_db": -6.0,
+   "scene": "conquest_1066",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 8.78,
+   "gain_db": -6.0,
+   "scene": "conquest_1066",
+   "source": "TravelArc"
+  },
+  {
+   "name": "paper_slide",
+   "t": 10.7,
+   "gain_db": -6.0,
+   "scene": "conquest_1066",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 11.82,
+   "gain_db": -5.0,
+   "scene": "conquest_1066",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 11.87,
+   "gain_db": -6.0,
+   "scene": "conquest_1066",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 14.9,
+   "gain_db": -4.0,
+   "scene": "new_bosses",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 14.9,
+   "gain_db": -6.0,
+   "scene": "new_bosses",
+   "source": "StrategyHud"
+  },
+  {
+   "name": "border_flip",
+   "t": 15.27,
+   "gain_db": -6.0,
+   "scene": "new_bosses",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 15.9,
+   "gain_db": -6.0,
+   "scene": "new_bosses",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "paper_slide",
+   "t": 16.27,
+   "gain_db": -10.0,
+   "scene": "new_bosses",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "chat_pop",
+   "t": 17.98,
+   "gain_db": -6.0,
+   "scene": "new_bosses",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 19.98,
+   "gain_db": -6.0,
+   "scene": "new_bosses",
+   "source": "HealthBar.change"
+  },
+  {
+   "name": "chat_pop",
+   "t": 19.98,
+   "gain_db": -6.0,
+   "scene": "new_bosses",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 21.29,
+   "gain_db": -6.0,
+   "scene": "new_bosses",
+   "source": "StrategyChat.zoom"
+  },
+  {
+   "name": "chat_pop",
+   "t": 21.34,
+   "gain_db": -6.0,
+   "scene": "new_bosses",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 22.34,
+   "gain_db": -4.0,
+   "scene": "fields",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 22.94,
+   "gain_db": -6.0,
+   "scene": "fields",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 28.34,
+   "gain_db": -4.0,
+   "scene": "castle",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 28.44,
+   "gain_db": -6.0,
+   "scene": "castle",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 29.58,
+   "gain_db": -4.0,
+   "scene": "castle",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 30.46,
+   "gain_db": -6.0,
+   "scene": "castle",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 37.22,
+   "gain_db": -4.0,
+   "scene": "the_split",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 38.22,
+   "gain_db": -6.0,
+   "scene": "the_split",
+   "source": "EraLabel"
+  },
+  {
+   "name": "paper_slide",
+   "t": 40.22,
+   "gain_db": -6.0,
+   "scene": "the_split",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 46.66,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 47.26,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 48.74,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "TravelArc"
+  },
+  {
+   "name": "morale_chime",
+   "t": 52.78,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "MoralePulse"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.4,
+  "target_lufs": -15,
+  "story_style": "history-comedy",
+  "music_bed": "epic_playful_history"
+ }
+}

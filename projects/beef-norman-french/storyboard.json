@@ -1,0 +1,177 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "beef-norman-french",
+    "title": "How a French Invasion Changed Meat Names - Why Cow Became Beef",
+    "story_style": "history-comedy",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 9,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.4,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": { "enabled": true, "bed": "epic_playful_history", "bpm": 104, "bed_db": -24, "duck_db": -6 },
+    "subtitles": { "max_words": 3, "y_pct": 80 },
+    "colors": { "priority": ["england", "normandy"] }
+  },
+  "geo": {
+    "context": ["FRA", "GBR", "IRL", "BEL", "NLD", "LUX", "DEU", "CHE", "ESP"],
+    "features": [
+      { "id": "england_realm", "source": "inline", "country": "england", "clip_to": ["GBR"], "label": [-1.6, 52.6],
+        "_note": "England + Wales: GBR south of the Solway-Tweed line",
+        "type": "Polygon", "coordinates": [[[-6.7, 49.7], [2.2, 50.6], [2.2, 53.6], [-1.3, 55.2], [-2.03, 55.82], [-2.5, 55.36], [-2.75, 55.12], [-3.06, 54.99], [-3.6, 54.86], [-5.2, 54.0], [-6.7, 52.0], [-6.7, 49.7]]] },
+      { "id": "normandy", "source": "inline", "country": "normandy", "clip_to": ["FRA"], "label": [0.3, 49.0],
+        "_note": "Duchy of Normandy c.1066 (Cotentin to the Bresle), simplified",
+        "type": "Polygon", "coordinates": [[[-2.2, 48.62], [-1.4, 48.45], [0.0, 48.32], [1.0, 48.6], [1.75, 49.0], [1.8, 49.75], [1.45, 50.1], [0.2, 49.95], [-0.2, 49.6], [-1.2, 49.7], [-2.2, 49.8], [-2.2, 48.62]]] }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "Why do we raise a cow, but eat beef? Blame a French invasion.",
+      "tail_s": 0.3,
+      "camera": [
+        { "t": 0, "center": [-0.6, 51.0], "zoom": 4.6, "pitch": 0, "bearing": 0 },
+        { "t": 2.2, "center": [-0.5, 50.4], "zoom": 5.1, "pitch": 18, "bearing": -3, "easing": "easeOutQuart" },
+        { "t": 6.0, "center": [-0.4, 50.2], "zoom": 5.25, "pitch": 20, "bearing": 0, "easing": "linear" }
+      ],
+      "layers": [
+        { "feature": "england_realm", "style": "tint", "at_word": "cow" },
+        { "feature": "normandy", "style": "tint", "at_word": "French" }
+      ],
+      "elements": [
+        { "type": "Label", "at_pct": [30, 30], "text": "Cow", "size": 96, "at_word": "cow", "until_word": "Blame" },
+        { "type": "Label", "at_pct": [70, 38], "text": "Beef?!", "size": 96, "text_color": "#F2B705", "at_word": "beef", "until_word": "Blame" },
+        { "type": "FlagFight", "left": "england", "right": "normandy", "at_pct": [50, 64], "scale": 1.5, "gap": 165, "at_word": "Blame", "clashes": 4, "brawl": true },
+        { "type": "HookBigStat", "big": "1066", "text": "the year English changed", "at_word": "invasion", "offset": -0.15, "y_pct": 24, "size": 230, "count": false }
+      ]
+    },
+    {
+      "id": "conquest_1066",
+      "mode": "parchment",
+      "mode_at": [{ "at_word": "Then", "mode": "cutaway" }],
+      "narration": "In 1066, William, Duke of Normandy, crossed the Channel and beat the English at Hastings. Then he said: England? Mine now.",
+      "dialogue": [{ "text": "England? Mine now.", "speaker": "william", "country": "normandy", "pitch": -2 }],
+      "cutaway": { "backdrop": "battlefield", "panels": 1, "time_of_day": "dusk", "drift": 10 },
+      "camera": [
+        { "t": 0, "center": [0.4, 50.0], "zoom": 5.6, "pitch": 0, "bearing": 0 },
+        { "at_word": "Hastings", "center": [0.6, 50.5], "zoom": 6.6, "pitch": 12, "bearing": 0, "easing": "easeInOutCubic" }
+      ],
+      "layers": [
+        { "feature": "england_realm", "t": 0.1 },
+        { "feature": "normandy", "at_word": "Normandy" }
+      ],
+      "elements": [
+        { "type": "DateStamp", "text": "1066", "t": 0.1, "until_word": "Then", "y_pct": 13 },
+        { "type": "EraLabel", "at": [0.6, 49.2], "text": "Normandy", "at_word": "Normandy", "until_word": "Hastings", "size": 56 },
+        { "type": "TravelArc", "variant": "military", "from": [0.1, 49.75], "to": [0.5, 50.8], "height": 0.25, "draw_s": 1.4, "at_word": "crossed", "until_word": "Then" },
+        { "type": "EraLabel", "at": [0.573, 50.914], "text": "Hastings", "date": "1066", "pin": true, "at_word": "Hastings", "until_word": "Then", "size": 62 },
+        { "type": "CharacterPuppet", "id": "william", "speaker": "william", "country": "normandy", "at_pct": [50, 82], "scale": 1.6,
+          "headwear": "crown", "hair": "short", "hair_color": "#5A3A1E", "expression": "smug", "pose": "point", "prop": "sword", "mount": "war_horse", "at_word": "Then", "offset": 0.05 }
+      ]
+    },
+    {
+      "id": "new_bosses",
+      "mode": "strategy_hud",
+      "narration": "Overnight, the lords, the judges and the royal court all spoke French. English? That was for peasants.",
+      "camera": [
+        { "t": 0, "center": [-1.2, 52.4], "zoom": 5.2, "pitch": 0, "bearing": 0 },
+        { "t": 8, "center": [-1.2, 52.3], "zoom": 5.4, "pitch": 0, "bearing": 0, "easing": "linear" }
+      ],
+      "layers": [
+        { "feature": "england_realm", "t": 0 },
+        { "feature": "normandy", "t": 0 }
+      ],
+      "elements": [
+        { "type": "StrategyHud", "player": "england", "date": [1066, 12, 25], "days_per_s": 9, "resources": { "gold": 40, "men": 1200, "prestige": -88 }, "minimap": { "center": [-0.5, 51.0], "zoom": 2.8 }, "t": 0 },
+        { "type": "TerritoryConquestWipe", "feature": "england_realm", "from": "england", "to": "normandy", "at_word": "Overnight", "duration_s": 2.0, "direction_deg": 270 },
+        { "type": "NotificationToast", "country": "normandy", "title": "NEW KING", "text": "William has been crowned in London", "tone": "bad", "at_word": "lords", "until_word": "English", "y_pct": 14 },
+        { "type": "NationHealthBar", "y_pct": 14, "width": 640, "at_word": "English", "bars": [{ "country": "england", "label": "English language", "value": 100, "to": 12, "at_word": "English" }] },
+        { "type": "StrategyChat", "at_word": "court", "zoom_at_word": "peasants", "zoom_offset": -0.05, "messages": [
+          { "from": "NORMANDY", "country": "normandy", "text": "bonjour, peasants", "at_word": "court" },
+          { "from": "ENGLAND", "country": "england", "text": "wat", "at_word": "English" },
+          { "from": "NORMANDY", "country": "normandy", "text": "exactement", "at_word": "peasants" } ] }
+      ]
+    },
+    {
+      "id": "fields",
+      "mode": "cutaway",
+      "narration": "Out in the fields, English peasants raised the animals. They called them cow, pig and sheep.",
+      "cutaway": { "backdrop": "village", "panels": 1, "drift": 12 },
+      "camera": [{ "t": 0, "center": [-1.2, 52.4], "zoom": 5, "pitch": 0, "bearing": 0 }],
+      "elements": [
+        { "type": "CharacterPuppet", "country": "england", "at_pct": [32, 82], "scale": 1.35, "headwear": "peasant_scarf", "hair": "short", "beard": true, "expression": "neutral", "pose": "wave", "enter": "slide", "at_word": "fields" },
+        { "type": "CharacterPuppet", "country": "england", "at_pct": [70, 84], "scale": 1.3, "headwear": "peasant_scarf", "hair": "bob", "expression": "happy", "pose": "point", "enter": "slide", "at_word": "peasants", "sfx": null },
+        { "type": "Label", "at_pct": [50, 20], "text": "Cow", "size": 110, "at_word": "cow" },
+        { "type": "Label", "at_pct": [50, 32], "text": "Pig", "size": 110, "at_word": "pig" },
+        { "type": "Label", "at_pct": [50, 44], "text": "Sheep", "size": 110, "at_word": "sheep" }
+      ]
+    },
+    {
+      "id": "castle",
+      "mode": "cutaway",
+      "narration": "But the meat went up to the castle, where Norman lords ate it, and named it in French: boeuf, porc, mouton. More boeuf, please!",
+      "dialogue": [{ "text": "More boeuf, please!", "speaker": "lord", "country": "normandy", "pitch": 3 }],
+      "cutaway": { "backdrop": "court", "panels": 2, "start_panel": 0, "pans": [{ "at_word": "castle", "panel": 1 }] },
+      "camera": [{ "t": 0, "center": [-0.1, 51.5], "zoom": 5, "pitch": 0, "bearing": 0 }],
+      "elements": [
+        { "type": "CharacterPuppet", "country": "england", "panel": 0, "at_pct": [50, 84], "scale": 1.45, "headwear": "peasant_scarf", "hair": "short", "beard": true, "expression": "worried", "pose": "hold", "t": 0.1 },
+        { "type": "CharacterPuppet", "id": "lord", "speaker": "lord", "country": "normandy", "panel": 1, "at_pct": [50, 84], "scale": 1.5, "headwear": "crown", "hair": "short", "hair_color": "#3B2A1A", "beard": true, "expression": "smug", "pose": "raise", "at_word": "Norman" },
+        { "type": "Label", "at_pct": [50, 20], "text": "Bœuf", "size": 110, "text_color": "#F2B705", "uppercase": false, "at_word": "boeuf", "until_word": "More" },
+        { "type": "Label", "at_pct": [50, 32], "text": "Porc", "size": 110, "text_color": "#F2B705", "uppercase": false, "at_word": "porc", "until_word": "More" },
+        { "type": "Label", "at_pct": [50, 44], "text": "Mouton", "size": 110, "text_color": "#F2B705", "uppercase": false, "at_word": "mouton", "until_word": "More" }
+      ]
+    },
+    {
+      "id": "the_split",
+      "mode": "parchment",
+      "narration": "So the animal in the field stayed English, but the meat on the plate stayed French. Cow became beef. Pig became pork. Sheep became mutton.",
+      "camera": [
+        { "t": 0, "center": [-1.4, 51.9], "zoom": 5.3, "pitch": 0, "bearing": 0 },
+        { "t": 10, "center": [-1.2, 51.6], "zoom": 5.6, "pitch": 10, "bearing": 0, "easing": "linear" }
+      ],
+      "layers": [
+        { "feature": "england_realm", "t": 0 },
+        { "feature": "normandy", "t": 0 }
+      ],
+      "elements": [
+        { "type": "EraLabel", "at_pct": [28, 14], "text": "Field", "tone": "ink", "at_word": "field", "size": 60 },
+        { "type": "EraLabel", "at_pct": [72, 14], "text": "Plate", "tone": "gold", "at_word": "plate", "size": 60 },
+        { "type": "Label", "at_pct": [50, 28], "text": "Cow → Beef", "size": 100, "at_word": "Cow" },
+        { "type": "Label", "at_pct": [50, 40], "text": "Pig → Pork", "size": 100, "at_word": "Pig" },
+        { "type": "Label", "at_pct": [50, 52], "text": "Sheep → Mutton", "size": 92, "at_word": "Sheep" }
+      ]
+    },
+    {
+      "id": "finale",
+      "mode": "parchment",
+      "transition": "dip",
+      "narration": "Around ten thousand French words slipped into English this way. So next time you order a beef burger, you're speaking a little French.",
+      "camera": [
+        { "t": 0, "center": [-0.4, 50.6], "zoom": 4.9, "pitch": 0, "bearing": 0 },
+        { "at_word": "burger", "center": [-0.3, 50.4], "zoom": 5.3, "pitch": 14, "bearing": 0, "easing": "easeInOutCubic" }
+      ],
+      "layers": [
+        { "feature": "england_realm", "t": 0 },
+        { "feature": "normandy", "t": 0 }
+      ],
+      "elements": [
+        { "type": "TravelArc", "variant": "trade", "from": [0.4, 49.3], "to": [-1.5, 52.5], "height": 0.3, "draw_s": 1.6, "at_word": "slipped", "until_word": "next" },
+        { "type": "HookBigStat", "value": 10000, "prefix": "~", "text": "French words in English", "at_word": "ten", "until_word": "next", "y_pct": 26, "size": 200 },
+        { "type": "Label", "at_pct": [50, 30], "text": "Beef = Bœuf", "size": 110, "text_color": "#F2B705", "uppercase": false, "at_word": "beef" },
+        { "type": "MoralePulse", "country": "normandy", "at_pct": [50, 50], "text": "Oui!", "at_word": "speaking" }
+      ]
+    }
+  ]
+}

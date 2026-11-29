@@ -1,0 +1,697 @@
+[
+ {
+  "word": "Why",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "do",
+  "start": 0.28,
+  "end": 0.32
+ },
+ {
+  "word": "we",
+  "start": 0.4,
+  "end": 0.48
+ },
+ {
+  "word": "raise",
+  "start": 0.56,
+  "end": 0.72
+ },
+ {
+  "word": "a",
+  "start": 0.8,
+  "end": 0.88
+ },
+ {
+  "word": "cow,",
+  "start": 0.96,
+  "end": 1.6
+ },
+ {
+  "word": "but",
+  "start": 1.68,
+  "end": 1.76
+ },
+ {
+  "word": "eat",
+  "start": 1.88,
+  "end": 2.0
+ },
+ {
+  "word": "beef?",
+  "start": 2.08,
+  "end": 2.68
+ },
+ {
+  "word": "Blame",
+  "start": 2.96,
+  "end": 3.28
+ },
+ {
+  "word": "a",
+  "start": 3.36,
+  "end": 3.44
+ },
+ {
+  "word": "French",
+  "start": 3.6,
+  "end": 3.76
+ },
+ {
+  "word": "invasion.",
+  "start": 3.84,
+  "end": 4.68
+ },
+ {
+  "word": "In",
+  "start": 4.96,
+  "end": 5.2
+ },
+ {
+  "word": "1066,",
+  "start": 5.28,
+  "end": 6.56
+ },
+ {
+  "word": "William,",
+  "start": 6.8,
+  "end": 7.2
+ },
+ {
+  "word": "Duke",
+  "start": 7.28,
+  "end": 7.44
+ },
+ {
+  "word": "of",
+  "start": 7.48,
+  "end": 7.52
+ },
+ {
+  "word": "Normandy,",
+  "start": 7.6,
+  "end": 8.4
+ },
+ {
+  "word": "crossed",
+  "start": 8.48,
+  "end": 8.8
+ },
+ {
+  "word": "the",
+  "start": 8.88,
+  "end": 8.96
+ },
+ {
+  "word": "Channel",
+  "start": 9.16,
+  "end": 9.36
+ },
+ {
+  "word": "and",
+  "start": 9.48,
+  "end": 9.6
+ },
+ {
+  "word": "beat",
+  "start": 9.68,
+  "end": 9.76
+ },
+ {
+  "word": "the",
+  "start": 9.84,
+  "end": 9.92
+ },
+ {
+  "word": "English",
+  "start": 10.08,
+  "end": 10.24
+ },
+ {
+  "word": "at",
+  "start": 10.28,
+  "end": 10.32
+ },
+ {
+  "word": "Hastings.",
+  "start": 10.4,
+  "end": 11.44
+ },
+ {
+  "word": "Then",
+  "start": 11.52,
+  "end": 11.6
+ },
+ {
+  "word": "he",
+  "start": 11.68,
+  "end": 11.76
+ },
+ {
+  "word": "said:",
+  "start": 11.88,
+  "end": 12.08
+ },
+ {
+  "word": "England?",
+  "start": 12.48,
+  "end": 13.36
+ },
+ {
+  "word": "Mine",
+  "start": 13.52,
+  "end": 13.68
+ },
+ {
+  "word": "now.",
+  "start": 13.88,
+  "end": 14.4
+ },
+ {
+  "word": "Overnight,",
+  "start": 14.72,
+  "end": 15.44
+ },
+ {
+  "word": "the",
+  "start": 15.52,
+  "end": 15.56
+ },
+ {
+  "word": "lords,",
+  "start": 15.6,
+  "end": 16.24
+ },
+ {
+  "word": "the",
+  "start": 16.28,
+  "end": 16.32
+ },
+ {
+  "word": "judges",
+  "start": 16.4,
+  "end": 16.88
+ },
+ {
+  "word": "and",
+  "start": 17.04,
+  "end": 17.2
+ },
+ {
+  "word": "the",
+  "start": 17.28,
+  "end": 17.32
+ },
+ {
+  "word": "royal",
+  "start": 17.36,
+  "end": 17.6
+ },
+ {
+  "word": "court",
+  "start": 17.68,
+  "end": 18.0
+ },
+ {
+  "word": "all",
+  "start": 18.16,
+  "end": 18.32
+ },
+ {
+  "word": "spoke",
+  "start": 18.4,
+  "end": 18.64
+ },
+ {
+  "word": "French.",
+  "start": 18.72,
+  "end": 19.4
+ },
+ {
+  "word": "English?",
+  "start": 19.68,
+  "end": 20.32
+ },
+ {
+  "word": "That",
+  "start": 20.48,
+  "end": 20.64
+ },
+ {
+  "word": "was",
+  "start": 20.72,
+  "end": 20.8
+ },
+ {
+  "word": "for",
+  "start": 20.88,
+  "end": 20.96
+ },
+ {
+  "word": "peasants.",
+  "start": 21.04,
+  "end": 21.84
+ },
+ {
+  "word": "Out",
+  "start": 22.16,
+  "end": 22.32
+ },
+ {
+  "word": "in",
+  "start": 22.4,
+  "end": 22.44
+ },
+ {
+  "word": "the",
+  "start": 22.48,
+  "end": 22.56
+ },
+ {
+  "word": "fields,",
+  "start": 22.64,
+  "end": 23.2
+ },
+ {
+  "word": "English",
+  "start": 23.36,
+  "end": 23.52
+ },
+ {
+  "word": "peasants",
+  "start": 23.68,
+  "end": 24.0
+ },
+ {
+  "word": "raised",
+  "start": 24.08,
+  "end": 24.32
+ },
+ {
+  "word": "the",
+  "start": 24.4,
+  "end": 24.44
+ },
+ {
+  "word": "animals.",
+  "start": 24.48,
+  "end": 25.16
+ },
+ {
+  "word": "They",
+  "start": 25.36,
+  "end": 25.52
+ },
+ {
+  "word": "called",
+  "start": 25.6,
+  "end": 25.68
+ },
+ {
+  "word": "them",
+  "start": 25.76,
+  "end": 25.84
+ },
+ {
+  "word": "cow,",
+  "start": 26.0,
+  "end": 26.56
+ },
+ {
+  "word": "pig",
+  "start": 26.72,
+  "end": 26.88
+ },
+ {
+  "word": "and",
+  "start": 27.04,
+  "end": 27.12
+ },
+ {
+  "word": "sheep.",
+  "start": 27.28,
+  "end": 27.88
+ },
+ {
+  "word": "But",
+  "start": 28.16,
+  "end": 28.24
+ },
+ {
+  "word": "the",
+  "start": 28.32,
+  "end": 28.4
+ },
+ {
+  "word": "meat",
+  "start": 28.48,
+  "end": 28.72
+ },
+ {
+  "word": "went",
+  "start": 28.76,
+  "end": 28.8
+ },
+ {
+  "word": "up",
+  "start": 28.88,
+  "end": 28.96
+ },
+ {
+  "word": "to",
+  "start": 29.04,
+  "end": 29.08
+ },
+ {
+  "word": "the",
+  "start": 29.12,
+  "end": 29.2
+ },
+ {
+  "word": "castle,",
+  "start": 29.28,
+  "end": 29.92
+ },
+ {
+  "word": "where",
+  "start": 30.0,
+  "end": 30.08
+ },
+ {
+  "word": "Norman",
+  "start": 30.16,
+  "end": 30.48
+ },
+ {
+  "word": "lords",
+  "start": 30.56,
+  "end": 30.8
+ },
+ {
+  "word": "ate",
+  "start": 30.88,
+  "end": 31.04
+ },
+ {
+  "word": "it,",
+  "start": 31.12,
+  "end": 31.44
+ },
+ {
+  "word": "and",
+  "start": 31.52,
+  "end": 31.68
+ },
+ {
+  "word": "named",
+  "start": 31.8,
+  "end": 31.92
+ },
+ {
+  "word": "it",
+  "start": 31.96,
+  "end": 32.0
+ },
+ {
+  "word": "in",
+  "start": 32.08,
+  "end": 32.16
+ },
+ {
+  "word": "French:",
+  "start": 32.24,
+  "end": 33.12
+ },
+ {
+  "word": "boeuf,",
+  "start": 33.2,
+  "end": 33.84
+ },
+ {
+  "word": "porc,",
+  "start": 33.96,
+  "end": 34.4
+ },
+ {
+  "word": "mouton.",
+  "start": 34.44,
+  "end": 34.96
+ },
+ {
+  "word": "More",
+  "start": 35.44,
+  "end": 35.6
+ },
+ {
+  "word": "boeuf,",
+  "start": 35.68,
+  "end": 35.96
+ },
+ {
+  "word": "please!",
+  "start": 36.0,
+  "end": 36.48
+ },
+ {
+  "word": "So",
+  "start": 37.04,
+  "end": 37.12
+ },
+ {
+  "word": "the",
+  "start": 37.2,
+  "end": 37.28
+ },
+ {
+  "word": "animal",
+  "start": 37.36,
+  "end": 37.68
+ },
+ {
+  "word": "in",
+  "start": 37.72,
+  "end": 37.76
+ },
+ {
+  "word": "the",
+  "start": 37.8,
+  "end": 37.84
+ },
+ {
+  "word": "field",
+  "start": 37.92,
+  "end": 38.16
+ },
+ {
+  "word": "stayed",
+  "start": 38.24,
+  "end": 38.48
+ },
+ {
+  "word": "English,",
+  "start": 38.68,
+  "end": 39.12
+ },
+ {
+  "word": "but",
+  "start": 39.2,
+  "end": 39.28
+ },
+ {
+  "word": "the",
+  "start": 39.36,
+  "end": 39.44
+ },
+ {
+  "word": "meat",
+  "start": 39.52,
+  "end": 39.68
+ },
+ {
+  "word": "on",
+  "start": 39.72,
+  "end": 39.76
+ },
+ {
+  "word": "the",
+  "start": 39.84,
+  "end": 39.88
+ },
+ {
+  "word": "plate",
+  "start": 39.92,
+  "end": 40.24
+ },
+ {
+  "word": "stayed",
+  "start": 40.28,
+  "end": 40.48
+ },
+ {
+  "word": "French.",
+  "start": 40.56,
+  "end": 41.12
+ },
+ {
+  "word": "Cow",
+  "start": 41.6,
+  "end": 41.84
+ },
+ {
+  "word": "became",
+  "start": 41.92,
+  "end": 42.24
+ },
+ {
+  "word": "beef.",
+  "start": 42.32,
+  "end": 42.8
+ },
+ {
+  "word": "Pig",
+  "start": 43.2,
+  "end": 43.44
+ },
+ {
+  "word": "became",
+  "start": 43.52,
+  "end": 43.76
+ },
+ {
+  "word": "pork.",
+  "start": 43.92,
+  "end": 44.32
+ },
+ {
+  "word": "Sheep",
+  "start": 44.8,
+  "end": 45.12
+ },
+ {
+  "word": "became",
+  "start": 45.2,
+  "end": 45.44
+ },
+ {
+  "word": "mutton.",
+  "start": 45.52,
+  "end": 46.0
+ },
+ {
+  "word": "Around",
+  "start": 46.48,
+  "end": 46.88
+ },
+ {
+  "word": "ten",
+  "start": 46.96,
+  "end": 47.12
+ },
+ {
+  "word": "thousand",
+  "start": 47.28,
+  "end": 47.6
+ },
+ {
+  "word": "French",
+  "start": 47.76,
+  "end": 48.0
+ },
+ {
+  "word": "words",
+  "start": 48.08,
+  "end": 48.4
+ },
+ {
+  "word": "slipped",
+  "start": 48.44,
+  "end": 48.64
+ },
+ {
+  "word": "into",
+  "start": 48.72,
+  "end": 48.88
+ },
+ {
+  "word": "English",
+  "start": 48.96,
+  "end": 49.2
+ },
+ {
+  "word": "this",
+  "start": 49.28,
+  "end": 49.44
+ },
+ {
+  "word": "way.",
+  "start": 49.56,
+  "end": 49.76
+ },
+ {
+  "word": "So",
+  "start": 50.24,
+  "end": 50.32
+ },
+ {
+  "word": "next",
+  "start": 50.4,
+  "end": 50.56
+ },
+ {
+  "word": "time",
+  "start": 50.64,
+  "end": 50.8
+ },
+ {
+  "word": "you",
+  "start": 50.88,
+  "end": 50.96
+ },
+ {
+  "word": "order",
+  "start": 51.08,
+  "end": 51.2
+ },
+ {
+  "word": "a",
+  "start": 51.24,
+  "end": 51.28
+ },
+ {
+  "word": "beef",
+  "start": 51.36,
+  "end": 51.52
+ },
+ {
+  "word": "burger,",
+  "start": 51.6,
+  "end": 52.16
+ },
+ {
+  "word": "you're",
+  "start": 52.24,
+  "end": 52.4
+ },
+ {
+  "word": "speaking",
+  "start": 52.48,
+  "end": 52.72
+ },
+ {
+  "word": "a",
+  "start": 52.8,
+  "end": 52.84
+ },
+ {
+  "word": "little",
+  "start": 52.88,
+  "end": 53.04
+ },
+ {
+  "word": "French.",
+  "start": 53.12,
+  "end": 53.76
+ }
+]

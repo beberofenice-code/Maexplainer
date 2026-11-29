@@ -2276,6 +2276,22 @@
     "duchy_of_brittany"
    ]
   },
+  "normandy": {
+   "name": "Duchy of Normandy",
+   "era": "911-1204",
+   "colors": [
+    "#C8102E",
+    "#F2B705",
+    "#FFFFFF",
+    "#7A0A1C"
+   ],
+   "modern": "france",
+   "aliases": [
+    "duchy_of_normandy",
+    "normans",
+    "norman"
+   ]
+  },
   "gascony": {
    "name": "English Gascony (Guyenne)",
    "era": "1152-1453",
