@@ -1,0 +1,1234 @@
+{
+ "fps": 30,
+ "total_s": 61.303,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 7.62,
+   "vo_start": 0.3,
+   "vo_end": 7.42
+  },
+  {
+   "id": "island",
+   "start": 7.62,
+   "end": 14.18,
+   "vo_start": 7.74,
+   "vo_end": 14.06
+  },
+  {
+   "id": "lenape",
+   "start": 14.18,
+   "end": 22.94,
+   "vo_start": 14.3,
+   "vo_end": 23.02
+  },
+  {
+   "id": "dutch",
+   "start": 22.94,
+   "end": 30.18,
+   "vo_start": 23.06,
+   "vo_end": 30.14
+  },
+  {
+   "id": "grid",
+   "start": 30.18,
+   "end": 43.1,
+   "vo_start": 30.3,
+   "vo_end": 43.1
+  },
+  {
+   "id": "squares",
+   "start": 43.1,
+   "end": 53.22,
+   "vo_start": 43.22,
+   "vo_end": 53.26
+  },
+  {
+   "id": "finale",
+   "start": 53.22,
+   "end": 61.303,
+   "vo_start": 53.34,
+   "vo_end": 60.62
+  }
+ ],
+ "words": [
+  {
+   "word": "Manhattan",
+   "start": 0.3,
+   "end": 0.807,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 0.86,
+   "end": 0.98,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 1.02,
+   "end": 1.1,
+   "scene": "hook"
+  },
+  {
+   "word": "near-perfect",
+   "start": 1.18,
+   "end": 1.98,
+   "scene": "hook"
+  },
+  {
+   "word": "grid.",
+   "start": 2.06,
+   "end": 2.66,
+   "scene": "hook"
+  },
+  {
+   "word": "So",
+   "start": 2.86,
+   "end": 2.94,
+   "scene": "hook"
+  },
+  {
+   "word": "why",
+   "start": 3.02,
+   "end": 3.1,
+   "scene": "hook"
+  },
+  {
+   "word": "does",
+   "start": 3.18,
+   "end": 3.34,
+   "scene": "hook"
+  },
+  {
+   "word": "one",
+   "start": 3.42,
+   "end": 3.58,
+   "scene": "hook"
+  },
+  {
+   "word": "street",
+   "start": 3.66,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "slash",
+   "start": 4.14,
+   "end": 4.3,
+   "scene": "hook"
+  },
+  {
+   "word": "diagonally",
+   "start": 4.38,
+   "end": 5.02,
+   "scene": "hook"
+  },
+  {
+   "word": "right",
+   "start": 5.1,
+   "end": 5.26,
+   "scene": "hook"
+  },
+  {
+   "word": "across",
+   "start": 5.34,
+   "end": 5.66,
+   "scene": "hook"
+  },
+  {
+   "word": "it?",
+   "start": 5.74,
+   "end": 5.9,
+   "scene": "hook"
+  },
+  {
+   "word": "Meet",
+   "start": 6.38,
+   "end": 6.62,
+   "scene": "hook"
+  },
+  {
+   "word": "Broadway.",
+   "start": 6.78,
+   "end": 7.42,
+   "scene": "hook"
+  },
+  {
+   "word": "It's",
+   "start": 7.74,
+   "end": 7.82,
+   "scene": "island"
+  },
+  {
+   "word": "Manhattan's",
+   "start": 7.9,
+   "end": 8.46,
+   "scene": "island"
+  },
+  {
+   "word": "oldest",
+   "start": 8.54,
+   "end": 8.86,
+   "scene": "island"
+  },
+  {
+   "word": "road,",
+   "start": 8.94,
+   "end": 9.5,
+   "scene": "island"
+  },
+  {
+   "word": "running",
+   "start": 9.66,
+   "end": 9.82,
+   "scene": "island"
+  },
+  {
+   "word": "thirteen",
+   "start": 9.9,
+   "end": 10.22,
+   "scene": "island"
+  },
+  {
+   "word": "miles",
+   "start": 10.38,
+   "end": 10.62,
+   "scene": "island"
+  },
+  {
+   "word": "from",
+   "start": 10.7,
+   "end": 10.78,
+   "scene": "island"
+  },
+  {
+   "word": "the",
+   "start": 10.86,
+   "end": 10.94,
+   "scene": "island"
+  },
+  {
+   "word": "island's",
+   "start": 11.02,
+   "end": 11.34,
+   "scene": "island"
+  },
+  {
+   "word": "southern",
+   "start": 11.38,
+   "end": 11.66,
+   "scene": "island"
+  },
+  {
+   "word": "tip",
+   "start": 11.74,
+   "end": 11.98,
+   "scene": "island"
+  },
+  {
+   "word": "all",
+   "start": 12.14,
+   "end": 12.38,
+   "scene": "island"
+  },
+  {
+   "word": "the",
+   "start": 12.42,
+   "end": 12.46,
+   "scene": "island"
+  },
+  {
+   "word": "way",
+   "start": 12.54,
+   "end": 12.7,
+   "scene": "island"
+  },
+  {
+   "word": "to",
+   "start": 12.78,
+   "end": 12.86,
+   "scene": "island"
+  },
+  {
+   "word": "its",
+   "start": 12.94,
+   "end": 13.02,
+   "scene": "island"
+  },
+  {
+   "word": "northern",
+   "start": 13.1,
+   "end": 13.42,
+   "scene": "island"
+  },
+  {
+   "word": "edge.",
+   "start": 13.5,
+   "end": 14.06,
+   "scene": "island"
+  },
+  {
+   "word": "Long",
+   "start": 14.3,
+   "end": 14.54,
+   "scene": "lenape"
+  },
+  {
+   "word": "before",
+   "start": 14.7,
+   "end": 14.86,
+   "scene": "lenape"
+  },
+  {
+   "word": "New",
+   "start": 14.94,
+   "end": 15.02,
+   "scene": "lenape"
+  },
+  {
+   "word": "York",
+   "start": 15.1,
+   "end": 15.26,
+   "scene": "lenape"
+  },
+  {
+   "word": "existed,",
+   "start": 15.34,
+   "end": 16.06,
+   "scene": "lenape"
+  },
+  {
+   "word": "it",
+   "start": 16.14,
+   "end": 16.18,
+   "scene": "lenape"
+  },
+  {
+   "word": "was",
+   "start": 16.22,
+   "end": 16.3,
+   "scene": "lenape"
+  },
+  {
+   "word": "the",
+   "start": 16.38,
+   "end": 16.42,
+   "scene": "lenape"
+  },
+  {
+   "word": "Wickquasgeck",
+   "start": 16.46,
+   "end": 17.1,
+   "scene": "lenape"
+  },
+  {
+   "word": "Trail,",
+   "start": 17.18,
+   "end": 17.82,
+   "scene": "lenape"
+  },
+  {
+   "word": "a",
+   "start": 17.86,
+   "end": 17.9,
+   "scene": "lenape"
+  },
+  {
+   "word": "Lenape",
+   "start": 18.02,
+   "end": 18.38,
+   "scene": "lenape"
+  },
+  {
+   "word": "footpath",
+   "start": 18.54,
+   "end": 18.94,
+   "scene": "lenape"
+  },
+  {
+   "word": "that",
+   "start": 19.02,
+   "end": 19.18,
+   "scene": "lenape"
+  },
+  {
+   "word": "followed",
+   "start": 19.26,
+   "end": 19.5,
+   "scene": "lenape"
+  },
+  {
+   "word": "the",
+   "start": 19.58,
+   "end": 19.66,
+   "scene": "lenape"
+  },
+  {
+   "word": "island's",
+   "start": 19.74,
+   "end": 20.06,
+   "scene": "lenape"
+  },
+  {
+   "word": "high",
+   "start": 20.14,
+   "end": 20.22,
+   "scene": "lenape"
+  },
+  {
+   "word": "ground,",
+   "start": 20.3,
+   "end": 20.78,
+   "scene": "lenape"
+  },
+  {
+   "word": "dodging",
+   "start": 20.82,
+   "end": 21.18,
+   "scene": "lenape"
+  },
+  {
+   "word": "marshes",
+   "start": 21.34,
+   "end": 21.66,
+   "scene": "lenape"
+  },
+  {
+   "word": "and",
+   "start": 21.74,
+   "end": 21.82,
+   "scene": "lenape"
+  },
+  {
+   "word": "rocky",
+   "start": 21.94,
+   "end": 22.22,
+   "scene": "lenape"
+  },
+  {
+   "word": "hills.",
+   "start": 22.353,
+   "end": 23.02,
+   "scene": "lenape"
+  },
+  {
+   "word": "When",
+   "start": 23.06,
+   "end": 23.1,
+   "scene": "dutch"
+  },
+  {
+   "word": "the",
+   "start": 23.18,
+   "end": 23.26,
+   "scene": "dutch"
+  },
+  {
+   "word": "Dutch",
+   "start": 23.34,
+   "end": 23.58,
+   "scene": "dutch"
+  },
+  {
+   "word": "built",
+   "start": 23.7,
+   "end": 23.82,
+   "scene": "dutch"
+  },
+  {
+   "word": "New",
+   "start": 23.9,
+   "end": 23.98,
+   "scene": "dutch"
+  },
+  {
+   "word": "Amsterdam",
+   "start": 24.06,
+   "end": 24.54,
+   "scene": "dutch"
+  },
+  {
+   "word": "at",
+   "start": 24.62,
+   "end": 24.7,
+   "scene": "dutch"
+  },
+  {
+   "word": "the",
+   "start": 24.74,
+   "end": 24.78,
+   "scene": "dutch"
+  },
+  {
+   "word": "southern",
+   "start": 24.86,
+   "end": 25.18,
+   "scene": "dutch"
+  },
+  {
+   "word": "tip,",
+   "start": 25.3,
+   "end": 25.66,
+   "scene": "dutch"
+  },
+  {
+   "word": "they",
+   "start": 25.74,
+   "end": 25.82,
+   "scene": "dutch"
+  },
+  {
+   "word": "widened",
+   "start": 25.9,
+   "end": 26.22,
+   "scene": "dutch"
+  },
+  {
+   "word": "it",
+   "start": 26.3,
+   "end": 26.38,
+   "scene": "dutch"
+  },
+  {
+   "word": "into",
+   "start": 26.5,
+   "end": 26.62,
+   "scene": "dutch"
+  },
+  {
+   "word": "their",
+   "start": 26.7,
+   "end": 26.78,
+   "scene": "dutch"
+  },
+  {
+   "word": "main",
+   "start": 26.86,
+   "end": 27.02,
+   "scene": "dutch"
+  },
+  {
+   "word": "street:",
+   "start": 27.1,
+   "end": 27.66,
+   "scene": "dutch"
+  },
+  {
+   "word": "the",
+   "start": 27.7,
+   "end": 27.74,
+   "scene": "dutch"
+  },
+  {
+   "word": "Breede",
+   "start": 27.82,
+   "end": 28.14,
+   "scene": "dutch"
+  },
+  {
+   "word": "Weg,",
+   "start": 28.22,
+   "end": 28.86,
+   "scene": "dutch"
+  },
+  {
+   "word": "the",
+   "start": 28.9,
+   "end": 28.94,
+   "scene": "dutch"
+  },
+  {
+   "word": "Broad",
+   "start": 29.02,
+   "end": 29.34,
+   "scene": "dutch"
+  },
+  {
+   "word": "Way.",
+   "start": 29.42,
+   "end": 30.14,
+   "scene": "dutch"
+  },
+  {
+   "word": "Then",
+   "start": 30.3,
+   "end": 30.46,
+   "scene": "grid"
+  },
+  {
+   "word": "in",
+   "start": 30.54,
+   "end": 30.62,
+   "scene": "grid"
+  },
+  {
+   "word": "eighteen",
+   "start": 30.7,
+   "end": 30.94,
+   "scene": "grid"
+  },
+  {
+   "word": "eleven,",
+   "start": 31.02,
+   "end": 31.58,
+   "scene": "grid"
+  },
+  {
+   "word": "planners",
+   "start": 31.66,
+   "end": 32.06,
+   "scene": "grid"
+  },
+  {
+   "word": "laid",
+   "start": 32.1,
+   "end": 32.3,
+   "scene": "grid"
+  },
+  {
+   "word": "a",
+   "start": 32.38,
+   "end": 32.46,
+   "scene": "grid"
+  },
+  {
+   "word": "rigid",
+   "start": 32.54,
+   "end": 32.78,
+   "scene": "grid"
+  },
+  {
+   "word": "grid",
+   "start": 32.86,
+   "end": 33.18,
+   "scene": "grid"
+  },
+  {
+   "word": "over",
+   "start": 33.26,
+   "end": 33.42,
+   "scene": "grid"
+  },
+  {
+   "word": "the",
+   "start": 33.5,
+   "end": 33.58,
+   "scene": "grid"
+  },
+  {
+   "word": "island:",
+   "start": 33.66,
+   "end": 34.22,
+   "scene": "grid"
+  },
+  {
+   "word": "twelve",
+   "start": 34.3,
+   "end": 34.54,
+   "scene": "grid"
+  },
+  {
+   "word": "avenues",
+   "start": 34.62,
+   "end": 35.1,
+   "scene": "grid"
+  },
+  {
+   "word": "and",
+   "start": 35.14,
+   "end": 35.18,
+   "scene": "grid"
+  },
+  {
+   "word": "a",
+   "start": 35.26,
+   "end": 35.34,
+   "scene": "grid"
+  },
+  {
+   "word": "hundred",
+   "start": 35.42,
+   "end": 35.66,
+   "scene": "grid"
+  },
+  {
+   "word": "and",
+   "start": 35.74,
+   "end": 35.82,
+   "scene": "grid"
+  },
+  {
+   "word": "fifty-five",
+   "start": 35.9,
+   "end": 36.3,
+   "scene": "grid"
+  },
+  {
+   "word": "streets.",
+   "start": 36.46,
+   "end": 37.26,
+   "scene": "grid"
+  },
+  {
+   "word": "The",
+   "start": 37.34,
+   "end": 37.42,
+   "scene": "grid"
+  },
+  {
+   "word": "plan",
+   "start": 37.5,
+   "end": 37.74,
+   "scene": "grid"
+  },
+  {
+   "word": "tried",
+   "start": 37.82,
+   "end": 38.06,
+   "scene": "grid"
+  },
+  {
+   "word": "to",
+   "start": 38.1,
+   "end": 38.14,
+   "scene": "grid"
+  },
+  {
+   "word": "erase",
+   "start": 38.22,
+   "end": 38.62,
+   "scene": "grid"
+  },
+  {
+   "word": "the",
+   "start": 38.7,
+   "end": 38.78,
+   "scene": "grid"
+  },
+  {
+   "word": "crooked",
+   "start": 38.82,
+   "end": 39.1,
+   "scene": "grid"
+  },
+  {
+   "word": "old",
+   "start": 39.18,
+   "end": 39.26,
+   "scene": "grid"
+  },
+  {
+   "word": "road,",
+   "start": 39.34,
+   "end": 39.9,
+   "scene": "grid"
+  },
+  {
+   "word": "but",
+   "start": 40.02,
+   "end": 40.14,
+   "scene": "grid"
+  },
+  {
+   "word": "people",
+   "start": 40.22,
+   "end": 40.46,
+   "scene": "grid"
+  },
+  {
+   "word": "kept",
+   "start": 40.54,
+   "end": 40.7,
+   "scene": "grid"
+  },
+  {
+   "word": "using",
+   "start": 40.78,
+   "end": 41.02,
+   "scene": "grid"
+  },
+  {
+   "word": "it,",
+   "start": 41.22,
+   "end": 41.473,
+   "scene": "grid"
+  },
+  {
+   "word": "and",
+   "start": 41.527,
+   "end": 41.58,
+   "scene": "grid"
+  },
+  {
+   "word": "Broadway",
+   "start": 41.66,
+   "end": 42.14,
+   "scene": "grid"
+  },
+  {
+   "word": "survived.",
+   "start": 42.22,
+   "end": 43.1,
+   "scene": "grid"
+  },
+  {
+   "word": "And",
+   "start": 43.22,
+   "end": 43.34,
+   "scene": "squares"
+  },
+  {
+   "word": "everywhere",
+   "start": 43.42,
+   "end": 43.82,
+   "scene": "squares"
+  },
+  {
+   "word": "Broadway",
+   "start": 43.9,
+   "end": 44.3,
+   "scene": "squares"
+  },
+  {
+   "word": "crosses",
+   "start": 44.42,
+   "end": 44.7,
+   "scene": "squares"
+  },
+  {
+   "word": "an",
+   "start": 44.74,
+   "end": 44.78,
+   "scene": "squares"
+  },
+  {
+   "word": "avenue,",
+   "start": 44.86,
+   "end": 45.42,
+   "scene": "squares"
+  },
+  {
+   "word": "it",
+   "start": 45.5,
+   "end": 45.58,
+   "scene": "squares"
+  },
+  {
+   "word": "carves",
+   "start": 45.66,
+   "end": 45.9,
+   "scene": "squares"
+  },
+  {
+   "word": "out",
+   "start": 45.98,
+   "end": 46.14,
+   "scene": "squares"
+  },
+  {
+   "word": "a",
+   "start": 46.22,
+   "end": 46.3,
+   "scene": "squares"
+  },
+  {
+   "word": "bow-tie",
+   "start": 46.38,
+   "end": 46.78,
+   "scene": "squares"
+  },
+  {
+   "word": "plaza:",
+   "start": 46.86,
+   "end": 47.66,
+   "scene": "squares"
+  },
+  {
+   "word": "Union",
+   "start": 47.82,
+   "end": 47.98,
+   "scene": "squares"
+  },
+  {
+   "word": "Square,",
+   "start": 48.06,
+   "end": 48.62,
+   "scene": "squares"
+  },
+  {
+   "word": "Madison",
+   "start": 48.7,
+   "end": 49.1,
+   "scene": "squares"
+  },
+  {
+   "word": "Square,",
+   "start": 49.18,
+   "end": 49.74,
+   "scene": "squares"
+  },
+  {
+   "word": "Herald",
+   "start": 49.78,
+   "end": 50.06,
+   "scene": "squares"
+  },
+  {
+   "word": "Square,",
+   "start": 50.14,
+   "end": 50.7,
+   "scene": "squares"
+  },
+  {
+   "word": "and",
+   "start": 50.78,
+   "end": 50.86,
+   "scene": "squares"
+  },
+  {
+   "word": "the",
+   "start": 50.887,
+   "end": 50.913,
+   "scene": "squares"
+  },
+  {
+   "word": "most",
+   "start": 50.94,
+   "end": 51.1,
+   "scene": "squares"
+  },
+  {
+   "word": "famous",
+   "start": 51.18,
+   "end": 51.5,
+   "scene": "squares"
+  },
+  {
+   "word": "of",
+   "start": 51.58,
+   "end": 51.66,
+   "scene": "squares"
+  },
+  {
+   "word": "all,",
+   "start": 51.74,
+   "end": 52.14,
+   "scene": "squares"
+  },
+  {
+   "word": "Times",
+   "start": 52.22,
+   "end": 52.46,
+   "scene": "squares"
+  },
+  {
+   "word": "Square.",
+   "start": 52.54,
+   "end": 53.26,
+   "scene": "squares"
+  },
+  {
+   "word": "Even",
+   "start": 53.34,
+   "end": 53.42,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 53.5,
+   "end": 53.54,
+   "scene": "finale"
+  },
+  {
+   "word": "Flatiron",
+   "start": 53.58,
+   "end": 54.06,
+   "scene": "finale"
+  },
+  {
+   "word": "Building",
+   "start": 54.14,
+   "end": 54.46,
+   "scene": "finale"
+  },
+  {
+   "word": "is",
+   "start": 54.5,
+   "end": 54.54,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 54.62,
+   "end": 54.66,
+   "scene": "finale"
+  },
+  {
+   "word": "wedge",
+   "start": 54.7,
+   "end": 54.94,
+   "scene": "finale"
+  },
+  {
+   "word": "because",
+   "start": 55.02,
+   "end": 55.26,
+   "scene": "finale"
+  },
+  {
+   "word": "of",
+   "start": 55.3,
+   "end": 55.34,
+   "scene": "finale"
+  },
+  {
+   "word": "it.",
+   "start": 55.42,
+   "end": 55.82,
+   "scene": "finale"
+  },
+  {
+   "word": "A",
+   "start": 55.9,
+   "end": 56.06,
+   "scene": "finale"
+  },
+  {
+   "word": "four-hundred-year-old",
+   "start": 56.14,
+   "end": 57.1,
+   "scene": "finale"
+  },
+  {
+   "word": "footpath,",
+   "start": 57.18,
+   "end": 57.98,
+   "scene": "finale"
+  },
+  {
+   "word": "still",
+   "start": 58.14,
+   "end": 58.3,
+   "scene": "finale"
+  },
+  {
+   "word": "bending",
+   "start": 58.38,
+   "end": 58.7,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 58.74,
+   "end": 58.78,
+   "scene": "finale"
+  },
+  {
+   "word": "world's",
+   "start": 58.86,
+   "end": 59.18,
+   "scene": "finale"
+  },
+  {
+   "word": "most",
+   "start": 59.3,
+   "end": 59.42,
+   "scene": "finale"
+  },
+  {
+   "word": "famous",
+   "start": 59.58,
+   "end": 59.9,
+   "scene": "finale"
+  },
+  {
+   "word": "grid.",
+   "start": 59.98,
+   "end": 60.62,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 4.14,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 4.38,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "paper_slide",
+   "t": 6.38,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 7.62,
+   "gain_db": -4.0,
+   "scene": "island",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 9.66,
+   "gain_db": -6.0,
+   "scene": "island",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 11.38,
+   "gain_db": -6.0,
+   "scene": "island",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 13.1,
+   "gain_db": -6.0,
+   "scene": "island",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 14.18,
+   "gain_db": -4.0,
+   "scene": "lenape",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 14.48,
+   "gain_db": -6.0,
+   "scene": "lenape",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 16.46,
+   "gain_db": -6.0,
+   "scene": "lenape",
+   "source": "EraLabel"
+  },
+  {
+   "name": "paper_slide",
+   "t": 20.14,
+   "gain_db": -6.0,
+   "scene": "lenape",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "paper_slide",
+   "t": 23.14,
+   "gain_db": -6.0,
+   "scene": "dutch",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 24.46,
+   "gain_db": -6.0,
+   "scene": "dutch",
+   "source": "EraLabel"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 25.9,
+   "gain_db": -6.0,
+   "scene": "dutch",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 30.18,
+   "gain_db": -4.0,
+   "scene": "grid",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 42.22,
+   "gain_db": -6.0,
+   "scene": "grid",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 43.1,
+   "gain_db": -4.0,
+   "scene": "squares",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 47.82,
+   "gain_db": -6.0,
+   "scene": "squares",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 48.7,
+   "gain_db": -6.0,
+   "scene": "squares",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 49.78,
+   "gain_db": -6.0,
+   "scene": "squares",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 52.22,
+   "gain_db": -6.0,
+   "scene": "squares",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 53.22,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 53.58,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "CalloutArrow"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.1,
+  "true_peak_dbfs": -1.4,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}
