@@ -5,8 +5,8 @@ Creates projects/<slug>/ (storyboard.json + assets/{geo,tiles,audio,fonts} + out
 generates the flag-color palette + resolved story style, and makes sure the Remotion engine
 has its node_modules.
 
-  python3 init_project.py <slug> [--template spain-borders | hundred-years-war]
-                          [--style modern-geography | history-comedy | geopolitics-modern]
+  python3 init_project.py <slug> [--template spain-borders | hundred-years-war | project-debug]
+                          [--style modern-geography | history-comedy | geopolitics-modern | science-blueprint]
                           [--repo <repo root>] [--no-npm]
 """
 import argparse
@@ -33,7 +33,7 @@ def find_repo(start: Path) -> Path:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slug")
-    ap.add_argument("--template", help="template folder under templates/ (spain-borders, hundred-years-war)")
+    ap.add_argument("--template", help="template folder under templates/ (spain-borders, hundred-years-war, project-debug)")
     ap.add_argument("--style", help="story_style preset to set on the storyboard (see references/style-presets.json)")
     ap.add_argument("--repo", help="repo root that contains engine/ (auto-detected)")
     ap.add_argument("--no-npm", action="store_true")

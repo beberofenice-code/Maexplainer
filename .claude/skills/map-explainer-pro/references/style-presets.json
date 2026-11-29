@@ -5,7 +5,8 @@
   "mode_palettes": {
     "parchment":     { "ocean": "#7D93A1", "ocean_deep": "#6A8293", "land": "#C9B99B", "border": "#7A6548", "ink": "#3B2F22", "paper": "#E8DCC0", "halo": "#EFE4CC" },
     "strategy_hud":  { "ocean": "#1E3448", "ocean_deep": "#152636", "land": "#5C6B57", "border": "#1A2026", "ui": "#1C1A17", "ui_edge": "#B08D57", "text": "#F3E9D2" },
-    "dark_tactical": { "background": "#060B14", "land": "#0F1B2B", "border": "#1F3A55", "grid": "#0E2A3F", "glow": "#35D0FF", "text": "#BFEFFF", "alert": "#FF3B3B" }
+    "dark_tactical": { "background": "#060B14", "land": "#0F1B2B", "border": "#1F3A55", "grid": "#0E2A3F", "glow": "#35D0FF", "text": "#BFEFFF", "alert": "#FF3B3B" },
+    "blueprint":     { "background": "#0F52A8", "background_edge": "#082F66", "grid_major": "rgba(255,255,255,0.14)", "grid_minor": "rgba(255,255,255,0.06)", "land": "rgba(255,255,255,0.10)", "border": "rgba(255,255,255,0.55)", "ink": "#0B0F14", "paper": "#FFFFFF", "text": "#FFFFFF" }
   },
   "presets": {
     "modern-geography": {
@@ -66,6 +67,55 @@
       "transition_sfx": "whoosh_deep",
       "auto_sfx": { "AlertBanner": "ui_alert_ping", "NotificationToast": "ui_alert_ping", "TravelArc": "whoosh_deep" },
       "toolkit": ["AlertBanner", "TravelArc (variant trade|military)", "StatBadge", "HotspotPin", "Label", "CalloutArrow", "DistanceRuler", "GlowingBorderBar", "NotificationToast", "Counter"]
+    },
+    "science-blueprint": {
+      "label": "Science blueprint (tech / biology map documentary)",
+      "best_for": ["science", "tech", "technology", "biology", "virus", "bacteria", "disease", "mosquito", "insect", "species", "health", "medicine", "vaccine", "epidemic", "climate", "carbon", "emissions", "energy", "data", "statistics", "research", "experiment", "lab", "engineering", "invention", "ai", "robot", "space", "ocean science", "genetics", "dna"],
+      "map_modes": ["satellite", "blueprint"],
+      "look": "Satellite establishing shots that iris-zoom into an engineering blueprint canvas (#0F52A8 radial vignette, 0.14 / 0.06 white grid); black-and-white etched ink-line specimen illustrations inside a blue-tinted magnifying SpecimenLens with orbiting hazard badges; feathered red-to-orange heatmaps; icy-blue country wash with white spotlight states and pulsing alert pins; orange-backed number callouts; node-link chains, visual equations, comparison icon rows, spotlight sort zones, injection transforms, factory conveyors; a country silhouette that expands into a charcoal dual-line chart; italic gold scientific terms.",
+      "palette": {
+        "background": "#0F52A8",
+        "background_edge": "#082F66",
+        "grid_major": "rgba(255,255,255,0.14)",
+        "grid_minor": "rgba(255,255,255,0.06)",
+        "stat_orange": "#F97316",
+        "bio_green": "#19C356",
+        "heat_red": "#FF2A1A",
+        "heat_orange": "#FF6B00",
+        "sort_cyan": "#38BDF8",
+        "sort_magenta": "#D946EF",
+        "spotlight_fill": "#F0F4F8",
+        "country_tint": "rgba(110,175,225,0.45)",
+        "chart_cyan": "#00C8FF",
+        "chart_mask": "#181D20",
+        "accent_yellow": "#FFE600",
+        "sci_gold": "#FACC15",
+        "ink": "#0B0F14",
+        "lens_tint": "#3C8DDB"
+      },
+      "typography": {
+        "family": "Montserrat / Inter clean tech sans",
+        "scientific_terms": "italic gold #FACC15 (SciLabel)",
+        "numbers": "bold white on an orange #F97316 slab (NumberCallout, BigStatCluster)",
+        "subtitles": "lower-third, 2-3 words"
+      },
+      "fonts": {
+        "title": "Montserrat", "body": "Inter", "era": "Montserrat", "ui": "Inter",
+        "files": [{ "family": "Montserrat", "weight": 700 }, { "family": "Montserrat", "weight": 900 }, { "family": "Inter", "weight": 600 }, { "family": "Inter", "weight": 800 }]
+      },
+      "accent": "#FFE600",
+      "subtitle_case": "upper",
+      "subtitles": { "max_words": 3, "y_pct": 82 },
+      "music": { "bed": "tech_documentary", "bpm": 120, "enabled": true, "bed_db": -25, "duck_db": -6 },
+      "transition": "blueprint_zoom",
+      "transition_sfx": "tech_blip",
+      "auto_sfx": {
+        "ForegroundPropSlap": "prop_slap", "SpecimenLens": "tech_blip", "BigStatCluster": "chart_sweep", "NumberCallout": "tech_blip",
+        "HeatmapOverlay": "chart_sweep", "StateSpotlightLayer": "tech_blip", "NodeLinkChain": "tech_blip", "VisualEquation": "bio_chime",
+        "ComparisonIconRow": "tech_blip", "SpotlightSortZones": "tweezer_click", "InjectionTransform": "bio_chime", "MachineConveyor": "machine_whirr",
+        "MapMaskedChart": "chart_sweep", "SciLabel": "tech_blip", "BlueprintCanvas": "tech_blip", "BuzzingInsect": "insect_buzz"
+      },
+      "toolkit": ["BlueprintCanvas (mode: blueprint, transition: blueprint_zoom)", "HeatmapOverlay", "StateSpotlightLayer", "SpecimenLens", "BigStatCluster", "SpotlightSortZones", "InjectionTransform", "MachineConveyor", "NodeLinkChain", "VisualEquation", "ComparisonIconRow", "MapMaskedChart", "ForegroundPropSlap", "BuzzingInsect", "SciLabel", "NumberCallout", "Label", "HotspotPin", "CalloutArrow"]
     }
   }
 }

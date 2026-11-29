@@ -7,10 +7,13 @@ Outputs (in <project>/assets/audio/):
   sfx/*.wav          stereo micro-SFX (synthesized, no samples needed): whoosh_deep, whip_pan,
                      pop_marimba, paper_slide, sword_clash, bow_release, ui_alert_ping, chat_pop,
                      morale_chime, fire_crackle, tug_stretch, border_flip, chime_reveal
+                     + science-blueprint (built on demand, only when a cue uses them): insect_buzz,
+                     prop_slap, tech_blip, machine_whirr, tweezer_click, bio_chime, chart_sweep
   bed.wav            story-style music bed (meta.music.bed or the preset's):
                        curious_marimba        112 BPM marimba + plucked pulse   (modern-geography)
                        epic_playful_history   104 BPM pizzicato + timpani + brass stabs (history-comedy)
                        tense_geopolitics       92 BPM synth pulse + drone + ticking hats (geopolitics-modern)
+                       tech_documentary       120 BPM plucked synth + marimba pulse + percussive ticks (science-blueprint)
   mix.wav            VO + SFX + side-chain ducked bed (-6 dB under VO by default), two-pass
                      loudness-normalized to meta.lufs (-15 LUFS)
 
@@ -474,6 +477,144 @@ SFX_BUILDERS = {
 }
 
 
+# =============================================================================== science-blueprint SFX
+# Each builder owns a seeded generator (never the shared RNG), so adding them cannot change the
+# deterministic output of the existing SFX / beds. They are synthesized on demand in main().
+def _rng(seed):
+    return np.random.default_rng(seed)
+
+
+def sfx_insect_buzz():
+    """Mosquito fly-by: bright detuned saw ~620 Hz with wing-beat FM + doppler, panning L -> R."""
+    rng = _rng(4101)
+    dur = 1.7
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    doppler = 1 + 0.06 * np.tanh((t - dur / 2) * -3)
+    f = 620 * doppler * (1 + 0.025 * np.sin(2 * np.pi * 7.5 * t) + 0.01 * rng.standard_normal(n).cumsum() / np.sqrt(n))
+    ph = np.cumsum(f) / SR
+    x = (2 * (ph % 1) - 1) + 0.5 * (2 * ((ph * 2.01) % 1) - 1)
+    x = sosfilt(butter(2, [450, 5200], "bandpass", fs=SR, output="sos"), x)
+    am = 0.75 + 0.25 * np.sin(2 * np.pi * 31 * t)
+    env = np.sin(np.pi * np.clip(t / dur, 0, 1)) ** 1.3
+    st = pan(x * am * env, np.linspace(-0.85, 0.85, n))
+    return fade(norm_peak(st, -2), 0.02, 0.15)
+
+
+def sfx_prop_slap():
+    """Giant swatter: 0.10 s swoosh then a flat crack + low thump (impact lands 0.10 s into the file)."""
+    rng = _rng(4102)
+    n = int(0.75 * SR)
+    t = np.arange(n) / SR
+    hit = 0.10
+    swoosh = svf_bandpass(rng.standard_normal(n), 900 + 5200 * np.clip(t / hit, 0, 1), q=1.2) * np.clip(t / hit, 0, 1) ** 2 * (t < hit + 0.01)
+    k = np.clip(t - hit, 0, None)
+    crack = rng.standard_normal(n) * np.exp(-k / 0.012) * (t >= hit)
+    crack = sosfilt(butter(2, 1200, "highpass", fs=SR, output="sos"), crack)
+    thump = np.sin(2 * np.pi * np.cumsum(55 + 90 * np.exp(-k / 0.03)) / SR) * np.exp(-k / 0.09) * (t >= hit)
+    room = sosfilt(butter(2, [300, 3000], "bandpass", fs=SR, output="sos"), rng.standard_normal(n)) * np.exp(-k / 0.16) * (t >= hit) * 0.25
+    st = pan(norm_peak(swoosh, -8), np.linspace(0.7, -0.4, n)) + pan(norm_peak(crack, -2) + norm_peak(thump, -3) + room, 0)
+    return fade(norm_peak(st, -1), 0.002, 0.12)
+
+
+def sfx_tech_blip():
+    """Two-step digital UI blip (square-ish, 1.6 -> 2.4 kHz)."""
+    n = int(0.22 * SR)
+    t = np.arange(n) / SR
+    x = np.zeros(n)
+    for f0, d in [(1600.0, 0.0), (2400.0, 0.06)]:
+        k = int(d * SR)
+        tt = t[: n - k]
+        x[k:] += np.tanh(3 * np.sin(2 * np.pi * f0 * tt)) * np.exp(-tt / 0.035) * np.clip(tt / 0.001, 0, 1)
+    x = sosfilt(butter(2, 7000, "lowpass", fs=SR, output="sos"), x)
+    st = np.stack([x, np.concatenate([np.zeros(30), x[:-30]])], axis=1)
+    return fade(norm_peak(st, -2), 0.001, 0.03)
+
+
+def sfx_machine_whirr():
+    """Factory motor: spin-up hum (saw harmonics, 6 Hz wobble), gear ticks, spin-down."""
+    rng = _rng(4104)
+    dur = 2.2
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    spin = np.clip(t / 0.5, 0, 1) * np.clip((dur - t) / 0.5, 0, 1)
+    f = 70 + 60 * spin
+    ph = np.cumsum(f) / SR
+    hum = sum((1 / h) * np.sin(2 * np.pi * h * ph) for h in range(1, 7)) * (1 + 0.18 * np.sin(2 * np.pi * 6 * t))
+    hum = sosfilt(butter(2, 1800, "lowpass", fs=SR, output="sos"), hum) * spin
+    ticks = np.zeros(n)
+    tt = 0.15
+    while tt < dur - 0.2:
+        i = int(tt * SR)
+        m = min(n - i, int(0.008 * SR))
+        ticks[i : i + m] += rng.standard_normal(m) * np.exp(-np.arange(m) / (0.0015 * SR))
+        tt += 0.09 / max(0.3, spin[i])
+    ticks = sosfilt(butter(2, 2500, "highpass", fs=SR, output="sos"), ticks)
+    st = pan(norm_peak(hum, -4), 0) + pan(norm_peak(ticks, -12), np.sin(t * 3) * 0.4)
+    return fade(norm_peak(st, -1), 0.02, 0.2)
+
+
+def sfx_tweezer_click():
+    """Tiny metallic tweezer click (resonant 5.2 + 7.6 kHz pings on a noise tick)."""
+    rng = _rng(4105)
+    n = int(0.12 * SR)
+    t = np.arange(n) / SR
+    tick = rng.standard_normal(n) * np.exp(-t / 0.002)
+    ping = (np.sin(2 * np.pi * 5200 * t) + 0.6 * np.sin(2 * np.pi * 7600 * t)) * np.exp(-t / 0.025)
+    x = sosfilt(butter(2, 2000, "highpass", fs=SR, output="sos"), tick) + 0.5 * ping
+    return fade(norm_peak(pan(x, 0.2), -3), 0.0005, 0.02)
+
+
+def sfx_bio_chime():
+    """Soft 'transformed' chime: FM bell fifth + rising bubbly blips."""
+    rng = _rng(4106)
+    n = int(1.2 * SR)
+    t = np.arange(n) / SR
+    out = np.zeros((n, 2))
+    for f0, p, d in [(880.0, -0.3, 0.0), (1318.5, 0.3, 0.05)]:
+        k = int(d * SR)
+        tt = t[: n - k]
+        bell = np.sin(2 * np.pi * f0 * tt + 1.4 * np.exp(-tt / 0.3) * np.sin(2 * np.pi * f0 * 1.41 * tt)) * np.exp(-tt / 0.45)
+        out[k:] += pan(bell * np.clip(tt / 0.004, 0, 1), p)
+    for j in range(5):
+        st = 0.05 + j * 0.07 + rng.uniform(0, 0.02)
+        i, m = int(st * SR), int(0.06 * SR)
+        tt = np.arange(m) / SR
+        blip = np.sin(2 * np.pi * np.cumsum(500 + 1800 * (tt / 0.06) + j * 120) / SR) * np.exp(-tt / 0.02)
+        out[i : i + m] += pan(blip * 0.35, rng.uniform(-0.5, 0.5))
+    return fade(norm_peak(out, -2), 0.002, 0.2)
+
+
+def sfx_chart_sweep():
+    """Data reveal: rising sine glide 380 -> 1600 Hz + filtered noise riser + grid ticks."""
+    rng = _rng(4107)
+    dur = 0.95
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    k = t / dur
+    glide = np.sin(2 * np.pi * np.cumsum(380 * (1600 / 380) ** k) / SR) * (k ** 0.5) * np.exp(-np.clip(t - dur * 0.85, 0, None) / 0.05)
+    riser = svf_bandpass(rng.standard_normal(n), 600 + 7000 * k ** 2, q=2.5) * k ** 1.5
+    ticks = np.zeros(n)
+    for j in range(8):
+        i = int((0.05 + j * 0.11) * SR)
+        m = min(n - i, int(0.01 * SR))
+        ticks[i : i + m] += np.sin(2 * np.pi * 3200 * np.arange(m) / SR) * np.exp(-np.arange(m) / (0.002 * SR))
+    st = pan(norm_peak(glide, -6), np.linspace(-0.5, 0.5, n)) + pan(norm_peak(riser, -10), 0) + pan(norm_peak(ticks, -10), 0.3)
+    return fade(norm_peak(st, -1), 0.005, 0.06)
+
+
+SCIENCE_SFX_BUILDERS = {
+    "insect_buzz": sfx_insect_buzz,
+    "prop_slap": sfx_prop_slap,
+    "tech_blip": sfx_tech_blip,
+    "machine_whirr": sfx_machine_whirr,
+    "tweezer_click": sfx_tweezer_click,
+    "bio_chime": sfx_bio_chime,
+    "chart_sweep": sfx_chart_sweep,
+}
+SFX_BUILDERS.update(SCIENCE_SFX_BUILDERS)
+
+
 # =============================================================================== music bed
 NOTE = {"C": 0, "C#": 1, "D": 2, "Eb": 3, "E": 4, "F": 5, "F#": 6, "G": 7, "Ab": 8, "A": 9, "Bb": 10, "B": 11}
 
@@ -701,10 +842,68 @@ def bed_curious_marimba(total_s, bpm=112):
     return _env_fade(out[: int(total_s * SR)])
 
 
+def bed_tech_documentary(total_s, bpm=120):
+    """Science / tech documentary bed: 120 BPM plucked-synth arpeggio (A minor -> F -> C -> G), a soft
+    marimba pulse on the beat, light percussive ticks and a sub on the downbeats. Own seeded generator."""
+    rng = np.random.default_rng(5120)
+    beat = 60.0 / bpm
+    n = int((total_s + 2) * SR)
+    out = np.zeros((n, 2))
+    place = _placer(out)
+    cache = {}
+
+    def synth_pluck(f):
+        if ("p", f) not in cache:
+            m = int(0.45 * SR)
+            tt = np.arange(m) / SR
+            ph = f * tt
+            raw = 0.6 * (2 * (ph % 1) - 1) + 0.4 * np.sign(np.sin(2 * np.pi * ph))
+            cutoff = 700 + 4200 * np.exp(-tt / 0.06)
+            y = svf_bandpass(raw, cutoff, q=0.7) * env_exp(m, 0.16, 0.002)
+            cache[("p", f)] = y
+        return cache[("p", f)]
+
+    def mar(f):
+        if ("m", f) not in cache:
+            m = int(0.7 * SR)
+            tt = np.arange(m) / SR
+            y = np.sin(2 * np.pi * f * tt) * env_exp(m, 0.18) + 0.25 * np.sin(2 * np.pi * f * 3.93 * tt) * env_exp(m, 0.04)
+            cache[("m", f)] = y
+        return cache[("m", f)]
+
+    def tick(bright):
+        m = int(0.03 * SR)
+        y = rng.standard_normal(m) * env_exp(m, 0.004, 0.0005)
+        return sosfilt(butter(2, 7000 if bright else 4000, "highpass", fs=SR, output="sos"), y)
+
+    chords = [("A", ["A", "C", "E", "B"]), ("F", ["F", "A", "C", "G"]), ("C", ["C", "E", "G", "D"]), ("G", ["G", "B", "D", "A"])]
+    arp = [0, 1, 2, 3, 2, 1, 2, 3, 0, 2, 1, 3, 2, 1, 3, 2]  # 16ths
+    bars = int(total_s / (4 * beat)) + 2
+    for b in range(bars):
+        root, tones = chords[b % 4]
+        t0 = b * 4 * beat
+        for k in range(16):
+            if k in (6, 14) and b % 2:
+                continue
+            nm = tones[arp[k]]
+            place(synth_pluck(midi(nm, 5 if arp[k] < 3 else 6)), t0 + k * beat / 4, 0.16 * (1.0 if k % 4 == 0 else 0.62), [-0.45, 0.45][k % 2])
+        for q in range(4):
+            place(mar(midi(root, 4) if q % 2 == 0 else midi(tones[2], 4)), t0 + q * beat, 0.2 if q == 0 else 0.13, 0.0)
+        for s8 in range(8):
+            place(tick(s8 % 2 == 1), t0 + s8 * beat / 2, 0.05 if s8 % 2 else 0.03, 0.25)
+        m = int(0.5 * SR)
+        tt = np.arange(m) / SR
+        sub = np.sin(2 * np.pi * midi(root, 2) * tt) * env_exp(m, 0.22, 0.004)
+        place(sub, t0, 0.28, 0.0)
+        place(sub, t0 + 2.5 * beat, 0.14, 0.0)
+    return _env_fade(out[: int(total_s * SR)])
+
+
 MUSIC_BEDS = {
     "curious_marimba": bed_curious_marimba,
     "epic_playful_history": bed_epic_playful_history,
     "tense_geopolitics": bed_tense_geopolitics,
+    "tech_documentary": bed_tech_documentary,
 }
 
 
@@ -765,6 +964,14 @@ def build_timeline(sb, vo_clips):
 
 FIRE_DEFAULT_S = 1.3  # engine storyfx.FIRE_DEFAULT_S
 APPROACH_S = 0.4  # engine FlagFighter.APPROACH_S
+# science-blueprint timings (mirror engine/src/components/science/{BlueprintDiagram,ConceptOverlays,MapMaskedChart}.tsx)
+SORT_DEFAULTS = {"delay_s": 0.3, "step_s": 0.7, "grab_u": 0.22, "drop_u": 0.72}
+INJECT_DEFAULTS = {"delay_s": 0.4, "step_s": 0.55, "hit_u": 0.6}
+CHAIN_STEP_S = 0.55
+EQ_OFFSETS = [0, 0.35, 0.6, 1.0, 1.3]
+COMPARE_DEFAULTS = {"delay_s": 0.4, "step_s": 0.18}
+SLAP_S, PROP_SLAP_HIT_IN_FILE = 0.9, 0.10
+CHART_EXPAND_S = 0.8
 
 
 def resolve_cues(sb, ts):
@@ -832,6 +1039,42 @@ def resolve_cues(sb, ts):
                 for b in el.get("bars", []) or []:
                     if b.get("to") is not None:
                         add(name, clock.at(b) if (b.get("at_word") or b.get("t") is not None) else start, g, "HealthBar.change")
+            # ---- science-blueprint elements (new types only; existing element cues are unchanged)
+            elif ty == "ForegroundPropSlap":
+                if el.get("insect", True) is not False:
+                    add("insect_buzz", start, -12.0, "PropSlap.insect")
+                add(name, start + el.get("slap_s", SLAP_S) - PROP_SLAP_HIT_IN_FILE, g + 2, "PropSlap.hit")
+            elif ty == "SpotlightSortZones":
+                d, st = el.get("delay_s", SORT_DEFAULTS["delay_s"]), el.get("step_s", SORT_DEFAULTS["step_s"])
+                for k in range(len(el.get("tokens", [0, 1, 0, 1, 1, 0]))):
+                    add(name, start + d + (k + SORT_DEFAULTS["grab_u"]) * st, g - 2, "SortZones.grab")
+                    add(name, start + d + (k + SORT_DEFAULTS["drop_u"]) * st, g, "SortZones.drop")
+            elif ty == "InjectionTransform":
+                d, st = el.get("delay_s", INJECT_DEFAULTS["delay_s"]), el.get("step_s", INJECT_DEFAULTS["step_s"])
+                for k in range(el.get("count", 6)):
+                    add(name, start + d + (k + INJECT_DEFAULTS["hit_u"]) * st, g - (0 if k == 0 else 3), "Injection.hit")
+            elif ty in ("NodeLinkChain", "ComparisonIconRow", "SpecimenLens"):
+                key, step, delay = {"NodeLinkChain": ("nodes", CHAIN_STEP_S, 0.0), "ComparisonIconRow": ("items", COMPARE_DEFAULTS["step_s"], COMPARE_DEFAULTS["delay_s"]),
+                                    "SpecimenLens": ("badges", 0.32, 0.45)}[ty]
+                add(name, start, g, ty)
+                for k, it in enumerate(el.get(key, []) or []):
+                    tk = clock.at(it) if (it.get("at_word") or it.get("t") is not None) else start + delay + k * el.get("step_s", step)
+                    add("tech_blip", tk, g - 3, f"{ty}.item")
+                if ty == "ComparisonIconRow":
+                    add("chart_sweep", start + delay + len(el.get(key, [])) * el.get("step_s", step) + 0.27, -10.0, "ComparisonIconRow.arrow")
+            elif ty == "VisualEquation":
+                for k, part in enumerate(["a", None, "b", None, "result"]):
+                    it = el.get(part) if part else None
+                    tk = clock.at(it) if it and (it.get("at_word") or it.get("t") is not None) else start + EQ_OFFSETS[k]
+                    add(name if part == "result" else "tech_blip", tk, g if part == "result" else g - 3, f"VisualEquation.{part or 'op'}")
+            elif ty == "MapMaskedChart":
+                add("tech_blip", start, g - 2, "MapMaskedChart.lift")
+                add(name, start + el.get("expand_s", CHART_EXPAND_S), g, "MapMaskedChart.draw")
+            elif ty == "StateSpotlightLayer":
+                for k, it in enumerate(el.get("targets", []) or []):
+                    add(name, clock.at(it) if (it.get("at_word") or it.get("t") is not None) else start + 0.3 + k * el.get("step_s", 0.6), g, "Spotlight.target")
+                for k, it in enumerate(el.get("pins", []) or []):
+                    add("ui_alert_ping", clock.at(it) if (it.get("at_word") or it.get("t") is not None) else start + 0.5 + k * el.get("step_s", 0.6), g - 2, "Spotlight.pin")
             elif ty == "CharacterPuppet" and el.get("prop") == "bow" and el.get("pose", "draw_bow") == "draw_bow":
                 add(name, start, g, ty)
                 add("bow_release", start + el.get("release_s", 0.8), -5.0, "CharacterPuppet.bow")
@@ -1032,6 +1275,10 @@ def main():
         write_wav(adir / "sfx" / f"{name}.wav", x)
         sfx[name] = x
     cues = resolve_cues(sb, ts)
+    for name in sorted({c["name"] for c in cues} - set(sfx)):  # science-blueprint SFX: built only when used
+        x = SFX_BUILDERS[name]()
+        write_wav(adir / "sfx" / f"{name}.wav", x)
+        sfx[name] = x
     sfx_track = np.zeros((n, 2))
     for c in cues:
         x = sfx[c["name"]] * 10 ** ((c["gain_db"] - 4) / 20)

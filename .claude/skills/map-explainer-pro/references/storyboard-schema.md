@@ -128,3 +128,28 @@ Every element accepts `color` (palette key), `sfx` (name or `null`), `sfx_gain_d
 | `StrategyChat` | `messages: [{from, country, text, at_word}]`, `zoom_at_word` / `zoom_t`, `zoom_offset` |
 | `AlertBanner` | `tag`, `text`, `color`, `y_pct` |
 | `TravelArc` | + `variant`: `travel` / `trade` (marching dashes) / `military` (arrowhead) |
+
+## science-blueprint (`meta.story_style: "science-blueprint"`, see `templates/project-debug`)
+Mode `blueprint`: engineering grid canvas (#0F52A8). Scene options `"blueprint": { "map": false, "origin_pct": [50, 46], "iris_s": 0.7, "label": "FIG. 01 — SPECIMEN", "grid_zoom": 1, "underlay": "satellite" }`.
+Transition `blueprint_zoom` (preset default): into a blueprint scene the grid irises open from `origin_pct` while the previous look keeps zooming underneath (tiles for the blueprint scene's own camera are cached automatically); out of a blueprint scene an iris punches through the grid into the map. `mode_at` cuts to/from `blueprint` get the same iris.
+
+| type | key fields |
+|---|---|
+| `SpecimenLens` | `specimen` (ink icon), `at`/`at_pct`, `radius` (300), `rotate`, `label` (italic gold), `handle`, `tint`, `badges: [{icon, color, label, at_word/t}]`, `orbit_r`, `badge_r`, `orbit_start_deg`, `orbit_spread_deg`, `orbit_deg_s` |
+| `BigStatCluster` | `value` (+`prefix`,`suffix`,`from`,`count`,`count_s`) or `big`, `text`, `icon`, `icons` (12), `icon_size`, `ring_r`, `size`, `bar_color`, `at_pct` |
+| `SpotlightSortZones` | `zones: [{label, color}] x2`, `tokens: [0,1,…]` (0 = left/cyan, 1 = right/magenta), `token_icon`, `step_s` (0.7), `delay_s` (0.3), `zone_r`, `zone_dx`, `at_pct` — a `tweezer_click` on every grab + drop |
+| `InjectionTransform` | `count` (6), `columns` (3), `token_icon`, `agent` (bacterium), `agent_label`, `color` (#19C356), `step_s` (0.55), `delay_s` (0.4), `token_r`, `gap_x`, `gap_y`, `at_pct` — `bio_chime` on every hit |
+| `MachineConveyor` | `stations: [{label, color}]`, `item_icon`, `speed` (px/s), `spacing`, `width`, `at_pct` |
+| `NodeLinkChain` | `nodes: [{icon, label, color, at_word/t}]`, `y_pct`, `r`, `zigzag`, `step_s`, `blur` (px or `false`) |
+| `VisualEquation` | `a`, `b`, `result`: `{icon, label, color, at_word/t, cross, check}`, `op` (`+` / `heart`), `y_pct`, `r`, `blur` |
+| `ComparisonIconRow` | `target: {icon, label, color}`, `items: [{icon, label, value, at_word/t}] x5`, `target_y_pct`, `row_y_pct`, `target_r`, `item_r`, `delay_s`, `step_s`, `blur` |
+| `MapMaskedChart` | `feature` (silhouette), `box_pct: [x, y, w, h]`, `mask` (`silhouette` / `box`), `mask_color` (#181D20), `title`, `x_labels`, `y_label`, `y_min`, `y_max`, `y_ticks`, `y_suffix`, `series: [{label, values, color \| gradient: [c0, c1], suffix, decimals}]`, `expand_s` (0.8), `draw_s` (1.8) |
+| `ForegroundPropSlap` | `prop` (`swatter` / `stamp`), `at`/`at_pct` (impact point), `slap_s` (0.9 after start), `swing_s`, `hold_s`, `swing_deg`, `pivot_pct`, `insect` (true), `insect_icon`, `insect_size`, `text` ("SPLAT!"), `text_dy`, `stamp_text` |
+| `BuzzingInsect` | `at`/`at_pct`, `radius`, `size`, `icon`, `trail` |
+| `SciLabel` | `text` (italic gold), `sub`, `at`/`at_pct`, `to`/`to_pct` (leader line), `size`, `text_color` |
+| `NumberCallout` | `text`, `caption`, `at`/`at_pct`, `size`, `rotate`, `bar_color` (#F97316) |
+| `BlueprintCanvas` | framed blueprint inset over any mode: `at_pct`, `size_pct`, `label` |
+| `HeatmapOverlay` (plane) | `points: [{at, r_deg, w, at_word/t}]`, `band: {lat_min, lat_max, w}`, `clip` (`"context"` or feature ids), `colors` ([#FF2A1A, #FF6B00]), `opacity`, `spread_s`, `pulse` |
+| `StateSpotlightLayer` (plane) | `wash: [feature ids]` (icy blue), `targets: [{feature, label, label_at, at_word/t}]` (#F0F4F8 spotlight), `pins: [{at, label, color, at_word/t}]`, `tint`, `spot`, `step_s`, `label_size` |
+
+Ink icons (`icon`, `specimen`, `token_icon`, …): `mosquito`, `virus`, `bacterium`, `human`, `snake`, `dog`, `crocodile`, `shark`, `egg`, `heart`, `dna`, `thermometer`, `factory`, `cross`, `check`.

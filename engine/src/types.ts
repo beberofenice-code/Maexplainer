@@ -76,8 +76,25 @@ export interface SfxCue extends TimeSpec {
  *  strategy_hud   grand-strategy game map + HUD chrome         (history-comedy)
  *  dark_tactical  navy tactical map, cyan grid, glowing edges  (geopolitics-modern)
  *  cutaway        2.5D illustrated parallax scene, no map     (history-comedy; see SceneCutaway)
+ *  blueprint      engineering blueprint canvas (#0F52A8 grid)  (science-blueprint; see components/science)
  */
-export type MapMode = "satellite" | "dark_cutaway" | "parchment" | "strategy_hud" | "dark_tactical" | "cutaway";
+export type MapMode = "satellite" | "dark_cutaway" | "parchment" | "strategy_hud" | "dark_tactical" | "cutaway" | "blueprint";
+
+/** science-blueprint: options for `mode: "blueprint"` scenes (all optional). */
+export interface BlueprintSpec {
+  /** also draw the map plane (context outlines, layers, plane elements) over the blueprint grid */
+  map?: boolean;
+  /** iris centre for blueprint <-> map transitions, % of frame */
+  origin_pct?: [number, number];
+  /** iris duration in seconds (default 0.7) */
+  iris_s?: number;
+  /** small title block in the corner, e.g. "FIG. 02 — SPECIMEN" */
+  label?: string;
+  /** grid zoom factor (1 = 200 px major cells) */
+  grid_zoom?: number;
+  /** underlay used while the iris opens: "satellite" (default, tiles are cached for it) or "none" */
+  underlay?: "satellite" | "none";
+}
 
 export interface CutawaySpec {
   backdrop: "battlefield" | "village" | "court" | "parliament" | "fleet";
@@ -97,8 +114,9 @@ export interface SceneSpec {
   /** optional hard cuts between modes inside a scene, e.g. [{ at_word: "Peñón", mode: "satellite" }] */
   mode_at?: (TimeSpec & { mode: MapMode })[];
   cutaway?: CutawaySpec;
-  /** how this scene enters: dip (default) | whip_pan | cut | fire_burn */
-  transition?: "dip" | "whip_pan" | "cut" | "fire_burn";
+  blueprint?: BlueprintSpec;
+  /** how this scene enters: dip (default) | whip_pan | cut | fire_burn | blueprint_zoom (science-blueprint iris) */
+  transition?: "dip" | "whip_pan" | "cut" | "fire_burn" | "blueprint_zoom";
   /** short character lines inside the narration, voiced with pitch variation by sound_engine.py */
   dialogue?: { text: string; speaker?: string; pitch?: number; gain_db?: number }[];
   narration: string;
@@ -143,7 +161,7 @@ export interface Storyboard {
     voice?: Record<string, any>;
     music?: Record<string, any>;
     subtitles?: { max_words?: number; y_pct?: number };
-    /** modern-geography | history-comedy | geopolitics-modern (references/style-presets.json) */
+    /** modern-geography | history-comedy | geopolitics-modern | science-blueprint (references/style-presets.json) */
     story_style?: string;
     colors?: Record<string, any>;
   };
@@ -212,7 +230,7 @@ export interface StyleSpec {
   accent: string;
   subtitle_case?: "upper" | "none";
   /** default scene entrance for this story style */
-  transition?: "dip" | "whip_pan" | "cut" | "fire_burn";
+  transition?: "dip" | "whip_pan" | "cut" | "fire_burn" | "blueprint_zoom";
   mode_palettes?: Record<string, Record<string, string>>;
 }
 

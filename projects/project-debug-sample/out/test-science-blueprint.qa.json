@@ -1,0 +1,46 @@
+{
+ "video": "/home/user/Maexplainer/projects/project-debug-sample/out/test-science-blueprint.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "12.00s (timeline 0.00->12.00s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-14.9 LUFS (target -15), true peak -1.4 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.4 dBFS"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [107]"
+  }
+ ]
+}

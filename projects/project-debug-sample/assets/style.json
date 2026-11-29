@@ -1,0 +1,74 @@
+{
+ "story_style": "science-blueprint",
+ "fonts": {
+  "title": "Montserrat",
+  "body": "Inter",
+  "era": "Montserrat",
+  "ui": "Inter",
+  "files": [
+   {
+    "family": "Montserrat",
+    "weight": 700,
+    "file": "assets/fonts/Montserrat-700.woff2"
+   },
+   {
+    "family": "Montserrat",
+    "weight": 900,
+    "file": "assets/fonts/Montserrat-900.woff2"
+   },
+   {
+    "family": "Inter",
+    "weight": 600,
+    "file": "assets/fonts/Inter-600.woff2"
+   },
+   {
+    "family": "Inter",
+    "weight": 800,
+    "file": "assets/fonts/Inter-800.woff2"
+   }
+  ]
+ },
+ "accent": "#FFE600",
+ "subtitle_case": "upper",
+ "transition": "blueprint_zoom",
+ "mode_palettes": {
+  "parchment": {
+   "ocean": "#7D93A1",
+   "ocean_deep": "#6A8293",
+   "land": "#C9B99B",
+   "border": "#7A6548",
+   "ink": "#3B2F22",
+   "paper": "#E8DCC0",
+   "halo": "#EFE4CC"
+  },
+  "strategy_hud": {
+   "ocean": "#1E3448",
+   "ocean_deep": "#152636",
+   "land": "#5C6B57",
+   "border": "#1A2026",
+   "ui": "#1C1A17",
+   "ui_edge": "#B08D57",
+   "text": "#F3E9D2"
+  },
+  "dark_tactical": {
+   "background": "#060B14",
+   "land": "#0F1B2B",
+   "border": "#1F3A55",
+   "grid": "#0E2A3F",
+   "glow": "#35D0FF",
+   "text": "#BFEFFF",
+   "alert": "#FF3B3B"
+  },
+  "blueprint": {
+   "background": "#0F52A8",
+   "background_edge": "#082F66",
+   "grid_major": "rgba(255,255,255,0.14)",
+   "grid_minor": "rgba(255,255,255,0.06)",
+   "land": "rgba(255,255,255,0.10)",
+   "border": "rgba(255,255,255,0.55)",
+   "ink": "#0B0F14",
+   "paper": "#FFFFFF",
+   "text": "#FFFFFF"
+  }
+ }
+}

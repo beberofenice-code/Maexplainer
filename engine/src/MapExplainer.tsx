@@ -18,6 +18,7 @@ import { AlertBanner, DateStamp, EraLabel, FIRE_DEFAULT_S, FireBurnTransition, H
 import { NationHealthBar, NotificationToast, StrategyChat, StrategyHud } from "./components/StrategyHud";
 import { flagOf, type ElementProps } from "./components/ctx";
 import { palette } from "./lib/style";
+import { BlueprintCanvas, BlueprintGridFlash, blueprintPalette, blueprintState, finalMode, SCIENCE_PLANE_ELEMENTS, SCIENCE_SCREEN_ELEMENTS, SCIENCE_TOP_ELEMENTS } from "./components/science";
 import type { MapMode, ProjectData, SceneSpec, SceneTiming } from "./types";
 
 export const SCREEN_ELEMENTS: Record<string, React.FC<ElementProps>> = {
@@ -45,9 +46,11 @@ export const SCREEN_ELEMENTS: Record<string, React.FC<ElementProps>> = {
   NationHealthBar,
   NotificationToast,
   StrategyChat,
+  // science-blueprint toolkit (components/science)
+  ...SCIENCE_SCREEN_ELEMENTS,
 };
 /** Drawn last, above subtitles-level UI (full-screen transitions). */
-export const TOP_ELEMENTS: Record<string, React.FC<ElementProps>> = { FireBurnTransition };
+export const TOP_ELEMENTS: Record<string, React.FC<ElementProps>> = { FireBurnTransition, ...SCIENCE_TOP_ELEMENTS };
 /** Elements that live on the cutaway stage (whip-pan motion blur applies to them too). */
 const STAGE_ELEMENTS = new Set(["CharacterPuppet", "FlagFighter", "FlagFight"]);
 export const PLANE_ELEMENTS: Record<string, React.FC<ElementProps>> = {
@@ -55,6 +58,7 @@ export const PLANE_ELEMENTS: Record<string, React.FC<ElementProps>> = {
   ShiftingBorderSpline,
   TrueScaleCityCompare,
   TerritoryConquestWipe,
+  ...SCIENCE_PLANE_ELEMENTS,
 };
 
 /** Mode at scene-local time t: scene.mode, then mode_at cuts, then FireBurnTransition midpoints. */
@@ -91,7 +95,10 @@ const Scene: React.FC<{ scene: SceneSpec; timing: SceneTiming; data: ProjectData
   const whipBlur = tr === "whip_pan" && index > 0 ? Math.round((1 - inP) * 40) : 0;
   const vp = makeViewport(W, H, cam);
   const dc = assets.colors.defaults.dark_cutaway;
-  const mode = modeAt(scene, clock, t);
+  const sceneMode = modeAt(scene, clock, t);
+  // science-blueprint iris: identical to sceneMode (and no overlay) unless the scene involves `blueprint`
+  const bp = blueprintState(scene, clock, t, index, tr, finalMode(data.storyboard.scenes[index - 1]), sceneMode);
+  const mode = bp.drawMode;
   const stage = mode === "cutaway" ? stageAt(scene.cutaway, clock, t, W, fps) : { x: 0, v: 0 };
   const ctx = { vp, assets, clock, frame, fps, mode, stageX: stage.x, stageV: stage.v };
   const elements = scene.elements ?? [];
@@ -102,7 +109,10 @@ const Scene: React.FC<{ scene: SceneSpec; timing: SceneTiming; data: ProjectData
   };
   const pp = palette(assets.style, mode);
   const bg =
-    mode === "dark_cutaway" ? dc.background : mode === "parchment" ? pp.ocean : mode === "strategy_hud" ? pp.ocean : mode === "dark_tactical" ? pp.background : "#05070A";
+    mode === "dark_cutaway" ? dc.background : mode === "parchment" ? pp.ocean : mode === "strategy_hud" ? pp.ocean : mode === "dark_tactical" ? pp.background : mode === "blueprint" ? blueprintPalette(ctx).background : "#05070A";
+  const bpCanvas = (reveal: number, hole: number) => (
+    <BlueprintCanvas W={W} H={H} t={t} reveal={reveal} hole={hole} origin={bp.origin} zoom={scene.blueprint?.grid_zoom ?? 1} label={scene.blueprint?.label} palette={blueprintPalette(ctx)} />
+  );
   const renderScreen = (filter: (type: string) => boolean, reg: Record<string, React.FC<ElementProps>>) =>
     elements.map((el, i) => {
       const C = reg[el.type];
@@ -123,10 +133,11 @@ const Scene: React.FC<{ scene: SceneSpec; timing: SceneTiming; data: ProjectData
         </filter>
       </svg>
       <AbsoluteFill style={{ transform: `translateX(${whipX}px) scale(${punch})`, filter: whipBlur > 1 ? `url(#scene-whip-${index})` : undefined }}>
-        {mode === "cutaway" && scene.cutaway ? (
+        {mode === "blueprint" ? bpCanvas(1, 0) : null}
+        {mode === "blueprint" && !scene.blueprint?.map ? null : mode === "cutaway" && scene.cutaway ? (
           <SceneCutaway spec={scene.cutaway} stageX={stage.x} stageV={stage.v} t={t} W={W} H={H} accent={accent} />
         ) : (
-          <AbsoluteFill style={{ perspective: `${PERSPECTIVE}px`, perspectiveOrigin: "50% 50%" }}>
+          <AbsoluteFill style={{ perspective: `${PERSPECTIVE}px`, perspectiveOrigin: "50% 50%", transform: bp.mapScale !== 1 ? `scale(${bp.mapScale})` : undefined }}>
             {mode === "dark_tactical" ? (
               <AbsoluteFill
                 style={{
@@ -174,6 +185,8 @@ const Scene: React.FC<{ scene: SceneSpec; timing: SceneTiming; data: ProjectData
           </>
         ) : null}
         {mode === "strategy_hud" ? <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.5) 100%)" }} /> : null}
+        {bp.overlay ? bpCanvas(bp.overlay.reveal, bp.overlay.hole) : null}
+        {index > 0 && tr === "blueprint_zoom" && !bp.overlay && mode !== "blueprint" && scene.mode !== "blueprint" ? <BlueprintGridFlash W={W} H={H} t={t} /> : null}
         {mode === "dark_tactical" ? (
           <AbsoluteFill style={{ backgroundImage: "repeating-linear-gradient(0deg, rgba(53,208,255,0.05) 0 2px, transparent 2px 6px)", boxShadow: "inset 0 0 220px rgba(0,0,0,0.85)" }} />
         ) : null}

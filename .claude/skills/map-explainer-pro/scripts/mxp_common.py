@@ -49,6 +49,23 @@ AUTO_SFX = {
     "EraLabel": "paper_slide",
     "DateStamp": "paper_slide",
     "AlertBanner": "ui_alert_ping",
+    # science-blueprint toolkit (engine/src/components/science)
+    "ForegroundPropSlap": "prop_slap",
+    "BuzzingInsect": "insect_buzz",
+    "SpecimenLens": "tech_blip",
+    "BlueprintCanvas": "tech_blip",
+    "BigStatCluster": "chart_sweep",
+    "NumberCallout": "tech_blip",
+    "SciLabel": "tech_blip",
+    "HeatmapOverlay": "chart_sweep",
+    "StateSpotlightLayer": "tech_blip",
+    "NodeLinkChain": "tech_blip",
+    "VisualEquation": "bio_chime",
+    "ComparisonIconRow": "tech_blip",
+    "SpotlightSortZones": "tweezer_click",
+    "InjectionTransform": "bio_chime",
+    "MachineConveyor": "machine_whirr",
+    "MapMaskedChart": "chart_sweep",
 }
 
 
@@ -344,6 +361,9 @@ def scene_modes(scene):
     modes = {scene.get("mode", "satellite")}
     for m in scene.get("mode_at", []) or []:
         modes.add(m.get("mode"))
+    # science-blueprint: the blueprint iris opens over this scene's satellite view, so cache its tiles too
+    if "blueprint" in modes and (scene.get("blueprint") or {}).get("underlay", "satellite") == "satellite":
+        modes.add("satellite")
     return modes
 
 

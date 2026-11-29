@@ -1,0 +1,211 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "project-debug",
+    "title": "Fighting Mosquitoes With More Mosquitoes",
+    "story_style": "science-blueprint",
+    "_note": "science-blueprint reference arc (~68 s): satellite hook + prop slap -> blueprint 3,500 + specimen lens -> global heatmap + 5-animal comparison -> node-link chain -> blueprint factory / tweezers / Wolbachia injection -> green vs red habitat release + visual equation -> Singapore map-masked dual-line chart -> US California / Florida spotlight finale. Chart values are illustrative of the published 'up to 98 %' suppression; re-check figures for a real upload.",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 14,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.5,
+      "similarity_boost": 0.8,
+      "style": 0.3,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+0%"
+    },
+    "music": { "enabled": true, "bed": "tech_documentary", "bpm": 120, "bed_db": -25, "duck_db": -6 },
+    "subtitles": { "max_words": 3, "y_pct": 82 }
+  },
+  "geo": {
+    "context": ["USA", "MEX", "CAN", "SGP", "MYS", "IDN"],
+    "features": [
+      { "id": "usa", "source": "natural_earth", "adm0_a3": "USA", "label": [-98.5, 39.5] },
+      { "id": "singapore", "source": "natural_earth", "adm0_a3": "SGP", "label": [103.82, 1.35] },
+      { "id": "california", "source": "osm", "osm": "R165475", "nominatim": "California, United States", "color": "#F0F4F8", "label": [-119.6, 37.2],
+        "fallback_coordinates": { "type": "Polygon", "coordinates": [[[-124.4, 42.0], [-120.0, 42.0], [-120.0, 39.0], [-114.6, 35.0], [-114.6, 32.7], [-117.1, 32.5], [-118.5, 34.0], [-120.6, 34.6], [-121.9, 36.6], [-122.5, 37.8], [-123.8, 39.8], [-124.4, 40.4], [-124.4, 42.0]]] } },
+      { "id": "florida", "source": "osm", "osm": "R162050", "nominatim": "Florida, United States", "color": "#F0F4F8", "label": [-81.6, 28.2],
+        "fallback_coordinates": { "type": "Polygon", "coordinates": [[[-87.6, 31.0], [-85.0, 31.0], [-84.9, 30.7], [-82.0, 30.6], [-81.5, 30.75], [-81.2, 29.6], [-80.5, 28.0], [-80.0, 26.8], [-80.1, 25.3], [-81.0, 25.1], [-81.8, 26.1], [-82.7, 27.6], [-82.8, 28.6], [-83.7, 29.9], [-84.4, 29.9], [-85.3, 29.7], [-86.5, 30.4], [-87.6, 30.3], [-87.6, 31.0]]] } }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "This tiny insect is the deadliest animal on Earth. So why are scientists releasing millions more of them?",
+      "show_context_borders": false,
+      "tail_s": 0.2,
+      "camera": [
+        { "t": 0, "center": [-119.787, 36.745], "zoom": 12.0, "pitch": 0, "bearing": 0 },
+        { "t": 5.5, "center": [-119.787, 36.745], "zoom": 12.6, "pitch": 14, "bearing": -4, "easing": "easeInOutCubic" }
+      ],
+      "elements": [
+        { "type": "BuzzingInsect", "at_pct": [52, 40], "radius": 170, "size": 130, "t": 0, "until_word": "deadliest", "until_offset": -0.9 },
+        { "type": "ForegroundPropSlap", "prop": "swatter", "at_pct": [52, 40], "at_word": "deadliest", "offset": -0.9, "slap_s": 0.9, "text": "SPLAT!", "until_word": "So" },
+        { "type": "HookTitle", "text": "animal on Earth", "accent": "Deadliest", "color": "#FFE600", "y_pct": 17, "at_word": "deadliest", "offset": 0.05, "until_word": "So", "sfx": null },
+        { "type": "NumberCallout", "text": "MILLIONS MORE?", "caption": "released on purpose", "at_pct": [50, 30], "size": 104, "at_word": "millions" }
+      ]
+    },
+    {
+      "id": "specimen",
+      "mode": "blueprint",
+      "transition": "blueprint_zoom",
+      "blueprint": { "origin_pct": [52, 40], "label": "FIG. 01 — SPECIMEN" },
+      "narration": "There are three thousand five hundred mosquito species. But one, Aedes aegypti, spreads dengue, Zika and yellow fever.",
+      "camera": [{ "t": 0, "center": [-119.787, 36.745], "zoom": 12.6, "pitch": 14, "bearing": -4 }],
+      "elements": [
+        { "type": "BigStatCluster", "value": 3500, "text": "mosquito species", "icon": "mosquito", "icons": 12, "at_pct": [50, 42], "at_word": "three", "until_word": "But", "count_s": 1.3 },
+        { "type": "SpecimenLens", "specimen": "mosquito", "at_pct": [50, 43], "radius": 270, "rotate": -18, "label": "Aedes aegypti", "handle": true, "at_word": "But", "offset": 0.15,
+          "orbit_start_deg": -152, "orbit_spread_deg": 190, "orbit_deg_s": 6,
+          "badges": [
+            { "icon": "virus", "color": "#FF2A1A", "label": "DENGUE", "at_word": "dengue" },
+            { "icon": "virus", "color": "#FF6B00", "label": "ZIKA", "at_word": "Zika" },
+            { "icon": "virus", "color": "#D946EF", "label": "YELLOW FEVER", "at_word": "yellow" }
+          ] }
+      ]
+    },
+    {
+      "id": "heatmap",
+      "mode": "satellite",
+      "transition": "blueprint_zoom",
+      "narration": "As the planet warms, its range keeps spreading. Half the world is now at risk of dengue. And mosquitoes kill more people than snakes, dogs, crocodiles, sharks, even us.",
+      "show_context_borders": false,
+      "camera": [
+        { "t": 0, "center": [95, 12], "zoom": 2.15, "pitch": 0, "bearing": 0 },
+        { "at_word": "Half", "center": [10, 8], "zoom": 2.0, "pitch": 0, "bearing": 0, "easing": "easeInOutCubic" },
+        { "at_word": "mosquitoes", "center": [-30, 6], "zoom": 2.0, "pitch": 0, "bearing": 0, "easing": "easeInOutCubic" }
+      ],
+      "elements": [
+        { "type": "HeatmapOverlay", "t": 0.2, "spread_s": 2.2, "band": { "lat_min": -23.4, "lat_max": 23.4, "w": 0.5 },
+          "points": [
+            { "at": [100, 14], "r_deg": 16 }, { "at": [78, 20], "r_deg": 15 }, { "at": [110, 2], "r_deg": 14 }, { "at": [122, 12], "r_deg": 10 },
+            { "at": [90, 24], "r_deg": 9 }, { "at": [20, 8], "r_deg": 17 }, { "at": [5, 10], "r_deg": 12 }, { "at": [35, -6], "r_deg": 12 },
+            { "at": [-50, -10], "r_deg": 18 }, { "at": [-65, 0], "r_deg": 14 }, { "at": [-90, 16], "r_deg": 11 }, { "at": [-75, 18], "r_deg": 8 },
+            { "at": [145, -6], "r_deg": 9 }, { "at": [46, -19], "r_deg": 7 }
+          ], "until_word": "mosquitoes", "until_offset": 0.4 },
+        { "type": "NumberCallout", "text": "HALF", "caption": "the world at risk of dengue", "at_pct": [50, 20], "size": 130, "at_word": "Half", "until_word": "mosquitoes" },
+        { "type": "ComparisonIconRow", "at_word": "mosquitoes", "blur": 8, "target_y_pct": 30, "row_y_pct": 62,
+          "target": { "icon": "mosquito", "label": "Mosquitoes" },
+          "items": [
+            { "icon": "snake", "label": "Snakes", "at_word": "snakes" },
+            { "icon": "dog", "label": "Dogs", "at_word": "dogs" },
+            { "icon": "crocodile", "label": "Crocs", "at_word": "crocodiles" },
+            { "icon": "shark", "label": "Sharks", "at_word": "sharks" },
+            { "icon": "human", "label": "Humans", "at_word": "us" }
+          ] }
+      ]
+    },
+    {
+      "id": "chain",
+      "mode": "satellite",
+      "transition": "cut",
+      "narration": "The chain is simple: a bite on an infected person, a virus inside the mosquito, then a bite on you.",
+      "show_context_borders": false,
+      "camera": [
+        { "t": 0, "center": [-30, 6], "zoom": 2.0, "pitch": 0, "bearing": 0 },
+        { "t": 6.5, "center": [-35, 10], "zoom": 2.4, "pitch": 0, "bearing": 0, "easing": "linear" }
+      ],
+      "elements": [
+        { "type": "NodeLinkChain", "t": 0, "y_pct": 44, "r": 104, "blur": 12, "zigzag": true,
+          "nodes": [
+            { "icon": "human", "label": "Infected", "at_word": "infected" },
+            { "icon": "mosquito", "label": "Bite", "at_word": "virus", "offset": -0.25 },
+            { "icon": "virus", "label": "Virus", "color": "#FF2A1A", "at_word": "inside" },
+            { "icon": "human", "label": "You", "color": "#FFE600", "at_word": "you" }
+          ] }
+      ]
+    },
+    {
+      "id": "factory",
+      "mode": "blueprint",
+      "transition": "blueprint_zoom",
+      "blueprint": { "origin_pct": [50, 44], "label": "FIG. 02 — PRODUCTION LINE" },
+      "narration": "So Project Debug flipped the script. A factory rears millions of mosquitoes, robots sort out the males, which don't bite, and each one carries Wolbachia, a natural bacterium.",
+      "camera": [{ "t": 0, "center": [-35, 10], "zoom": 2.4, "pitch": 0, "bearing": 0 }],
+      "elements": [
+        { "type": "HookTitle", "text": "Project Debug", "y_pct": 14, "size": 92, "t": 0.2, "until_word": "factory", "sfx": "tech_blip" },
+        { "type": "ForegroundPropSlap", "prop": "stamp", "insect": false, "stamp_text": "FLIPPED", "at_pct": [50, 46], "at_word": "flipped", "offset": -0.5, "until_word": "factory" },
+        { "type": "MachineConveyor", "at_pct": [50, 55], "item_icon": "mosquito", "at_word": "factory", "until_word": "robots",
+          "stations": [{ "label": "REAR" }, { "label": "SORT", "color": "#38BDF8" }, { "label": "INFECT", "color": "#19C356" }] },
+        { "type": "SpotlightSortZones", "at_pct": [50, 52], "at_word": "robots", "until_word": "carries", "step_s": 0.5, "tokens": [0, 1, 0, 1, 1, 0],
+          "zones": [{ "label": "MALES", "color": "#38BDF8" }, { "label": "FEMALES", "color": "#D946EF" }] },
+        { "type": "InjectionTransform", "at_pct": [50, 50], "at_word": "carries", "offset": -0.2, "count": 6, "columns": 3, "step_s": 0.42, "agent": "bacterium", "agent_label": "Wolbachia" }
+      ]
+    },
+    {
+      "id": "release",
+      "mode": "satellite",
+      "transition": "blueprint_zoom",
+      "narration": "Released males mate with wild females, and their eggs never hatch. Fewer babies, fewer biters.",
+      "show_context_borders": false,
+      "camera": [
+        { "t": 0, "center": [-119.79, 36.76], "zoom": 13.4, "pitch": 18, "bearing": 8 },
+        { "t": 6.5, "center": [-119.79, 36.765], "zoom": 13.9, "pitch": 22, "bearing": 0, "easing": "linear" }
+      ],
+      "elements": [
+        { "type": "HeatmapOverlay", "t": 0, "spread_s": 0.8, "pulse": true, "until_word": "Fewer", "until_offset": 0.6,
+          "points": [{ "at": [-119.80, 36.765], "r_deg": 0.010 }, { "at": [-119.775, 36.755], "r_deg": 0.012 }, { "at": [-119.795, 36.748], "r_deg": 0.009 }, { "at": [-119.78, 36.772], "r_deg": 0.008 }] },
+        { "type": "HeatmapOverlay", "at_word": "Released", "spread_s": 1.4, "colors": ["#19C356", "#7CFFB2"], "opacity": 0.8,
+          "points": [{ "at": [-119.79, 36.76], "r_deg": 0.009 }, { "at": [-119.802, 36.752], "r_deg": 0.011 }, { "at": [-119.776, 36.767], "r_deg": 0.012 }, { "at": [-119.785, 36.75], "r_deg": 0.01 }, { "at": [-119.799, 36.771], "r_deg": 0.009 }] },
+        { "type": "VisualEquation", "at_word": "mate", "blur": 8, "y_pct": 40, "r": 112,
+          "a": { "icon": "mosquito", "label": "Wolbachia male", "color": "#19C356", "at_word": "mate" },
+          "op": "heart",
+          "b": { "icon": "mosquito", "label": "Wild female", "at_word": "wild" },
+          "result": { "icon": "egg", "label": "Eggs never hatch", "cross": true, "at_word": "never" } }
+      ]
+    },
+    {
+      "id": "singapore",
+      "mode": "satellite",
+      "transition": "dip",
+      "narration": "In Singapore, Wolbachia releases cut the mosquito population by up to ninety-eight percent.",
+      "show_context_borders": true,
+      "camera": [
+        { "t": 0, "center": [103.82, 1.36], "zoom": 9.4, "pitch": 0, "bearing": 0 },
+        { "at_word": "Wolbachia", "center": [103.82, 1.36], "zoom": 9.9, "pitch": 0, "bearing": 0, "easing": "easeInOutCubic" }
+      ],
+      "layers": [{ "feature": "singapore", "style": "tint", "t": 0.15, "until_word": "Wolbachia", "until_offset": 0.4 }],
+      "elements": [
+        { "type": "Label", "at": [103.82, 1.47], "text": "Singapore", "size": 60, "at_word": "Singapore", "until_word": "Wolbachia" },
+        { "type": "MapMaskedChart", "feature": "singapore", "at_word": "Wolbachia", "box_pct": [6, 27, 88, 33], "draw_s": 2.2,
+          "title": "Aedes population", "x_labels": ["START", "MONTH 6", "YEAR 1", "YEAR 2", "YEAR 3"], "y_max": 120, "y_suffix": "", "y_ticks": 4,
+          "series": [
+            { "label": "No release", "values": [100, 104, 97, 108, 101], "gradient": ["#FF2A1A", "#FFE600"] },
+            { "label": "Wolbachia", "values": [100, 46, 18, 6, 2], "color": "#00C8FF" }
+          ] },
+        { "type": "NumberCallout", "text": "-98%", "caption": "mosquitoes", "at_pct": [50, 72], "size": 120, "at_word": "percent", "offset": -0.4 }
+      ]
+    },
+    {
+      "id": "usa",
+      "mode": "satellite",
+      "transition": "blueprint_zoom",
+      "narration": "Now trials are spreading across the US, from California to Florida. The best weapon against mosquitoes might just be more mosquitoes.",
+      "tail_s": 1.2,
+      "camera": [
+        { "t": 0, "center": [-97.5, 36.5], "zoom": 3.25, "pitch": 0, "bearing": 0 },
+        { "at_word": "best", "center": [-97.5, 35.5], "zoom": 3.45, "pitch": 10, "bearing": 0, "easing": "easeInOutCubic" }
+      ],
+      "elements": [
+        { "type": "StateSpotlightLayer", "t": 0.1, "wash": ["usa"],
+          "targets": [
+            { "feature": "california", "at_word": "California", "label": "CA" },
+            { "feature": "florida", "at_word": "Florida", "label": "FL" }
+          ],
+          "pins": [
+            { "at": [-119.79, 36.74], "at_word": "California", "offset": 0.35, "label": "Fresno" },
+            { "at": [-80.19, 25.76], "at_word": "Florida", "offset": 0.35, "label": "Miami" }
+          ] },
+        { "type": "HookTitle", "accent": "More mosquitoes", "text": "to fight mosquitoes?", "color": "#FFE600", "y_pct": 18, "at_word": "more", "sfx": "bio_chime" },
+        { "type": "BuzzingInsect", "at_pct": [62, 30], "radius": 120, "size": 110, "at_word": "more", "offset": 0.3 }
+      ]
+    }
+  ]
+}
