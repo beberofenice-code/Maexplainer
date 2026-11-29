@@ -1,0 +1,1327 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "cyprus-divided",
+  "title": "Why Cyprus Is Divided 🇨🇾🤯 Europe’s Strangest Island 🇪🇺",
+  "story_style": "modern-geography",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 18,
+  "voice": {
+   "provider": "auto",
+   "continuous": true,
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_voice_id": "wfC9TpCSCTGAwxF7hSNi",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%"
+  },
+  "music": {
+   "enabled": false,
+   "bpm": 112,
+   "bed_db": -25,
+   "duck_db": -9
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 76
+  },
+  "colors": {
+   "priority": [
+    "cyprus",
+    "northern_cyprus",
+    "united_kingdom"
+   ],
+   "overrides": {
+    "greece": "primary",
+    "turkey": "primary"
+   }
+  }
+ },
+ "geo": {
+  "context": [
+   "CYP",
+   "CYN",
+   "CNM",
+   "ESB",
+   "WSB",
+   "TUR",
+   "GRC",
+   "SYR",
+   "LBN",
+   "ISR",
+   "PSX",
+   "JOR",
+   "EGY",
+   "IRQ",
+   "BGR",
+   "ITA",
+   "LBY",
+   "SAU",
+   "MKD",
+   "ALB"
+  ],
+  "features": [
+   {
+    "id": "cyprus",
+    "source": "natural_earth",
+    "adm0_a3": "CYP",
+    "label": [
+     32.98,
+     34.905
+    ]
+   },
+   {
+    "id": "northern_cyprus",
+    "source": "natural_earth",
+    "adm0_a3": "CYN",
+    "label": [
+     33.815,
+     35.346
+    ]
+   },
+   {
+    "id": "buffer_zone",
+    "source": "osm",
+    "osm": "R3263909",
+    "nominatim": "United Nations Buffer Zone, Cyprus",
+    "color": "un_buffer_zone",
+    "name": "UN Buffer Zone",
+    "label": [
+     33.05,
+     35.12
+    ]
+   },
+   {
+    "id": "akrotiri",
+    "source": "natural_earth",
+    "adm0_a3": "WSB",
+    "color": "united_kingdom",
+    "label": [
+     32.936,
+     34.637
+    ]
+   },
+   {
+    "id": "dhekelia",
+    "source": "natural_earth",
+    "adm0_a3": "ESB",
+    "color": "united_kingdom",
+    "label": [
+     33.7597,
+     35.0262
+    ]
+   },
+   {
+    "id": "dhekelia_enclaves",
+    "source": "inline",
+    "color": "cyprus",
+    "name": "Ormideia & Xylotymbou enclaves",
+    "label": [
+     33.776,
+     34.983
+    ],
+    "_note": "Republic of Cyprus enclaves inside the Dhekelia SBA (NE 10m CYP small parts)",
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        33.78183,
+        34.976223
+       ],
+       [
+        33.780935,
+        34.976345
+       ],
+       [
+        33.780191,
+        34.979313
+       ],
+       [
+        33.77554,
+        34.980088
+       ],
+       [
+        33.770889,
+        34.980088
+       ],
+       [
+        33.769339,
+        34.983964
+       ],
+       [
+        33.765411,
+        34.985566
+       ],
+       [
+        33.75921,
+        34.988666
+       ],
+       [
+        33.761484,
+        34.990268
+       ],
+       [
+        33.766135,
+        34.990268
+       ],
+       [
+        33.77399,
+        34.988666
+       ],
+       [
+        33.777917,
+        34.984687
+       ],
+       [
+        33.782568,
+        34.984687
+       ],
+       [
+        33.786495,
+        34.984687
+       ],
+       [
+        33.791146,
+        34.982414
+       ],
+       [
+        33.79435,
+        34.977763
+       ],
+       [
+        33.7928,
+        34.977763
+       ],
+       [
+        33.788046,
+        34.976988
+       ],
+       [
+        33.784945,
+        34.976212
+       ],
+       [
+        33.78183,
+        34.976223
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        33.742792,
+        35.001233
+       ],
+       [
+        33.739702,
+        35.002576
+       ],
+       [
+        33.738761,
+        35.005264
+       ],
+       [
+        33.740239,
+        35.010101
+       ],
+       [
+        33.741314,
+        35.013729
+       ],
+       [
+        33.746151,
+        35.015207
+       ],
+       [
+        33.752063,
+        35.0144
+       ],
+       [
+        33.752063,
+        35.004323
+       ],
+       [
+        33.746689,
+        35.002711
+       ],
+       [
+        33.742792,
+        35.001233
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "island_ottoman",
+    "source": "inline",
+    "country": "ottoman_empire",
+    "clip_to": [
+     "CYP",
+     "CYN",
+     "CNM",
+     "ESB",
+     "WSB"
+    ],
+    "label": [
+     33.0,
+     34.95
+    ],
+    "_note": "Whole island (union of NE Cyprus units) in Ottoman colors, 1571-1878",
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.15,
+       34.45
+      ],
+      [
+       34.75,
+       34.45
+      ],
+      [
+       34.75,
+       35.78
+      ],
+      [
+       32.15,
+       35.78
+      ],
+      [
+       32.15,
+       34.45
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "island_1960",
+    "source": "inline",
+    "country": "cyprus",
+    "clip_to": [
+     "CYP",
+     "CYN",
+     "CNM",
+     "ESB",
+     "WSB"
+    ],
+    "label": [
+     33.0,
+     34.95
+    ],
+    "_note": "Whole island as the 1960 Republic of Cyprus",
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.15,
+       34.45
+      ],
+      [
+       34.75,
+       34.45
+      ],
+      [
+       34.75,
+       35.78
+      ],
+      [
+       32.15,
+       35.78
+      ],
+      [
+       32.15,
+       34.45
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "narration": "Cyprus looks like one simple island. But it's actually split into four pieces, and its capital has a wall running straight through it.",
+   "min_duration_s": 7.0,
+   "tail_s": 0.4,
+   "show_context_borders": false,
+   "transition_sfx": null,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      31.2,
+      36.4
+     ],
+     "zoom": 4.6,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 2.3,
+     "center": [
+      33.3,
+      35.12
+     ],
+     "zoom": 8.15,
+     "pitch": 16,
+     "bearing": -2,
+     "easing": "easeOutQuart"
+    },
+    {
+     "at_word": "capital",
+     "center": [
+      33.33,
+      35.15
+     ],
+     "zoom": 8.6,
+     "pitch": 22,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 12.0,
+     "center": [
+      33.35,
+      35.16
+     ],
+     "zoom": 8.75,
+     "pitch": 24,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "cyprus",
+     "style": "tint",
+     "at_word": "actually"
+    },
+    {
+     "feature": "northern_cyprus",
+     "style": "tint",
+     "at_word": "split"
+    },
+    {
+     "feature": "buffer_zone",
+     "style": "tint",
+     "at_word": "into"
+    },
+    {
+     "feature": "akrotiri",
+     "style": "tint",
+     "at_word": "four"
+    },
+    {
+     "feature": "dhekelia",
+     "style": "tint",
+     "at_word": "four"
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.15,
+     "accent": "CYPRUS",
+     "text": "Europe's Strangest Island",
+     "y_pct": 15,
+     "size": 66,
+     "until_word": "actually"
+    },
+    {
+     "type": "Counter",
+     "label": "pieces",
+     "y_pct": 14,
+     "at_word": "actually",
+     "sfx": null,
+     "steps": [
+      {
+       "at_word": "actually",
+       "value": 1
+      },
+      {
+       "at_word": "split",
+       "value": 2
+      },
+      {
+       "at_word": "into",
+       "value": 3
+      },
+      {
+       "at_word": "four",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "capital",
+     "at": [
+      33.3642,
+      35.1725
+     ],
+     "label": "Nicosia",
+     "label_size": 44,
+     "size": 0.85
+    },
+    {
+     "type": "CalloutArrow",
+     "at_word": "wall",
+     "from_pct": [
+      72,
+      30
+     ],
+     "to": [
+      33.3642,
+      35.1725
+     ],
+     "curve": -0.3,
+     "label": "Split in two",
+     "gap": 18
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "mode": "parchment",
+   "mode_at": [
+    {
+     "at_word": "Greek",
+     "mode": "cutaway"
+    }
+   ],
+   "transition": "dip",
+   "narration": "For three hundred years, Cyprus was Ottoman. In eighteen seventy-eight, Britain took over, until independence in nineteen sixty. Greek and Turkish Cypriots now shared one fragile republic.",
+   "min_duration_s": 11.0,
+   "tail_s": 0.4,
+   "cutaway": {
+    "backdrop": "village",
+    "panels": 1,
+    "start_panel": 0,
+    "drift": 10
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      33.25,
+      35.05
+     ],
+     "zoom": 7.7,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Greek",
+     "center": [
+      33.3,
+      35.1
+     ],
+     "zoom": 8.1,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "island_ottoman",
+     "t": 0.05
+    }
+   ],
+   "elements": [
+    {
+     "type": "DateStamp",
+     "text": "1571",
+     "t": 0.1,
+     "until_word": "eighteen",
+     "y_pct": 13
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      33.2,
+      35.6
+     ],
+     "text": "Ottoman Cyprus",
+     "date": "1571–1878",
+     "at_word": "Ottoman",
+     "until_word": "eighteen",
+     "size": 56
+    },
+    {
+     "type": "DateStamp",
+     "text": "1878",
+     "at_word": "eighteen",
+     "until_word": "independence",
+     "y_pct": 13
+    },
+    {
+     "type": "TerritoryConquestWipe",
+     "feature": "island_ottoman",
+     "from": "ottoman_empire",
+     "to": "british_empire",
+     "at_word": "Britain",
+     "duration_s": 1.4,
+     "direction_deg": 180,
+     "until_word": "independence"
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      33.2,
+      35.6
+     ],
+     "text": "British Cyprus",
+     "date": "1878",
+     "at_word": "Britain",
+     "until_word": "independence",
+     "size": 56,
+     "sfx": null
+    },
+    {
+     "type": "TerritoryConquestWipe",
+     "feature": "island_ottoman",
+     "from": "british_empire",
+     "to": "cyprus",
+     "at_word": "independence",
+     "duration_s": 1.2,
+     "direction_deg": 0,
+     "until_word": "Greek"
+    },
+    {
+     "type": "DateStamp",
+     "text": "1960",
+     "at_word": "independence",
+     "until_word": "Greek",
+     "y_pct": 13
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      33.3642,
+      35.1725
+     ],
+     "text": "Nicosia",
+     "date": "1960",
+     "pin": true,
+     "at_word": "independence",
+     "until_word": "Greek",
+     "size": 54,
+     "sfx": null
+    },
+    {
+     "type": "CharacterPuppet",
+     "speaker": "greek_cypriot",
+     "country": "greece",
+     "at_pct": [
+      30,
+      70
+     ],
+     "scale": 1.6,
+     "facing": "right",
+     "headwear": "modern_suit",
+     "hair": "short",
+     "hair_color": "#2B1B10",
+     "expression": "happy",
+     "pose": "wave",
+     "at_word": "Greek",
+     "enter": "slide"
+    },
+    {
+     "type": "CharacterPuppet",
+     "speaker": "turkish_cypriot",
+     "country": "turkey",
+     "at_pct": [
+      70,
+      70
+     ],
+     "scale": 1.6,
+     "facing": "left",
+     "headwear": "modern_suit",
+     "hair": "short",
+     "hair_color": "#1A1410",
+     "beard": true,
+     "expression": "happy",
+     "pose": "wave",
+     "at_word": "Turkish",
+     "enter": "slide"
+    },
+    {
+     "type": "Label",
+     "at_pct": [
+      30,
+      34
+     ],
+     "text": "Greek Cypriots",
+     "size": 50,
+     "at_word": "Greek",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_pct": [
+      70,
+      40
+     ],
+     "text": "Turkish Cypriots",
+     "size": 50,
+     "at_word": "Turkish",
+     "sfx": null
+    },
+    {
+     "type": "HookBigStat",
+     "big": "77% · 18%",
+     "text": "one fragile republic",
+     "at_word": "fragile",
+     "y_pct": 18,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "id": "invasion",
+   "mode": "dark_cutaway",
+   "narration": "But in nineteen seventy-four, a coup backed by Greece's military junta triggered a Turkish invasion. Turkey seized the north, about thirty-seven percent of the island.",
+   "min_duration_s": 10.0,
+   "tail_s": 0.4,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      33.3,
+      35.55
+     ],
+     "zoom": 7.35,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "seized",
+     "center": [
+      33.35,
+      35.2
+     ],
+     "zoom": 7.9,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 14.0,
+     "center": [
+      33.35,
+      35.2
+     ],
+     "zoom": 8.0,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "island_1960",
+     "style": "hatch",
+     "t": 0,
+     "lift": 10
+    }
+   ],
+   "elements": [
+    {
+     "type": "DateStamp",
+     "text": "1974",
+     "t": 0.1,
+     "y_pct": 13,
+     "until_word": "seized"
+    },
+    {
+     "type": "Label",
+     "at_pct": [
+      76,
+      22
+     ],
+     "text": "Turkey",
+     "size": 56,
+     "at_word": "Turkish",
+     "sfx": null
+    },
+    {
+     "type": "TravelArc",
+     "variant": "military",
+     "from": [
+      33.0,
+      36.3
+     ],
+     "to": [
+      33.29,
+      35.36
+     ],
+     "height": 0.25,
+     "draw_s": 1.1,
+     "at_word": "invasion",
+     "until_word": "thirty"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "invasion",
+     "offset": 0.6,
+     "at": [
+      33.29,
+      35.345
+     ],
+     "label": "Kyrenia",
+     "label_size": 40,
+     "size": 0.8,
+     "until_word": "thirty"
+    },
+    {
+     "type": "TerritoryConquestWipe",
+     "feature": "northern_cyprus",
+     "from": "cyprus",
+     "to": "northern_cyprus",
+     "at_word": "seized",
+     "duration_s": 1.6,
+     "direction_deg": 90
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "thirty",
+     "at_pct": [
+      50,
+      16
+     ],
+     "value": 37,
+     "suffix": "%",
+     "label": "of the island taken",
+     "size": 70,
+     "color": "northern_cyprus"
+    }
+   ]
+  },
+  {
+   "id": "green_line",
+   "mode": "satellite",
+   "narration": "Between the two sides runs the Green Line, a United Nations buffer zone stretching a hundred and eighty kilometers. It cuts right through Nicosia, the last divided capital on Earth.",
+   "min_duration_s": 11.0,
+   "tail_s": 0.4,
+   "show_context_borders": false,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      33.3,
+      35.1
+     ],
+     "zoom": 8.2,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "stretching",
+     "center": [
+      33.3,
+      35.1
+     ],
+     "zoom": 8.4,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "linear"
+    },
+    {
+     "at_word": "Nicosia",
+     "center": [
+      33.362,
+      35.175
+     ],
+     "zoom": 13.4,
+     "pitch": 26,
+     "bearing": -6,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 16.0,
+     "center": [
+      33.362,
+      35.176
+     ],
+     "zoom": 13.8,
+     "pitch": 28,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "cyprus",
+     "style": "tint",
+     "t": 0,
+     "until_word": "cuts"
+    },
+    {
+     "feature": "northern_cyprus",
+     "style": "tint",
+     "t": 0,
+     "until_word": "cuts"
+    },
+    {
+     "feature": "buffer_zone",
+     "style": "highlight",
+     "at_word": "Green"
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at_word": "Green",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "THE GREEN LINE",
+     "size": 64,
+     "text_color": "#4FC3F7",
+     "until_word": "hundred",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "hundred",
+     "at_pct": [
+      50,
+      16
+     ],
+     "value": 180,
+     "suffix": " km",
+     "label": "UN buffer zone",
+     "size": 66,
+     "color": "un_buffer_zone",
+     "until_word": "Nicosia",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Nicosia",
+     "offset": 0.9,
+     "at": [
+      33.3605,
+      35.1745
+     ],
+     "label": "Nicosia",
+     "label_size": 44,
+     "size": 0.85
+    },
+    {
+     "type": "Label",
+     "at_word": "last",
+     "at_pct": [
+      50,
+      33
+     ],
+     "text": "Northern Cyprus",
+     "size": 46,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "last",
+     "at_pct": [
+      50,
+      66
+     ],
+     "text": "Republic of Cyprus",
+     "size": 46,
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "last",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "Last divided capital",
+     "label": "split since 1974",
+     "size": 56
+    }
+   ]
+  },
+  {
+   "id": "varosha",
+   "mode": "satellite",
+   "narration": "On the east coast, the beach resort of Varosha was fenced off in nineteen seventy-four. Its hotels have stood empty ever since: a ghost town by the sea.",
+   "min_duration_s": 9.0,
+   "tail_s": 0.4,
+   "show_context_borders": false,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      33.9,
+      35.15
+     ],
+     "zoom": 10.2,
+     "pitch": 12,
+     "bearing": 0
+    },
+    {
+     "at_word": "Varosha",
+     "center": [
+      33.962,
+      35.102
+     ],
+     "zoom": 14.3,
+     "pitch": 28,
+     "bearing": -12,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 13.0,
+     "center": [
+      33.963,
+      35.101
+     ],
+     "zoom": 14.8,
+     "pitch": 30,
+     "bearing": -4,
+     "easing": "linear"
+    }
+   ],
+   "layers": [],
+   "elements": [
+    {
+     "type": "HotspotPin",
+     "at_word": "Varosha",
+     "at": [
+      33.9635,
+      35.103
+     ],
+     "label": "Varosha",
+     "label_size": 46,
+     "size": 0.9
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "fenced",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "Fenced off since 1974",
+     "label": "Famagusta, Northern Cyprus",
+     "size": 54,
+     "until_word": "ghost",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "ghost",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "GHOST TOWN",
+     "size": 72,
+     "text_color": "#FFE600"
+    }
+   ]
+  },
+  {
+   "id": "british_bases",
+   "mode": "dark_cutaway",
+   "narration": "And Britain never fully left. Akrotiri and Dhekelia are still British territory, and inside Dhekelia sit two Cypriot villages, completely surrounded by a British base.",
+   "min_duration_s": 10.0,
+   "tail_s": 0.4,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      33.3,
+      34.88
+     ],
+     "zoom": 8.5,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Dhekelia",
+     "center": [
+      33.32,
+      34.88
+     ],
+     "zoom": 8.6,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    },
+    {
+     "at_word": "inside",
+     "center": [
+      33.765,
+      35.0
+     ],
+     "zoom": 11.7,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 14.0,
+     "center": [
+      33.765,
+      35.0
+     ],
+     "zoom": 11.85,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "cyprus",
+     "style": "hatch",
+     "t": 0,
+     "lift": 8
+    },
+    {
+     "feature": "akrotiri",
+     "style": "hatch",
+     "at_word": "Akrotiri",
+     "lift": 14
+    },
+    {
+     "feature": "dhekelia",
+     "style": "hatch",
+     "at_word": "Dhekelia",
+     "lift": 14
+    },
+    {
+     "feature": "dhekelia_enclaves",
+     "style": "hatch",
+     "at_word": "villages",
+     "lift": 20
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at_word": "Akrotiri",
+     "at": [
+      32.9,
+      34.52
+     ],
+     "text": "Akrotiri",
+     "size": 46,
+     "until_word": "inside",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Dhekelia",
+     "at": [
+      33.71,
+      35.09
+     ],
+     "text": "Dhekelia",
+     "size": 46,
+     "until_word": "inside",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "British",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "UK Sovereign Bases",
+     "label": "254 km² (98 sq mi)",
+     "size": 56,
+     "color": "united_kingdom",
+     "until_word": "inside",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "villages",
+     "at": [
+      33.776,
+      34.983
+     ],
+     "label": "Ormideia",
+     "label_size": 40,
+     "size": 0.6,
+     "label_dy": 150
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "villages",
+     "offset": 0.3,
+     "at": [
+      33.745,
+      35.008
+     ],
+     "label": "Xylotymbou",
+     "label_size": 40,
+     "size": 0.6
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "surrounded",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "Enclaves",
+     "label": "Cyprus inside Britain inside Cyprus",
+     "size": 62
+    }
+   ]
+  },
+  {
+   "id": "finale",
+   "mode": "satellite",
+   "narration": "Officially, the whole island joined the EU in two thousand four. But in the north, EU law is switched off, and only Turkey recognises it as a country. One island, four pieces.",
+   "min_duration_s": 10.0,
+   "tail_s": 1.2,
+   "show_context_borders": false,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      33.3,
+      35.1
+     ],
+     "zoom": 8.0,
+     "pitch": 12,
+     "bearing": 0
+    },
+    {
+     "at_word": "north",
+     "center": [
+      33.45,
+      35.25
+     ],
+     "zoom": 8.4,
+     "pitch": 18,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "One",
+     "center": [
+      33.3,
+      35.12
+     ],
+     "zoom": 8.05,
+     "pitch": 16,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 16.0,
+     "center": [
+      33.3,
+      35.12
+     ],
+     "zoom": 8.15,
+     "pitch": 18,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "cyprus",
+     "style": "tint",
+     "t": 0
+    },
+    {
+     "feature": "northern_cyprus",
+     "style": "tint",
+     "t": 0
+    },
+    {
+     "feature": "buffer_zone",
+     "style": "tint",
+     "t": 0
+    },
+    {
+     "feature": "akrotiri",
+     "style": "tint",
+     "t": 0
+    },
+    {
+     "feature": "dhekelia",
+     "style": "tint",
+     "t": 0
+    },
+    {
+     "feature": "northern_cyprus",
+     "style": "highlight",
+     "at_word": "north",
+     "until_word": "One"
+    }
+   ],
+   "elements": [
+    {
+     "type": "StatBadge",
+     "at_word": "EU",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "EU member since 2004",
+     "label": "the whole island, on paper",
+     "size": 56,
+     "until_word": "north",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "switched",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "EU law: suspended",
+     "label": "in the north",
+     "size": 56,
+     "until_word": "only",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "only",
+     "at_pct": [
+      50,
+      16
+     ],
+     "value": 1,
+     "suffix": " country",
+     "label": "recognises Northern Cyprus",
+     "size": 64,
+     "until_word": "One",
+     "color": "northern_cyprus"
+    },
+    {
+     "type": "HookTitle",
+     "at_word": "One",
+     "accent": "1 island",
+     "text": "4 pieces",
+     "y_pct": 15,
+     "size": 70
+    }
+   ]
+  }
+ ]
+}

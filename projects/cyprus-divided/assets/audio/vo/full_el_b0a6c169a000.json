@@ -1,0 +1,952 @@
+[
+ {
+  "word": "Cyprus",
+  "start": 0.0,
+  "end": 0.48
+ },
+ {
+  "word": "looks",
+  "start": 0.56,
+  "end": 0.72
+ },
+ {
+  "word": "like",
+  "start": 0.8,
+  "end": 0.96
+ },
+ {
+  "word": "one",
+  "start": 1.12,
+  "end": 1.28
+ },
+ {
+  "word": "simple",
+  "start": 1.44,
+  "end": 1.76
+ },
+ {
+  "word": "island.",
+  "start": 1.84,
+  "end": 2.56
+ },
+ {
+  "word": "But",
+  "start": 2.6,
+  "end": 2.64
+ },
+ {
+  "word": "it's",
+  "start": 2.68,
+  "end": 2.8
+ },
+ {
+  "word": "actually",
+  "start": 2.96,
+  "end": 3.12
+ },
+ {
+  "word": "split",
+  "start": 3.2,
+  "end": 3.52
+ },
+ {
+  "word": "into",
+  "start": 3.6,
+  "end": 3.84
+ },
+ {
+  "word": "four",
+  "start": 4.0,
+  "end": 4.16
+ },
+ {
+  "word": "pieces,",
+  "start": 4.32,
+  "end": 5.04
+ },
+ {
+  "word": "and",
+  "start": 5.08,
+  "end": 5.12
+ },
+ {
+  "word": "its",
+  "start": 5.2,
+  "end": 5.28
+ },
+ {
+  "word": "capital",
+  "start": 5.36,
+  "end": 5.76
+ },
+ {
+  "word": "has",
+  "start": 5.84,
+  "end": 6.0
+ },
+ {
+  "word": "a",
+  "start": 6.08,
+  "end": 6.16
+ },
+ {
+  "word": "wall",
+  "start": 6.32,
+  "end": 6.48
+ },
+ {
+  "word": "running",
+  "start": 6.56,
+  "end": 6.8
+ },
+ {
+  "word": "straight",
+  "start": 6.88,
+  "end": 7.28
+ },
+ {
+  "word": "through",
+  "start": 7.4,
+  "end": 7.52
+ },
+ {
+  "word": "it.",
+  "start": 7.6,
+  "end": 8.16
+ },
+ {
+  "word": "For",
+  "start": 8.28,
+  "end": 8.4
+ },
+ {
+  "word": "three",
+  "start": 8.52,
+  "end": 8.64
+ },
+ {
+  "word": "hundred",
+  "start": 8.72,
+  "end": 8.96
+ },
+ {
+  "word": "years,",
+  "start": 9.04,
+  "end": 9.52
+ },
+ {
+  "word": "Cyprus",
+  "start": 9.6,
+  "end": 10.08
+ },
+ {
+  "word": "was",
+  "start": 10.16,
+  "end": 10.32
+ },
+ {
+  "word": "Ottoman.",
+  "start": 10.4,
+  "end": 11.28
+ },
+ {
+  "word": "In",
+  "start": 11.32,
+  "end": 11.36
+ },
+ {
+  "word": "eighteen",
+  "start": 11.44,
+  "end": 11.6
+ },
+ {
+  "word": "seventy-eight,",
+  "start": 11.76,
+  "end": 12.48
+ },
+ {
+  "word": "Britain",
+  "start": 12.68,
+  "end": 12.88
+ },
+ {
+  "word": "took",
+  "start": 12.96,
+  "end": 13.04
+ },
+ {
+  "word": "over,",
+  "start": 13.12,
+  "end": 13.52
+ },
+ {
+  "word": "until",
+  "start": 13.64,
+  "end": 13.76
+ },
+ {
+  "word": "independence",
+  "start": 13.84,
+  "end": 14.48
+ },
+ {
+  "word": "in",
+  "start": 14.56,
+  "end": 14.64
+ },
+ {
+  "word": "nineteen",
+  "start": 14.72,
+  "end": 15.08
+ },
+ {
+  "word": "sixty.",
+  "start": 15.2,
+  "end": 16.0
+ },
+ {
+  "word": "Greek",
+  "start": 16.08,
+  "end": 16.4
+ },
+ {
+  "word": "and",
+  "start": 16.48,
+  "end": 16.56
+ },
+ {
+  "word": "Turkish",
+  "start": 16.64,
+  "end": 17.04
+ },
+ {
+  "word": "Cypriots",
+  "start": 17.08,
+  "end": 17.6
+ },
+ {
+  "word": "now",
+  "start": 17.68,
+  "end": 17.92
+ },
+ {
+  "word": "shared",
+  "start": 18.12,
+  "end": 18.32
+ },
+ {
+  "word": "one",
+  "start": 18.4,
+  "end": 18.64
+ },
+ {
+  "word": "fragile",
+  "start": 18.72,
+  "end": 19.12
+ },
+ {
+  "word": "republic.",
+  "start": 19.2,
+  "end": 20.08
+ },
+ {
+  "word": "But",
+  "start": 20.16,
+  "end": 20.24
+ },
+ {
+  "word": "in",
+  "start": 20.28,
+  "end": 20.32
+ },
+ {
+  "word": "nineteen",
+  "start": 20.4,
+  "end": 20.64
+ },
+ {
+  "word": "seventy-four,",
+  "start": 20.72,
+  "end": 21.653
+ },
+ {
+  "word": "a",
+  "start": 21.707,
+  "end": 21.76
+ },
+ {
+  "word": "coup",
+  "start": 21.8,
+  "end": 22.16
+ },
+ {
+  "word": "backed",
+  "start": 22.24,
+  "end": 22.4
+ },
+ {
+  "word": "by",
+  "start": 22.48,
+  "end": 22.56
+ },
+ {
+  "word": "Greece's",
+  "start": 22.64,
+  "end": 23.04
+ },
+ {
+  "word": "military",
+  "start": 23.173,
+  "end": 23.44
+ },
+ {
+  "word": "junta",
+  "start": 23.52,
+  "end": 23.92
+ },
+ {
+  "word": "triggered",
+  "start": 24.08,
+  "end": 24.4
+ },
+ {
+  "word": "a",
+  "start": 24.48,
+  "end": 24.56
+ },
+ {
+  "word": "Turkish",
+  "start": 24.64,
+  "end": 24.96
+ },
+ {
+  "word": "invasion.",
+  "start": 25.04,
+  "end": 26.0
+ },
+ {
+  "word": "Turkey",
+  "start": 26.24,
+  "end": 26.48
+ },
+ {
+  "word": "seized",
+  "start": 26.56,
+  "end": 26.8
+ },
+ {
+  "word": "the",
+  "start": 26.88,
+  "end": 26.96
+ },
+ {
+  "word": "north,",
+  "start": 27.04,
+  "end": 27.52
+ },
+ {
+  "word": "about",
+  "start": 27.68,
+  "end": 27.84
+ },
+ {
+  "word": "thirty-seven",
+  "start": 27.92,
+  "end": 28.48
+ },
+ {
+  "word": "percent",
+  "start": 28.56,
+  "end": 28.96
+ },
+ {
+  "word": "of",
+  "start": 29.0,
+  "end": 29.04
+ },
+ {
+  "word": "the",
+  "start": 29.12,
+  "end": 29.2
+ },
+ {
+  "word": "island.",
+  "start": 29.28,
+  "end": 30.08
+ },
+ {
+  "word": "Between",
+  "start": 30.16,
+  "end": 30.4
+ },
+ {
+  "word": "the",
+  "start": 30.48,
+  "end": 30.56
+ },
+ {
+  "word": "two",
+  "start": 30.64,
+  "end": 30.72
+ },
+ {
+  "word": "sides",
+  "start": 30.8,
+  "end": 31.2
+ },
+ {
+  "word": "runs",
+  "start": 31.28,
+  "end": 31.52
+ },
+ {
+  "word": "the",
+  "start": 31.6,
+  "end": 31.68
+ },
+ {
+  "word": "Green",
+  "start": 31.76,
+  "end": 32.0
+ },
+ {
+  "word": "Line,",
+  "start": 32.08,
+  "end": 32.64
+ },
+ {
+  "word": "a",
+  "start": 32.68,
+  "end": 32.72
+ },
+ {
+  "word": "United",
+  "start": 32.92,
+  "end": 33.12
+ },
+ {
+  "word": "Nations",
+  "start": 33.2,
+  "end": 33.52
+ },
+ {
+  "word": "buffer",
+  "start": 33.6,
+  "end": 33.84
+ },
+ {
+  "word": "zone",
+  "start": 33.92,
+  "end": 34.16
+ },
+ {
+  "word": "stretching",
+  "start": 34.24,
+  "end": 34.56
+ },
+ {
+  "word": "a",
+  "start": 34.64,
+  "end": 34.72
+ },
+ {
+  "word": "hundred",
+  "start": 34.76,
+  "end": 35.04
+ },
+ {
+  "word": "and",
+  "start": 35.12,
+  "end": 35.2
+ },
+ {
+  "word": "eighty",
+  "start": 35.28,
+  "end": 35.52
+ },
+ {
+  "word": "kilometers.",
+  "start": 35.6,
+  "end": 36.56
+ },
+ {
+  "word": "It",
+  "start": 36.64,
+  "end": 36.72
+ },
+ {
+  "word": "cuts",
+  "start": 36.88,
+  "end": 37.04
+ },
+ {
+  "word": "right",
+  "start": 37.12,
+  "end": 37.36
+ },
+ {
+  "word": "through",
+  "start": 37.48,
+  "end": 37.6
+ },
+ {
+  "word": "Nicosia,",
+  "start": 37.64,
+  "end": 38.48
+ },
+ {
+  "word": "the",
+  "start": 38.52,
+  "end": 38.56
+ },
+ {
+  "word": "last",
+  "start": 38.64,
+  "end": 38.96
+ },
+ {
+  "word": "divided",
+  "start": 39.04,
+  "end": 39.44
+ },
+ {
+  "word": "capital",
+  "start": 39.52,
+  "end": 39.92
+ },
+ {
+  "word": "on",
+  "start": 40.08,
+  "end": 40.16
+ },
+ {
+  "word": "Earth.",
+  "start": 40.24,
+  "end": 41.04
+ },
+ {
+  "word": "On",
+  "start": 41.12,
+  "end": 41.2
+ },
+ {
+  "word": "the",
+  "start": 41.24,
+  "end": 41.28
+ },
+ {
+  "word": "east",
+  "start": 41.36,
+  "end": 41.52
+ },
+ {
+  "word": "coast,",
+  "start": 41.6,
+  "end": 42.08
+ },
+ {
+  "word": "the",
+  "start": 42.12,
+  "end": 42.16
+ },
+ {
+  "word": "beach",
+  "start": 42.24,
+  "end": 42.4
+ },
+ {
+  "word": "resort",
+  "start": 42.48,
+  "end": 42.8
+ },
+ {
+  "word": "of",
+  "start": 42.84,
+  "end": 42.88
+ },
+ {
+  "word": "Varosha",
+  "start": 43.0,
+  "end": 43.44
+ },
+ {
+  "word": "was",
+  "start": 43.56,
+  "end": 43.68
+ },
+ {
+  "word": "fenced",
+  "start": 43.787,
+  "end": 44.0
+ },
+ {
+  "word": "off",
+  "start": 44.08,
+  "end": 44.24
+ },
+ {
+  "word": "in",
+  "start": 44.32,
+  "end": 44.4
+ },
+ {
+  "word": "nineteen",
+  "start": 44.44,
+  "end": 44.72
+ },
+ {
+  "word": "seventy-four.",
+  "start": 44.8,
+  "end": 45.92
+ },
+ {
+  "word": "Its",
+  "start": 46.0,
+  "end": 46.08
+ },
+ {
+  "word": "hotels",
+  "start": 46.16,
+  "end": 46.56
+ },
+ {
+  "word": "have",
+  "start": 46.6,
+  "end": 46.64
+ },
+ {
+  "word": "stood",
+  "start": 46.72,
+  "end": 46.88
+ },
+ {
+  "word": "empty",
+  "start": 46.96,
+  "end": 47.36
+ },
+ {
+  "word": "ever",
+  "start": 47.44,
+  "end": 47.6
+ },
+ {
+  "word": "since:",
+  "start": 47.68,
+  "end": 48.32
+ },
+ {
+  "word": "a",
+  "start": 48.36,
+  "end": 48.4
+ },
+ {
+  "word": "ghost",
+  "start": 48.56,
+  "end": 48.8
+ },
+ {
+  "word": "town",
+  "start": 48.96,
+  "end": 49.12
+ },
+ {
+  "word": "by",
+  "start": 49.2,
+  "end": 49.28
+ },
+ {
+  "word": "the",
+  "start": 49.32,
+  "end": 49.36
+ },
+ {
+  "word": "sea.",
+  "start": 49.44,
+  "end": 50.16
+ },
+ {
+  "word": "And",
+  "start": 50.24,
+  "end": 50.32
+ },
+ {
+  "word": "Britain",
+  "start": 50.4,
+  "end": 50.8
+ },
+ {
+  "word": "never",
+  "start": 50.88,
+  "end": 51.12
+ },
+ {
+  "word": "fully",
+  "start": 51.28,
+  "end": 51.52
+ },
+ {
+  "word": "left.",
+  "start": 51.6,
+  "end": 52.32
+ },
+ {
+  "word": "Akrotiri",
+  "start": 52.4,
+  "end": 52.96
+ },
+ {
+  "word": "and",
+  "start": 53.0,
+  "end": 53.04
+ },
+ {
+  "word": "Dhekelia",
+  "start": 53.08,
+  "end": 53.68
+ },
+ {
+  "word": "are",
+  "start": 53.76,
+  "end": 53.84
+ },
+ {
+  "word": "still",
+  "start": 54.0,
+  "end": 54.16
+ },
+ {
+  "word": "British",
+  "start": 54.24,
+  "end": 54.56
+ },
+ {
+  "word": "territory,",
+  "start": 54.64,
+  "end": 55.36
+ },
+ {
+  "word": "and",
+  "start": 55.44,
+  "end": 55.52
+ },
+ {
+  "word": "inside",
+  "start": 55.72,
+  "end": 55.92
+ },
+ {
+  "word": "Dhekelia",
+  "start": 55.973,
+  "end": 56.4
+ },
+ {
+  "word": "sit",
+  "start": 56.48,
+  "end": 56.72
+ },
+ {
+  "word": "two",
+  "start": 56.8,
+  "end": 56.96
+ },
+ {
+  "word": "Cypriot",
+  "start": 57.12,
+  "end": 57.52
+ },
+ {
+  "word": "villages,",
+  "start": 57.56,
+  "end": 58.16
+ },
+ {
+  "word": "completely",
+  "start": 58.28,
+  "end": 58.8
+ },
+ {
+  "word": "surrounded",
+  "start": 58.88,
+  "end": 59.36
+ },
+ {
+  "word": "by",
+  "start": 59.44,
+  "end": 59.52
+ },
+ {
+  "word": "a",
+  "start": 59.56,
+  "end": 59.6
+ },
+ {
+  "word": "British",
+  "start": 59.68,
+  "end": 60.0
+ },
+ {
+  "word": "base.",
+  "start": 60.08,
+  "end": 60.48
+ },
+ {
+  "word": "Officially,",
+  "start": 60.96,
+  "end": 61.68
+ },
+ {
+  "word": "the",
+  "start": 61.76,
+  "end": 61.84
+ },
+ {
+  "word": "whole",
+  "start": 61.96,
+  "end": 62.08
+ },
+ {
+  "word": "island",
+  "start": 62.16,
+  "end": 62.48
+ },
+ {
+  "word": "joined",
+  "start": 62.6,
+  "end": 62.72
+ },
+ {
+  "word": "the",
+  "start": 62.76,
+  "end": 62.8
+ },
+ {
+  "word": "EU",
+  "start": 62.88,
+  "end": 63.28
+ },
+ {
+  "word": "in",
+  "start": 63.36,
+  "end": 63.44
+ },
+ {
+  "word": "two",
+  "start": 63.52,
+  "end": 63.6
+ },
+ {
+  "word": "thousand",
+  "start": 63.68,
+  "end": 64.0
+ },
+ {
+  "word": "four.",
+  "start": 64.16,
+  "end": 64.72
+ },
+ {
+  "word": "But",
+  "start": 64.8,
+  "end": 64.84
+ },
+ {
+  "word": "in",
+  "start": 64.88,
+  "end": 64.96
+ },
+ {
+  "word": "the",
+  "start": 65.0,
+  "end": 65.04
+ },
+ {
+  "word": "north,",
+  "start": 65.12,
+  "end": 65.68
+ },
+ {
+  "word": "EU",
+  "start": 65.76,
+  "end": 66.08
+ },
+ {
+  "word": "law",
+  "start": 66.2,
+  "end": 66.32
+ },
+ {
+  "word": "is",
+  "start": 66.4,
+  "end": 66.56
+ },
+ {
+  "word": "switched",
+  "start": 66.68,
+  "end": 66.88
+ },
+ {
+  "word": "off,",
+  "start": 66.96,
+  "end": 67.36
+ },
+ {
+  "word": "and",
+  "start": 67.4,
+  "end": 67.44
+ },
+ {
+  "word": "only",
+  "start": 67.52,
+  "end": 67.68
+ },
+ {
+  "word": "Turkey",
+  "start": 67.76,
+  "end": 68.16
+ },
+ {
+  "word": "recognises",
+  "start": 68.24,
+  "end": 68.8
+ },
+ {
+  "word": "it",
+  "start": 68.88,
+  "end": 68.96
+ },
+ {
+  "word": "as",
+  "start": 69.04,
+  "end": 69.12
+ },
+ {
+  "word": "a",
+  "start": 69.16,
+  "end": 69.2
+ },
+ {
+  "word": "country.",
+  "start": 69.28,
+  "end": 70.16
+ },
+ {
+  "word": "One",
+  "start": 70.24,
+  "end": 70.32
+ },
+ {
+  "word": "island,",
+  "start": 70.4,
+  "end": 71.12
+ },
+ {
+  "word": "four",
+  "start": 71.2,
+  "end": 71.36
+ },
+ {
+  "word": "pieces.",
+  "start": 71.44,
+  "end": 72.24
+ }
+]

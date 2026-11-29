@@ -44,7 +44,8 @@
     "nyc_size_overlay": { "name": "NYC true-scale overlay", "fill": "#2A9BB0", "tint": "rgba(42, 155, 176, 0.55)", "border": "#FFFFFF", "glow": "rgba(120, 220, 240, 0.90)" },
     "highlight":        { "name": "Highlight yellow",       "fill": "#FFE600", "tint": "rgba(255, 230, 0, 0.55)",  "border": "#FFE600", "glow": "rgba(255, 230, 0, 0.90)" },
     "caspian_water":    { "name": "Caspian water body",     "fill": "#19C3E6", "tint": "rgba(25, 195, 230, 0.55)", "border": "#FFFFFF", "glow": "rgba(130, 235, 255, 0.90)" },
-    "zambezi_water":    { "name": "Zambezi river water",    "fill": "#19C3E6", "tint": "rgba(25, 195, 230, 0.55)", "border": "#FFFFFF", "glow": "rgba(130, 235, 255, 0.90)" }
+    "zambezi_water":    { "name": "Zambezi river water",    "fill": "#19C3E6", "tint": "rgba(25, 195, 230, 0.55)", "border": "#FFFFFF", "glow": "rgba(130, 235, 255, 0.90)" },
+    "un_buffer_zone":   { "name": "UN buffer zone (Green Line)", "fill": "#4FC3F7", "tint": "rgba(79, 195, 247, 0.55)", "border": "#FFFFFF", "glow": "rgba(150, 225, 255, 0.90)" }
   },
   "sovereign_codes": {
     "ESP": "spain",
