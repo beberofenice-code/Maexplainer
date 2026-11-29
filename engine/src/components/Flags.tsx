@@ -153,7 +153,16 @@ export const NationFlagArt: React.FC<{ nation: string; colors: string[] }> = ({ 
     case "france":
       return <FlagArt code="FR" />;
     case "spain":
+    case "spanish_empire":
       return <FlagArt code="ES" />;
+    case "haiti":
+      return (
+        <g>
+          <rect width="60" height="20" fill="#00209F" />
+          <rect y="20" width="60" height="20" fill="#D21034" />
+          <rect x="22" y="13" width="16" height="14" fill="#FFFFFF" />
+        </g>
+      );
     case "portugal":
       return <FlagArt code="PT" />;
     case "united_states":

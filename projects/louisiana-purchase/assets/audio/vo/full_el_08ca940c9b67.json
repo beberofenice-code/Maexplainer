@@ -1,0 +1,787 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "word": "1803,",
+  "start": 0.16,
+  "end": 1.12
+ },
+ {
+  "word": "America",
+  "start": 1.72,
+  "end": 2.0
+ },
+ {
+  "word": "doubled",
+  "start": 2.16,
+  "end": 2.48
+ },
+ {
+  "word": "in",
+  "start": 2.52,
+  "end": 2.56
+ },
+ {
+  "word": "size",
+  "start": 2.72,
+  "end": 3.04
+ },
+ {
+  "word": "overnight.",
+  "start": 3.2,
+  "end": 3.84
+ },
+ {
+  "word": "The",
+  "start": 4.16,
+  "end": 4.24
+ },
+ {
+  "word": "price?",
+  "start": 4.32,
+  "end": 4.96
+ },
+ {
+  "word": "Fifteen",
+  "start": 5.2,
+  "end": 5.68
+ },
+ {
+  "word": "million",
+  "start": 5.92,
+  "end": 6.16
+ },
+ {
+  "word": "dollars.",
+  "start": 6.24,
+  "end": 6.72
+ },
+ {
+  "word": "About",
+  "start": 7.12,
+  "end": 7.44
+ },
+ {
+  "word": "three",
+  "start": 7.52,
+  "end": 7.6
+ },
+ {
+  "word": "cents",
+  "start": 7.68,
+  "end": 7.92
+ },
+ {
+  "word": "an",
+  "start": 7.96,
+  "end": 8.0
+ },
+ {
+  "word": "acre.",
+  "start": 8.08,
+  "end": 8.4
+ },
+ {
+  "word": "Rewind",
+  "start": 8.96,
+  "end": 9.44
+ },
+ {
+  "word": "to",
+  "start": 9.52,
+  "end": 9.6
+ },
+ {
+  "word": "1800.",
+  "start": 9.72,
+  "end": 10.88
+ },
+ {
+  "word": "Spain",
+  "start": 11.12,
+  "end": 11.36
+ },
+ {
+  "word": "secretly",
+  "start": 11.52,
+  "end": 11.92
+ },
+ {
+  "word": "handed",
+  "start": 12.08,
+  "end": 12.32
+ },
+ {
+  "word": "Louisiana",
+  "start": 12.48,
+  "end": 12.96
+ },
+ {
+  "word": "back",
+  "start": 13.04,
+  "end": 13.2
+ },
+ {
+  "word": "to",
+  "start": 13.24,
+  "end": 13.28
+ },
+ {
+  "word": "France.",
+  "start": 13.36,
+  "end": 13.84
+ },
+ {
+  "word": "So",
+  "start": 14.24,
+  "end": 14.4
+ },
+ {
+  "word": "Napoleon",
+  "start": 14.44,
+  "end": 14.96
+ },
+ {
+  "word": "says:",
+  "start": 15.12,
+  "end": 15.48
+ },
+ {
+  "word": "Ah,",
+  "start": 15.68,
+  "end": 16.16
+ },
+ {
+  "word": "my",
+  "start": 16.32,
+  "end": 16.4
+ },
+ {
+  "word": "American",
+  "start": 16.48,
+  "end": 17.04
+ },
+ {
+  "word": "empire!",
+  "start": 17.12,
+  "end": 17.76
+ },
+ {
+  "word": "That",
+  "start": 18.24,
+  "end": 18.56
+ },
+ {
+  "word": "terrified",
+  "start": 18.64,
+  "end": 19.2
+ },
+ {
+  "word": "Thomas",
+  "start": 19.28,
+  "end": 19.52
+ },
+ {
+  "word": "Jefferson.",
+  "start": 19.6,
+  "end": 20.16
+ },
+ {
+  "word": "Whoever",
+  "start": 20.56,
+  "end": 20.96
+ },
+ {
+  "word": "held",
+  "start": 21.04,
+  "end": 21.2
+ },
+ {
+  "word": "New",
+  "start": 21.28,
+  "end": 21.36
+ },
+ {
+  "word": "Orleans",
+  "start": 21.44,
+  "end": 21.84
+ },
+ {
+  "word": "controlled",
+  "start": 22.0,
+  "end": 22.4
+ },
+ {
+  "word": "the",
+  "start": 22.44,
+  "end": 22.48
+ },
+ {
+  "word": "Mississippi,",
+  "start": 22.56,
+  "end": 23.52
+ },
+ {
+  "word": "America's",
+  "start": 23.6,
+  "end": 24.08
+ },
+ {
+  "word": "trade",
+  "start": 24.16,
+  "end": 24.4
+ },
+ {
+  "word": "highway.",
+  "start": 24.48,
+  "end": 24.88
+ },
+ {
+  "word": "So",
+  "start": 25.36,
+  "end": 25.44
+ },
+ {
+  "word": "he",
+  "start": 25.52,
+  "end": 25.6
+ },
+ {
+  "word": "offered",
+  "start": 25.68,
+  "end": 26.08
+ },
+ {
+  "word": "ten",
+  "start": 26.2,
+  "end": 26.32
+ },
+ {
+  "word": "million",
+  "start": 26.48,
+  "end": 26.72
+ },
+ {
+  "word": "dollars,",
+  "start": 26.8,
+  "end": 27.52
+ },
+ {
+  "word": "just",
+  "start": 27.6,
+  "end": 27.76
+ },
+ {
+  "word": "for",
+  "start": 27.84,
+  "end": 27.92
+ },
+ {
+  "word": "the",
+  "start": 27.96,
+  "end": 28.0
+ },
+ {
+  "word": "city.",
+  "start": 28.08,
+  "end": 28.4
+ },
+ {
+  "word": "But",
+  "start": 28.88,
+  "end": 28.96
+ },
+ {
+  "word": "Napoleon",
+  "start": 29.04,
+  "end": 29.52
+ },
+ {
+  "word": "had",
+  "start": 29.6,
+  "end": 29.68
+ },
+ {
+  "word": "a",
+  "start": 29.76,
+  "end": 29.8
+ },
+ {
+  "word": "problem.",
+  "start": 29.84,
+  "end": 30.32
+ },
+ {
+  "word": "In",
+  "start": 30.72,
+  "end": 30.8
+ },
+ {
+  "word": "Haiti,",
+  "start": 30.88,
+  "end": 31.44
+ },
+ {
+  "word": "his",
+  "start": 31.52,
+  "end": 31.6
+ },
+ {
+  "word": "army",
+  "start": 31.76,
+  "end": 32.0
+ },
+ {
+  "word": "was",
+  "start": 32.08,
+  "end": 32.16
+ },
+ {
+  "word": "being",
+  "start": 32.24,
+  "end": 32.4
+ },
+ {
+  "word": "crushed",
+  "start": 32.48,
+  "end": 32.88
+ },
+ {
+  "word": "by",
+  "start": 32.96,
+  "end": 33.04
+ },
+ {
+  "word": "a",
+  "start": 33.12,
+  "end": 33.2
+ },
+ {
+  "word": "slave",
+  "start": 33.36,
+  "end": 33.52
+ },
+ {
+  "word": "revolution",
+  "start": 33.6,
+  "end": 34.16
+ },
+ {
+  "word": "and",
+  "start": 34.24,
+  "end": 34.4
+ },
+ {
+  "word": "yellow",
+  "start": 34.52,
+  "end": 34.64
+ },
+ {
+  "word": "fever.",
+  "start": 34.72,
+  "end": 35.12
+ },
+ {
+  "word": "Tens",
+  "start": 35.68,
+  "end": 36.08
+ },
+ {
+  "word": "of",
+  "start": 36.16,
+  "end": 36.24
+ },
+ {
+  "word": "thousands",
+  "start": 36.32,
+  "end": 36.8
+ },
+ {
+  "word": "of",
+  "start": 36.88,
+  "end": 36.96
+ },
+ {
+  "word": "soldiers,",
+  "start": 37.04,
+  "end": 37.84
+ },
+ {
+  "word": "gone.",
+  "start": 37.92,
+  "end": 38.4
+ },
+ {
+  "word": "Then",
+  "start": 38.96,
+  "end": 39.12
+ },
+ {
+  "word": "war",
+  "start": 39.2,
+  "end": 39.36
+ },
+ {
+  "word": "with",
+  "start": 39.44,
+  "end": 39.52
+ },
+ {
+  "word": "Britain",
+  "start": 39.6,
+  "end": 39.92
+ },
+ {
+  "word": "loomed,",
+  "start": 40.04,
+  "end": 40.56
+ },
+ {
+  "word": "and",
+  "start": 40.64,
+  "end": 40.72
+ },
+ {
+  "word": "Napoleon",
+  "start": 40.76,
+  "end": 41.28
+ },
+ {
+  "word": "needed",
+  "start": 41.36,
+  "end": 41.6
+ },
+ {
+  "word": "cash.",
+  "start": 41.68,
+  "end": 42.4
+ },
+ {
+  "word": "Fast.",
+  "start": 42.64,
+  "end": 43.36
+ },
+ {
+  "word": "So",
+  "start": 43.6,
+  "end": 43.76
+ },
+ {
+  "word": "his",
+  "start": 43.84,
+  "end": 43.92
+ },
+ {
+  "word": "minister",
+  "start": 44.08,
+  "end": 44.4
+ },
+ {
+  "word": "asked",
+  "start": 44.56,
+  "end": 44.76
+ },
+ {
+  "word": "the",
+  "start": 44.8,
+  "end": 44.88
+ },
+ {
+  "word": "stunned",
+  "start": 44.96,
+  "end": 45.12
+ },
+ {
+  "word": "Americans:",
+  "start": 45.2,
+  "end": 46.0
+ },
+ {
+  "word": "What",
+  "start": 46.24,
+  "end": 46.4
+ },
+ {
+  "word": "would",
+  "start": 46.48,
+  "end": 46.56
+ },
+ {
+  "word": "you",
+  "start": 46.64,
+  "end": 46.72
+ },
+ {
+  "word": "give",
+  "start": 46.8,
+  "end": 46.88
+ },
+ {
+  "word": "for",
+  "start": 46.96,
+  "end": 47.12
+ },
+ {
+  "word": "all",
+  "start": 47.28,
+  "end": 47.44
+ },
+ {
+  "word": "of",
+  "start": 47.48,
+  "end": 47.52
+ },
+ {
+  "word": "Louisiana?",
+  "start": 47.6,
+  "end": 48.8
+ },
+ {
+  "word": "Wait...",
+  "start": 48.88,
+  "end": 49.6
+ },
+ {
+  "word": "all",
+  "start": 49.68,
+  "end": 49.76
+ },
+ {
+  "word": "of",
+  "start": 49.84,
+  "end": 49.92
+ },
+ {
+  "word": "it?",
+  "start": 50.0,
+  "end": 50.16
+ },
+ {
+  "word": "The",
+  "start": 50.64,
+  "end": 50.8
+ },
+ {
+  "word": "final",
+  "start": 50.88,
+  "end": 51.12
+ },
+ {
+  "word": "bill:",
+  "start": 51.2,
+  "end": 51.92
+ },
+ {
+  "word": "fifteen",
+  "start": 52.0,
+  "end": 52.4
+ },
+ {
+  "word": "million",
+  "start": 52.64,
+  "end": 52.88
+ },
+ {
+  "word": "dollars",
+  "start": 52.96,
+  "end": 53.36
+ },
+ {
+  "word": "for",
+  "start": 53.44,
+  "end": 53.6
+ },
+ {
+  "word": "eight",
+  "start": 53.68,
+  "end": 53.84
+ },
+ {
+  "word": "hundred",
+  "start": 53.92,
+  "end": 54.16
+ },
+ {
+  "word": "and",
+  "start": 54.24,
+  "end": 54.32
+ },
+ {
+  "word": "twenty-eight",
+  "start": 54.4,
+  "end": 54.72
+ },
+ {
+  "word": "thousand",
+  "start": 54.96,
+  "end": 55.2
+ },
+ {
+  "word": "square",
+  "start": 55.36,
+  "end": 55.6
+ },
+ {
+  "word": "miles.",
+  "start": 55.68,
+  "end": 56.36
+ },
+ {
+  "word": "Deal",
+  "start": 56.64,
+  "end": 56.88
+ },
+ {
+  "word": "signed.",
+  "start": 56.96,
+  "end": 57.72
+ },
+ {
+  "word": "Overnight,",
+  "start": 58.0,
+  "end": 58.72
+ },
+ {
+  "word": "the",
+  "start": 58.8,
+  "end": 58.84
+ },
+ {
+  "word": "United",
+  "start": 58.88,
+  "end": 59.2
+ },
+ {
+  "word": "States",
+  "start": 59.28,
+  "end": 59.6
+ },
+ {
+  "word": "doubled.",
+  "start": 59.68,
+  "end": 60.32
+ },
+ {
+  "word": "Parts",
+  "start": 60.56,
+  "end": 60.8
+ },
+ {
+  "word": "of",
+  "start": 60.88,
+  "end": 61.04
+ },
+ {
+  "word": "fifteen",
+  "start": 61.08,
+  "end": 61.44
+ },
+ {
+  "word": "states",
+  "start": 61.6,
+  "end": 62.0
+ },
+ {
+  "word": "sit",
+  "start": 62.16,
+  "end": 62.32
+ },
+ {
+  "word": "on",
+  "start": 62.36,
+  "end": 62.4
+ },
+ {
+  "word": "that",
+  "start": 62.48,
+  "end": 62.56
+ },
+ {
+  "word": "land",
+  "start": 62.64,
+  "end": 62.8
+ },
+ {
+  "word": "today.",
+  "start": 62.88,
+  "end": 63.44
+ },
+ {
+  "word": "And",
+  "start": 63.68,
+  "end": 63.76
+ },
+ {
+  "word": "Napoleon?",
+  "start": 63.8,
+  "end": 64.8
+ },
+ {
+  "word": "He",
+  "start": 64.88,
+  "end": 64.96
+ },
+ {
+  "word": "spent",
+  "start": 65.04,
+  "end": 65.2
+ },
+ {
+  "word": "the",
+  "start": 65.28,
+  "end": 65.36
+ },
+ {
+  "word": "cash",
+  "start": 65.44,
+  "end": 65.68
+ },
+ {
+  "word": "fighting",
+  "start": 65.76,
+  "end": 66.0
+ },
+ {
+  "word": "Britain.",
+  "start": 66.08,
+  "end": 66.88
+ },
+ {
+  "word": "Not",
+  "start": 67.0,
+  "end": 67.12
+ },
+ {
+  "word": "bad",
+  "start": 67.2,
+  "end": 67.36
+ },
+ {
+  "word": "for",
+  "start": 67.44,
+  "end": 67.52
+ },
+ {
+  "word": "three",
+  "start": 67.6,
+  "end": 67.68
+ },
+ {
+  "word": "cents",
+  "start": 67.76,
+  "end": 67.92
+ },
+ {
+  "word": "an",
+  "start": 68.0,
+  "end": 68.08
+ },
+ {
+  "word": "acre.",
+  "start": 68.24,
+  "end": 68.72
+ }
+]

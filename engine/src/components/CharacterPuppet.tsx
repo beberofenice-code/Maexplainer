@@ -9,7 +9,7 @@ import { flagOf, fonts, point, shade, type ElementCtx, type ElementProps } from 
  * expressive eyebrows/eyes, black stick arms with poses, headwear and props.
  *
  *   { "type": "CharacterPuppet", "country": "england", "at_pct": [30, 64], "panel": 0,
- *     "headwear": "crown" | "knight_helmet" | "peasant_scarf" | "hood" | "modern_suit" | "none",
+ *     "headwear": "crown" | "knight_helmet" | "peasant_scarf" | "hood" | "modern_suit" | "bicorne" | "tricorne" | "none",
  *     "hair": "short" | "bob" | "long" | "bald", "hair_color": "#5A3A1E", "beard": true,
  *     "expression": "neutral" | "happy" | "angry" | "smug" | "worried" | "shocked" | "determined",
  *     "pose": "idle" | "wave" | "point" | "raise" | "hold" | "swing" | "shrug" | "cross" | "draw_bow",
@@ -140,6 +140,25 @@ const Headwear: React.FC<{ kind: string; colors: string[]; t: number }> = ({ kin
           strokeLinejoin="round"
         />
       );
+    case "bicorne":
+      // Napoleonic bicorne worn "en bataille" (sideways) with a tricolour cockade
+      return (
+        <g>
+          <path d="M-112,-46 Q-70,-62 -40,-104 Q0,-128 40,-104 Q70,-62 112,-46 Q60,-30 0,-34 Q-60,-30 -112,-46 Z" fill="#1A1A1E" stroke="#111" strokeWidth={5} strokeLinejoin="round" />
+          <path d="M-100,-46 Q-50,-36 0,-38 Q50,-36 100,-46" stroke="#C9A13B" strokeWidth={4} fill="none" />
+          <circle cx={0} cy={-78} r={17} fill="#0055A4" stroke="#111" strokeWidth={3} />
+          <circle cx={0} cy={-78} r={11} fill="#FFFFFF" />
+          <circle cx={0} cy={-78} r={5.5} fill="#EF4135" />
+        </g>
+      );
+    case "tricorne":
+      return (
+        <g>
+          <path d="M-84,-40 Q-80,-96 0,-100 Q80,-96 84,-40 Q40,-62 0,-60 Q-40,-62 -84,-40 Z" fill="#2B2420" stroke="#111" strokeWidth={5} strokeLinejoin="round" />
+          <path d="M-90,-38 Q-40,-74 0,-50 Q40,-74 90,-38 Q44,-30 0,-34 Q-44,-30 -90,-38 Z" fill="#3A302A" stroke="#111" strokeWidth={5} strokeLinejoin="round" />
+          <path d="M-86,-40 Q-40,-70 0,-48 Q40,-70 86,-40" stroke="#C9A13B" strokeWidth={3} fill="none" />
+        </g>
+      );
     default:
       return null;
   }
@@ -191,6 +210,14 @@ const Prop: React.FC<{ kind: string; pose: string; hand: Pt; nation: string; col
           <NationFlagArt nation={nation} colors={colors} />
           <rect width="60" height="40" fill="none" stroke="#111" strokeWidth="2.5" />
         </g>
+      </g>
+    );
+  if (kind === "money_bag")
+    return (
+      <g transform={`translate(${x},${y + 10}) rotate(${Math.sin(t * 3) * 6})`}>
+        <path d="M-14,-46 L14,-46 L24,-30 Q66,-6 58,46 Q50,80 0,80 Q-50,80 -58,46 Q-66,-6 -24,-30 Z" fill="#C9A86A" stroke="#111" strokeWidth={4} strokeLinejoin="round" />
+        <path d="M-26,-30 Q0,-20 26,-30" stroke="#6B4423" strokeWidth={6} fill="none" strokeLinecap="round" />
+        <text x={0} y={52} textAnchor="middle" fontFamily="Montserrat, sans-serif" fontWeight={900} fontSize={58} fill="#2E6B2E" stroke="#111" strokeWidth={1.5}>$</text>
       </g>
     );
   if (kind === "scroll")

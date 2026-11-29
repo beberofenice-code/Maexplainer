@@ -1,0 +1,1433 @@
+{
+ "fps": 30,
+ "total_s": 69.601,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 9.14,
+   "vo_start": 0.3,
+   "vo_end": 8.7
+  },
+  {
+   "id": "deal_1800",
+   "start": 9.14,
+   "end": 18.42,
+   "vo_start": 9.26,
+   "vo_end": 18.06
+  },
+  {
+   "id": "jefferson_hud",
+   "start": 18.42,
+   "end": 29.06,
+   "vo_start": 18.54,
+   "vo_end": 28.7
+  },
+  {
+   "id": "haiti",
+   "start": 29.06,
+   "end": 39.14,
+   "vo_start": 29.18,
+   "vo_end": 38.7
+  },
+  {
+   "id": "paris_court",
+   "start": 39.14,
+   "end": 50.82,
+   "vo_start": 39.26,
+   "vo_end": 50.46
+  },
+  {
+   "id": "the_deal",
+   "start": 50.82,
+   "end": 58.18,
+   "vo_start": 50.94,
+   "vo_end": 58.02
+  },
+  {
+   "id": "finale",
+   "start": 58.18,
+   "end": 69.601,
+   "vo_start": 58.3,
+   "vo_end": 69.02
+  }
+ ],
+ "words": [
+  {
+   "word": "In",
+   "start": 0.3,
+   "end": 0.42,
+   "scene": "hook"
+  },
+  {
+   "word": "1803,",
+   "start": 0.46,
+   "end": 1.42,
+   "scene": "hook"
+  },
+  {
+   "word": "America",
+   "start": 2.02,
+   "end": 2.3,
+   "scene": "hook"
+  },
+  {
+   "word": "doubled",
+   "start": 2.46,
+   "end": 2.78,
+   "scene": "hook"
+  },
+  {
+   "word": "in",
+   "start": 2.82,
+   "end": 2.86,
+   "scene": "hook"
+  },
+  {
+   "word": "size",
+   "start": 3.02,
+   "end": 3.34,
+   "scene": "hook"
+  },
+  {
+   "word": "overnight.",
+   "start": 3.5,
+   "end": 4.14,
+   "scene": "hook"
+  },
+  {
+   "word": "The",
+   "start": 4.46,
+   "end": 4.54,
+   "scene": "hook"
+  },
+  {
+   "word": "price?",
+   "start": 4.62,
+   "end": 5.26,
+   "scene": "hook"
+  },
+  {
+   "word": "Fifteen",
+   "start": 5.5,
+   "end": 5.98,
+   "scene": "hook"
+  },
+  {
+   "word": "million",
+   "start": 6.22,
+   "end": 6.46,
+   "scene": "hook"
+  },
+  {
+   "word": "dollars.",
+   "start": 6.54,
+   "end": 7.02,
+   "scene": "hook"
+  },
+  {
+   "word": "About",
+   "start": 7.42,
+   "end": 7.74,
+   "scene": "hook"
+  },
+  {
+   "word": "three",
+   "start": 7.82,
+   "end": 7.9,
+   "scene": "hook"
+  },
+  {
+   "word": "cents",
+   "start": 7.98,
+   "end": 8.22,
+   "scene": "hook"
+  },
+  {
+   "word": "an",
+   "start": 8.26,
+   "end": 8.3,
+   "scene": "hook"
+  },
+  {
+   "word": "acre.",
+   "start": 8.38,
+   "end": 8.7,
+   "scene": "hook"
+  },
+  {
+   "word": "Rewind",
+   "start": 9.26,
+   "end": 9.74,
+   "scene": "deal_1800"
+  },
+  {
+   "word": "to",
+   "start": 9.82,
+   "end": 9.9,
+   "scene": "deal_1800"
+  },
+  {
+   "word": "1800.",
+   "start": 10.02,
+   "end": 11.18,
+   "scene": "deal_1800"
+  },
+  {
+   "word": "Spain",
+   "start": 11.42,
+   "end": 11.66,
+   "scene": "deal_1800"
+  },
+  {
+   "word": "secretly",
+   "start": 11.82,
+   "end": 12.22,
+   "scene": "deal_1800"
+  },
+  {
+   "word": "handed",
+   "start": 12.38,
+   "end": 12.62,
+   "scene": "deal_1800"
+  },
+  {
+   "word": "Louisiana",
+   "start": 12.78,
+   "end": 13.26,
+   "scene": "deal_1800"
+  },
+  {
+   "word": "back",
+   "start": 13.34,
+   "end": 13.5,
+   "scene": "deal_1800"
+  },
+  {
+   "word": "to",
+   "start": 13.54,
+   "end": 13.58,
+   "scene": "deal_1800"
+  },
+  {
+   "word": "France.",
+   "start": 13.66,
+   "end": 14.14,
+   "scene": "deal_1800"
+  },
+  {
+   "word": "So",
+   "start": 14.54,
+   "end": 14.7,
+   "scene": "deal_1800"
+  },
+  {
+   "word": "Napoleon",
+   "start": 14.74,
+   "end": 15.26,
+   "scene": "deal_1800"
+  },
+  {
+   "word": "says:",
+   "start": 15.42,
+   "end": 15.78,
+   "scene": "deal_1800"
+  },
+  {
+   "word": "Ah,",
+   "start": 15.98,
+   "end": 16.46,
+   "scene": "deal_1800",
+   "style": "line",
+   "speaker": "napoleon",
+   "speaker_country": "france",
+   "pitch": 3
+  },
+  {
+   "word": "my",
+   "start": 16.62,
+   "end": 16.7,
+   "scene": "deal_1800",
+   "style": "line",
+   "speaker": "napoleon",
+   "speaker_country": "france",
+   "pitch": 3
+  },
+  {
+   "word": "American",
+   "start": 16.78,
+   "end": 17.34,
+   "scene": "deal_1800",
+   "style": "line",
+   "speaker": "napoleon",
+   "speaker_country": "france",
+   "pitch": 3
+  },
+  {
+   "word": "empire!",
+   "start": 17.42,
+   "end": 18.06,
+   "scene": "deal_1800",
+   "style": "line",
+   "speaker": "napoleon",
+   "speaker_country": "france",
+   "pitch": 3
+  },
+  {
+   "word": "That",
+   "start": 18.54,
+   "end": 18.86,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "terrified",
+   "start": 18.94,
+   "end": 19.5,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "Thomas",
+   "start": 19.58,
+   "end": 19.82,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "Jefferson.",
+   "start": 19.9,
+   "end": 20.46,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "Whoever",
+   "start": 20.86,
+   "end": 21.26,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "held",
+   "start": 21.34,
+   "end": 21.5,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "New",
+   "start": 21.58,
+   "end": 21.66,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "Orleans",
+   "start": 21.74,
+   "end": 22.14,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "controlled",
+   "start": 22.3,
+   "end": 22.7,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "the",
+   "start": 22.74,
+   "end": 22.78,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "Mississippi,",
+   "start": 22.86,
+   "end": 23.82,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "America's",
+   "start": 23.9,
+   "end": 24.38,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "trade",
+   "start": 24.46,
+   "end": 24.7,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "highway.",
+   "start": 24.78,
+   "end": 25.18,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "So",
+   "start": 25.66,
+   "end": 25.74,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "he",
+   "start": 25.82,
+   "end": 25.9,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "offered",
+   "start": 25.98,
+   "end": 26.38,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "ten",
+   "start": 26.5,
+   "end": 26.62,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "million",
+   "start": 26.78,
+   "end": 27.02,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "dollars,",
+   "start": 27.1,
+   "end": 27.82,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "just",
+   "start": 27.9,
+   "end": 28.06,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "for",
+   "start": 28.14,
+   "end": 28.22,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "the",
+   "start": 28.26,
+   "end": 28.3,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "city.",
+   "start": 28.38,
+   "end": 28.7,
+   "scene": "jefferson_hud"
+  },
+  {
+   "word": "But",
+   "start": 29.18,
+   "end": 29.26,
+   "scene": "haiti"
+  },
+  {
+   "word": "Napoleon",
+   "start": 29.34,
+   "end": 29.82,
+   "scene": "haiti"
+  },
+  {
+   "word": "had",
+   "start": 29.9,
+   "end": 29.98,
+   "scene": "haiti"
+  },
+  {
+   "word": "a",
+   "start": 30.06,
+   "end": 30.1,
+   "scene": "haiti"
+  },
+  {
+   "word": "problem.",
+   "start": 30.14,
+   "end": 30.62,
+   "scene": "haiti"
+  },
+  {
+   "word": "In",
+   "start": 31.02,
+   "end": 31.1,
+   "scene": "haiti"
+  },
+  {
+   "word": "Haiti,",
+   "start": 31.18,
+   "end": 31.74,
+   "scene": "haiti"
+  },
+  {
+   "word": "his",
+   "start": 31.82,
+   "end": 31.9,
+   "scene": "haiti"
+  },
+  {
+   "word": "army",
+   "start": 32.06,
+   "end": 32.3,
+   "scene": "haiti"
+  },
+  {
+   "word": "was",
+   "start": 32.38,
+   "end": 32.46,
+   "scene": "haiti"
+  },
+  {
+   "word": "being",
+   "start": 32.54,
+   "end": 32.7,
+   "scene": "haiti"
+  },
+  {
+   "word": "crushed",
+   "start": 32.78,
+   "end": 33.18,
+   "scene": "haiti"
+  },
+  {
+   "word": "by",
+   "start": 33.26,
+   "end": 33.34,
+   "scene": "haiti"
+  },
+  {
+   "word": "a",
+   "start": 33.42,
+   "end": 33.5,
+   "scene": "haiti"
+  },
+  {
+   "word": "slave",
+   "start": 33.66,
+   "end": 33.82,
+   "scene": "haiti"
+  },
+  {
+   "word": "revolution",
+   "start": 33.9,
+   "end": 34.46,
+   "scene": "haiti"
+  },
+  {
+   "word": "and",
+   "start": 34.54,
+   "end": 34.7,
+   "scene": "haiti"
+  },
+  {
+   "word": "yellow",
+   "start": 34.82,
+   "end": 34.94,
+   "scene": "haiti"
+  },
+  {
+   "word": "fever.",
+   "start": 35.02,
+   "end": 35.42,
+   "scene": "haiti"
+  },
+  {
+   "word": "Tens",
+   "start": 35.98,
+   "end": 36.38,
+   "scene": "haiti"
+  },
+  {
+   "word": "of",
+   "start": 36.46,
+   "end": 36.54,
+   "scene": "haiti"
+  },
+  {
+   "word": "thousands",
+   "start": 36.62,
+   "end": 37.1,
+   "scene": "haiti"
+  },
+  {
+   "word": "of",
+   "start": 37.18,
+   "end": 37.26,
+   "scene": "haiti"
+  },
+  {
+   "word": "soldiers,",
+   "start": 37.34,
+   "end": 38.14,
+   "scene": "haiti"
+  },
+  {
+   "word": "gone.",
+   "start": 38.22,
+   "end": 38.7,
+   "scene": "haiti"
+  },
+  {
+   "word": "Then",
+   "start": 39.26,
+   "end": 39.42,
+   "scene": "paris_court"
+  },
+  {
+   "word": "war",
+   "start": 39.5,
+   "end": 39.66,
+   "scene": "paris_court"
+  },
+  {
+   "word": "with",
+   "start": 39.74,
+   "end": 39.82,
+   "scene": "paris_court"
+  },
+  {
+   "word": "Britain",
+   "start": 39.9,
+   "end": 40.22,
+   "scene": "paris_court"
+  },
+  {
+   "word": "loomed,",
+   "start": 40.34,
+   "end": 40.86,
+   "scene": "paris_court"
+  },
+  {
+   "word": "and",
+   "start": 40.94,
+   "end": 41.02,
+   "scene": "paris_court"
+  },
+  {
+   "word": "Napoleon",
+   "start": 41.06,
+   "end": 41.58,
+   "scene": "paris_court"
+  },
+  {
+   "word": "needed",
+   "start": 41.66,
+   "end": 41.9,
+   "scene": "paris_court"
+  },
+  {
+   "word": "cash.",
+   "start": 41.98,
+   "end": 42.7,
+   "scene": "paris_court"
+  },
+  {
+   "word": "Fast.",
+   "start": 42.94,
+   "end": 43.66,
+   "scene": "paris_court"
+  },
+  {
+   "word": "So",
+   "start": 43.9,
+   "end": 44.06,
+   "scene": "paris_court"
+  },
+  {
+   "word": "his",
+   "start": 44.14,
+   "end": 44.22,
+   "scene": "paris_court"
+  },
+  {
+   "word": "minister",
+   "start": 44.38,
+   "end": 44.7,
+   "scene": "paris_court"
+  },
+  {
+   "word": "asked",
+   "start": 44.86,
+   "end": 45.06,
+   "scene": "paris_court"
+  },
+  {
+   "word": "the",
+   "start": 45.1,
+   "end": 45.18,
+   "scene": "paris_court"
+  },
+  {
+   "word": "stunned",
+   "start": 45.26,
+   "end": 45.42,
+   "scene": "paris_court"
+  },
+  {
+   "word": "Americans:",
+   "start": 45.5,
+   "end": 46.3,
+   "scene": "paris_court"
+  },
+  {
+   "word": "What",
+   "start": 46.54,
+   "end": 46.7,
+   "scene": "paris_court",
+   "style": "line",
+   "speaker": "talleyrand",
+   "speaker_country": "france",
+   "pitch": -2
+  },
+  {
+   "word": "would",
+   "start": 46.78,
+   "end": 46.86,
+   "scene": "paris_court",
+   "style": "line",
+   "speaker": "talleyrand",
+   "speaker_country": "france",
+   "pitch": -2
+  },
+  {
+   "word": "you",
+   "start": 46.94,
+   "end": 47.02,
+   "scene": "paris_court",
+   "style": "line",
+   "speaker": "talleyrand",
+   "speaker_country": "france",
+   "pitch": -2
+  },
+  {
+   "word": "give",
+   "start": 47.1,
+   "end": 47.18,
+   "scene": "paris_court",
+   "style": "line",
+   "speaker": "talleyrand",
+   "speaker_country": "france",
+   "pitch": -2
+  },
+  {
+   "word": "for",
+   "start": 47.26,
+   "end": 47.42,
+   "scene": "paris_court",
+   "style": "line",
+   "speaker": "talleyrand",
+   "speaker_country": "france",
+   "pitch": -2
+  },
+  {
+   "word": "all",
+   "start": 47.58,
+   "end": 47.74,
+   "scene": "paris_court",
+   "style": "line",
+   "speaker": "talleyrand",
+   "speaker_country": "france",
+   "pitch": -2
+  },
+  {
+   "word": "of",
+   "start": 47.78,
+   "end": 47.82,
+   "scene": "paris_court",
+   "style": "line",
+   "speaker": "talleyrand",
+   "speaker_country": "france",
+   "pitch": -2
+  },
+  {
+   "word": "Louisiana?",
+   "start": 47.9,
+   "end": 49.1,
+   "scene": "paris_court",
+   "style": "line",
+   "speaker": "talleyrand",
+   "speaker_country": "france",
+   "pitch": -2
+  },
+  {
+   "word": "Wait...",
+   "start": 49.18,
+   "end": 49.9,
+   "scene": "paris_court",
+   "style": "line",
+   "speaker": "livingston",
+   "speaker_country": "united_states",
+   "pitch": 4
+  },
+  {
+   "word": "all",
+   "start": 49.98,
+   "end": 50.06,
+   "scene": "paris_court",
+   "style": "line",
+   "speaker": "livingston",
+   "speaker_country": "united_states",
+   "pitch": 4
+  },
+  {
+   "word": "of",
+   "start": 50.14,
+   "end": 50.22,
+   "scene": "paris_court",
+   "style": "line",
+   "speaker": "livingston",
+   "speaker_country": "united_states",
+   "pitch": 4
+  },
+  {
+   "word": "it?",
+   "start": 50.3,
+   "end": 50.46,
+   "scene": "paris_court",
+   "style": "line",
+   "speaker": "livingston",
+   "speaker_country": "united_states",
+   "pitch": 4
+  },
+  {
+   "word": "The",
+   "start": 50.94,
+   "end": 51.1,
+   "scene": "the_deal"
+  },
+  {
+   "word": "final",
+   "start": 51.18,
+   "end": 51.42,
+   "scene": "the_deal"
+  },
+  {
+   "word": "bill:",
+   "start": 51.5,
+   "end": 52.22,
+   "scene": "the_deal"
+  },
+  {
+   "word": "fifteen",
+   "start": 52.3,
+   "end": 52.7,
+   "scene": "the_deal"
+  },
+  {
+   "word": "million",
+   "start": 52.94,
+   "end": 53.18,
+   "scene": "the_deal"
+  },
+  {
+   "word": "dollars",
+   "start": 53.26,
+   "end": 53.66,
+   "scene": "the_deal"
+  },
+  {
+   "word": "for",
+   "start": 53.74,
+   "end": 53.9,
+   "scene": "the_deal"
+  },
+  {
+   "word": "eight",
+   "start": 53.98,
+   "end": 54.14,
+   "scene": "the_deal"
+  },
+  {
+   "word": "hundred",
+   "start": 54.22,
+   "end": 54.46,
+   "scene": "the_deal"
+  },
+  {
+   "word": "and",
+   "start": 54.54,
+   "end": 54.62,
+   "scene": "the_deal"
+  },
+  {
+   "word": "twenty-eight",
+   "start": 54.7,
+   "end": 55.02,
+   "scene": "the_deal"
+  },
+  {
+   "word": "thousand",
+   "start": 55.26,
+   "end": 55.5,
+   "scene": "the_deal"
+  },
+  {
+   "word": "square",
+   "start": 55.66,
+   "end": 55.9,
+   "scene": "the_deal"
+  },
+  {
+   "word": "miles.",
+   "start": 55.98,
+   "end": 56.66,
+   "scene": "the_deal"
+  },
+  {
+   "word": "Deal",
+   "start": 56.94,
+   "end": 57.18,
+   "scene": "the_deal"
+  },
+  {
+   "word": "signed.",
+   "start": 57.26,
+   "end": 58.02,
+   "scene": "the_deal"
+  },
+  {
+   "word": "Overnight,",
+   "start": 58.3,
+   "end": 59.02,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 59.1,
+   "end": 59.14,
+   "scene": "finale"
+  },
+  {
+   "word": "United",
+   "start": 59.18,
+   "end": 59.5,
+   "scene": "finale"
+  },
+  {
+   "word": "States",
+   "start": 59.58,
+   "end": 59.9,
+   "scene": "finale"
+  },
+  {
+   "word": "doubled.",
+   "start": 59.98,
+   "end": 60.62,
+   "scene": "finale"
+  },
+  {
+   "word": "Parts",
+   "start": 60.86,
+   "end": 61.1,
+   "scene": "finale"
+  },
+  {
+   "word": "of",
+   "start": 61.18,
+   "end": 61.34,
+   "scene": "finale"
+  },
+  {
+   "word": "fifteen",
+   "start": 61.38,
+   "end": 61.74,
+   "scene": "finale"
+  },
+  {
+   "word": "states",
+   "start": 61.9,
+   "end": 62.3,
+   "scene": "finale"
+  },
+  {
+   "word": "sit",
+   "start": 62.46,
+   "end": 62.62,
+   "scene": "finale"
+  },
+  {
+   "word": "on",
+   "start": 62.66,
+   "end": 62.7,
+   "scene": "finale"
+  },
+  {
+   "word": "that",
+   "start": 62.78,
+   "end": 62.86,
+   "scene": "finale"
+  },
+  {
+   "word": "land",
+   "start": 62.94,
+   "end": 63.1,
+   "scene": "finale"
+  },
+  {
+   "word": "today.",
+   "start": 63.18,
+   "end": 63.74,
+   "scene": "finale"
+  },
+  {
+   "word": "And",
+   "start": 63.98,
+   "end": 64.06,
+   "scene": "finale"
+  },
+  {
+   "word": "Napoleon?",
+   "start": 64.1,
+   "end": 65.1,
+   "scene": "finale"
+  },
+  {
+   "word": "He",
+   "start": 65.18,
+   "end": 65.26,
+   "scene": "finale"
+  },
+  {
+   "word": "spent",
+   "start": 65.34,
+   "end": 65.5,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 65.58,
+   "end": 65.66,
+   "scene": "finale"
+  },
+  {
+   "word": "cash",
+   "start": 65.74,
+   "end": 65.98,
+   "scene": "finale"
+  },
+  {
+   "word": "fighting",
+   "start": 66.06,
+   "end": 66.3,
+   "scene": "finale"
+  },
+  {
+   "word": "Britain.",
+   "start": 66.38,
+   "end": 67.18,
+   "scene": "finale"
+  },
+  {
+   "word": "Not",
+   "start": 67.3,
+   "end": 67.42,
+   "scene": "finale"
+  },
+  {
+   "word": "bad",
+   "start": 67.5,
+   "end": 67.66,
+   "scene": "finale"
+  },
+  {
+   "word": "for",
+   "start": 67.74,
+   "end": 67.82,
+   "scene": "finale"
+  },
+  {
+   "word": "three",
+   "start": 67.9,
+   "end": 67.98,
+   "scene": "finale"
+  },
+  {
+   "word": "cents",
+   "start": 68.06,
+   "end": 68.22,
+   "scene": "finale"
+  },
+  {
+   "word": "an",
+   "start": 68.3,
+   "end": 68.38,
+   "scene": "finale"
+  },
+  {
+   "word": "acre.",
+   "start": 68.54,
+   "end": 69.02,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "paper_slide",
+   "t": 0.05,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "DateStamp"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 5.4,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 7.82,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whip_pan",
+   "t": 9.14,
+   "gain_db": -4.0,
+   "scene": "deal_1800",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 9.24,
+   "gain_db": -6.0,
+   "scene": "deal_1800",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 11.42,
+   "gain_db": -6.0,
+   "scene": "deal_1800",
+   "source": "EraLabel"
+  },
+  {
+   "name": "border_flip",
+   "t": 12.63,
+   "gain_db": -6.0,
+   "scene": "deal_1800",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 13.43,
+   "gain_db": -10.0,
+   "scene": "deal_1800",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "whip_pan",
+   "t": 14.54,
+   "gain_db": -5.0,
+   "scene": "deal_1800",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 14.64,
+   "gain_db": -6.0,
+   "scene": "deal_1800",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "paper_slide",
+   "t": 14.74,
+   "gain_db": -6.0,
+   "scene": "deal_1800",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 18.42,
+   "gain_db": -4.0,
+   "scene": "jefferson_hud",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 18.42,
+   "gain_db": -6.0,
+   "scene": "jefferson_hud",
+   "source": "StrategyHud"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 18.72,
+   "gain_db": -6.0,
+   "scene": "jefferson_hud",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "paper_slide",
+   "t": 21.74,
+   "gain_db": -6.0,
+   "scene": "jefferson_hud",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 24.46,
+   "gain_db": -6.0,
+   "scene": "jefferson_hud",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chat_pop",
+   "t": 25.98,
+   "gain_db": -6.0,
+   "scene": "jefferson_hud",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 27.85,
+   "gain_db": -6.0,
+   "scene": "jefferson_hud",
+   "source": "StrategyChat.zoom"
+  },
+  {
+   "name": "chat_pop",
+   "t": 28.38,
+   "gain_db": -6.0,
+   "scene": "jefferson_hud",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 29.06,
+   "gain_db": -4.0,
+   "scene": "haiti",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 31.18,
+   "gain_db": -6.0,
+   "scene": "haiti",
+   "source": "EraLabel"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 32.78,
+   "gain_db": -6.0,
+   "scene": "haiti",
+   "source": "HealthBar.change"
+  },
+  {
+   "name": "morale_chime",
+   "t": 33.66,
+   "gain_db": -6.0,
+   "scene": "haiti",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "border_flip",
+   "t": 34.15,
+   "gain_db": -6.0,
+   "scene": "haiti",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 34.95,
+   "gain_db": -10.0,
+   "scene": "haiti",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 35.98,
+   "gain_db": -6.0,
+   "scene": "haiti",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 39.14,
+   "gain_db": -4.0,
+   "scene": "paris_court",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 39.24,
+   "gain_db": -6.0,
+   "scene": "paris_court",
+   "source": "EraLabel"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 39.24,
+   "gain_db": -6.0,
+   "scene": "paris_court",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 39.9,
+   "gain_db": -6.0,
+   "scene": "paris_court",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 41.98,
+   "gain_db": -6.0,
+   "scene": "paris_court",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 44.38,
+   "gain_db": -6.0,
+   "scene": "paris_court",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 45.26,
+   "gain_db": -4.0,
+   "scene": "paris_court",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "whip_pan",
+   "t": 46.54,
+   "gain_db": -4.0,
+   "scene": "paris_court",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "whip_pan",
+   "t": 49.18,
+   "gain_db": -4.0,
+   "scene": "paris_court",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "whip_pan",
+   "t": 50.82,
+   "gain_db": -4.0,
+   "scene": "the_deal",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 51.5,
+   "gain_db": -6.0,
+   "scene": "the_deal",
+   "source": "RpgStatCard"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 51.85,
+   "gain_db": -8.0,
+   "scene": "the_deal",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 52.3,
+   "gain_db": -8.0,
+   "scene": "the_deal",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 52.75,
+   "gain_db": -8.0,
+   "scene": "the_deal",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "border_flip",
+   "t": 55.91,
+   "gain_db": -6.0,
+   "scene": "the_deal",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 56.91,
+   "gain_db": -10.0,
+   "scene": "the_deal",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "whip_pan",
+   "t": 58.18,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 59.98,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 61.38,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 66.06,
+   "gain_db": -10.0,
+   "scene": "finale",
+   "source": "FlagFight.charge"
+  },
+  {
+   "name": "sword_clash",
+   "t": 66.46,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 66.82,
+   "gain_db": -8.0,
+   "scene": "finale",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 67.18,
+   "gain_db": -8.0,
+   "scene": "finale",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 67.5,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "paper_slide",
+   "t": 67.54,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "FlagFight.brawl"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.4,
+  "target_lufs": -15,
+  "story_style": "history-comedy",
+  "music_bed": "epic_playful_history"
+ }
+}
