@@ -135,3 +135,73 @@ export const TrueScaleCityCompare: React.FC<ElementProps> = ({ spec, ctx, startF
     </g>
   );
 };
+
+/**
+ * Animated territory conquest: the feature starts in `from`'s color and a jagged glowing
+ * frontline sweeps across it (`direction_deg`: 0 = west→east, 90 = north→south, 180 = east→west),
+ * repainting it in `to`'s color over `duration_s`. Stays conquered until the element ends.
+ *   { "type": "TerritoryConquestWipe", "feature": "loire_english", "from": "england",
+ *     "to": "kingdom_of_france", "at_word": "Loire", "duration_s": 2.4, "direction_deg": 200 }
+ */
+export const TerritoryConquestWipe: React.FC<ElementProps> = ({ spec, ctx, startF, endF }) => {
+  const f = ctx.assets.features.get(spec.feature as string);
+  if (!f) return null;
+  const p = presence(ctx.frame, startF, endF, 6, 10);
+  const from = resolveColor((spec.from as string) ?? "england", ctx.assets.colors);
+  const to = resolveColor((spec.to as string) ?? "kingdom_of_france", ctx.assets.colors);
+  const dur = Math.max(0.2, (spec.duration_s as number) ?? 2.0);
+  const delay = (spec.delay_s as number) ?? 0.25;
+  const k = clamp01((ctx.frame - startF - delay * ctx.fps) / (dur * ctx.fps));
+  const e = k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+  const a = (((spec.direction_deg as number) ?? 0) * Math.PI) / 180;
+  const [x0, y0, x1, y1] = f.bboxLL;
+  const corners = [ctx.vp.plane([x0, y0]), ctx.vp.plane([x1, y0]), ctx.vp.plane([x0, y1]), ctx.vp.plane([x1, y1])];
+  const proj = corners.map(([x, y]) => x * Math.cos(a) + y * Math.sin(a));
+  const sMin = Math.min(...proj) - 30;
+  const sMax = Math.max(...proj) + 30;
+  const front = sMin + (sMax - sMin) * e;
+  const d = featurePath(f, ctx.vp);
+  if (!d) return null;
+  const id = `cq-${spec.feature}-${startF}`;
+  const deg = ((spec.direction_deg as number) ?? 0);
+  const t = (ctx.frame - startF) / ctx.fps;
+  // jagged frontline in the rotated frame (x' = front)
+  let zig = "";
+  for (let yy = -6000, i = 0; yy <= 6000; yy += 26, i++) {
+    const jx = front + (i % 2 ? 16 : -10) + Math.sin(yy * 0.02 + t * 6) * 6;
+    zig += `${i ? "L" : "M"}${jx.toFixed(1)},${yy}`;
+  }
+  const parchment = ctx.mode === "parchment";
+  const op = (spec.opacity as number) ?? (ctx.mode === "satellite" ? 0.62 : parchment ? 0.85 : 0.95);
+  const active = k > 0 && k < 1;
+  return (
+    <g opacity={p}>
+      <defs>
+        <clipPath id={`${id}-half`}>
+          <rect x={-100000} y={-100000} width={100000 + front} height={200000} transform={`rotate(${deg})`} />
+        </clipPath>
+        <clipPath id={`${id}-feat`}>
+          <path d={d} fillRule="evenodd" />
+        </clipPath>
+      </defs>
+      <path d={d} fill={from.fill} fillOpacity={op} fillRule="evenodd" />
+      <g clipPath={`url(#${id}-half)`}>
+        <path d={d} fill={to.fill} fillOpacity={op} fillRule="evenodd" />
+      </g>
+      {parchment ? <path d={d} fill="url(#mxp-engrave)" fillRule="evenodd" /> : null}
+      {active ? (
+        <g clipPath={`url(#${id}-feat)`}>
+          <g transform={`rotate(${deg})`}>
+            <path d={zig} fill="none" stroke={to.glow} strokeWidth={34} filter="url(#mxp-glow)" />
+            <path d={zig} fill="none" stroke="#FFFFFF" strokeWidth={7} strokeLinejoin="miter" />
+            {Array.from({ length: 9 }).map((_, i) => {
+              const yy = -1600 + i * 400 + ((t * 120) % 400);
+              return <path key={i} d={`M${front - 70},${yy - 26} L${front - 30},${yy} L${front - 70},${yy + 26}`} stroke={to.fill} strokeWidth={12} fill="none" strokeLinecap="round" strokeLinejoin="round" />;
+            })}
+          </g>
+        </g>
+      ) : null}
+      <path d={d} fill="none" stroke={parchment ? "#3B2F22" : "#FFFFFF"} strokeWidth={(spec.width as number) ?? 4} strokeLinejoin="round" />
+    </g>
+  );
+};

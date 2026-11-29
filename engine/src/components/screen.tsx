@@ -266,13 +266,29 @@ export const TravelArc: React.FC<ElementProps> = ({ spec, ctx, startF, endF }) =
   const la = lngLatOf(spec, ctx, "from");
   const lb = lngLatOf(spec, ctx, "to");
   const label = spec.label === "auto" && la && lb ? formatDistance(haversineKm(la, lb)) : (spec.label as string | undefined);
+  /** "trade" = marching dashes, "military" = thick arc with arrowhead (geopolitics-modern) */
+  const variant = (spec.variant as string) ?? "travel";
   return (
     <AbsoluteFill style={{ opacity: p }}>
       <Svg W={ctx.vp.W} H={ctx.vp.H}>
         <path d={d} pathLength={1} strokeDasharray={`${e} 1`} fill="none" stroke={c.fill} strokeWidth={18} strokeOpacity={0.5} filter="url(#scr-glow)" />
-        <path d={d} pathLength={1} strokeDasharray={`${e} 1`} fill="none" stroke={c.fill} strokeWidth={7} strokeLinecap="round" />
+        {variant === "trade" ? (
+          // trade route: marching dashes after the draw-in
+          <path d={d} pathLength={100} strokeDasharray={e < 1 ? `${e * 100} 100` : "3 2.2"} strokeDashoffset={e < 1 ? 0 : -((ctx.frame - startF) * 0.25)} fill="none" stroke={c.fill} strokeWidth={8} strokeLinecap="round" />
+        ) : (
+          <path d={d} pathLength={1} strokeDasharray={`${e} 1`} fill="none" stroke={c.fill} strokeWidth={variant === "military" ? 12 : 7} strokeLinecap="round" />
+        )}
         <circle cx={a[0]} cy={a[1]} r={12} fill="#FFFFFF" stroke={c.fill} strokeWidth={5} />
-        {e > 0 ? <circle cx={hx} cy={hy} r={15} fill={c.fill} stroke="#FFFFFF" strokeWidth={5} /> : null}
+        {e > 0 && variant === "military" ? (
+          // arrowhead pointing along the arc tangent
+          (() => {
+            const [tx, ty] = q(Math.min(1, e + 0.01));
+            const ang = (Math.atan2(ty - hy, tx - hx) * 180) / Math.PI;
+            return <path d="M-26,-24 L22,0 L-26,24 L-14,0 Z" transform={`translate(${hx},${hy}) rotate(${ang})`} fill={c.fill} stroke="#FFFFFF" strokeWidth={4} strokeLinejoin="round" />;
+          })()
+        ) : e > 0 ? (
+          <circle cx={hx} cy={hy} r={15} fill={c.fill} stroke="#FFFFFF" strokeWidth={5} />
+        ) : null}
       </Svg>
       {label ? <Pill x={(a[0] + b[0]) / 4 + cx / 2} y={(a[1] + b[1]) / 4 + cy / 2} text={label} color={c.fill} scale={pop(ctx.frame, startF + drawF / 2, 10)} size={40} /> : null}
     </AbsoluteFill>

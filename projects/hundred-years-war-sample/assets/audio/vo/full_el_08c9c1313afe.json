@@ -1,0 +1,792 @@
+[
+ {
+  "word": "England",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "word": "versus",
+  "start": 0.48,
+  "end": 0.8
+ },
+ {
+  "word": "France:",
+  "start": 0.88,
+  "end": 1.76
+ },
+ {
+  "word": "one",
+  "start": 1.92,
+  "end": 2.08
+ },
+ {
+  "word": "crown,",
+  "start": 2.16,
+  "end": 2.88
+ },
+ {
+  "word": "a",
+  "start": 2.96,
+  "end": 3.04
+ },
+ {
+  "word": "hundred",
+  "start": 3.12,
+  "end": 3.36
+ },
+ {
+  "word": "and",
+  "start": 3.44,
+  "end": 3.68
+ },
+ {
+  "word": "sixteen",
+  "start": 3.8,
+  "end": 4.08
+ },
+ {
+  "word": "years",
+  "start": 4.16,
+  "end": 4.4
+ },
+ {
+  "word": "of",
+  "start": 4.48,
+  "end": 4.56
+ },
+ {
+  "word": "war.",
+  "start": 4.72,
+  "end": 5.32
+ },
+ {
+  "word": "1337:",
+  "start": 5.76,
+  "end": 7.36
+ },
+ {
+  "word": "France's",
+  "start": 7.68,
+  "end": 7.92
+ },
+ {
+  "word": "king",
+  "start": 8.16,
+  "end": 8.24
+ },
+ {
+  "word": "dies",
+  "start": 8.32,
+  "end": 8.56
+ },
+ {
+  "word": "without",
+  "start": 8.8,
+  "end": 8.853
+ },
+ {
+  "word": "a",
+  "start": 8.907,
+  "end": 8.96
+ },
+ {
+  "word": "son.",
+  "start": 9.28,
+  "end": 9.84
+ },
+ {
+  "word": "So",
+  "start": 9.92,
+  "end": 10.0
+ },
+ {
+  "word": "England's",
+  "start": 10.32,
+  "end": 10.48
+ },
+ {
+  "word": "Edward",
+  "start": 10.8,
+  "end": 10.88
+ },
+ {
+  "word": "says:",
+  "start": 11.2,
+  "end": 11.44
+ },
+ {
+  "word": "Heh,",
+  "start": 11.52,
+  "end": 11.84
+ },
+ {
+  "word": "boy,",
+  "start": 12.08,
+  "end": 12.48
+ },
+ {
+  "word": "that",
+  "start": 12.64,
+  "end": 12.72
+ },
+ {
+  "word": "throne",
+  "start": 12.8,
+  "end": 12.96
+ },
+ {
+  "word": "is",
+  "start": 13.12,
+  "end": 13.2
+ },
+ {
+  "word": "mine.",
+  "start": 13.6,
+  "end": 14.32
+ },
+ {
+  "word": "England",
+  "start": 14.64,
+  "end": 14.72
+ },
+ {
+  "word": "brought",
+  "start": 14.84,
+  "end": 15.04
+ },
+ {
+  "word": "longbowmen.",
+  "start": 15.28,
+  "end": 16.08
+ },
+ {
+  "word": "France",
+  "start": 16.48,
+  "end": 16.52
+ },
+ {
+  "word": "brought",
+  "start": 16.56,
+  "end": 16.8
+ },
+ {
+  "word": "knights",
+  "start": 16.88,
+  "end": 17.16
+ },
+ {
+  "word": "in",
+  "start": 17.2,
+  "end": 17.36
+ },
+ {
+  "word": "shiny",
+  "start": 17.48,
+  "end": 17.68
+ },
+ {
+  "word": "armour.",
+  "start": 17.84,
+  "end": 18.48
+ },
+ {
+  "word": "At",
+  "start": 18.64,
+  "end": 18.72
+ },
+ {
+  "word": "Crécy",
+  "start": 18.8,
+  "end": 19.2
+ },
+ {
+  "word": "and",
+  "start": 19.28,
+  "end": 19.36
+ },
+ {
+  "word": "Agincourt,",
+  "start": 19.52,
+  "end": 20.32
+ },
+ {
+  "word": "that",
+  "start": 20.4,
+  "end": 20.52
+ },
+ {
+  "word": "went",
+  "start": 20.64,
+  "end": 20.72
+ },
+ {
+  "word": "badly",
+  "start": 20.96,
+  "end": 21.12
+ },
+ {
+  "word": "for",
+  "start": 21.2,
+  "end": 21.24
+ },
+ {
+  "word": "the",
+  "start": 21.28,
+  "end": 21.36
+ },
+ {
+  "word": "knights.",
+  "start": 21.44,
+  "end": 22.24
+ },
+ {
+  "word": "By",
+  "start": 22.4,
+  "end": 22.52
+ },
+ {
+  "word": "1428,",
+  "start": 22.64,
+  "end": 23.76
+ },
+ {
+  "word": "England",
+  "start": 24.08,
+  "end": 24.12
+ },
+ {
+  "word": "and",
+  "start": 24.16,
+  "end": 24.28
+ },
+ {
+  "word": "its",
+  "start": 24.4,
+  "end": 24.48
+ },
+ {
+  "word": "new",
+  "start": 24.56,
+  "end": 24.64
+ },
+ {
+  "word": "ally",
+  "start": 24.88,
+  "end": 25.04
+ },
+ {
+  "word": "Burgundy",
+  "start": 25.12,
+  "end": 25.6
+ },
+ {
+  "word": "held",
+  "start": 25.76,
+  "end": 25.84
+ },
+ {
+  "word": "half",
+  "start": 26.0,
+  "end": 26.08
+ },
+ {
+  "word": "of",
+  "start": 26.16,
+  "end": 26.24
+ },
+ {
+  "word": "France.",
+  "start": 26.64,
+  "end": 27.2
+ },
+ {
+  "word": "France",
+  "start": 27.52,
+  "end": 27.6
+ },
+ {
+  "word": "was",
+  "start": 27.68,
+  "end": 27.76
+ },
+ {
+  "word": "losing",
+  "start": 28.0,
+  "end": 28.16
+ },
+ {
+  "word": "badly.",
+  "start": 28.4,
+  "end": 29.12
+ },
+ {
+  "word": "Any",
+  "start": 29.28,
+  "end": 29.36
+ },
+ {
+  "word": "last",
+  "start": 29.6,
+  "end": 29.68
+ },
+ {
+  "word": "words?",
+  "start": 30.0,
+  "end": 30.56
+ },
+ {
+  "word": "Um,",
+  "start": 30.96,
+  "end": 31.44
+ },
+ {
+  "word": "no.",
+  "start": 31.68,
+  "end": 32.4
+ },
+ {
+  "word": "Enter",
+  "start": 32.72,
+  "end": 32.88
+ },
+ {
+  "word": "Joan",
+  "start": 32.96,
+  "end": 33.12
+ },
+ {
+  "word": "of",
+  "start": 33.2,
+  "end": 33.36
+ },
+ {
+  "word": "Arc:",
+  "start": 33.52,
+  "end": 34.08
+ },
+ {
+  "word": "a",
+  "start": 34.16,
+  "end": 34.24
+ },
+ {
+  "word": "seventeen",
+  "start": 34.32,
+  "end": 34.8
+ },
+ {
+  "word": "year",
+  "start": 34.88,
+  "end": 34.96
+ },
+ {
+  "word": "old",
+  "start": 35.04,
+  "end": 35.12
+ },
+ {
+  "word": "peasant",
+  "start": 35.2,
+  "end": 35.56
+ },
+ {
+  "word": "girl",
+  "start": 35.68,
+  "end": 35.76
+ },
+ {
+  "word": "who",
+  "start": 35.84,
+  "end": 35.92
+ },
+ {
+  "word": "said",
+  "start": 36.08,
+  "end": 36.24
+ },
+ {
+  "word": "God",
+  "start": 36.48,
+  "end": 36.56
+ },
+ {
+  "word": "told",
+  "start": 36.64,
+  "end": 36.76
+ },
+ {
+  "word": "her",
+  "start": 36.8,
+  "end": 36.88
+ },
+ {
+  "word": "to",
+  "start": 36.96,
+  "end": 37.04
+ },
+ {
+  "word": "save",
+  "start": 37.2,
+  "end": 37.28
+ },
+ {
+  "word": "France.",
+  "start": 37.68,
+  "end": 38.32
+ },
+ {
+  "word": "She",
+  "start": 38.48,
+  "end": 38.56
+ },
+ {
+  "word": "broke",
+  "start": 38.64,
+  "end": 38.8
+ },
+ {
+  "word": "the",
+  "start": 38.88,
+  "end": 38.96
+ },
+ {
+  "word": "siege",
+  "start": 39.12,
+  "end": 39.24
+ },
+ {
+  "word": "of",
+  "start": 39.28,
+  "end": 39.36
+ },
+ {
+  "word": "Orléans",
+  "start": 39.52,
+  "end": 40.0
+ },
+ {
+  "word": "in",
+  "start": 40.08,
+  "end": 40.16
+ },
+ {
+  "word": "nine",
+  "start": 40.4,
+  "end": 40.48
+ },
+ {
+  "word": "days,",
+  "start": 40.88,
+  "end": 41.36
+ },
+ {
+  "word": "then",
+  "start": 41.44,
+  "end": 41.6
+ },
+ {
+  "word": "swept",
+  "start": 41.68,
+  "end": 41.96
+ },
+ {
+  "word": "the",
+  "start": 42.0,
+  "end": 42.08
+ },
+ {
+  "word": "English",
+  "start": 42.4,
+  "end": 42.48
+ },
+ {
+  "word": "out",
+  "start": 42.56,
+  "end": 42.6
+ },
+ {
+  "word": "of",
+  "start": 42.64,
+  "end": 42.72
+ },
+ {
+  "word": "the",
+  "start": 42.76,
+  "end": 42.8
+ },
+ {
+  "word": "Loire",
+  "start": 42.96,
+  "end": 43.2
+ },
+ {
+  "word": "Valley.",
+  "start": 43.36,
+  "end": 44.08
+ },
+ {
+  "word": "But",
+  "start": 44.16,
+  "end": 44.24
+ },
+ {
+  "word": "in",
+  "start": 44.4,
+  "end": 44.52
+ },
+ {
+  "word": "1430",
+  "start": 44.64,
+  "end": 44.96
+ },
+ {
+  "word": "she",
+  "start": 45.04,
+  "end": 45.52
+ },
+ {
+  "word": "was",
+  "start": 45.6,
+  "end": 45.68
+ },
+ {
+  "word": "captured,",
+  "start": 45.92,
+  "end": 46.56
+ },
+ {
+  "word": "sold",
+  "start": 46.8,
+  "end": 46.84
+ },
+ {
+  "word": "to",
+  "start": 46.88,
+  "end": 46.96
+ },
+ {
+  "word": "the",
+  "start": 47.04,
+  "end": 47.12
+ },
+ {
+  "word": "English,",
+  "start": 47.44,
+  "end": 47.84
+ },
+ {
+  "word": "and",
+  "start": 47.92,
+  "end": 48.0
+ },
+ {
+  "word": "put",
+  "start": 48.08,
+  "end": 48.16
+ },
+ {
+  "word": "on",
+  "start": 48.24,
+  "end": 48.4
+ },
+ {
+  "word": "trial",
+  "start": 48.72,
+  "end": 48.8
+ },
+ {
+  "word": "by",
+  "start": 48.88,
+  "end": 49.0
+ },
+ {
+  "word": "a",
+  "start": 49.12,
+  "end": 49.28
+ },
+ {
+  "word": "very",
+  "start": 49.44,
+  "end": 49.6
+ },
+ {
+  "word": "biased",
+  "start": 49.76,
+  "end": 49.84
+ },
+ {
+  "word": "court.",
+  "start": 50.16,
+  "end": 50.76
+ },
+ {
+  "word": "They",
+  "start": 50.88,
+  "end": 50.96
+ },
+ {
+  "word": "burned",
+  "start": 51.04,
+  "end": 51.16
+ },
+ {
+  "word": "her",
+  "start": 51.2,
+  "end": 51.28
+ },
+ {
+  "word": "at",
+  "start": 51.36,
+  "end": 51.44
+ },
+ {
+  "word": "the",
+  "start": 51.48,
+  "end": 51.52
+ },
+ {
+  "word": "stake.",
+  "start": 51.6,
+  "end": 52.56
+ },
+ {
+  "word": "Too",
+  "start": 52.72,
+  "end": 52.8
+ },
+ {
+  "word": "late.",
+  "start": 53.12,
+  "end": 53.68
+ },
+ {
+  "word": "Her",
+  "start": 53.76,
+  "end": 53.8
+ },
+ {
+  "word": "victories",
+  "start": 53.84,
+  "end": 54.32
+ },
+ {
+  "word": "had",
+  "start": 54.4,
+  "end": 54.48
+ },
+ {
+  "word": "turned",
+  "start": 54.64,
+  "end": 54.72
+ },
+ {
+  "word": "the",
+  "start": 54.8,
+  "end": 54.88
+ },
+ {
+  "word": "war,",
+  "start": 55.12,
+  "end": 55.52
+ },
+ {
+  "word": "and",
+  "start": 55.6,
+  "end": 55.72
+ },
+ {
+  "word": "by",
+  "start": 55.84,
+  "end": 55.96
+ },
+ {
+  "word": "1453",
+  "start": 56.08,
+  "end": 57.36
+ },
+ {
+  "word": "England",
+  "start": 57.68,
+  "end": 57.76
+ },
+ {
+  "word": "had",
+  "start": 57.92,
+  "end": 58.12
+ },
+ {
+  "word": "lost",
+  "start": 58.32,
+  "end": 58.52
+ },
+ {
+  "word": "everything",
+  "start": 58.72,
+  "end": 58.8
+ },
+ {
+  "word": "in",
+  "start": 58.88,
+  "end": 58.96
+ },
+ {
+  "word": "France",
+  "start": 59.36,
+  "end": 59.52
+ },
+ {
+  "word": "except",
+  "start": 59.68,
+  "end": 59.76
+ },
+ {
+  "word": "Calais.",
+  "start": 59.92,
+  "end": 60.8
+ },
+ {
+  "word": "A",
+  "start": 60.96,
+  "end": 61.0
+ },
+ {
+  "word": "hundred",
+  "start": 61.04,
+  "end": 61.36
+ },
+ {
+  "word": "and",
+  "start": 61.6,
+  "end": 61.72
+ },
+ {
+  "word": "sixteen",
+  "start": 61.84,
+  "end": 62.16
+ },
+ {
+  "word": "years,",
+  "start": 62.56,
+  "end": 63.08
+ },
+ {
+  "word": "all",
+  "start": 63.2,
+  "end": 63.28
+ },
+ {
+  "word": "over",
+  "start": 63.52,
+  "end": 63.6
+ },
+ {
+  "word": "one",
+  "start": 63.76,
+  "end": 63.84
+ },
+ {
+  "word": "crown.",
+  "start": 64.04,
+  "end": 64.56
+ }
+]

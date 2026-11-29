@@ -13,7 +13,9 @@ import unicodedata
 from pathlib import Path
 
 SKILL_DIR = Path(__file__).resolve().parent.parent
-COLORS_PATH = SKILL_DIR / "references" / "country-colors.json"
+COLORS_PATH = SKILL_DIR / "references" / "country-colors.json"  # legacy locked palette (v1 storyboards)
+FLAG_DB_PATH = SKILL_DIR / "references" / "flag-colors-world.json"
+PRESETS_PATH = SKILL_DIR / "references" / "style-presets.json"
 PERSPECTIVE = 2200.0
 W_DEFAULT, H_DEFAULT = 1080, 1920
 USER_AGENT = "map-explainer-pro/1.0 (Claude Code skill; offline tile cache)"
@@ -31,7 +33,61 @@ AUTO_SFX = {
     "HotspotPin": "pop_marimba",
     "GlowingBorderBar": "chime_reveal",
     "Counter": "pop_marimba",
+    # story toolkit (presets may override via style-presets.json -> auto_sfx)
+    "FlagFight": "sword_clash",
+    "FlagFighter": "pop_marimba",
+    "CharacterPuppet": "pop_marimba",
+    "HookBigStat": "chime_reveal",
+    "RpgStatCard": "paper_slide",
+    "MoralePulse": "morale_chime",
+    "TerritoryConquestWipe": "border_flip",
+    "FireBurnTransition": "fire_crackle",
+    "StrategyHud": "paper_slide",
+    "NationHealthBar": "ui_alert_ping",
+    "NotificationToast": "ui_alert_ping",
+    "StrategyChat": "chat_pop",
+    "EraLabel": "paper_slide",
+    "DateStamp": "paper_slide",
+    "AlertBanner": "ui_alert_ping",
 }
+
+
+# ----------------------------------------------------------------------------- story style presets
+def deep_merge(a, b):
+    out = dict(a)
+    for k, v in (b or {}).items():
+        out[k] = deep_merge(out[k], v) if isinstance(v, dict) and isinstance(out.get(k), dict) else v
+    return out
+
+
+def resolve_style(sb):
+    """meta.story_style (+ meta.style_overrides) -> resolved preset dict (default modern-geography)."""
+    presets = load_json(PRESETS_PATH)
+    name = sb.get("meta", {}).get("story_style") or presets["default"]
+    if name not in presets["presets"]:
+        raise ValueError(f"unknown story_style '{name}' (choose {', '.join(presets['presets'])})")
+    st = deep_merge(presets["presets"][name], sb["meta"].get("style_overrides", {}))
+    st["story_style"] = name
+    st["mode_palettes"] = deep_merge(presets["mode_palettes"], st.get("mode_palettes", {}))
+    return st
+
+
+def style_json(sb):
+    """The engine-facing subset written to <project>/assets/style.json."""
+    st = resolve_style(sb)
+    files = [{"family": f["family"], "weight": f["weight"], "file": f"assets/fonts/{f['family']}-{f['weight']}.woff2"} for f in st["fonts"].get("files", [])]
+    return {
+        "story_style": st["story_style"],
+        "fonts": {**{k: st["fonts"][k] for k in ("title", "body", "era", "ui")}, "files": files},
+        "accent": st.get("accent", "#FFE600"),
+        "subtitle_case": st.get("subtitle_case", "upper"),
+        "transition": st.get("transition", "dip"),
+        "mode_palettes": st["mode_palettes"],
+    }
+
+
+def auto_sfx(sb):
+    return {**AUTO_SFX, **resolve_style(sb).get("auto_sfx", {})}
 
 
 # ----------------------------------------------------------------------------- io
@@ -62,6 +118,7 @@ def project_paths(project_dir):
         "audio": root / "assets" / "audio",
         "fonts": root / "assets" / "fonts",
         "colors": root / "assets" / "country-colors.json",
+        "style": root / "assets" / "style.json",
         "timestamps": root / "assets" / "audio" / "timestamps.json",
         "out": root / "out",
         "chunks": root / "chunks",

@@ -1,0 +1,3250 @@
+{
+ "version": 2,
+ "_doc": "World flag-color database for /map-explainer-pro. Every entry: colors = [primary_flag_hex, secondary_flag_hex, accent_hex, stroke_hex]. primary = the color a viewer associates with the flag; secondary/accent = fallbacks used by scripts/color_resolver.py when two countries in the same video would collide (CIEDE2000 / hue proximity); stroke = darker shade for borders and puppet outlines. `historical` holds empires/kingdoms (map them onto modern or inline geometry with feature.color or feature.country). `territories` map Natural Earth ADM0_A3 codes of dependencies to the sovereign whose color they inherit.",
+ "format": [
+  "primary_flag_hex",
+  "secondary_flag_hex",
+  "accent_hex",
+  "stroke_hex"
+ ],
+ "countries": {
+  "afghanistan": {
+   "name": "Afghanistan",
+   "iso3": "AFG",
+   "colors": [
+    "#000000",
+    "#D32011",
+    "#007A36",
+    "#525252"
+   ]
+  },
+  "albania": {
+   "name": "Albania",
+   "iso3": "ALB",
+   "colors": [
+    "#E41E20",
+    "#000000",
+    "#FFFFFF",
+    "#861011"
+   ]
+  },
+  "algeria": {
+   "name": "Algeria",
+   "iso3": "DZA",
+   "colors": [
+    "#006233",
+    "#FFFFFF",
+    "#D21034",
+    "#00391E"
+   ]
+  },
+  "andorra": {
+   "name": "Andorra",
+   "iso3": "AND",
+   "colors": [
+    "#10069F",
+    "#FEDF00",
+    "#D50032",
+    "#09035C"
+   ]
+  },
+  "angola": {
+   "name": "Angola",
+   "iso3": "AGO",
+   "colors": [
+    "#CC092F",
+    "#000000",
+    "#FFCB00",
+    "#76051B"
+   ]
+  },
+  "antigua_and_barbuda": {
+   "name": "Antigua and Barbuda",
+   "iso3": "ATG",
+   "colors": [
+    "#CE1126",
+    "#000000",
+    "#0072C6",
+    "#770A16"
+   ],
+   "aliases": [
+    "antigua"
+   ]
+  },
+  "argentina": {
+   "name": "Argentina",
+   "iso3": "ARG",
+   "colors": [
+    "#74ACDF",
+    "#FFFFFF",
+    "#F6B40E",
+    "#2565A0"
+   ]
+  },
+  "armenia": {
+   "name": "Armenia",
+   "iso3": "ARM",
+   "colors": [
+    "#D90012",
+    "#0033A0",
+    "#F2A800",
+    "#7E000A"
+   ]
+  },
+  "australia": {
+   "name": "Australia",
+   "iso3": "AUS",
+   "colors": [
+    "#012169",
+    "#E4002B",
+    "#FFFFFF",
+    "#01133D"
+   ]
+  },
+  "austria": {
+   "name": "Austria",
+   "iso3": "AUT",
+   "colors": [
+    "#ED2939",
+    "#FFFFFF",
+    "#C8102E",
+    "#950D18"
+   ]
+  },
+  "azerbaijan": {
+   "name": "Azerbaijan",
+   "iso3": "AZE",
+   "colors": [
+    "#0092BC",
+    "#E4002B",
+    "#00AF66",
+    "#00556D"
+   ]
+  },
+  "bahamas": {
+   "name": "Bahamas",
+   "iso3": "BHS",
+   "colors": [
+    "#00778B",
+    "#FFC72C",
+    "#000000",
+    "#004551"
+   ],
+   "aliases": [
+    "the_bahamas"
+   ]
+  },
+  "bahrain": {
+   "name": "Bahrain",
+   "iso3": "BHR",
+   "colors": [
+    "#CE1126",
+    "#FFFFFF",
+    "#A50021",
+    "#770A16"
+   ]
+  },
+  "bangladesh": {
+   "name": "Bangladesh",
+   "iso3": "BGD",
+   "colors": [
+    "#006A4E",
+    "#F42A41",
+    "#00513B",
+    "#003D2D"
+   ]
+  },
+  "barbados": {
+   "name": "Barbados",
+   "iso3": "BRB",
+   "colors": [
+    "#00267F",
+    "#FFC726",
+    "#000000",
+    "#00164A"
+   ]
+  },
+  "belarus": {
+   "name": "Belarus",
+   "iso3": "BLR",
+   "colors": [
+    "#C8313E",
+    "#4AA657",
+    "#FFFFFF",
+    "#741C24"
+   ]
+  },
+  "belgium": {
+   "name": "Belgium",
+   "iso3": "BEL",
+   "colors": [
+    "#FDDA24",
+    "#EF3340",
+    "#000000",
+    "#A68C02"
+   ]
+  },
+  "belize": {
+   "name": "Belize",
+   "iso3": "BLZ",
+   "colors": [
+    "#003F87",
+    "#CE1126",
+    "#FFFFFF",
+    "#00254E"
+   ]
+  },
+  "benin": {
+   "name": "Benin",
+   "iso3": "BEN",
+   "colors": [
+    "#008751",
+    "#FCD116",
+    "#E8112D",
+    "#004E2F"
+   ]
+  },
+  "bhutan": {
+   "name": "Bhutan",
+   "iso3": "BTN",
+   "colors": [
+    "#FF4E12",
+    "#FFCC33",
+    "#FFFFFF",
+    "#9E2800"
+   ]
+  },
+  "bolivia": {
+   "name": "Bolivia",
+   "iso3": "BOL",
+   "colors": [
+    "#007934",
+    "#F9E300",
+    "#D52B1E",
+    "#00461E"
+   ]
+  },
+  "bosnia_and_herzegovina": {
+   "name": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "colors": [
+    "#002395",
+    "#FECB00",
+    "#FFFFFF",
+    "#001456"
+   ],
+   "aliases": [
+    "bosnia"
+   ]
+  },
+  "botswana": {
+   "name": "Botswana",
+   "iso3": "BWA",
+   "colors": [
+    "#75AADB",
+    "#000000",
+    "#FFFFFF",
+    "#28649B"
+   ]
+  },
+  "brazil": {
+   "name": "Brazil",
+   "iso3": "BRA",
+   "colors": [
+    "#009C3B",
+    "#FFDF00",
+    "#002776",
+    "#005A22"
+   ]
+  },
+  "brunei": {
+   "name": "Brunei",
+   "iso3": "BRN",
+   "colors": [
+    "#F7E017",
+    "#000000",
+    "#CF1126",
+    "#978805"
+   ]
+  },
+  "bulgaria": {
+   "name": "Bulgaria",
+   "iso3": "BGR",
+   "colors": [
+    "#00966E",
+    "#D62612",
+    "#FFFFFF",
+    "#005740"
+   ]
+  },
+  "burkina_faso": {
+   "name": "Burkina Faso",
+   "iso3": "BFA",
+   "colors": [
+    "#EF2B2D",
+    "#009E49",
+    "#FCD116",
+    "#980B0D"
+   ]
+  },
+  "burundi": {
+   "name": "Burundi",
+   "iso3": "BDI",
+   "colors": [
+    "#CE1126",
+    "#1EB53A",
+    "#FFFFFF",
+    "#770A16"
+   ]
+  },
+  "cabo_verde": {
+   "name": "Cabo Verde",
+   "iso3": "CPV",
+   "colors": [
+    "#003893",
+    "#CF2027",
+    "#F7D116",
+    "#002055"
+   ],
+   "aliases": [
+    "cape_verde"
+   ]
+  },
+  "cambodia": {
+   "name": "Cambodia",
+   "iso3": "KHM",
+   "colors": [
+    "#032EA1",
+    "#E00025",
+    "#FFFFFF",
+    "#021B5D"
+   ]
+  },
+  "cameroon": {
+   "name": "Cameroon",
+   "iso3": "CMR",
+   "colors": [
+    "#007A5E",
+    "#CE1126",
+    "#FCD116",
+    "#004737"
+   ]
+  },
+  "canada": {
+   "name": "Canada",
+   "iso3": "CAN",
+   "colors": [
+    "#D80621",
+    "#FFFFFF",
+    "#A30010",
+    "#7D0313"
+   ]
+  },
+  "central_african_republic": {
+   "name": "Central African Republic",
+   "iso3": "CAF",
+   "colors": [
+    "#003082",
+    "#289728",
+    "#FFCE00",
+    "#001C4B"
+   ],
+   "aliases": [
+    "car"
+   ]
+  },
+  "chad": {
+   "name": "Chad",
+   "iso3": "TCD",
+   "colors": [
+    "#002664",
+    "#FECB00",
+    "#C60C30",
+    "#00163A"
+   ]
+  },
+  "chile": {
+   "name": "Chile",
+   "iso3": "CHL",
+   "colors": [
+    "#D52B1E",
+    "#0039A6",
+    "#FFFFFF",
+    "#7C1911"
+   ]
+  },
+  "china": {
+   "name": "China",
+   "iso3": "CHN",
+   "colors": [
+    "#EE1C25",
+    "#FFFF00",
+    "#C8102E",
+    "#900B10"
+   ],
+   "aliases": [
+    "prc"
+   ]
+  },
+  "colombia": {
+   "name": "Colombia",
+   "iso3": "COL",
+   "colors": [
+    "#FCD116",
+    "#003893",
+    "#CE1126",
+    "#9D8002"
+   ]
+  },
+  "comoros": {
+   "name": "Comoros",
+   "iso3": "COM",
+   "colors": [
+    "#3A75C4",
+    "#FFC61E",
+    "#3D8E33",
+    "#224472"
+   ]
+  },
+  "congo": {
+   "name": "Republic of the Congo",
+   "iso3": "COG",
+   "colors": [
+    "#009543",
+    "#FBDE4A",
+    "#DC241F",
+    "#005627"
+   ],
+   "aliases": [
+    "republic_of_the_congo",
+    "congo_brazzaville"
+   ]
+  },
+  "dr_congo": {
+   "name": "DR Congo",
+   "iso3": "COD",
+   "colors": [
+    "#007FFF",
+    "#CE1021",
+    "#F7D618",
+    "#004A94"
+   ],
+   "aliases": [
+    "democratic_republic_of_the_congo",
+    "drc",
+    "congo_kinshasa"
+   ]
+  },
+  "costa_rica": {
+   "name": "Costa Rica",
+   "iso3": "CRI",
+   "colors": [
+    "#002B7F",
+    "#CE1126",
+    "#FFFFFF",
+    "#00194A"
+   ]
+  },
+  "cote_divoire": {
+   "name": "Côte d'Ivoire",
+   "iso3": "CIV",
+   "colors": [
+    "#F77F00",
+    "#009E60",
+    "#FFFFFF",
+    "#8F4A00"
+   ],
+   "aliases": [
+    "ivory_coast"
+   ]
+  },
+  "croatia": {
+   "name": "Croatia",
+   "iso3": "HRV",
+   "colors": [
+    "#FF0000",
+    "#171796",
+    "#FFFFFF",
+    "#940000"
+   ]
+  },
+  "cuba": {
+   "name": "Cuba",
+   "iso3": "CUB",
+   "colors": [
+    "#002A8F",
+    "#CF142B",
+    "#FFFFFF",
+    "#001853"
+   ]
+  },
+  "cyprus": {
+   "name": "Cyprus",
+   "iso3": "CYP",
+   "colors": [
+    "#D57800",
+    "#4E5B31",
+    "#FFFFFF",
+    "#7C4600"
+   ]
+  },
+  "czechia": {
+   "name": "Czechia",
+   "iso3": "CZE",
+   "colors": [
+    "#11457E",
+    "#D7141A",
+    "#FFFFFF",
+    "#0A2849"
+   ],
+   "aliases": [
+    "czech_republic"
+   ]
+  },
+  "denmark": {
+   "name": "Denmark",
+   "iso3": "DNK",
+   "colors": [
+    "#C8102E",
+    "#FFFFFF",
+    "#A00C24",
+    "#74091B"
+   ]
+  },
+  "djibouti": {
+   "name": "Djibouti",
+   "iso3": "DJI",
+   "colors": [
+    "#6AB2E7",
+    "#12AD2B",
+    "#D7141A",
+    "#1B6CA8"
+   ]
+  },
+  "dominica": {
+   "name": "Dominica",
+   "iso3": "DMA",
+   "colors": [
+    "#006B3F",
+    "#FCD116",
+    "#D41C30",
+    "#003E25"
+   ]
+  },
+  "dominican_republic": {
+   "name": "Dominican Republic",
+   "iso3": "DOM",
+   "colors": [
+    "#002D62",
+    "#CE1126",
+    "#FFFFFF",
+    "#001A39"
+   ]
+  },
+  "ecuador": {
+   "name": "Ecuador",
+   "iso3": "ECU",
+   "colors": [
+    "#FFD100",
+    "#0072CE",
+    "#EF3340",
+    "#947900"
+   ]
+  },
+  "egypt": {
+   "name": "Egypt",
+   "iso3": "EGY",
+   "colors": [
+    "#CE1126",
+    "#000000",
+    "#C09300",
+    "#770A16"
+   ]
+  },
+  "el_salvador": {
+   "name": "El Salvador",
+   "iso3": "SLV",
+   "colors": [
+    "#0F47AF",
+    "#FFFFFF",
+    "#FFCC00",
+    "#092966"
+   ]
+  },
+  "equatorial_guinea": {
+   "name": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "colors": [
+    "#3E9A00",
+    "#E32118",
+    "#0073CE",
+    "#245900"
+   ]
+  },
+  "eritrea": {
+   "name": "Eritrea",
+   "iso3": "ERI",
+   "colors": [
+    "#EA0437",
+    "#4189DD",
+    "#12AD2B",
+    "#880220"
+   ]
+  },
+  "estonia": {
+   "name": "Estonia",
+   "iso3": "EST",
+   "colors": [
+    "#0072CE",
+    "#000000",
+    "#FFFFFF",
+    "#004277"
+   ]
+  },
+  "eswatini": {
+   "name": "Eswatini",
+   "iso3": "SWZ",
+   "colors": [
+    "#3E5EB9",
+    "#B10C0C",
+    "#FFD900",
+    "#24376B"
+   ],
+   "aliases": [
+    "swaziland"
+   ]
+  },
+  "ethiopia": {
+   "name": "Ethiopia",
+   "iso3": "ETH",
+   "colors": [
+    "#078930",
+    "#FCDD09",
+    "#DA121A",
+    "#044F1C"
+   ]
+  },
+  "fiji": {
+   "name": "Fiji",
+   "iso3": "FJI",
+   "colors": [
+    "#68BFE5",
+    "#CE1126",
+    "#002868",
+    "#1C7BA5"
+   ]
+  },
+  "finland": {
+   "name": "Finland",
+   "iso3": "FIN",
+   "colors": [
+    "#002F6C",
+    "#FFFFFF",
+    "#00205B",
+    "#001B3F"
+   ]
+  },
+  "france": {
+   "name": "France",
+   "iso3": "FRA",
+   "colors": [
+    "#0055A4",
+    "#EF4135",
+    "#FFFFFF",
+    "#00315F"
+   ]
+  },
+  "gabon": {
+   "name": "Gabon",
+   "iso3": "GAB",
+   "colors": [
+    "#009E60",
+    "#FCD116",
+    "#3A75C4",
+    "#005C38"
+   ]
+  },
+  "gambia": {
+   "name": "Gambia",
+   "iso3": "GMB",
+   "colors": [
+    "#CE1126",
+    "#3A7728",
+    "#0C1C8C",
+    "#770A16"
+   ],
+   "aliases": [
+    "the_gambia"
+   ]
+  },
+  "georgia": {
+   "name": "Georgia",
+   "iso3": "GEO",
+   "colors": [
+    "#FF0000",
+    "#FFFFFF",
+    "#C8102E",
+    "#940000"
+   ]
+  },
+  "germany": {
+   "name": "Germany",
+   "iso3": "DEU",
+   "colors": [
+    "#DD0000",
+    "#FFCE00",
+    "#000000",
+    "#800000"
+   ]
+  },
+  "ghana": {
+   "name": "Ghana",
+   "iso3": "GHA",
+   "colors": [
+    "#006B3F",
+    "#FCD116",
+    "#CE1126",
+    "#003E25"
+   ]
+  },
+  "greece": {
+   "name": "Greece",
+   "iso3": "GRC",
+   "colors": [
+    "#0D5EAF",
+    "#FFFFFF",
+    "#004C98",
+    "#083766"
+   ]
+  },
+  "grenada": {
+   "name": "Grenada",
+   "iso3": "GRD",
+   "colors": [
+    "#CE1126",
+    "#007A5E",
+    "#FCD116",
+    "#770A16"
+   ]
+  },
+  "guatemala": {
+   "name": "Guatemala",
+   "iso3": "GTM",
+   "colors": [
+    "#4997D0",
+    "#FFFFFF",
+    "#6C9E2C",
+    "#215982"
+   ]
+  },
+  "guinea": {
+   "name": "Guinea",
+   "iso3": "GIN",
+   "colors": [
+    "#CE1126",
+    "#FCD116",
+    "#009460",
+    "#770A16"
+   ]
+  },
+  "guinea_bissau": {
+   "name": "Guinea-Bissau",
+   "iso3": "GNB",
+   "colors": [
+    "#CE1126",
+    "#009E49",
+    "#FCD116",
+    "#770A16"
+   ]
+  },
+  "guyana": {
+   "name": "Guyana",
+   "iso3": "GUY",
+   "colors": [
+    "#009E49",
+    "#FCD116",
+    "#CE1126",
+    "#005C2A"
+   ]
+  },
+  "haiti": {
+   "name": "Haiti",
+   "iso3": "HTI",
+   "colors": [
+    "#00209F",
+    "#D21034",
+    "#FFFFFF",
+    "#00135C"
+   ]
+  },
+  "honduras": {
+   "name": "Honduras",
+   "iso3": "HND",
+   "colors": [
+    "#0073CF",
+    "#FFFFFF",
+    "#00BCE4",
+    "#004378"
+   ]
+  },
+  "hungary": {
+   "name": "Hungary",
+   "iso3": "HUN",
+   "colors": [
+    "#CD2A3E",
+    "#436F4D",
+    "#FFFFFF",
+    "#771824"
+   ]
+  },
+  "iceland": {
+   "name": "Iceland",
+   "iso3": "ISL",
+   "colors": [
+    "#02529C",
+    "#DC1E35",
+    "#FFFFFF",
+    "#01305A"
+   ]
+  },
+  "india": {
+   "name": "India",
+   "iso3": "IND",
+   "colors": [
+    "#FF9933",
+    "#138808",
+    "#000080",
+    "#B15900"
+   ]
+  },
+  "indonesia": {
+   "name": "Indonesia",
+   "iso3": "IDN",
+   "colors": [
+    "#CE1126",
+    "#FFFFFF",
+    "#A50E1E",
+    "#770A16"
+   ]
+  },
+  "iran": {
+   "name": "Iran",
+   "iso3": "IRN",
+   "colors": [
+    "#239F40",
+    "#DA0000",
+    "#FFFFFF",
+    "#145C25"
+   ]
+  },
+  "iraq": {
+   "name": "Iraq",
+   "iso3": "IRQ",
+   "colors": [
+    "#CE1126",
+    "#007A3D",
+    "#000000",
+    "#770A16"
+   ]
+  },
+  "ireland": {
+   "name": "Ireland",
+   "iso3": "IRL",
+   "colors": [
+    "#169B62",
+    "#FF883E",
+    "#FFFFFF",
+    "#0D5A39"
+   ]
+  },
+  "israel": {
+   "name": "Israel",
+   "iso3": "ISR",
+   "colors": [
+    "#0038B8",
+    "#FFFFFF",
+    "#002D90",
+    "#00206B"
+   ]
+  },
+  "italy": {
+   "name": "Italy",
+   "iso3": "ITA",
+   "colors": [
+    "#009246",
+    "#CE2B37",
+    "#FFFFFF",
+    "#005529"
+   ]
+  },
+  "jamaica": {
+   "name": "Jamaica",
+   "iso3": "JAM",
+   "colors": [
+    "#009B3A",
+    "#FED100",
+    "#000000",
+    "#005A22"
+   ]
+  },
+  "japan": {
+   "name": "Japan",
+   "iso3": "JPN",
+   "colors": [
+    "#BC002D",
+    "#FFFFFF",
+    "#8C0021",
+    "#6D001A"
+   ]
+  },
+  "jordan": {
+   "name": "Jordan",
+   "iso3": "JOR",
+   "colors": [
+    "#007A3D",
+    "#CE1126",
+    "#000000",
+    "#004723"
+   ]
+  },
+  "kazakhstan": {
+   "name": "Kazakhstan",
+   "iso3": "KAZ",
+   "colors": [
+    "#00AFCA",
+    "#FEC50C",
+    "#0090A8",
+    "#006675"
+   ]
+  },
+  "kenya": {
+   "name": "Kenya",
+   "iso3": "KEN",
+   "colors": [
+    "#006600",
+    "#BB0000",
+    "#000000",
+    "#003B00"
+   ]
+  },
+  "kiribati": {
+   "name": "Kiribati",
+   "iso3": "KIR",
+   "colors": [
+    "#CE1126",
+    "#003F87",
+    "#FCD116",
+    "#770A16"
+   ]
+  },
+  "north_korea": {
+   "name": "North Korea",
+   "iso3": "PRK",
+   "colors": [
+    "#024FA2",
+    "#ED1C27",
+    "#FFFFFF",
+    "#012E5E"
+   ],
+   "aliases": [
+    "dprk"
+   ]
+  },
+  "south_korea": {
+   "name": "South Korea",
+   "iso3": "KOR",
+   "colors": [
+    "#003478",
+    "#C60C30",
+    "#FFFFFF",
+    "#001E46"
+   ],
+   "aliases": [
+    "korea"
+   ]
+  },
+  "kuwait": {
+   "name": "Kuwait",
+   "iso3": "KWT",
+   "colors": [
+    "#007A3D",
+    "#CE1126",
+    "#000000",
+    "#004723"
+   ]
+  },
+  "kyrgyzstan": {
+   "name": "Kyrgyzstan",
+   "iso3": "KGZ",
+   "colors": [
+    "#E8112D",
+    "#FFEF00",
+    "#B00D22",
+    "#870A1A"
+   ]
+  },
+  "laos": {
+   "name": "Laos",
+   "iso3": "LAO",
+   "colors": [
+    "#002868",
+    "#CE1126",
+    "#FFFFFF",
+    "#00173C"
+   ]
+  },
+  "latvia": {
+   "name": "Latvia",
+   "iso3": "LVA",
+   "colors": [
+    "#9E3039",
+    "#FFFFFF",
+    "#7A2530",
+    "#5C1C21"
+   ]
+  },
+  "lebanon": {
+   "name": "Lebanon",
+   "iso3": "LBN",
+   "colors": [
+    "#ED1C24",
+    "#00A651",
+    "#FFFFFF",
+    "#8E0B10"
+   ]
+  },
+  "lesotho": {
+   "name": "Lesotho",
+   "iso3": "LSO",
+   "colors": [
+    "#00209F",
+    "#009543",
+    "#000000",
+    "#00135C"
+   ]
+  },
+  "liberia": {
+   "name": "Liberia",
+   "iso3": "LBR",
+   "colors": [
+    "#BF0A30",
+    "#002868",
+    "#FFFFFF",
+    "#6F061C"
+   ]
+  },
+  "libya": {
+   "name": "Libya",
+   "iso3": "LBY",
+   "colors": [
+    "#239E46",
+    "#E70013",
+    "#000000",
+    "#145C29"
+   ]
+  },
+  "liechtenstein": {
+   "name": "Liechtenstein",
+   "iso3": "LIE",
+   "colors": [
+    "#002B7F",
+    "#CE1126",
+    "#FFD83D",
+    "#00194A"
+   ]
+  },
+  "lithuania": {
+   "name": "Lithuania",
+   "iso3": "LTU",
+   "colors": [
+    "#FDB913",
+    "#006A44",
+    "#C1272D",
+    "#9C6F01"
+   ]
+  },
+  "luxembourg": {
+   "name": "Luxembourg",
+   "iso3": "LUX",
+   "colors": [
+    "#00A1DE",
+    "#EF3340",
+    "#FFFFFF",
+    "#005D81"
+   ]
+  },
+  "madagascar": {
+   "name": "Madagascar",
+   "iso3": "MDG",
+   "colors": [
+    "#FC3D32",
+    "#007E3A",
+    "#FFFFFF",
+    "#AD0C03"
+   ]
+  },
+  "malawi": {
+   "name": "Malawi",
+   "iso3": "MWI",
+   "colors": [
+    "#CE1126",
+    "#339E35",
+    "#000000",
+    "#770A16"
+   ]
+  },
+  "malaysia": {
+   "name": "Malaysia",
+   "iso3": "MYS",
+   "colors": [
+    "#010066",
+    "#CC0001",
+    "#FFCC00",
+    "#01003B"
+   ]
+  },
+  "maldives": {
+   "name": "Maldives",
+   "iso3": "MDV",
+   "colors": [
+    "#D21034",
+    "#007E3A",
+    "#FFFFFF",
+    "#7A091E"
+   ]
+  },
+  "mali": {
+   "name": "Mali",
+   "iso3": "MLI",
+   "colors": [
+    "#14B53A",
+    "#FCD116",
+    "#CE1126",
+    "#0C6922"
+   ]
+  },
+  "malta": {
+   "name": "Malta",
+   "iso3": "MLT",
+   "colors": [
+    "#CF142B",
+    "#FFFFFF",
+    "#A00F21",
+    "#780C19"
+   ]
+  },
+  "marshall_islands": {
+   "name": "Marshall Islands",
+   "iso3": "MHL",
+   "colors": [
+    "#003893",
+    "#DD7500",
+    "#FFFFFF",
+    "#002055"
+   ]
+  },
+  "mauritania": {
+   "name": "Mauritania",
+   "iso3": "MRT",
+   "colors": [
+    "#006233",
+    "#FFC400",
+    "#D01C1F",
+    "#00391E"
+   ]
+  },
+  "mauritius": {
+   "name": "Mauritius",
+   "iso3": "MUS",
+   "colors": [
+    "#EA2839",
+    "#1A206D",
+    "#FFD500",
+    "#910E1A"
+   ]
+  },
+  "mexico": {
+   "name": "Mexico",
+   "iso3": "MEX",
+   "colors": [
+    "#006847",
+    "#CE1126",
+    "#FFFFFF",
+    "#003C29"
+   ]
+  },
+  "micronesia": {
+   "name": "Micronesia",
+   "iso3": "FSM",
+   "colors": [
+    "#75B2DD",
+    "#FFFFFF",
+    "#5A9BC8",
+    "#276C9D"
+   ]
+  },
+  "moldova": {
+   "name": "Moldova",
+   "iso3": "MDA",
+   "colors": [
+    "#0046AE",
+    "#FFD200",
+    "#CC092F",
+    "#002965"
+   ]
+  },
+  "monaco": {
+   "name": "Monaco",
+   "iso3": "MCO",
+   "colors": [
+    "#CE1126",
+    "#FFFFFF",
+    "#A00E1E",
+    "#770A16"
+   ]
+  },
+  "mongolia": {
+   "name": "Mongolia",
+   "iso3": "MNG",
+   "colors": [
+    "#C4272F",
+    "#015197",
+    "#F9CF02",
+    "#72171B"
+   ]
+  },
+  "montenegro": {
+   "name": "Montenegro",
+   "iso3": "MNE",
+   "colors": [
+    "#C40308",
+    "#D3AE3B",
+    "#9E0206",
+    "#720205"
+   ]
+  },
+  "morocco": {
+   "name": "Morocco",
+   "iso3": "MAR",
+   "colors": [
+    "#C1272D",
+    "#006233",
+    "#9E1F24",
+    "#70171A"
+   ]
+  },
+  "mozambique": {
+   "name": "Mozambique",
+   "iso3": "MOZ",
+   "colors": [
+    "#007168",
+    "#FCE100",
+    "#D21034",
+    "#00423C"
+   ]
+  },
+  "myanmar": {
+   "name": "Myanmar",
+   "iso3": "MMR",
+   "colors": [
+    "#FECB00",
+    "#34B233",
+    "#EA2839",
+    "#937600"
+   ],
+   "aliases": [
+    "burma"
+   ]
+  },
+  "namibia": {
+   "name": "Namibia",
+   "iso3": "NAM",
+   "colors": [
+    "#003580",
+    "#009543",
+    "#D21034",
+    "#001F4A"
+   ]
+  },
+  "nauru": {
+   "name": "Nauru",
+   "iso3": "NRU",
+   "colors": [
+    "#002B7F",
+    "#FFC61E",
+    "#FFFFFF",
+    "#00194A"
+   ]
+  },
+  "nepal": {
+   "name": "Nepal",
+   "iso3": "NPL",
+   "colors": [
+    "#DC143C",
+    "#003893",
+    "#FFFFFF",
+    "#800C23"
+   ]
+  },
+  "netherlands": {
+   "name": "Netherlands",
+   "iso3": "NLD",
+   "colors": [
+    "#FF7F00",
+    "#21468B",
+    "#AE1C28",
+    "#944A00"
+   ],
+   "aliases": [
+    "holland"
+   ]
+  },
+  "new_zealand": {
+   "name": "New Zealand",
+   "iso3": "NZL",
+   "colors": [
+    "#00247D",
+    "#CC142B",
+    "#FFFFFF",
+    "#001548"
+   ]
+  },
+  "nicaragua": {
+   "name": "Nicaragua",
+   "iso3": "NIC",
+   "colors": [
+    "#0067C6",
+    "#FFFFFF",
+    "#C9A504",
+    "#003C73"
+   ]
+  },
+  "niger": {
+   "name": "Niger",
+   "iso3": "NER",
+   "colors": [
+    "#E05206",
+    "#0DB02B",
+    "#FFFFFF",
+    "#823003"
+   ]
+  },
+  "nigeria": {
+   "name": "Nigeria",
+   "iso3": "NGA",
+   "colors": [
+    "#008751",
+    "#FFFFFF",
+    "#006B40",
+    "#004E2F"
+   ]
+  },
+  "north_macedonia": {
+   "name": "North Macedonia",
+   "iso3": "MKD",
+   "colors": [
+    "#D20000",
+    "#FFE600",
+    "#A30000",
+    "#7A0000"
+   ],
+   "aliases": [
+    "macedonia"
+   ]
+  },
+  "norway": {
+   "name": "Norway",
+   "iso3": "NOR",
+   "colors": [
+    "#BA0C2F",
+    "#00205B",
+    "#FFFFFF",
+    "#6C071B"
+   ]
+  },
+  "oman": {
+   "name": "Oman",
+   "iso3": "OMN",
+   "colors": [
+    "#DB161B",
+    "#008000",
+    "#FFFFFF",
+    "#7F0D10"
+   ]
+  },
+  "pakistan": {
+   "name": "Pakistan",
+   "iso3": "PAK",
+   "colors": [
+    "#01411C",
+    "#FFFFFF",
+    "#115740",
+    "#02A145"
+   ]
+  },
+  "palau": {
+   "name": "Palau",
+   "iso3": "PLW",
+   "colors": [
+    "#4AADD6",
+    "#FFDE00",
+    "#3A8FB8",
+    "#1F6988"
+   ]
+  },
+  "palestine": {
+   "name": "Palestine",
+   "iso3": "PSE",
+   "colors": [
+    "#007A3D",
+    "#CE1126",
+    "#000000",
+    "#004723"
+   ]
+  },
+  "panama": {
+   "name": "Panama",
+   "iso3": "PAN",
+   "colors": [
+    "#DA121A",
+    "#072357",
+    "#FFFFFF",
+    "#7E0A0F"
+   ]
+  },
+  "papua_new_guinea": {
+   "name": "Papua New Guinea",
+   "iso3": "PNG",
+   "colors": [
+    "#CE1126",
+    "#000000",
+    "#FCD116",
+    "#770A16"
+   ],
+   "aliases": [
+    "png"
+   ]
+  },
+  "paraguay": {
+   "name": "Paraguay",
+   "iso3": "PRY",
+   "colors": [
+    "#D52B1E",
+    "#0038A8",
+    "#FFFFFF",
+    "#7C1911"
+   ]
+  },
+  "peru": {
+   "name": "Peru",
+   "iso3": "PER",
+   "colors": [
+    "#D91023",
+    "#FFFFFF",
+    "#A50D1B",
+    "#7E0914"
+   ]
+  },
+  "philippines": {
+   "name": "Philippines",
+   "iso3": "PHL",
+   "colors": [
+    "#0038A8",
+    "#CE1126",
+    "#FCD116",
+    "#002061"
+   ]
+  },
+  "poland": {
+   "name": "Poland",
+   "iso3": "POL",
+   "colors": [
+    "#DC143C",
+    "#FFFFFF",
+    "#B01030",
+    "#800C23"
+   ]
+  },
+  "portugal": {
+   "name": "Portugal",
+   "iso3": "PRT",
+   "colors": [
+    "#DA291C",
+    "#046A38",
+    "#FFE900",
+    "#7E1810"
+   ]
+  },
+  "qatar": {
+   "name": "Qatar",
+   "iso3": "QAT",
+   "colors": [
+    "#8A1538",
+    "#FFFFFF",
+    "#6A1029",
+    "#500C20"
+   ]
+  },
+  "romania": {
+   "name": "Romania",
+   "iso3": "ROU",
+   "colors": [
+    "#002B7F",
+    "#FCD116",
+    "#CE1126",
+    "#00194A"
+   ]
+  },
+  "russia": {
+   "name": "Russia",
+   "iso3": "RUS",
+   "colors": [
+    "#0039A6",
+    "#D52B1E",
+    "#FFFFFF",
+    "#002160"
+   ],
+   "aliases": [
+    "russian_federation"
+   ]
+  },
+  "rwanda": {
+   "name": "Rwanda",
+   "iso3": "RWA",
+   "colors": [
+    "#00A1DE",
+    "#FAD201",
+    "#20603D",
+    "#005D81"
+   ]
+  },
+  "saint_kitts_and_nevis": {
+   "name": "Saint Kitts and Nevis",
+   "iso3": "KNA",
+   "colors": [
+    "#009E49",
+    "#CE1126",
+    "#FCD116",
+    "#005C2A"
+   ],
+   "aliases": [
+    "st_kitts"
+   ]
+  },
+  "saint_lucia": {
+   "name": "Saint Lucia",
+   "iso3": "LCA",
+   "colors": [
+    "#66CCFF",
+    "#FCD116",
+    "#000000",
+    "#008ACF"
+   ],
+   "aliases": [
+    "st_lucia"
+   ]
+  },
+  "saint_vincent_and_the_grenadines": {
+   "name": "Saint Vincent and the Grenadines",
+   "iso3": "VCT",
+   "colors": [
+    "#009E60",
+    "#FCD116",
+    "#0072C6",
+    "#005C38"
+   ],
+   "aliases": [
+    "st_vincent"
+   ]
+  },
+  "samoa": {
+   "name": "Samoa",
+   "iso3": "WSM",
+   "colors": [
+    "#CE1126",
+    "#002B7F",
+    "#FFFFFF",
+    "#770A16"
+   ]
+  },
+  "san_marino": {
+   "name": "San Marino",
+   "iso3": "SMR",
+   "colors": [
+    "#5EB6E4",
+    "#FFFFFF",
+    "#4A9CC8",
+    "#1B72A0"
+   ]
+  },
+  "sao_tome_and_principe": {
+   "name": "São Tomé and Príncipe",
+   "iso3": "STP",
+   "colors": [
+    "#12AD2B",
+    "#FFCE00",
+    "#D21034",
+    "#0A6419"
+   ],
+   "aliases": [
+    "sao_tome"
+   ]
+  },
+  "saudi_arabia": {
+   "name": "Saudi Arabia",
+   "iso3": "SAU",
+   "colors": [
+    "#006C35",
+    "#FFFFFF",
+    "#00542A",
+    "#003F1F"
+   ]
+  },
+  "senegal": {
+   "name": "Senegal",
+   "iso3": "SEN",
+   "colors": [
+    "#00853F",
+    "#FDEF42",
+    "#E31B23",
+    "#004D25"
+   ]
+  },
+  "serbia": {
+   "name": "Serbia",
+   "iso3": "SRB",
+   "colors": [
+    "#C6363C",
+    "#0C4076",
+    "#FFFFFF",
+    "#731F23"
+   ]
+  },
+  "seychelles": {
+   "name": "Seychelles",
+   "iso3": "SYC",
+   "colors": [
+    "#003F87",
+    "#FCD856",
+    "#D62828",
+    "#00254E"
+   ]
+  },
+  "sierra_leone": {
+   "name": "Sierra Leone",
+   "iso3": "SLE",
+   "colors": [
+    "#1EB53A",
+    "#0072C6",
+    "#FFFFFF",
+    "#116922"
+   ]
+  },
+  "singapore": {
+   "name": "Singapore",
+   "iso3": "SGP",
+   "colors": [
+    "#EF3340",
+    "#FFFFFF",
+    "#C02030",
+    "#9C0C16"
+   ]
+  },
+  "slovakia": {
+   "name": "Slovakia",
+   "iso3": "SVK",
+   "colors": [
+    "#0B4EA2",
+    "#EE1C25",
+    "#FFFFFF",
+    "#062D5E"
+   ]
+  },
+  "slovenia": {
+   "name": "Slovenia",
+   "iso3": "SVN",
+   "colors": [
+    "#005DA4",
+    "#ED1C24",
+    "#FFFFFF",
+    "#00365F"
+   ]
+  },
+  "solomon_islands": {
+   "name": "Solomon Islands",
+   "iso3": "SLB",
+   "colors": [
+    "#0051BA",
+    "#215B33",
+    "#FCD116",
+    "#002F6C"
+   ]
+  },
+  "somalia": {
+   "name": "Somalia",
+   "iso3": "SOM",
+   "colors": [
+    "#4189DD",
+    "#FFFFFF",
+    "#2E6FB8",
+    "#194E8D"
+   ]
+  },
+  "south_africa": {
+   "name": "South Africa",
+   "iso3": "ZAF",
+   "colors": [
+    "#007749",
+    "#DE3831",
+    "#002395",
+    "#00452A"
+   ]
+  },
+  "south_sudan": {
+   "name": "South Sudan",
+   "iso3": "SSD",
+   "colors": [
+    "#078930",
+    "#DA121A",
+    "#0F47AF",
+    "#044F1C"
+   ]
+  },
+  "spain": {
+   "name": "Spain",
+   "iso3": "ESP",
+   "colors": [
+    "#AA151B",
+    "#F1BF00",
+    "#8A1015",
+    "#630C10"
+   ]
+  },
+  "sri_lanka": {
+   "name": "Sri Lanka",
+   "iso3": "LKA",
+   "colors": [
+    "#8D153A",
+    "#EB7400",
+    "#FFBE29",
+    "#520C22"
+   ]
+  },
+  "sudan": {
+   "name": "Sudan",
+   "iso3": "SDN",
+   "colors": [
+    "#D21034",
+    "#007229",
+    "#000000",
+    "#7A091E"
+   ]
+  },
+  "suriname": {
+   "name": "Suriname",
+   "iso3": "SUR",
+   "colors": [
+    "#377E3F",
+    "#B40A2D",
+    "#ECC81D",
+    "#204925"
+   ]
+  },
+  "sweden": {
+   "name": "Sweden",
+   "iso3": "SWE",
+   "colors": [
+    "#006AA7",
+    "#FECC00",
+    "#005288",
+    "#003D61"
+   ]
+  },
+  "switzerland": {
+   "name": "Switzerland",
+   "iso3": "CHE",
+   "colors": [
+    "#DA291C",
+    "#FFFFFF",
+    "#B01F15",
+    "#7E1810"
+   ]
+  },
+  "syria": {
+   "name": "Syria",
+   "iso3": "SYR",
+   "colors": [
+    "#CE1126",
+    "#007A3D",
+    "#000000",
+    "#770A16"
+   ]
+  },
+  "taiwan": {
+   "name": "Taiwan",
+   "iso3": "TWN",
+   "colors": [
+    "#FE0000",
+    "#000095",
+    "#FFFFFF",
+    "#930000"
+   ]
+  },
+  "tajikistan": {
+   "name": "Tajikistan",
+   "iso3": "TJK",
+   "colors": [
+    "#CC0000",
+    "#006600",
+    "#F8C300",
+    "#760000"
+   ]
+  },
+  "tanzania": {
+   "name": "Tanzania",
+   "iso3": "TZA",
+   "colors": [
+    "#1EB53A",
+    "#00A3DD",
+    "#FCD116",
+    "#116922"
+   ]
+  },
+  "thailand": {
+   "name": "Thailand",
+   "iso3": "THA",
+   "colors": [
+    "#2D2A4A",
+    "#A51931",
+    "#F4F5F8",
+    "#1A182B"
+   ]
+  },
+  "timor_leste": {
+   "name": "Timor-Leste",
+   "iso3": "TLS",
+   "colors": [
+    "#DC241F",
+    "#FFC726",
+    "#000000",
+    "#801512"
+   ],
+   "aliases": [
+    "east_timor"
+   ]
+  },
+  "togo": {
+   "name": "Togo",
+   "iso3": "TGO",
+   "colors": [
+    "#006A4E",
+    "#FFCE00",
+    "#D21034",
+    "#003D2D"
+   ]
+  },
+  "tonga": {
+   "name": "Tonga",
+   "iso3": "TON",
+   "colors": [
+    "#C10000",
+    "#FFFFFF",
+    "#9A0000",
+    "#700000"
+   ]
+  },
+  "trinidad_and_tobago": {
+   "name": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "colors": [
+    "#CE1126",
+    "#000000",
+    "#FFFFFF",
+    "#770A16"
+   ],
+   "aliases": [
+    "trinidad"
+   ]
+  },
+  "tunisia": {
+   "name": "Tunisia",
+   "iso3": "TUN",
+   "colors": [
+    "#E70013",
+    "#FFFFFF",
+    "#B5000F",
+    "#86000B"
+   ]
+  },
+  "turkey": {
+   "name": "Türkiye",
+   "iso3": "TUR",
+   "colors": [
+    "#E30A17",
+    "#FFFFFF",
+    "#B30812",
+    "#84060D"
+   ],
+   "aliases": [
+    "turkiye"
+   ]
+  },
+  "turkmenistan": {
+   "name": "Turkmenistan",
+   "iso3": "TKM",
+   "colors": [
+    "#00843D",
+    "#D22630",
+    "#FFFFFF",
+    "#004D23"
+   ]
+  },
+  "tuvalu": {
+   "name": "Tuvalu",
+   "iso3": "TUV",
+   "colors": [
+    "#5B97B1",
+    "#012169",
+    "#FFD100",
+    "#325969"
+   ]
+  },
+  "uganda": {
+   "name": "Uganda",
+   "iso3": "UGA",
+   "colors": [
+    "#FCDC04",
+    "#D90000",
+    "#000000",
+    "#938002"
+   ]
+  },
+  "ukraine": {
+   "name": "Ukraine",
+   "iso3": "UKR",
+   "colors": [
+    "#0057B7",
+    "#FFD700",
+    "#00458F",
+    "#00326A"
+   ]
+  },
+  "united_arab_emirates": {
+   "name": "United Arab Emirates",
+   "iso3": "ARE",
+   "colors": [
+    "#00732F",
+    "#FF0000",
+    "#000000",
+    "#00431B"
+   ],
+   "aliases": [
+    "uae"
+   ]
+  },
+  "united_kingdom": {
+   "name": "United Kingdom",
+   "iso3": "GBR",
+   "colors": [
+    "#012169",
+    "#C8102E",
+    "#FFFFFF",
+    "#01133D"
+   ],
+   "aliases": [
+    "uk",
+    "britain",
+    "great_britain"
+   ]
+  },
+  "united_states": {
+   "name": "United States",
+   "iso3": "USA",
+   "colors": [
+    "#3C3B6E",
+    "#B22234",
+    "#FFFFFF",
+    "#232240"
+   ],
+   "aliases": [
+    "usa",
+    "us",
+    "america"
+   ]
+  },
+  "uruguay": {
+   "name": "Uruguay",
+   "iso3": "URY",
+   "colors": [
+    "#0038A8",
+    "#FCD116",
+    "#FFFFFF",
+    "#002061"
+   ]
+  },
+  "uzbekistan": {
+   "name": "Uzbekistan",
+   "iso3": "UZB",
+   "colors": [
+    "#0099B5",
+    "#1EB53A",
+    "#CE1126",
+    "#005969"
+   ]
+  },
+  "vanuatu": {
+   "name": "Vanuatu",
+   "iso3": "VUT",
+   "colors": [
+    "#D21034",
+    "#009543",
+    "#FDCE12",
+    "#7A091E"
+   ]
+  },
+  "vatican_city": {
+   "name": "Vatican City",
+   "iso3": "VAT",
+   "colors": [
+    "#FFE000",
+    "#FFFFFF",
+    "#C9A100",
+    "#948200"
+   ],
+   "aliases": [
+    "vatican",
+    "holy_see"
+   ]
+  },
+  "venezuela": {
+   "name": "Venezuela",
+   "iso3": "VEN",
+   "colors": [
+    "#CF142B",
+    "#00247D",
+    "#FFCC00",
+    "#780C19"
+   ]
+  },
+  "vietnam": {
+   "name": "Vietnam",
+   "iso3": "VNM",
+   "colors": [
+    "#DA251D",
+    "#FFFF00",
+    "#B01E17",
+    "#7E1511"
+   ],
+   "aliases": [
+    "viet_nam"
+   ]
+  },
+  "yemen": {
+   "name": "Yemen",
+   "iso3": "YEM",
+   "colors": [
+    "#CE1126",
+    "#000000",
+    "#FFFFFF",
+    "#770A16"
+   ]
+  },
+  "zambia": {
+   "name": "Zambia",
+   "iso3": "ZMB",
+   "colors": [
+    "#198A00",
+    "#EF7D00",
+    "#DE2010",
+    "#0F5000"
+   ]
+  },
+  "zimbabwe": {
+   "name": "Zimbabwe",
+   "iso3": "ZWE",
+   "colors": [
+    "#006400",
+    "#FFD200",
+    "#D40000",
+    "#003A00"
+   ]
+  },
+  "kosovo": {
+   "name": "Kosovo",
+   "iso3": "XKX",
+   "colors": [
+    "#244AA5",
+    "#D0A650",
+    "#FFFFFF",
+    "#152B60"
+   ]
+  },
+  "western_sahara": {
+   "name": "Western Sahara",
+   "iso3": "ESH",
+   "colors": [
+    "#007A3D",
+    "#C4111B",
+    "#000000",
+    "#004723"
+   ],
+   "aliases": [
+    "sahrawi"
+   ]
+  },
+  "northern_cyprus": {
+   "name": "Northern Cyprus",
+   "iso3": "CYN",
+   "colors": [
+    "#E30A17",
+    "#FFFFFF",
+    "#B30812",
+    "#84060D"
+   ]
+  },
+  "somaliland": {
+   "name": "Somaliland",
+   "iso3": "SOL",
+   "colors": [
+    "#008D41",
+    "#D21034",
+    "#FFFFFF",
+    "#005226"
+   ]
+  },
+  "greenland": {
+   "name": "Greenland",
+   "iso3": "GRL",
+   "colors": [
+    "#D00C33",
+    "#FFFFFF",
+    "#A00A27",
+    "#79071E"
+   ]
+  },
+  "puerto_rico": {
+   "name": "Puerto Rico",
+   "iso3": "PRI",
+   "colors": [
+    "#ED0000",
+    "#0050F0",
+    "#FFFFFF",
+    "#890000"
+   ]
+  },
+  "hong_kong": {
+   "name": "Hong Kong",
+   "iso3": "HKG",
+   "colors": [
+    "#DE2910",
+    "#FFFFFF",
+    "#B02008",
+    "#811809"
+   ]
+  },
+  "macau": {
+   "name": "Macau",
+   "iso3": "MAC",
+   "colors": [
+    "#00785E",
+    "#FBD116",
+    "#FFFFFF",
+    "#004637"
+   ],
+   "aliases": [
+    "macao"
+   ]
+  },
+  "new_caledonia": {
+   "name": "New Caledonia",
+   "iso3": "NCL",
+   "colors": [
+    "#0035AD",
+    "#ED4135",
+    "#FAE600",
+    "#001F64"
+   ]
+  },
+  "french_guiana": {
+   "name": "French Guiana",
+   "iso3": "GUF",
+   "colors": [
+    "#0055A4",
+    "#EF4135",
+    "#FFFFFF",
+    "#00315F"
+   ]
+  },
+  "faroe_islands": {
+   "name": "Faroe Islands",
+   "iso3": "FRO",
+   "colors": [
+    "#FFFFFF",
+    "#0065BD",
+    "#ED2939",
+    "#949494"
+   ]
+  }
+ },
+ "historical": {
+  "england": {
+   "name": "Kingdom of England",
+   "era": "927-1707",
+   "colors": [
+    "#CE1124",
+    "#FFFFFF",
+    "#012169",
+    "#770A15"
+   ],
+   "modern": "united_kingdom",
+   "aliases": [
+    "kingdom_of_england",
+    "medieval_england"
+   ]
+  },
+  "scotland": {
+   "name": "Kingdom of Scotland",
+   "era": "843-1707",
+   "colors": [
+    "#005EB8",
+    "#FFFFFF",
+    "#00428A",
+    "#00376B"
+   ],
+   "modern": "united_kingdom",
+   "aliases": [
+    "kingdom_of_scotland"
+   ]
+  },
+  "wales": {
+   "name": "Wales",
+   "era": "-",
+   "colors": [
+    "#00B140",
+    "#C8102E",
+    "#FFFFFF",
+    "#006725"
+   ],
+   "modern": "united_kingdom",
+   "aliases": [
+    "cymru"
+   ]
+  },
+  "kingdom_of_france": {
+   "name": "Kingdom of France",
+   "era": "987-1792",
+   "colors": [
+    "#1C3F94",
+    "#F7D117",
+    "#FFFFFF",
+    "#102556"
+   ],
+   "modern": "france",
+   "aliases": [
+    "medieval_france",
+    "france_medieval",
+    "valois_france",
+    "royal_france"
+   ]
+  },
+  "burgundy": {
+   "name": "Duchy of Burgundy",
+   "era": "1032-1482",
+   "colors": [
+    "#8B1A2B",
+    "#E0B030",
+    "#1C3F94",
+    "#510F19"
+   ],
+   "modern": "france",
+   "aliases": [
+    "duchy_of_burgundy",
+    "burgundian_state"
+   ]
+  },
+  "brittany": {
+   "name": "Duchy of Brittany",
+   "era": "939-1547",
+   "colors": [
+    "#1A1A1A",
+    "#FFFFFF",
+    "#C8A24A",
+    "#525252"
+   ],
+   "modern": "france",
+   "aliases": [
+    "duchy_of_brittany"
+   ]
+  },
+  "gascony": {
+   "name": "English Gascony (Guyenne)",
+   "era": "1152-1453",
+   "colors": [
+    "#B5121B",
+    "#F4D03F",
+    "#FFFFFF",
+    "#690A10"
+   ],
+   "modern": "france",
+   "aliases": [
+    "guyenne",
+    "aquitaine_english"
+   ]
+  },
+  "flanders": {
+   "name": "County of Flanders",
+   "era": "862-1795",
+   "colors": [
+    "#F2C200",
+    "#111111",
+    "#C8102E",
+    "#8C7100"
+   ],
+   "modern": "belgium",
+   "aliases": [
+    "county_of_flanders"
+   ]
+  },
+  "navarre": {
+   "name": "Kingdom of Navarre",
+   "era": "824-1841",
+   "colors": [
+    "#C8102E",
+    "#F7D117",
+    "#8A0B1F",
+    "#74091B"
+   ],
+   "modern": "spain",
+   "aliases": [
+    "kingdom_of_navarre"
+   ]
+  },
+  "castile": {
+   "name": "Crown of Castile",
+   "era": "1065-1715",
+   "colors": [
+    "#B22234",
+    "#F7D117",
+    "#6A1B9A",
+    "#67141E"
+   ],
+   "modern": "spain",
+   "aliases": [
+    "crown_of_castile",
+    "kingdom_of_castile"
+   ]
+  },
+  "aragon": {
+   "name": "Crown of Aragon",
+   "era": "1035-1707",
+   "colors": [
+    "#F7D117",
+    "#C8102E",
+    "#B08A00",
+    "#977F05"
+   ],
+   "modern": "spain",
+   "aliases": [
+    "crown_of_aragon"
+   ]
+  },
+  "holy_roman_empire": {
+   "name": "Holy Roman Empire",
+   "era": "800-1806",
+   "colors": [
+    "#F7D117",
+    "#111111",
+    "#C8102E",
+    "#977F05"
+   ],
+   "modern": "germany",
+   "aliases": [
+    "hre"
+   ]
+  },
+  "papal_states": {
+   "name": "Papal States",
+   "era": "754-1870",
+   "colors": [
+    "#F7D117",
+    "#FFFFFF",
+    "#C9A100",
+    "#977F05"
+   ],
+   "modern": "vatican_city",
+   "aliases": [
+    "papacy"
+   ]
+  },
+  "venice": {
+   "name": "Republic of Venice",
+   "era": "697-1797",
+   "colors": [
+    "#B5121B",
+    "#F7D117",
+    "#7A0C13",
+    "#690A10"
+   ],
+   "modern": "italy",
+   "aliases": [
+    "venetian_republic",
+    "serenissima"
+   ]
+  },
+  "genoa": {
+   "name": "Republic of Genoa",
+   "era": "1005-1797",
+   "colors": [
+    "#FFFFFF",
+    "#C8102E",
+    "#A00C24",
+    "#949494"
+   ],
+   "modern": "italy",
+   "aliases": [
+    "republic_of_genoa"
+   ]
+  },
+  "roman_empire": {
+   "name": "Roman Empire",
+   "era": "27BC-476",
+   "colors": [
+    "#8E1B1B",
+    "#E0B030",
+    "#5A0F0F",
+    "#521010"
+   ],
+   "modern": "italy",
+   "aliases": [
+    "rome",
+    "roman_republic",
+    "spqr"
+   ]
+  },
+  "western_roman_empire": {
+   "name": "Western Roman Empire",
+   "era": "395-476",
+   "colors": [
+    "#8E1B1B",
+    "#E0B030",
+    "#5A0F0F",
+    "#521010"
+   ],
+   "modern": "italy",
+   "aliases": [
+    "wre"
+   ]
+  },
+  "byzantine_empire": {
+   "name": "Byzantine Empire",
+   "era": "330-1453",
+   "colors": [
+    "#6B2C91",
+    "#F2C14E",
+    "#B5121B",
+    "#3E1A54"
+   ],
+   "modern": "turkey",
+   "aliases": [
+    "eastern_roman_empire",
+    "byzantium"
+   ]
+  },
+  "ottoman_empire": {
+   "name": "Ottoman Empire",
+   "era": "1299-1922",
+   "colors": [
+    "#C1272D",
+    "#2E7D32",
+    "#FFFFFF",
+    "#70171A"
+   ],
+   "modern": "turkey",
+   "aliases": [
+    "ottomans"
+   ]
+  },
+  "mongol_empire": {
+   "name": "Mongol Empire",
+   "era": "1206-1368",
+   "colors": [
+    "#4A6FA5",
+    "#D4A017",
+    "#8E2A2A",
+    "#2B4060"
+   ],
+   "modern": "mongolia",
+   "aliases": [
+    "mongols",
+    "golden_horde"
+   ]
+  },
+  "persian_empire": {
+   "name": "Achaemenid Persian Empire",
+   "era": "550BC-330BC",
+   "colors": [
+    "#7B1FA2",
+    "#F2C14E",
+    "#B71C1C",
+    "#47125E"
+   ],
+   "modern": "iran",
+   "aliases": [
+    "achaemenid_empire",
+    "persia"
+   ]
+  },
+  "macedon": {
+   "name": "Kingdom of Macedon",
+   "era": "808BC-168BC",
+   "colors": [
+    "#E0B030",
+    "#B5121B",
+    "#5A3A00",
+    "#896915"
+   ],
+   "modern": "greece",
+   "aliases": [
+    "macedonia_ancient",
+    "alexander_empire"
+   ]
+  },
+  "carthage": {
+   "name": "Carthage",
+   "era": "814BC-146BC",
+   "colors": [
+    "#6A1B9A",
+    "#E0B030",
+    "#3E0F5C",
+    "#3D1059"
+   ],
+   "modern": "tunisia",
+   "aliases": [
+    "carthaginian_empire"
+   ]
+  },
+  "egypt_ancient": {
+   "name": "Ancient Egypt",
+   "era": "3100BC-30BC",
+   "colors": [
+    "#D4A017",
+    "#1565C0",
+    "#B71C1C",
+    "#7B5D0D"
+   ],
+   "modern": "egypt",
+   "aliases": [
+    "pharaonic_egypt"
+   ]
+  },
+  "aztec_empire": {
+   "name": "Aztec Empire",
+   "era": "1428-1521",
+   "colors": [
+    "#2E7D32",
+    "#C62828",
+    "#F9A825",
+    "#1B481D"
+   ],
+   "modern": "mexico",
+   "aliases": [
+    "aztecs",
+    "mexica"
+   ]
+  },
+  "inca_empire": {
+   "name": "Inca Empire",
+   "era": "1438-1533",
+   "colors": [
+    "#F9A825",
+    "#C62828",
+    "#6A1B9A",
+    "#A16504"
+   ],
+   "modern": "peru",
+   "aliases": [
+    "incas",
+    "tawantinsuyu"
+   ]
+  },
+  "spanish_empire": {
+   "name": "Spanish Empire",
+   "era": "1492-1976",
+   "colors": [
+    "#F1BF00",
+    "#AA151B",
+    "#8A6D00",
+    "#8C6F00"
+   ],
+   "modern": "spain",
+   "aliases": [
+    "imperial_spain",
+    "cross_of_burgundy_spain"
+   ]
+  },
+  "portuguese_empire": {
+   "name": "Portuguese Empire",
+   "era": "1415-1999",
+   "colors": [
+    "#FFFFFF",
+    "#0033A0",
+    "#DA291C",
+    "#949494"
+   ],
+   "modern": "portugal",
+   "aliases": [
+    "imperial_portugal"
+   ]
+  },
+  "british_empire": {
+   "name": "British Empire",
+   "era": "1583-1997",
+   "colors": [
+    "#E8175D",
+    "#012169",
+    "#C8102E",
+    "#870D36"
+   ],
+   "modern": "united_kingdom",
+   "aliases": [
+    "empire_pink"
+   ]
+  },
+  "dutch_empire": {
+   "name": "Dutch Empire",
+   "era": "1543-1975",
+   "colors": [
+    "#FF7F00",
+    "#FFFFFF",
+    "#21468B",
+    "#944A00"
+   ],
+   "modern": "netherlands",
+   "aliases": [
+    "dutch_republic",
+    "united_provinces"
+   ]
+  },
+  "french_colonial_empire": {
+   "name": "French Colonial Empire",
+   "era": "1534-1980",
+   "colors": [
+    "#2B4C9B",
+    "#FFFFFF",
+    "#EF4135",
+    "#192C5A"
+   ],
+   "modern": "france",
+   "aliases": [
+    "second_french_empire"
+   ]
+  },
+  "russian_empire": {
+   "name": "Russian Empire",
+   "era": "1721-1917",
+   "colors": [
+    "#111111",
+    "#F7D117",
+    "#FFFFFF",
+    "#525252"
+   ],
+   "modern": "russia",
+   "aliases": [
+    "tsarist_russia",
+    "imperial_russia"
+   ]
+  },
+  "ussr": {
+   "name": "Soviet Union",
+   "era": "1922-1991",
+   "colors": [
+    "#CC0000",
+    "#FFD700",
+    "#8A0000",
+    "#760000"
+   ],
+   "modern": "russia",
+   "aliases": [
+    "soviet_union",
+    "soviets",
+    "urss"
+   ]
+  },
+  "prussia": {
+   "name": "Kingdom of Prussia",
+   "era": "1701-1918",
+   "colors": [
+    "#222222",
+    "#FFFFFF",
+    "#5A5A5A",
+    "#525252"
+   ],
+   "modern": "germany",
+   "aliases": [
+    "kingdom_of_prussia"
+   ]
+  },
+  "german_empire": {
+   "name": "German Empire",
+   "era": "1871-1918",
+   "colors": [
+    "#1A1A1A",
+    "#FFFFFF",
+    "#DD0000",
+    "#525252"
+   ],
+   "modern": "germany",
+   "aliases": [
+    "imperial_germany",
+    "second_reich"
+   ]
+  },
+  "austria_hungary": {
+   "name": "Austria-Hungary",
+   "era": "1867-1918",
+   "colors": [
+    "#F7D117",
+    "#111111",
+    "#C8102E",
+    "#977F05"
+   ],
+   "modern": "austria",
+   "aliases": [
+    "austro_hungarian_empire",
+    "habsburg_monarchy"
+   ]
+  },
+  "habsburg_austria": {
+   "name": "Habsburg Austria",
+   "era": "1282-1867",
+   "colors": [
+    "#ED2939",
+    "#FFFFFF",
+    "#F7D117",
+    "#950D18"
+   ],
+   "modern": "austria",
+   "aliases": [
+    "archduchy_of_austria",
+    "austrian_empire"
+   ]
+  },
+  "poland_lithuania": {
+   "name": "Polish-Lithuanian Commonwealth",
+   "era": "1569-1795",
+   "colors": [
+    "#DC143C",
+    "#F7D117",
+    "#FFFFFF",
+    "#800C23"
+   ],
+   "modern": "poland",
+   "aliases": [
+    "commonwealth",
+    "rzeczpospolita"
+   ]
+  },
+  "sweden_empire": {
+   "name": "Swedish Empire",
+   "era": "1611-1721",
+   "colors": [
+    "#006AA7",
+    "#FECC00",
+    "#005288",
+    "#003D61"
+   ],
+   "modern": "sweden",
+   "aliases": [
+    "swedish_empire"
+   ]
+  },
+  "qing_dynasty": {
+   "name": "Qing Dynasty",
+   "era": "1644-1912",
+   "colors": [
+    "#F7D117",
+    "#1565C0",
+    "#C62828",
+    "#977F05"
+   ],
+   "modern": "china",
+   "aliases": [
+    "qing_china",
+    "qing_empire"
+   ]
+  },
+  "ming_dynasty": {
+   "name": "Ming Dynasty",
+   "era": "1368-1644",
+   "colors": [
+    "#C62828",
+    "#F7D117",
+    "#8E0000",
+    "#731717"
+   ],
+   "modern": "china",
+   "aliases": [
+    "ming_china"
+   ]
+  },
+  "mughal_empire": {
+   "name": "Mughal Empire",
+   "era": "1526-1857",
+   "colors": [
+    "#2E7D32",
+    "#F2C14E",
+    "#7B1FA2",
+    "#1B481D"
+   ],
+   "modern": "india",
+   "aliases": [
+    "mughals"
+   ]
+  },
+  "empire_of_japan": {
+   "name": "Empire of Japan",
+   "era": "1868-1947",
+   "colors": [
+    "#FFFFFF",
+    "#BC002D",
+    "#8C0021",
+    "#949494"
+   ],
+   "modern": "japan",
+   "aliases": [
+    "imperial_japan"
+   ]
+  },
+  "confederate_states": {
+   "name": "Confederate States",
+   "era": "1861-1865",
+   "colors": [
+    "#7F7F7F",
+    "#B22234",
+    "#002868",
+    "#4A4A4A"
+   ],
+   "modern": "united_states",
+   "aliases": [
+    "confederacy",
+    "csa"
+   ]
+  },
+  "yugoslavia": {
+   "name": "Yugoslavia",
+   "era": "1918-1992",
+   "colors": [
+    "#003893",
+    "#DE0000",
+    "#FFFFFF",
+    "#002055"
+   ],
+   "modern": "serbia",
+   "aliases": [
+    "sfr_yugoslavia"
+   ]
+  },
+  "czechoslovakia": {
+   "name": "Czechoslovakia",
+   "era": "1918-1992",
+   "colors": [
+    "#11457E",
+    "#D7141A",
+    "#FFFFFF",
+    "#0A2849"
+   ],
+   "modern": "czechia"
+  },
+  "east_germany": {
+   "name": "East Germany",
+   "era": "1949-1990",
+   "colors": [
+    "#B71C1C",
+    "#F7D117",
+    "#000000",
+    "#6A1010"
+   ],
+   "modern": "germany",
+   "aliases": [
+    "gdr",
+    "ddr"
+   ]
+  },
+  "west_germany": {
+   "name": "West Germany",
+   "era": "1949-1990",
+   "colors": [
+    "#000000",
+    "#DD0000",
+    "#FFCE00",
+    "#525252"
+   ],
+   "modern": "germany",
+   "aliases": [
+    "frg",
+    "brd"
+   ]
+  },
+  "gran_colombia": {
+   "name": "Gran Colombia",
+   "era": "1819-1831",
+   "colors": [
+    "#FCD116",
+    "#003893",
+    "#CE1126",
+    "#9D8002"
+   ],
+   "modern": "colombia"
+  },
+  "kievan_rus": {
+   "name": "Kievan Rus'",
+   "era": "882-1240",
+   "colors": [
+    "#F7D117",
+    "#1565C0",
+    "#B71C1C",
+    "#977F05"
+   ],
+   "modern": "ukraine",
+   "aliases": [
+    "kyivan_rus"
+   ]
+  },
+  "mali_empire": {
+   "name": "Mali Empire",
+   "era": "1235-1670",
+   "colors": [
+    "#D4A017",
+    "#2E7D32",
+    "#B71C1C",
+    "#7B5D0D"
+   ],
+   "modern": "mali"
+  },
+  "abbasid_caliphate": {
+   "name": "Abbasid Caliphate",
+   "era": "750-1258",
+   "colors": [
+    "#111111",
+    "#FFFFFF",
+    "#2E7D32",
+    "#525252"
+   ],
+   "modern": "iraq",
+   "aliases": [
+    "abbasids"
+   ]
+  },
+  "umayyad_caliphate": {
+   "name": "Umayyad Caliphate",
+   "era": "661-750",
+   "colors": [
+    "#FFFFFF",
+    "#2E7D32",
+    "#111111",
+    "#949494"
+   ],
+   "modern": "syria",
+   "aliases": [
+    "umayyads"
+   ]
+  },
+  "viking_norse": {
+   "name": "Norse / Viking realms",
+   "era": "793-1066",
+   "colors": [
+    "#5A6B7B",
+    "#C8102E",
+    "#F7D117",
+    "#343E47"
+   ],
+   "modern": "norway",
+   "aliases": [
+    "vikings",
+    "norse"
+   ]
+  }
+ },
+ "iso3": {
+  "AFG": "afghanistan",
+  "ALB": "albania",
+  "DZA": "algeria",
+  "AND": "andorra",
+  "AGO": "angola",
+  "ATG": "antigua_and_barbuda",
+  "ARG": "argentina",
+  "ARM": "armenia",
+  "AUS": "australia",
+  "AUT": "austria",
+  "AZE": "azerbaijan",
+  "BHS": "bahamas",
+  "BHR": "bahrain",
+  "BGD": "bangladesh",
+  "BRB": "barbados",
+  "BLR": "belarus",
+  "BEL": "belgium",
+  "BLZ": "belize",
+  "BEN": "benin",
+  "BTN": "bhutan",
+  "BOL": "bolivia",
+  "BIH": "bosnia_and_herzegovina",
+  "BWA": "botswana",
+  "BRA": "brazil",
+  "BRN": "brunei",
+  "BGR": "bulgaria",
+  "BFA": "burkina_faso",
+  "BDI": "burundi",
+  "CPV": "cabo_verde",
+  "KHM": "cambodia",
+  "CMR": "cameroon",
+  "CAN": "canada",
+  "CAF": "central_african_republic",
+  "TCD": "chad",
+  "CHL": "chile",
+  "CHN": "china",
+  "COL": "colombia",
+  "COM": "comoros",
+  "COG": "congo",
+  "COD": "dr_congo",
+  "CRI": "costa_rica",
+  "CIV": "cote_divoire",
+  "HRV": "croatia",
+  "CUB": "cuba",
+  "CYP": "cyprus",
+  "CZE": "czechia",
+  "DNK": "denmark",
+  "DJI": "djibouti",
+  "DMA": "dominica",
+  "DOM": "dominican_republic",
+  "ECU": "ecuador",
+  "EGY": "egypt",
+  "SLV": "el_salvador",
+  "GNQ": "equatorial_guinea",
+  "ERI": "eritrea",
+  "EST": "estonia",
+  "SWZ": "eswatini",
+  "ETH": "ethiopia",
+  "FJI": "fiji",
+  "FIN": "finland",
+  "FRA": "france",
+  "GAB": "gabon",
+  "GMB": "gambia",
+  "GEO": "georgia",
+  "DEU": "germany",
+  "GHA": "ghana",
+  "GRC": "greece",
+  "GRD": "grenada",
+  "GTM": "guatemala",
+  "GIN": "guinea",
+  "GNB": "guinea_bissau",
+  "GUY": "guyana",
+  "HTI": "haiti",
+  "HND": "honduras",
+  "HUN": "hungary",
+  "ISL": "iceland",
+  "IND": "india",
+  "IDN": "indonesia",
+  "IRN": "iran",
+  "IRQ": "iraq",
+  "IRL": "ireland",
+  "ISR": "israel",
+  "ITA": "italy",
+  "JAM": "jamaica",
+  "JPN": "japan",
+  "JOR": "jordan",
+  "KAZ": "kazakhstan",
+  "KEN": "kenya",
+  "KIR": "kiribati",
+  "PRK": "north_korea",
+  "KOR": "south_korea",
+  "KWT": "kuwait",
+  "KGZ": "kyrgyzstan",
+  "LAO": "laos",
+  "LVA": "latvia",
+  "LBN": "lebanon",
+  "LSO": "lesotho",
+  "LBR": "liberia",
+  "LBY": "libya",
+  "LIE": "liechtenstein",
+  "LTU": "lithuania",
+  "LUX": "luxembourg",
+  "MDG": "madagascar",
+  "MWI": "malawi",
+  "MYS": "malaysia",
+  "MDV": "maldives",
+  "MLI": "mali",
+  "MLT": "malta",
+  "MHL": "marshall_islands",
+  "MRT": "mauritania",
+  "MUS": "mauritius",
+  "MEX": "mexico",
+  "FSM": "micronesia",
+  "MDA": "moldova",
+  "MCO": "monaco",
+  "MNG": "mongolia",
+  "MNE": "montenegro",
+  "MAR": "morocco",
+  "MOZ": "mozambique",
+  "MMR": "myanmar",
+  "NAM": "namibia",
+  "NRU": "nauru",
+  "NPL": "nepal",
+  "NLD": "netherlands",
+  "NZL": "new_zealand",
+  "NIC": "nicaragua",
+  "NER": "niger",
+  "NGA": "nigeria",
+  "MKD": "north_macedonia",
+  "NOR": "norway",
+  "OMN": "oman",
+  "PAK": "pakistan",
+  "PLW": "palau",
+  "PSE": "palestine",
+  "PAN": "panama",
+  "PNG": "papua_new_guinea",
+  "PRY": "paraguay",
+  "PER": "peru",
+  "PHL": "philippines",
+  "POL": "poland",
+  "PRT": "portugal",
+  "QAT": "qatar",
+  "ROU": "romania",
+  "RUS": "russia",
+  "RWA": "rwanda",
+  "KNA": "saint_kitts_and_nevis",
+  "LCA": "saint_lucia",
+  "VCT": "saint_vincent_and_the_grenadines",
+  "WSM": "samoa",
+  "SMR": "san_marino",
+  "STP": "sao_tome_and_principe",
+  "SAU": "saudi_arabia",
+  "SEN": "senegal",
+  "SRB": "serbia",
+  "SYC": "seychelles",
+  "SLE": "sierra_leone",
+  "SGP": "singapore",
+  "SVK": "slovakia",
+  "SVN": "slovenia",
+  "SLB": "solomon_islands",
+  "SOM": "somalia",
+  "ZAF": "south_africa",
+  "SSD": "south_sudan",
+  "ESP": "spain",
+  "LKA": "sri_lanka",
+  "SDN": "sudan",
+  "SUR": "suriname",
+  "SWE": "sweden",
+  "CHE": "switzerland",
+  "SYR": "syria",
+  "TWN": "taiwan",
+  "TJK": "tajikistan",
+  "TZA": "tanzania",
+  "THA": "thailand",
+  "TLS": "timor_leste",
+  "TGO": "togo",
+  "TON": "tonga",
+  "TTO": "trinidad_and_tobago",
+  "TUN": "tunisia",
+  "TUR": "turkey",
+  "TKM": "turkmenistan",
+  "TUV": "tuvalu",
+  "UGA": "uganda",
+  "UKR": "ukraine",
+  "ARE": "united_arab_emirates",
+  "GBR": "united_kingdom",
+  "USA": "united_states",
+  "URY": "uruguay",
+  "UZB": "uzbekistan",
+  "VUT": "vanuatu",
+  "VAT": "vatican_city",
+  "VEN": "venezuela",
+  "VNM": "vietnam",
+  "YEM": "yemen",
+  "ZMB": "zambia",
+  "ZWE": "zimbabwe",
+  "XKX": "kosovo",
+  "ESH": "western_sahara",
+  "CYN": "northern_cyprus",
+  "SOL": "somaliland",
+  "GRL": "greenland",
+  "PRI": "puerto_rico",
+  "HKG": "hong_kong",
+  "MAC": "macau",
+  "NCL": "new_caledonia",
+  "GUF": "french_guiana",
+  "FRO": "faroe_islands",
+  "KOS": "kosovo",
+  "SAH": "western_sahara",
+  "SDS": "south_sudan",
+  "PSX": "palestine"
+ },
+ "sovereign_codes": {
+  "GB1": "united_kingdom",
+  "FR1": "france",
+  "US1": "united_states",
+  "NL1": "netherlands",
+  "AU1": "australia",
+  "NZ1": "new_zealand",
+  "FI1": "finland",
+  "DN1": "denmark",
+  "CH1": "china",
+  "IS1": "israel",
+  "CU1": "cuba",
+  "KA1": "kazakhstan",
+  "ESP": "spain",
+  "PRT": "portugal",
+  "NOR": "norway"
+ },
+ "territories": {
+  "GIB": "united_kingdom",
+  "ESB": "united_kingdom",
+  "WSB": "united_kingdom",
+  "JEY": "united_kingdom",
+  "GGY": "united_kingdom",
+  "IMN": "united_kingdom",
+  "FLK": "united_kingdom",
+  "BMU": "united_kingdom",
+  "CYM": "united_kingdom",
+  "VGB": "united_kingdom",
+  "AIA": "united_kingdom",
+  "MSR": "united_kingdom",
+  "TCA": "united_kingdom",
+  "SHN": "united_kingdom",
+  "PCN": "united_kingdom",
+  "SGS": "united_kingdom",
+  "IOT": "united_kingdom",
+  "MAF": "france",
+  "BLM": "france",
+  "SPM": "france",
+  "PYF": "france",
+  "ATF": "france",
+  "WLF": "france",
+  "CLP": "france",
+  "NCL": "france",
+  "GUF": "france",
+  "SXM": "netherlands",
+  "CUW": "netherlands",
+  "ABW": "netherlands",
+  "ALD": "finland",
+  "ALA": "finland",
+  "VIR": "united_states",
+  "UMI": "united_states",
+  "ASM": "united_states",
+  "GUM": "united_states",
+  "MNP": "united_states",
+  "PRI": "united_states",
+  "USG": "united_states",
+  "HMD": "australia",
+  "NFK": "australia",
+  "IOA": "australia",
+  "CSI": "australia",
+  "ATC": "australia",
+  "COK": "new_zealand",
+  "NIU": "new_zealand",
+  "GRL": "denmark",
+  "FRO": "denmark",
+  "HKG": "china",
+  "MAC": "china",
+  "KAB": "kazakhstan"
+ }
+}

@@ -33,6 +33,9 @@ export interface CameraKeyframe extends TimeSpec {
 }
 
 export type LayerStyle =
+  | "parchment" // parchment: flat flag fill + double ink border
+  | "game" // strategy_hud: flat saturated fill + thin dark border
+  | "tactical" // dark_tactical: translucent fill + glowing edge
   | "tint" // satellite: locked 0.55 RGBA tint + white border + glow
   | "outline" // border only
   | "highlight" // yellow highlight glow border + tint
@@ -65,11 +68,39 @@ export interface SfxCue extends TimeSpec {
   gain_db?: number;
 }
 
+/**
+ * Map / stage modes.
+ *  satellite      Esri imagery + 0.55 flag tints              (all styles)
+ *  dark_cutaway   dark land, lifted hatched polygons          (modern-geography)
+ *  parchment      sepia vintage map, ink borders              (history-comedy)
+ *  strategy_hud   grand-strategy game map + HUD chrome         (history-comedy)
+ *  dark_tactical  navy tactical map, cyan grid, glowing edges  (geopolitics-modern)
+ *  cutaway        2.5D illustrated parallax scene, no map     (history-comedy; see SceneCutaway)
+ */
+export type MapMode = "satellite" | "dark_cutaway" | "parchment" | "strategy_hud" | "dark_tactical" | "cutaway";
+
+export interface CutawaySpec {
+  backdrop: "battlefield" | "village" | "court" | "parliament" | "fleet";
+  /** stage width in screens; characters pick a `panel` (0-based) */
+  panels?: number;
+  /** whip-pans between panels: [{ at_word: "French", panel: 1, duration_s: 0.35 }] */
+  pans?: (TimeSpec & { panel: number; duration_s?: number })[];
+  start_panel?: number;
+  time_of_day?: "day" | "dusk" | "night";
+  /** parallax drift in px/s for the whole stage (slow "camera breathing") */
+  drift?: number;
+}
+
 export interface SceneSpec {
   id: string;
-  mode: "satellite" | "dark_cutaway";
+  mode: MapMode;
   /** optional hard cuts between modes inside a scene, e.g. [{ at_word: "Peñón", mode: "satellite" }] */
-  mode_at?: (TimeSpec & { mode: "satellite" | "dark_cutaway" })[];
+  mode_at?: (TimeSpec & { mode: MapMode })[];
+  cutaway?: CutawaySpec;
+  /** how this scene enters: dip (default) | whip_pan | cut | fire_burn */
+  transition?: "dip" | "whip_pan" | "cut" | "fire_burn";
+  /** short character lines inside the narration, voiced with pitch variation by sound_engine.py */
+  dialogue?: { text: string; speaker?: string; pitch?: number; gain_db?: number }[];
   narration: string;
   min_duration_s?: number;
   tail_s?: number;
@@ -84,6 +115,10 @@ export interface SceneSpec {
 export interface FeatureSpec {
   id: string;
   source: "natural_earth" | "osm" | "nominatim" | "ne_boundary" | "inline";
+  /** country / empire key from flag-colors-world.json (historical regions on modern geometry) */
+  country?: string;
+  /** clip an inline / rough polygon to these NE ADM0 codes' land (historical regions) */
+  clip_to?: string[];
   adm0_a3?: string;
   osm?: string;
   nominatim?: string;
@@ -108,6 +143,9 @@ export interface Storyboard {
     voice?: Record<string, any>;
     music?: Record<string, any>;
     subtitles?: { max_words?: number; y_pct?: number };
+    /** modern-geography | history-comedy | geopolitics-modern (references/style-presets.json) */
+    story_style?: string;
+    colors?: Record<string, any>;
   };
   geo: { context?: string[]; features: FeatureSpec[] };
   scenes: SceneSpec[];
@@ -118,6 +156,12 @@ export interface Word {
   start: number;
   end: number;
   scene: string;
+  /** set by sound_engine.py for words inside a scene.dialogue line */
+  style?: "line";
+  speaker?: string;
+  /** palette key used to tint the italic dialogue subtitle */
+  speaker_country?: string;
+  pitch?: number;
 }
 
 export interface SceneTiming {
@@ -138,6 +182,9 @@ export interface Timestamps {
 
 export interface ColorEntry {
   name?: string;
+  /** [primary, secondary, accent, stroke] from flag-colors-world.json */
+  flag?: string[];
+  stroke?: string;
   fill: string;
   tint?: string;
   border?: string;
@@ -156,6 +203,17 @@ export interface CountryColors {
   territories: Record<string, ColorEntry & { parent: string }>;
   overlays: Record<string, ColorEntry>;
   sovereign_codes?: Record<string, string>;
+}
+
+/** assets/style.json — the resolved story_style preset (written by fetch_geo_and_tiles.py). */
+export interface StyleSpec {
+  story_style: string;
+  fonts: { title: string; body: string; era: string; ui: string; files?: { family: string; weight: number; file: string }[] };
+  accent: string;
+  subtitle_case?: "upper" | "none";
+  /** default scene entrance for this story style */
+  transition?: "dip" | "whip_pan" | "cut" | "fire_burn";
+  mode_palettes?: Record<string, Record<string, string>>;
 }
 
 export interface GeoFeature {

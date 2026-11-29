@@ -1,6 +1,6 @@
 ---
 name: map-explainer-pro
-description: Produce a finished vertical (1080x1920, 30 fps) geography / map explainer video end-to-end — storyboard JSON, Natural Earth + OSM geometry, offline Esri satellite tiles, ElevenLabs (or free edge-tts) voiceover with word timestamps, synthesized SFX + 112 BPM music bed at -15 LUFS, and a CPU-fast WebGL-free Remotion render in resumable chunks, then automated QA and git push. Use for "map explainer", "strangest borders", enclave/exclave, true-size comparison or any country/territory short, or when the user types /map-explainer-pro.
+description: Produce a finished vertical (1080x1920, 30 fps) map explainer video end-to-end in one of several story styles — modern geography (satellite + hatched cutaway), history comedy (parchment maps, chibi character puppets, flag-fighters, 2.5D cutaways, strategy-game HUD, RPG stat cards) or modern geopolitics (dark tactical map, trade/military arcs, alert banners). Storyboard JSON, Natural Earth + OSM geometry, automatic real flag colors for every country/empire with collision avoidance, offline Esri tiles, ElevenLabs (or free edge-tts) voiceover with word timestamps and pitched character lines, synthesized SFX + genre music bed at -15 LUFS, CPU-fast WebGL-free Remotion render in resumable chunks, automated QA and git push. Use for "map explainer", "strangest borders", enclave/exclave, true-size, history / war / empire explainers, geopolitics shorts, or when the user types /map-explainer-pro.
 ---
 
 # /map-explainer-pro — map-explainer video studio
@@ -14,9 +14,9 @@ clone `https://github.com/beberofenice-code/Maexplainer` and point `MXP_ENGINE=<
 
 | # | Stage | Command | Output |
 |---|-------|---------|--------|
-| 1 | Workspace setup | `python3 $SK/scripts/init_project.py <slug> [--template spain-borders]` | `projects/<slug>/`, engine `node_modules` |
+| 1 | Style + workspace | pick `story_style`, then `python3 $SK/scripts/init_project.py <slug> [--template <name>] [--style <preset>]` | `projects/<slug>/`, palette, `style.json` |
 | 2 | Storyboard JSON | write `projects/<slug>/storyboard.json` (schema: `references/storyboard-schema.md`) | — |
-| 3 | Geo + tiles | `python3 $SK/scripts/fetch_geo_and_tiles.py projects/<slug>` | `assets/geo/features.geojson`, `assets/tiles/**`, fonts |
+| 3 | Geo + tiles + colors | `python3 $SK/scripts/fetch_geo_and_tiles.py projects/<slug>` | `assets/geo/features.geojson`, `assets/tiles/**`, fonts, `country-colors.json`, `style.json` |
 | 4 | Audio | `python3 $SK/scripts/sound_engine.py projects/<slug>` | `assets/audio/{vo,mix}.wav`, `timestamps.json`, `sfx/*.wav` |
 | 5 | Render | `node $SK/scripts/render_chunks.mjs projects/<slug> --out out/<slug>.mp4` | `projects/<slug>/out/<slug>.mp4` |
 | 6 | QA + push | `python3 $SK/scripts/qa_check.py projects/<slug> out/<slug>.mp4` then commit/push | `out/<slug>.qa.json` |
@@ -24,45 +24,81 @@ clone `https://github.com/beberofenice-code/Maexplainer` and point `MXP_ENGINE=<
 Preview stills any time after stage 3: `node $SK/scripts/preview_stills.mjs projects/<slug> [--per-scene 2 | --frames 30,200]`
 (→ `projects/<slug>/out/stills/`). **Look at them** before a full render.
 
-## Stage 1 — workspace
-- `init_project.py` creates `assets/{geo,tiles,audio,fonts}`, `out/`, copies the locked palette and runs `npm ci` in `engine/` if needed.
-- Requirements: Node ≥ 18, Python 3.10+ with `numpy scipy requests` (`edge-tts` optional), `ffmpeg`/`ffprobe`, Chromium (Remotion downloads its headless shell if absent).
+## Stage 1 — analyse the topic, choose a story style, set up the workspace
+Read the user's topic and pick the preset from `references/style-presets.json` (`best_for` keywords help).
+Never force every video into the Spain look.
+
+| `story_style` | pick when the topic is… | maps / stage | type | toolkit | music bed |
+|---|---|---|---|---|---|
+| `modern-geography` | borders, enclaves, true size, "strangest", rivers, islands, distances | `satellite` + `dark_cutaway` (hatched) | Montserrat ExtraBold | rulers, enclaves, `TrueScaleCityCompare`, `Counter`, `FlagWithTugArms` | `curious_marimba` 112 BPM (off by default) |
+| `history-comedy` | wars, empires, kings, revolutions, dynasties, treaties ("Joan of Arc / Hundred Years' War") | `satellite` hook → `parchment` flashbacks → `strategy_hud` → `cutaway` scenes | Montserrat + **Cinzel** era labels `ORLÉANS (1429)` | `FlagFight`, `CharacterPuppet`, `HookBigStat`, `RpgStatCard`, `MoralePulse`, `NationHealthBar`, `StrategyChat`, `TerritoryConquestWipe`, `FireBurnTransition`, whip-pans | `epic_playful_history` 104 BPM |
+| `geopolitics-modern` | sanctions, trade routes, straits, alliances, military tension today | `satellite` + `dark_tactical` | Rajdhani tech type | `TravelArc variant: trade/military`, `AlertBanner`, `StatBadge`, `NotificationToast` | `tense_geopolitics` 92 BPM |
+
+- Hybrids: keep the closest preset and override pieces with `meta.style_overrides` (deep-merged: fonts, accent, music, transition, auto_sfx…), e.g. a geography short with one parchment flashback, or a history short using `dark_tactical` for a modern epilogue. Any mode/element works in any style.
+- Templates: `templates/spain-borders` (modern-geography) and `templates/hundred-years-war` (history-comedy). Start from the nearest one: `init_project.py <slug> --template hundred-years-war` (`--style` sets `meta.story_style`).
+- `init_project.py` creates `assets/{geo,tiles,audio,fonts}`, `out/`, writes the resolved palette + `style.json` and runs `npm ci` in `engine/` if needed.
+- Requirements: Node ≥ 18, Python 3.10+ with `numpy scipy requests shapely` (`edge-tts` optional), `ffmpeg`/`ffprobe` (with `rubberband` for character pitch), Chromium.
 
 ## Stage 2 — storyboard (the creative work)
-Read `templates/spain-borders/storyboard.json` first and copy its pacing. Rules:
-- **5–8 scenes, 4–11 s each, 45–75 s total.** One fact per scene; open with a hook (`HookTitle` + `CalloutArrow`) in the first 2 s.
-- Narration is written per scene; **time everything with `at_word`** (`{"at_word": "Llívia", "offset": 0.2}`) so visuals land on the spoken word. Spell numbers as words in narration ("eighty-five metres") and show digits on screen (`StatBadge`).
-- Something new every 1–3 s: a layer, label, pin, counter step, arc, or camera move.
-- Alternate `satellite` scenes with at least one `dark_cutaway` scene (counter / overview / mystery silhouettes). `mode_at` can hard-cut modes inside a scene (dark overview → satellite street-level zoom).
-- **Colors are locked**: never write ad-hoc hex for countries. Use keys from `references/country-colors.json`; enclaves/territories set `"parent"` and inherit automatically. Add a new country there (fill, 0.55 tint, white border, glow) before using it.
-- Camera zoom guide (512-px world): 3–4 continent, 4.5–5.5 country, 7–9 region, 11–13 town, 15–17.5 street. Big zooms take 2–3 s; hold shots drift slightly (`easing: "linear"`). Pitch ≤ 32°.
-- Screen-space elements use `at` (lng,lat — follows the map), `at_pct` ([x%, y%] of frame) or `at_feature`. Keep text between y 10–70 %; subtitles live at 76 %.
+Read the template of your style first and copy its pacing. Rules for every style:
+- **5–8 scenes, 4–11 s each, 45–75 s total.** One fact per scene; hook in the first 2 s.
+- Narration is written per scene; **time everything with `at_word`** so visuals land on the spoken word. Spell numbers as words in narration where they should be read naturally ("a hundred and sixteen") and show digits on screen.
+- Something new every 1–3 s: a layer, label, pin, character, counter step, arc, pan or camera move.
+- Screen-space elements use `at` (lng,lat — follows the map), `at_pct` ([x%, y%] of frame) or `at_feature`. Keep text between y 10–70 %; subtitles live at `meta.subtitles.y_pct` (76–80 %).
+- Camera zoom guide (512-px world): 3–4 continent, 4.5–5.5 country, 7–9 region, 11–13 town, 15–17.5 street. Pitch ≤ 32°.
 
-## Stage 3 — geometry & tiles
+**Colors are automatic — never write ad-hoc hex for countries.** `scripts/color_resolver.py` gives every
+country / empire its real flag color from `references/flag-colors-world.json` (all 193 UN members +
+observers, territories, and ~55 historical states: `england`, `kingdom_of_france`, `burgundy`,
+`roman_empire`, `byzantine_empire`, `ottoman_empire`, `spanish_empire`, `ussr`, `holy_roman_empire`, …).
+Each entry is `[primary, secondary, accent, stroke]`. When two countries share a scene and their
+primaries collide (CIEDE2000 ΔE < 18 or hue within 15°), the later one falls back to its secondary,
+then accent, then a hue-shifted primary — one stable color per country for the whole video.
+Enclaves (`"parent"`) and NE dependencies inherit their sovereign; conquest pairs are guaranteed distinct.
+Steer with `meta.colors.priority` (who keeps their primary) and `meta.colors.overrides`
+(`{"japan": "secondary"}` or a hex). Historical regions on modern geometry: inline rough polygon +
+`"country": "england"` + `"clip_to": ["FRA"]` (clipped to real coastlines). Storyboards without
+`story_style` keep the legacy locked palette (`references/country-colors.json`) unchanged.
+Check any group quickly: `python3 $SK/scripts/color_resolver.py --pair spain france portugal`.
+
+### history-comedy recipe (see `templates/hundred-years-war`)
+1. **Hook** (satellite): flag tints + `FlagFight` (two helmeted flag-fighters clash, sparks, then `brawl: true` dust cloud; end it with `until_word` so the map breathes) + `HookBigStat` ("116 / years of war").
+2. **Flashback** (`parchment`): `DateStamp` "1337", `EraLabel` `PARIS (1337)` with `pin`, historical regions fade in; `mode_at` → `cutaway` for the punchline.
+3. **Cutaways** (`mode: "cutaway"`, `cutaway: {backdrop: battlefield|village|court|parliament|fleet, panels, pans}`): `CharacterPuppet`s per `panel`; `pans` whip-pan between opposing groups on the words that name them.
+4. **Character lines**: put the line in the narration and declare it in `scene.dialogue` (`{"text": "Um, no.", "speaker": "france_player", "country": "kingdom_of_france", "pitch": 4}`); the VO slice is pitch-shifted, subtitles go italic + quoted in the speaker's color, and a puppet with matching `speaker` talks.
+5. **Strategy HUD gag** (`strategy_hud`): `StrategyHud` (player flag, resources, ticking date, mini-map), `NotificationToast`, `NationHealthBar` (100 → 18), `StrategyChat` messages + `zoom_at_word`.
+6. **RPG card**: `RpgStatCard` with 3 icon counters (`0 / 0 / 100`) + `MoralePulse` "+100".
+7. **Campaign**: `TerritoryConquestWipe` (`from` → `to`, `direction_deg`) on a region, era labels for battles.
+8. **Turn**: `FireBurnTransition` with `switch_to` (mode changes at its midpoint), then a finale `HookBigStat`.
+Scene entrances default to the preset's `transition` (`whip_pan` here; `dip`, `cut`, `fire_burn` per scene).
+
+## Stage 3 — geometry, tiles, colors, fonts
 - Countries: Natural Earth 10m (`source: natural_earth`, `adm0_a3`). Shared borders: `ne_boundary` with `between`.
-- Micro-geography (enclaves, islands, cities): `source: osm` + `osm: "R123"/"W456"` → Overpass, then Nominatim lookup/search, then `fallback_coordinates`. If OSM only has a point, trace an `inline` polygon from imagery (see the Peñón in the template).
-- Coarse Natural Earth parts/holes for an enclave are **replaced by the precise child geometry** automatically (parent and neighbours stay seamless).
-- Tiles are planned from the camera path itself (timing-independent), so they can be fetched before audio. `--scenes 1-2` limits tiles for a test; `--dry-run` prints the plan. Typical: 3–5k tiles, ~60 MB, < 30 s.
-- Set `MXP_NO_OVERPASS=1` if Overpass is blocked (sandboxed networks) to skip straight to Nominatim.
+- Micro-geography: `source: osm` + `osm: "R123"` → Overpass → Nominatim → `fallback_coordinates`; or `inline`. Any polygon may add `clip_to` (needs shapely).
+- Coarse Natural Earth parts/holes for an enclave are replaced by the precise child geometry automatically (historical `country`/`clip_to` regions are overlays and are skipped).
+- Writes `assets/country-colors.json` (resolver report printed) and `assets/style.json`, and caches the preset's Google fonts (Montserrat / Cinzel / Rajdhani).
+- Tiles only for `satellite` scenes, planned from the camera path. `--scenes 1-2` limits tiles; `--dry-run` prints the plan. `MXP_NO_OVERPASS=1` skips Overpass.
 
 ## Stage 4 — audio
-- `ELEVENLABS_API_KEY` set → ElevenLabs `with-timestamps` (default voice "Brian", model **`eleven_v4`**).
-- **Continuous narration (default, `meta.voice.continuous: true`)**: the whole script is voiced in ONE call and split back into scenes at each scene's first word — no inserted pauses; scene length = how long the narrator takes (`min_duration_s` is ignored). Write enough narration per scene for its visuals, and cue late beats on earlier words. `continuous: false` = per-scene clips padded to `min_duration_s`. Otherwise free `edge-tts` `en-US-AndrewNeural` with WordBoundary timing. `--allow-silent` for layout work without any TTS.
-- VO is cached by content hash in `assets/audio/vo/` → re-runs cost no credits (editing any narration re-voices the continuous read).
-- Scene length = max(`min_duration_s`, VO + `tail_s`). SFX are cued automatically per element type (override with `"sfx": "<name>"`, mute with `"sfx": null`): whoosh_deep (transitions/arcs), pop_marimba (pins/counter/question marks), paper_slide (arrows/rulers/true-scale), tug_stretch (flags), border_flip (sovereignty flips), chime_reveal (stat badges/border bars).
-- Bed: 112 BPM marimba + plucked pulse, side-chain ducked under VO. **Off by default in the template** (`meta.music.enabled: false` — the user prefers VO + SFX only); enable only if asked. Final mix: two-pass loudnorm to `meta.lufs` (−15 LUFS, −1.5 dBTP).
-- Audio-only edits (voice settings, music, SFX cues, loudness) don't invalidate rendered chunks: re-run `sound_engine.py` then `render_chunks.mjs` and it only re-muxes.
+- `ELEVENLABS_API_KEY` set → ElevenLabs `with-timestamps` (default voice "Brian", model `eleven_v4`); otherwise free `edge-tts`. `--allow-silent` for layout work.
+- **Continuous narration (default)**: the whole script in ONE call, split back into scenes at each scene's first word; scene length = narrator time. VO cached by content hash → re-runs cost no credits.
+- Character dialogue: `scene.dialogue` lines are pitch-shifted in place (`rubberband`, duration preserved, `pitch` in semitones, optional `gain_db`) and tagged in `timestamps.json` (`style: "line"`, `speaker`, `speaker_country`, `pitch`).
+- SFX are cued automatically per element (preset `auto_sfx` overrides; `"sfx": "<name>"` / `null` per element): `whoosh_deep`, `whip_pan`, `pop_marimba`, `paper_slide`, `sword_clash` (every FlagFight impact), `bow_release`, `ui_alert_ping`, `chat_pop` (each chat message), `morale_chime`, `fire_crackle`, `tug_stretch`, `border_flip`, `chime_reveal`. Cutaway pans and `mode_at` cuts get whips automatically.
+- Music bed from the preset (`meta.music` overrides): `curious_marimba` · `epic_playful_history` · `tense_geopolitics`; side-chain ducked **−6 dB** under VO; final two-pass loudnorm to `meta.lufs` (−15 LUFS, −1.5 dBTP). modern-geography keeps the bed off by default (user preference), the other presets enable it.
+- Audio-only edits don't invalidate rendered chunks: re-run `sound_engine.py` then `render_chunks.mjs` (re-mux only).
 
 ## Stage 5 — render
-- `render_chunks.mjs` bundles once (cached), renders 150-frame chunks with all CPU cores and joins them losslessly; **re-run the same command to resume** after a crash/timeout. Chunks auto-invalidate when storyboard, timestamps, tiles or engine change. `--scenes 1-2` or `--seconds 0-12` for tests, `--fresh` to force.
-- Pure DOM/SVG + `<img>` tiles: no WebGL, ~5 s of video per 20–30 s of 4-core CPU.
+- `render_chunks.mjs` bundles once (cached), renders 150-frame chunks with all CPU cores and joins them losslessly; **re-run the same command to resume**. `--scenes 1-2` or `--seconds 0-12` for tests, `--fresh` to force.
+- Pure DOM/SVG + `<img>` tiles: no WebGL. Cutaways, puppets and HUD are vector SVG (≈ 12 s of video in ~45 s on 4 cores).
 
 ## Stage 6 — QA & delivery
-- `qa_check.py` must print `ALL CHECKS PASSED`: H.264/yuv420p 1080×1920@30, AAC, loudness ±1.5 LU of target, true peak, and pixel probes that compare every visible country layer with its **locked color** (hatch ΔRGB ≤ 40, satellite tint hue Δ ≤ 30°).
-- Also eyeball 3–4 frames (`ffmpeg -ss <t> -i video.mp4 -frames:v 1 f.png`).
-- Commit sources (storyboard, geo, timestamps, VO mp3 cache); tiles/chunks/out are git-ignored — force-add only the final MP4: `git add -f projects/<slug>/out/<slug>.mp4`. Push to the working branch.
+- `qa_check.py` must print `ALL CHECKS PASSED`: H.264/yuv420p 1080×1920@30, AAC, loudness ±1.5 LU, true peak, and pixel probes comparing each visible country layer with its resolved color (hatch / game fills ΔRGB ≤ 40; satellite tint, parchment and tactical fills hue Δ ≤ 30°). Cutaway frames and conquest-covered layers are skipped. If a probe fails because a story element genuinely covers the country, fix the storyboard (end the element earlier), not the check.
+- Eyeball 3–4 frames; unit tests: `python3 -m unittest discover -s $SK/scripts/tests`.
+- Commit sources (storyboard, geo, timestamps, VO mp3 cache); tiles/chunks/out are git-ignored — force-add only final MP4s: `git add -f projects/<slug>/out/<slug>.mp4`. Push to the working branch.
 
 ## Engine reference (`engine/`)
-Layers (`scene.layers[]`, styles): `tint` · `highlight` · `outline` · `hatch` (lifted, diagonal white hatch) · `flat` · `silhouette` (mystery) · `line`.
-Elements (`scene.elements[]`): `HookTitle`, `Label`, `CalloutArrow`, `QuestionMarks`, `DistanceRuler` (auto km/mi), `TravelArc` (`label: "auto"`), `FlagWithTugArms` (ES FR PT AD GB MA US MC), `ShiftingBorderSpline`, `TrueScaleCityCompare`, `StatBadge` (count-up), `HotspotPin`, `GlowingBorderBar`, `Counter` (top yellow, dark_cutaway). Subtitles (2–4 words, active-word highlight) are automatic from `timestamps.json`.
-New element = component in `engine/src/components/`, registered in `SCREEN_ELEMENTS` / `PLANE_ELEMENTS` (`engine/src/MapExplainer.tsx`), plus an `AUTO_SFX` entry in `scripts/mxp_common.py`. Camera/projection math is mirrored in `engine/src/lib/{camera,mercator,timing}.ts` ↔ `scripts/mxp_common.py` — change both together.
+Modes (`scene.mode`, `mode_at`): `satellite` · `dark_cutaway` · `parchment` (sepia land `#C9B99B`, muted ocean `#7D93A1`, ink borders, paper grade) · `strategy_hud` (game map) · `dark_tactical` (navy, cyan grid, scanlines) · `cutaway` (2.5D parallax stage, no map).
+Layer styles (default per mode): `tint`/`highlight` (satellite) · `hatch`/`silhouette` (dark_cutaway) · `parchment` · `game` · `tactical` · `flat` · `outline` · `line`.
+Elements — geography: `HookTitle`, `Label`, `CalloutArrow`, `QuestionMarks`, `DistanceRuler`, `TravelArc` (`variant: travel|trade|military`), `FlagWithTugArms`, `ShiftingBorderSpline`, `TrueScaleCityCompare`, `StatBadge`, `HotspotPin`, `GlowingBorderBar`, `Counter`.
+Story toolkit: `CharacterPuppet` (`headwear` crown|knight_helmet|peasant_scarf|hood|modern_suit, `hair`, `beard`, `expression` neutral|happy|angry|smug|worried|shocked|determined, `pose` idle|wave|point|raise|hold|swing|shrug|cross|draw_bow, `prop` sword|bow|banner|scroll, `mount: war_horse`, `emblem`, `speaker`, `bubble`, `panel`, `enter`), `FlagFighter`, `FlagFight`, `HookBigStat`, `RpgStatCard`, `MoralePulse`, `EraLabel`, `DateStamp`, `TerritoryConquestWipe` (plane), `FireBurnTransition`, `StrategyHud`, `NationHealthBar`, `NotificationToast`, `StrategyChat`, `AlertBanner`. Flags for any palette key via `NationFlagArt` (heraldry for England, Scotland, royal France, Burgundy…, else a flag-color triband).
+New element = component in `engine/src/components/`, registered in `SCREEN_ELEMENTS` / `PLANE_ELEMENTS` (`engine/src/MapExplainer.tsx`), plus an `AUTO_SFX` entry in `scripts/mxp_common.py` (and the country fields in `color_resolver.ELEMENT_COUNTRY_FIELDS` if it names countries). Camera/projection math is mirrored in `engine/src/lib/{camera,mercator,timing}.ts` ↔ `scripts/mxp_common.py` — change both together.

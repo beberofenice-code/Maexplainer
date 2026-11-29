@@ -1,0 +1,1435 @@
+{
+ "fps": 30,
+ "total_s": 65.425,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.94,
+   "vo_start": 0.3,
+   "vo_end": 5.62
+  },
+  {
+   "id": "claim_1337",
+   "start": 5.94,
+   "end": 14.82,
+   "vo_start": 6.06,
+   "vo_end": 14.62
+  },
+  {
+   "id": "battlefield",
+   "start": 14.82,
+   "end": 22.58,
+   "vo_start": 14.94,
+   "vo_end": 22.54
+  },
+  {
+   "id": "strategy_1428",
+   "start": 22.58,
+   "end": 32.9,
+   "vo_start": 22.7,
+   "vo_end": 32.7
+  },
+  {
+   "id": "joan",
+   "start": 32.9,
+   "end": 38.66,
+   "vo_start": 33.02,
+   "vo_end": 38.62
+  },
+  {
+   "id": "loire",
+   "start": 38.66,
+   "end": 44.34,
+   "vo_start": 38.78,
+   "vo_end": 44.38
+  },
+  {
+   "id": "trial",
+   "start": 44.34,
+   "end": 52.9,
+   "vo_start": 44.46,
+   "vo_end": 52.86
+  },
+  {
+   "id": "finale",
+   "start": 52.9,
+   "end": 65.425,
+   "vo_start": 53.02,
+   "vo_end": 64.86
+  }
+ ],
+ "words": [
+  {
+   "word": "England",
+   "start": 0.3,
+   "end": 0.7,
+   "scene": "hook"
+  },
+  {
+   "word": "versus",
+   "start": 0.78,
+   "end": 1.1,
+   "scene": "hook"
+  },
+  {
+   "word": "France:",
+   "start": 1.18,
+   "end": 2.06,
+   "scene": "hook"
+  },
+  {
+   "word": "one",
+   "start": 2.22,
+   "end": 2.38,
+   "scene": "hook"
+  },
+  {
+   "word": "crown,",
+   "start": 2.46,
+   "end": 3.18,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 3.26,
+   "end": 3.34,
+   "scene": "hook"
+  },
+  {
+   "word": "hundred",
+   "start": 3.42,
+   "end": 3.66,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 3.74,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "sixteen",
+   "start": 4.1,
+   "end": 4.38,
+   "scene": "hook"
+  },
+  {
+   "word": "years",
+   "start": 4.46,
+   "end": 4.7,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 4.78,
+   "end": 4.86,
+   "scene": "hook"
+  },
+  {
+   "word": "war.",
+   "start": 5.02,
+   "end": 5.62,
+   "scene": "hook"
+  },
+  {
+   "word": "1337:",
+   "start": 6.06,
+   "end": 7.66,
+   "scene": "claim_1337"
+  },
+  {
+   "word": "France's",
+   "start": 7.98,
+   "end": 8.22,
+   "scene": "claim_1337"
+  },
+  {
+   "word": "king",
+   "start": 8.46,
+   "end": 8.54,
+   "scene": "claim_1337"
+  },
+  {
+   "word": "dies",
+   "start": 8.62,
+   "end": 8.86,
+   "scene": "claim_1337"
+  },
+  {
+   "word": "without",
+   "start": 9.1,
+   "end": 9.153,
+   "scene": "claim_1337"
+  },
+  {
+   "word": "a",
+   "start": 9.207,
+   "end": 9.26,
+   "scene": "claim_1337"
+  },
+  {
+   "word": "son.",
+   "start": 9.58,
+   "end": 10.14,
+   "scene": "claim_1337"
+  },
+  {
+   "word": "So",
+   "start": 10.22,
+   "end": 10.3,
+   "scene": "claim_1337"
+  },
+  {
+   "word": "England's",
+   "start": 10.62,
+   "end": 10.78,
+   "scene": "claim_1337"
+  },
+  {
+   "word": "Edward",
+   "start": 11.1,
+   "end": 11.18,
+   "scene": "claim_1337"
+  },
+  {
+   "word": "says:",
+   "start": 11.5,
+   "end": 11.74,
+   "scene": "claim_1337"
+  },
+  {
+   "word": "Heh,",
+   "start": 11.82,
+   "end": 12.14,
+   "scene": "claim_1337",
+   "style": "line",
+   "speaker": "edward",
+   "speaker_country": "england",
+   "pitch": -2
+  },
+  {
+   "word": "boy,",
+   "start": 12.38,
+   "end": 12.78,
+   "scene": "claim_1337",
+   "style": "line",
+   "speaker": "edward",
+   "speaker_country": "england",
+   "pitch": -2
+  },
+  {
+   "word": "that",
+   "start": 12.94,
+   "end": 13.02,
+   "scene": "claim_1337",
+   "style": "line",
+   "speaker": "edward",
+   "speaker_country": "england",
+   "pitch": -2
+  },
+  {
+   "word": "throne",
+   "start": 13.1,
+   "end": 13.26,
+   "scene": "claim_1337",
+   "style": "line",
+   "speaker": "edward",
+   "speaker_country": "england",
+   "pitch": -2
+  },
+  {
+   "word": "is",
+   "start": 13.42,
+   "end": 13.5,
+   "scene": "claim_1337",
+   "style": "line",
+   "speaker": "edward",
+   "speaker_country": "england",
+   "pitch": -2
+  },
+  {
+   "word": "mine.",
+   "start": 13.9,
+   "end": 14.62,
+   "scene": "claim_1337",
+   "style": "line",
+   "speaker": "edward",
+   "speaker_country": "england",
+   "pitch": -2
+  },
+  {
+   "word": "England",
+   "start": 14.94,
+   "end": 15.02,
+   "scene": "battlefield"
+  },
+  {
+   "word": "brought",
+   "start": 15.14,
+   "end": 15.34,
+   "scene": "battlefield"
+  },
+  {
+   "word": "longbowmen.",
+   "start": 15.58,
+   "end": 16.38,
+   "scene": "battlefield"
+  },
+  {
+   "word": "France",
+   "start": 16.78,
+   "end": 16.82,
+   "scene": "battlefield"
+  },
+  {
+   "word": "brought",
+   "start": 16.86,
+   "end": 17.1,
+   "scene": "battlefield"
+  },
+  {
+   "word": "knights",
+   "start": 17.18,
+   "end": 17.46,
+   "scene": "battlefield"
+  },
+  {
+   "word": "in",
+   "start": 17.5,
+   "end": 17.66,
+   "scene": "battlefield"
+  },
+  {
+   "word": "shiny",
+   "start": 17.78,
+   "end": 17.98,
+   "scene": "battlefield"
+  },
+  {
+   "word": "armour.",
+   "start": 18.14,
+   "end": 18.78,
+   "scene": "battlefield"
+  },
+  {
+   "word": "At",
+   "start": 18.94,
+   "end": 19.02,
+   "scene": "battlefield"
+  },
+  {
+   "word": "Crécy",
+   "start": 19.1,
+   "end": 19.5,
+   "scene": "battlefield"
+  },
+  {
+   "word": "and",
+   "start": 19.58,
+   "end": 19.66,
+   "scene": "battlefield"
+  },
+  {
+   "word": "Agincourt,",
+   "start": 19.82,
+   "end": 20.62,
+   "scene": "battlefield"
+  },
+  {
+   "word": "that",
+   "start": 20.7,
+   "end": 20.82,
+   "scene": "battlefield"
+  },
+  {
+   "word": "went",
+   "start": 20.94,
+   "end": 21.02,
+   "scene": "battlefield"
+  },
+  {
+   "word": "badly",
+   "start": 21.26,
+   "end": 21.42,
+   "scene": "battlefield"
+  },
+  {
+   "word": "for",
+   "start": 21.5,
+   "end": 21.54,
+   "scene": "battlefield"
+  },
+  {
+   "word": "the",
+   "start": 21.58,
+   "end": 21.66,
+   "scene": "battlefield"
+  },
+  {
+   "word": "knights.",
+   "start": 21.74,
+   "end": 22.54,
+   "scene": "battlefield"
+  },
+  {
+   "word": "By",
+   "start": 22.7,
+   "end": 22.82,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "1428,",
+   "start": 22.94,
+   "end": 24.06,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "England",
+   "start": 24.38,
+   "end": 24.42,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "and",
+   "start": 24.46,
+   "end": 24.58,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "its",
+   "start": 24.7,
+   "end": 24.78,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "new",
+   "start": 24.86,
+   "end": 24.94,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "ally",
+   "start": 25.18,
+   "end": 25.34,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "Burgundy",
+   "start": 25.42,
+   "end": 25.9,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "held",
+   "start": 26.06,
+   "end": 26.14,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "half",
+   "start": 26.3,
+   "end": 26.38,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "of",
+   "start": 26.46,
+   "end": 26.54,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "France.",
+   "start": 26.94,
+   "end": 27.5,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "France",
+   "start": 27.82,
+   "end": 27.9,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "was",
+   "start": 27.98,
+   "end": 28.06,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "losing",
+   "start": 28.3,
+   "end": 28.46,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "badly.",
+   "start": 28.7,
+   "end": 29.42,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "Any",
+   "start": 29.58,
+   "end": 29.66,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "last",
+   "start": 29.9,
+   "end": 29.98,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "words?",
+   "start": 30.3,
+   "end": 30.86,
+   "scene": "strategy_1428"
+  },
+  {
+   "word": "Um,",
+   "start": 31.26,
+   "end": 31.74,
+   "scene": "strategy_1428",
+   "style": "line",
+   "speaker": "france_player",
+   "speaker_country": "kingdom_of_france",
+   "pitch": 4
+  },
+  {
+   "word": "no.",
+   "start": 31.98,
+   "end": 32.7,
+   "scene": "strategy_1428",
+   "style": "line",
+   "speaker": "france_player",
+   "speaker_country": "kingdom_of_france",
+   "pitch": 4
+  },
+  {
+   "word": "Enter",
+   "start": 33.02,
+   "end": 33.18,
+   "scene": "joan"
+  },
+  {
+   "word": "Joan",
+   "start": 33.26,
+   "end": 33.42,
+   "scene": "joan"
+  },
+  {
+   "word": "of",
+   "start": 33.5,
+   "end": 33.66,
+   "scene": "joan"
+  },
+  {
+   "word": "Arc:",
+   "start": 33.82,
+   "end": 34.38,
+   "scene": "joan"
+  },
+  {
+   "word": "a",
+   "start": 34.46,
+   "end": 34.54,
+   "scene": "joan"
+  },
+  {
+   "word": "seventeen",
+   "start": 34.62,
+   "end": 35.1,
+   "scene": "joan"
+  },
+  {
+   "word": "year",
+   "start": 35.18,
+   "end": 35.26,
+   "scene": "joan"
+  },
+  {
+   "word": "old",
+   "start": 35.34,
+   "end": 35.42,
+   "scene": "joan"
+  },
+  {
+   "word": "peasant",
+   "start": 35.5,
+   "end": 35.86,
+   "scene": "joan"
+  },
+  {
+   "word": "girl",
+   "start": 35.98,
+   "end": 36.06,
+   "scene": "joan"
+  },
+  {
+   "word": "who",
+   "start": 36.14,
+   "end": 36.22,
+   "scene": "joan"
+  },
+  {
+   "word": "said",
+   "start": 36.38,
+   "end": 36.54,
+   "scene": "joan"
+  },
+  {
+   "word": "God",
+   "start": 36.78,
+   "end": 36.86,
+   "scene": "joan"
+  },
+  {
+   "word": "told",
+   "start": 36.94,
+   "end": 37.06,
+   "scene": "joan"
+  },
+  {
+   "word": "her",
+   "start": 37.1,
+   "end": 37.18,
+   "scene": "joan"
+  },
+  {
+   "word": "to",
+   "start": 37.26,
+   "end": 37.34,
+   "scene": "joan"
+  },
+  {
+   "word": "save",
+   "start": 37.5,
+   "end": 37.58,
+   "scene": "joan"
+  },
+  {
+   "word": "France.",
+   "start": 37.98,
+   "end": 38.62,
+   "scene": "joan"
+  },
+  {
+   "word": "She",
+   "start": 38.78,
+   "end": 38.86,
+   "scene": "loire"
+  },
+  {
+   "word": "broke",
+   "start": 38.94,
+   "end": 39.1,
+   "scene": "loire"
+  },
+  {
+   "word": "the",
+   "start": 39.18,
+   "end": 39.26,
+   "scene": "loire"
+  },
+  {
+   "word": "siege",
+   "start": 39.42,
+   "end": 39.54,
+   "scene": "loire"
+  },
+  {
+   "word": "of",
+   "start": 39.58,
+   "end": 39.66,
+   "scene": "loire"
+  },
+  {
+   "word": "Orléans",
+   "start": 39.82,
+   "end": 40.3,
+   "scene": "loire"
+  },
+  {
+   "word": "in",
+   "start": 40.38,
+   "end": 40.46,
+   "scene": "loire"
+  },
+  {
+   "word": "nine",
+   "start": 40.7,
+   "end": 40.78,
+   "scene": "loire"
+  },
+  {
+   "word": "days,",
+   "start": 41.18,
+   "end": 41.66,
+   "scene": "loire"
+  },
+  {
+   "word": "then",
+   "start": 41.74,
+   "end": 41.9,
+   "scene": "loire"
+  },
+  {
+   "word": "swept",
+   "start": 41.98,
+   "end": 42.26,
+   "scene": "loire"
+  },
+  {
+   "word": "the",
+   "start": 42.3,
+   "end": 42.38,
+   "scene": "loire"
+  },
+  {
+   "word": "English",
+   "start": 42.7,
+   "end": 42.78,
+   "scene": "loire"
+  },
+  {
+   "word": "out",
+   "start": 42.86,
+   "end": 42.9,
+   "scene": "loire"
+  },
+  {
+   "word": "of",
+   "start": 42.94,
+   "end": 43.02,
+   "scene": "loire"
+  },
+  {
+   "word": "the",
+   "start": 43.06,
+   "end": 43.1,
+   "scene": "loire"
+  },
+  {
+   "word": "Loire",
+   "start": 43.26,
+   "end": 43.5,
+   "scene": "loire"
+  },
+  {
+   "word": "Valley.",
+   "start": 43.66,
+   "end": 44.38,
+   "scene": "loire"
+  },
+  {
+   "word": "But",
+   "start": 44.46,
+   "end": 44.54,
+   "scene": "trial"
+  },
+  {
+   "word": "in",
+   "start": 44.7,
+   "end": 44.82,
+   "scene": "trial"
+  },
+  {
+   "word": "1430",
+   "start": 44.94,
+   "end": 45.26,
+   "scene": "trial"
+  },
+  {
+   "word": "she",
+   "start": 45.34,
+   "end": 45.82,
+   "scene": "trial"
+  },
+  {
+   "word": "was",
+   "start": 45.9,
+   "end": 45.98,
+   "scene": "trial"
+  },
+  {
+   "word": "captured,",
+   "start": 46.22,
+   "end": 46.86,
+   "scene": "trial"
+  },
+  {
+   "word": "sold",
+   "start": 47.1,
+   "end": 47.14,
+   "scene": "trial"
+  },
+  {
+   "word": "to",
+   "start": 47.18,
+   "end": 47.26,
+   "scene": "trial"
+  },
+  {
+   "word": "the",
+   "start": 47.34,
+   "end": 47.42,
+   "scene": "trial"
+  },
+  {
+   "word": "English,",
+   "start": 47.74,
+   "end": 48.14,
+   "scene": "trial"
+  },
+  {
+   "word": "and",
+   "start": 48.22,
+   "end": 48.3,
+   "scene": "trial"
+  },
+  {
+   "word": "put",
+   "start": 48.38,
+   "end": 48.46,
+   "scene": "trial"
+  },
+  {
+   "word": "on",
+   "start": 48.54,
+   "end": 48.7,
+   "scene": "trial"
+  },
+  {
+   "word": "trial",
+   "start": 49.02,
+   "end": 49.1,
+   "scene": "trial"
+  },
+  {
+   "word": "by",
+   "start": 49.18,
+   "end": 49.3,
+   "scene": "trial"
+  },
+  {
+   "word": "a",
+   "start": 49.42,
+   "end": 49.58,
+   "scene": "trial"
+  },
+  {
+   "word": "very",
+   "start": 49.74,
+   "end": 49.9,
+   "scene": "trial"
+  },
+  {
+   "word": "biased",
+   "start": 50.06,
+   "end": 50.14,
+   "scene": "trial"
+  },
+  {
+   "word": "court.",
+   "start": 50.46,
+   "end": 51.06,
+   "scene": "trial"
+  },
+  {
+   "word": "They",
+   "start": 51.18,
+   "end": 51.26,
+   "scene": "trial"
+  },
+  {
+   "word": "burned",
+   "start": 51.34,
+   "end": 51.46,
+   "scene": "trial"
+  },
+  {
+   "word": "her",
+   "start": 51.5,
+   "end": 51.58,
+   "scene": "trial"
+  },
+  {
+   "word": "at",
+   "start": 51.66,
+   "end": 51.74,
+   "scene": "trial"
+  },
+  {
+   "word": "the",
+   "start": 51.78,
+   "end": 51.82,
+   "scene": "trial"
+  },
+  {
+   "word": "stake.",
+   "start": 51.9,
+   "end": 52.86,
+   "scene": "trial"
+  },
+  {
+   "word": "Too",
+   "start": 53.02,
+   "end": 53.1,
+   "scene": "finale"
+  },
+  {
+   "word": "late.",
+   "start": 53.42,
+   "end": 53.98,
+   "scene": "finale"
+  },
+  {
+   "word": "Her",
+   "start": 54.06,
+   "end": 54.1,
+   "scene": "finale"
+  },
+  {
+   "word": "victories",
+   "start": 54.14,
+   "end": 54.62,
+   "scene": "finale"
+  },
+  {
+   "word": "had",
+   "start": 54.7,
+   "end": 54.78,
+   "scene": "finale"
+  },
+  {
+   "word": "turned",
+   "start": 54.94,
+   "end": 55.02,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 55.1,
+   "end": 55.18,
+   "scene": "finale"
+  },
+  {
+   "word": "war,",
+   "start": 55.42,
+   "end": 55.82,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 55.9,
+   "end": 56.02,
+   "scene": "finale"
+  },
+  {
+   "word": "by",
+   "start": 56.14,
+   "end": 56.26,
+   "scene": "finale"
+  },
+  {
+   "word": "1453",
+   "start": 56.38,
+   "end": 57.66,
+   "scene": "finale"
+  },
+  {
+   "word": "England",
+   "start": 57.98,
+   "end": 58.06,
+   "scene": "finale"
+  },
+  {
+   "word": "had",
+   "start": 58.22,
+   "end": 58.42,
+   "scene": "finale"
+  },
+  {
+   "word": "lost",
+   "start": 58.62,
+   "end": 58.82,
+   "scene": "finale"
+  },
+  {
+   "word": "everything",
+   "start": 59.02,
+   "end": 59.1,
+   "scene": "finale"
+  },
+  {
+   "word": "in",
+   "start": 59.18,
+   "end": 59.26,
+   "scene": "finale"
+  },
+  {
+   "word": "France",
+   "start": 59.66,
+   "end": 59.82,
+   "scene": "finale"
+  },
+  {
+   "word": "except",
+   "start": 59.98,
+   "end": 60.06,
+   "scene": "finale"
+  },
+  {
+   "word": "Calais.",
+   "start": 60.22,
+   "end": 61.1,
+   "scene": "finale"
+  },
+  {
+   "word": "A",
+   "start": 61.26,
+   "end": 61.3,
+   "scene": "finale"
+  },
+  {
+   "word": "hundred",
+   "start": 61.34,
+   "end": 61.66,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 61.9,
+   "end": 62.02,
+   "scene": "finale"
+  },
+  {
+   "word": "sixteen",
+   "start": 62.14,
+   "end": 62.46,
+   "scene": "finale"
+  },
+  {
+   "word": "years,",
+   "start": 62.86,
+   "end": 63.38,
+   "scene": "finale"
+  },
+  {
+   "word": "all",
+   "start": 63.5,
+   "end": 63.58,
+   "scene": "finale"
+  },
+  {
+   "word": "over",
+   "start": 63.82,
+   "end": 63.9,
+   "scene": "finale"
+  },
+  {
+   "word": "one",
+   "start": 64.06,
+   "end": 64.14,
+   "scene": "finale"
+  },
+  {
+   "word": "crown.",
+   "start": 64.34,
+   "end": 64.86,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.78,
+   "gain_db": -10.0,
+   "scene": "hook",
+   "source": "FlagFight.charge"
+  },
+  {
+   "name": "sword_clash",
+   "t": 1.18,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 1.54,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 1.9,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 2.26,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "paper_slide",
+   "t": 2.62,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagFight.brawl"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 3.32,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 5.94,
+   "gain_db": -4.0,
+   "scene": "claim_1337",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 6.04,
+   "gain_db": -6.0,
+   "scene": "claim_1337",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 8.46,
+   "gain_db": -6.0,
+   "scene": "claim_1337",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 10.22,
+   "gain_db": -5.0,
+   "scene": "claim_1337",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 10.32,
+   "gain_db": -6.0,
+   "scene": "claim_1337",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 14.82,
+   "gain_db": -4.0,
+   "scene": "battlefield",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 14.92,
+   "gain_db": -6.0,
+   "scene": "battlefield",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 15.12,
+   "gain_db": -6.0,
+   "scene": "battlefield",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "bow_release",
+   "t": 15.72,
+   "gain_db": -5.0,
+   "scene": "battlefield",
+   "source": "CharacterPuppet.bow"
+  },
+  {
+   "name": "whip_pan",
+   "t": 16.78,
+   "gain_db": -4.0,
+   "scene": "battlefield",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 16.78,
+   "gain_db": -6.0,
+   "scene": "battlefield",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 19.1,
+   "gain_db": -4.0,
+   "scene": "battlefield",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "paper_slide",
+   "t": 19.1,
+   "gain_db": -6.0,
+   "scene": "battlefield",
+   "source": "EraLabel"
+  },
+  {
+   "name": "paper_slide",
+   "t": 19.82,
+   "gain_db": -6.0,
+   "scene": "battlefield",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 21.26,
+   "gain_db": -4.0,
+   "scene": "battlefield",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "whip_pan",
+   "t": 22.58,
+   "gain_db": -4.0,
+   "scene": "strategy_1428",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 22.58,
+   "gain_db": -6.0,
+   "scene": "strategy_1428",
+   "source": "StrategyHud"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 25.42,
+   "gain_db": -6.0,
+   "scene": "strategy_1428",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 28.3,
+   "gain_db": -6.0,
+   "scene": "strategy_1428",
+   "source": "HealthBar.change"
+  },
+  {
+   "name": "chat_pop",
+   "t": 29.58,
+   "gain_db": -6.0,
+   "scene": "strategy_1428",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "chat_pop",
+   "t": 29.9,
+   "gain_db": -6.0,
+   "scene": "strategy_1428",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 31.21,
+   "gain_db": -6.0,
+   "scene": "strategy_1428",
+   "source": "StrategyChat.zoom"
+  },
+  {
+   "name": "chat_pop",
+   "t": 31.26,
+   "gain_db": -6.0,
+   "scene": "strategy_1428",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 32.9,
+   "gain_db": -4.0,
+   "scene": "joan",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 33.26,
+   "gain_db": -6.0,
+   "scene": "joan",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "paper_slide",
+   "t": 34.62,
+   "gain_db": -6.0,
+   "scene": "joan",
+   "source": "RpgStatCard"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 34.97,
+   "gain_db": -8.0,
+   "scene": "joan",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 35.42,
+   "gain_db": -8.0,
+   "scene": "joan",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 35.87,
+   "gain_db": -8.0,
+   "scene": "joan",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "morale_chime",
+   "t": 37.5,
+   "gain_db": -6.0,
+   "scene": "joan",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "whip_pan",
+   "t": 38.66,
+   "gain_db": -4.0,
+   "scene": "loire",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 39.82,
+   "gain_db": -6.0,
+   "scene": "loire",
+   "source": "EraLabel"
+  },
+  {
+   "name": "border_flip",
+   "t": 42.13,
+   "gain_db": -6.0,
+   "scene": "loire",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 43.23,
+   "gain_db": -10.0,
+   "scene": "loire",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "whip_pan",
+   "t": 44.34,
+   "gain_db": -4.0,
+   "scene": "trial",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 44.44,
+   "gain_db": -6.0,
+   "scene": "trial",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 49.02,
+   "gain_db": -6.0,
+   "scene": "trial",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "paper_slide",
+   "t": 50.06,
+   "gain_db": -6.0,
+   "scene": "trial",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 50.46,
+   "gain_db": -4.0,
+   "scene": "trial",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "fire_crackle",
+   "t": 51.34,
+   "gain_db": -6.0,
+   "scene": "trial",
+   "source": "FireBurn.ignite"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 52.04,
+   "gain_db": -6.0,
+   "scene": "trial",
+   "source": "FireBurn.switch"
+  },
+  {
+   "name": "whip_pan",
+   "t": 52.9,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "border_flip",
+   "t": 54.39,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 55.19,
+   "gain_db": -10.0,
+   "scene": "finale",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "paper_slide",
+   "t": 56.38,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 60.22,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "EraLabel"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 61.34,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "history-comedy",
+  "music_bed": "epic_playful_history"
+ }
+}
