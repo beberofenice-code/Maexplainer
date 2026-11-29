@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import { cancelRender, continueRender, delayRender, staticFile } from "remotion";
 import { geoMercator } from "d3-geo";
-import type { CountryColors, GeoFeature } from "../types";
+import type { CountryColors, GeoFeature, StyleSpec } from "../types";
+import { DEFAULT_STYLE } from "./style";
 
 /** A feature pre-projected to Web-Mercator normalized coordinates (0..1) via d3-geo. */
 export interface ProjectedFeature {
@@ -24,7 +25,24 @@ export interface ProjectAssets {
   colors: CountryColors;
   tiles: Set<string>;
   maxTileZoom: number;
+  style: StyleSpec;
 }
+
+/** Load every font file the resolved style lists (assets/fonts/<Family>-<weight>.woff2). */
+const loadStyleFonts = async (style: StyleSpec) => {
+  if (typeof document === "undefined") return;
+  await Promise.all(
+    (style.fonts.files ?? []).map(async ({ family, weight, file }) => {
+      try {
+        const ff = new FontFace(family, `url(${staticFile(file)}) format('woff2')`, { weight: String(weight) });
+        await ff.load();
+        (document.fonts as unknown as { add: (f: FontFace) => void }).add(ff);
+      } catch {
+        /* fallback stack */
+      }
+    }),
+  );
+};
 
 // d3 Mercator scaled so that the whole world maps to the unit square (== Web Mercator / 512px tiles).
 const unitMercator = geoMercator().scale(1 / (2 * Math.PI)).translate([0.5, 0.5]).precision(0);
@@ -76,11 +94,14 @@ let cache: Promise<ProjectAssets> | null = null;
 export const loadProjectAssets = (): Promise<ProjectAssets> => {
   if (!cache) {
     cache = (async () => {
-      const [geo, colors, manifest] = await Promise.all([
+      const [geo, colors, manifest, styleJson] = await Promise.all([
         fetchJson("assets/geo/features.geojson", { type: "FeatureCollection", features: [] }),
         fetchJson("assets/country-colors.json"),
         fetchJson("assets/tiles/manifest.json", { tiles: [], max_zoom: 0 }),
+        fetchJson("assets/style.json", null),
       ]);
+      const style: StyleSpec = styleJson ? { ...DEFAULT_STYLE, ...styleJson, fonts: { ...DEFAULT_STYLE.fonts, ...(styleJson.fonts ?? {}) } } : DEFAULT_STYLE;
+      await loadStyleFonts(style);
       const features = new Map<string, ProjectedFeature>();
       const context: ProjectedFeature[] = [];
       for (const f of geo.features as GeoFeature[]) {
@@ -88,7 +109,7 @@ export const loadProjectAssets = (): Promise<ProjectAssets> => {
         if (p.role === "context") context.push(p);
         else features.set(p.id, p);
       }
-      return { features, context, colors, tiles: new Set<string>(manifest.tiles), maxTileZoom: manifest.max_zoom ?? 0 };
+      return { features, context, colors, tiles: new Set<string>(manifest.tiles), maxTileZoom: manifest.max_zoom ?? 0, style };
     })();
   }
   return cache;

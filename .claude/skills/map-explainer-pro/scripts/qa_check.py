@@ -121,25 +121,31 @@ def main():
         clock = mx.SceneClock(sc, timing, ts["words"])
         tl = t_glob - timing["start"]
         mode = sc["mode"]
-        for m in sc.get("mode_at", []) or []:
-            if tl >= clock.at(m):
-                mode = m["mode"]
+        cuts = [(clock.at(m), m["mode"]) for m in sc.get("mode_at", []) or []]
+        cuts += [(clock.at(e) + e.get("duration_s", 1.3) / 2, e["switch_to"]) for e in sc.get("elements", []) or [] if e.get("type") == "FireBurnTransition" and e.get("switch_to")]
+        for at, m in sorted(cuts):
+            if tl >= at:
+                mode = m
         cam = mx.camera_at(sc["camera"], clock, tl)
         frame = grab(video, t_glob - a.start, W, H).astype(float)
         lumas.append(frame.mean())
+        if mode == "cutaway":
+            check(f"scene {sc['id']}", True, "cutaway stage at probe time: no map layers to color-check")
+            continue
         for layer in sc.get("layers", []):
             f = feats.get(layer["feature"])
             if not f or f["geometry"]["type"] not in ("Polygon", "MultiPolygon"):
                 continue
             if not (clock.at(layer) + 0.5 <= tl <= clock.until(layer)):
                 continue
-            covered = [e for e in sc.get("elements", []) if e.get("type") in ("TrueScaleCityCompare", "ShiftingBorderSpline")
+            covered = [e for e in sc.get("elements", []) if e.get("type") in ("TrueScaleCityCompare", "ShiftingBorderSpline", "TerritoryConquestWipe")
                        and layer["feature"] in (e.get("target_feature"), e.get("feature")) and clock.at(e) <= tl <= clock.until(e)]
             if covered:
                 check(f"color {sc['id']}/{layer['feature']}", True, f"skipped: intentionally covered by {covered[0]['type']}")
                 continue
-            style = layer.get("style", "hatch" if mode == "dark_cutaway" else "tint")
-            if style not in ("hatch", "flat", "tint", "highlight"):
+            default_style = {"dark_cutaway": "hatch", "parchment": "parchment", "strategy_hud": "game", "dark_tactical": "tactical"}.get(mode, "tint")
+            style = layer.get("style", default_style)
+            if style not in ("hatch", "flat", "tint", "highlight", "parchment", "game", "tactical"):
                 continue
             key = layer.get("color") or f["properties"].get("color_key")
             fill = resolve_fill(key, colors) if key else None
@@ -175,7 +181,7 @@ def main():
                 if not (r <= x < W - r and r <= y < H - r):
                     continue
                 patch = frame[y - r : y + r + 1, x - r : x + r + 1].reshape(-1, 3)
-                if style in ("hatch", "flat"):
+                if style in ("hatch", "flat", "game"):
                     # hatch = locked fill + white stripes: the darker half of the patch is the pure fill
                     lum = patch.mean(axis=1)
                     got = np.median(patch[lum <= np.percentile(lum, 50)], axis=0)
@@ -191,10 +197,11 @@ def main():
                 continue
             score, got, k = best
             hexgot = "#" + "".join(f"{int(c):02X}" for c in got)
-            if style in ("hatch", "flat"):
+            if style in ("hatch", "flat", "game"):
                 check(name, score <= 40, f"got {hexgot} vs locked {fill} (ΔRGB {score:.0f}, probe {k})")
             else:
-                check(name.replace(f"({style})", "(tint over imagery)"), score <= 30, f"{hexgot} hue Δ{score:.0f}° vs locked {fill} (probe {k})")
+                over = {"parchment": "fill over parchment", "tactical": "tactical fill"}.get(style, "tint over imagery")
+                check(name.replace(f"({style})", f"({over})"), score <= 30, f"{hexgot} hue Δ{score:.0f}° vs locked {fill} (probe {k})")
     if lumas:
         check("frames not black", min(lumas) > 12, f"mean luma per probe {[round(l) for l in lumas]}")
 

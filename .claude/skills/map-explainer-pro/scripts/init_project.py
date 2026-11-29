@@ -2,18 +2,21 @@
 """Stage 1 of /map-explainer-pro: workspace setup.
 
 Creates projects/<slug>/ (storyboard.json + assets/{geo,tiles,audio,fonts} + out/),
-copies the locked palette, and makes sure the Remotion engine has its node_modules.
+generates the flag-color palette + resolved story style, and makes sure the Remotion engine
+has its node_modules.
 
-  python3 init_project.py <slug> [--template spain-borders] [--repo <repo root>] [--no-npm]
+  python3 init_project.py <slug> [--template spain-borders | hundred-years-war]
+                          [--style modern-geography | history-comedy | geopolitics-modern]
+                          [--repo <repo root>] [--no-npm]
 """
 import argparse
-import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import mxp_common as mx  # noqa: E402
+import color_resolver  # noqa: E402
 
 
 def find_repo(start: Path) -> Path:
@@ -30,7 +33,8 @@ def find_repo(start: Path) -> Path:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slug")
-    ap.add_argument("--template", help="template folder under templates/ (e.g. spain-borders)")
+    ap.add_argument("--template", help="template folder under templates/ (spain-borders, hundred-years-war)")
+    ap.add_argument("--style", help="story_style preset to set on the storyboard (see references/style-presets.json)")
     ap.add_argument("--repo", help="repo root that contains engine/ (auto-detected)")
     ap.add_argument("--no-npm", action="store_true")
     ap.add_argument("--force", action="store_true", help="overwrite an existing storyboard.json")
@@ -54,7 +58,15 @@ def main():
             print(f"[init] storyboard from template '{a.template}' -> {sb_path}")
     elif not sb_path.exists():
         print(f"[init] no storyboard yet: write {sb_path} (see references/storyboard-schema.md)")
-    shutil.copyfile(mx.COLORS_PATH, proj / "assets" / "country-colors.json")
+    if a.style and sb_path.exists():
+        sb = mx.load_json(sb_path)
+        sb["meta"]["story_style"] = a.style
+        mx.save_json(sb_path, sb, indent=2)
+        print(f"[init] story_style = {a.style}")
+    if sb_path.exists():
+        color_resolver.write_project_palette(proj)
+        sb = mx.load_json(sb_path)
+        mx.save_json(proj / "assets" / "style.json", mx.style_json(sb), indent=1)
 
     engine = repo / "engine"
     if not (engine / "package.json").exists():

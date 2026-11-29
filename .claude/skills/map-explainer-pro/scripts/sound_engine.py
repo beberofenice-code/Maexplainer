@@ -4,10 +4,20 @@
 Outputs (in <project>/assets/audio/):
   vo.wav             documentary voiceover, all scenes placed on the final timeline
   timestamps.json    scene timing + word-level timestamps (+ resolved SFX cues) -> drives the engine
-  sfx/*.wav          stereo micro-SFX: whoosh_deep, pop_marimba, paper_slide, tug_stretch,
-                     border_flip, chime_reveal (synthesized, no samples needed)
-  bed.wav            112 BPM curious marimba / plucked-pulse background bed
-  mix.wav            VO + SFX + side-chain ducked bed, loudness-normalized to meta.lufs (-15 LUFS)
+  sfx/*.wav          stereo micro-SFX (synthesized, no samples needed): whoosh_deep, whip_pan,
+                     pop_marimba, paper_slide, sword_clash, bow_release, ui_alert_ping, chat_pop,
+                     morale_chime, fire_crackle, tug_stretch, border_flip, chime_reveal
+  bed.wav            story-style music bed (meta.music.bed or the preset's):
+                       curious_marimba        112 BPM marimba + plucked pulse   (modern-geography)
+                       epic_playful_history   104 BPM pizzicato + timpani + brass stabs (history-comedy)
+                       tense_geopolitics       92 BPM synth pulse + drone + ticking hats (geopolitics-modern)
+  mix.wav            VO + SFX + side-chain ducked bed (-6 dB under VO by default), two-pass
+                     loudness-normalized to meta.lufs (-15 LUFS)
+
+Character dialogue: scene.dialogue = [{"text": "Um, no.", "speaker": "france", "pitch": 4}] marks a
+phrase INSIDE the narration as a character line. The matching words of the VO are pitch-shifted in
+place (rubberband, duration preserved) and tagged in timestamps.json (style "line", speaker, pitch)
+so the engine renders them as italic character subtitles and animates that speaker's puppet mouth.
 
 TTS providers (meta.voice.provider = auto | elevenlabs | edge | silent):
   elevenlabs  if ELEVENLABS_API_KEY is set (with-timestamps endpoint, character alignment -> words)
@@ -41,7 +51,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import mxp_common as mx  # noqa: E402
 
 SR = 48000
-SFX_NAMES = ["whoosh_deep", "pop_marimba", "paper_slide", "tug_stretch", "border_flip", "chime_reveal"]
+SFX_NAMES = [
+    "whoosh_deep", "whip_pan", "pop_marimba", "paper_slide", "sword_clash", "bow_release", "ui_alert_ping",
+    "chat_pop", "morale_chime", "fire_crackle", "tug_stretch", "border_flip", "chime_reveal",
+]
 RNG = np.random.default_rng(1729)  # deterministic synthesis
 
 
@@ -356,8 +369,103 @@ def sfx_chime_reveal():
     return fade(norm_peak(out, -1), 0.002, 0.2)
 
 
+def sfx_whip_pan():
+    """Fast airy swish for cutaway whip-pans / scene whips (shorter + brighter than whoosh_deep)."""
+    n = int(0.42 * SR)
+    t = np.arange(n) / SR
+    shape = np.exp(-((t - 0.16) ** 2) / 0.004)
+    f = 900 + 6500 * np.exp(-((t - 0.15) ** 2) / 0.003)
+    air = svf_bandpass(RNG.standard_normal(n), f, q=1.1) * shape
+    thump = np.sin(2 * np.pi * np.cumsum(120 - 60 * t / 0.42) / SR) * np.exp(-np.clip(t - 0.16, 0, None) / 0.05) * np.clip((t - 0.12) / 0.03, 0, 1)
+    st = pan(norm_peak(air, -2), np.linspace(-0.95, 0.95, n)) + pan(norm_peak(thump, -9), 0)
+    return fade(norm_peak(st, -1), 0.004, 0.06)
+
+
+def sfx_sword_clash():
+    """Metallic clang: inharmonic ringing partials + bright noise transient + short scrape."""
+    n = int(0.9 * SR)
+    t = np.arange(n) / SR
+    ring = sum(a * np.sin(2 * np.pi * f * t + RNG.uniform(0, 6)) * np.exp(-t / d) for f, a, d in [(1870, 1.0, 0.22), (2920, 0.7, 0.16), (4110, 0.55, 0.12), (5530, 0.4, 0.08), (7340, 0.3, 0.05), (1240, 0.35, 0.3)])
+    hit = sosfilt(butter(2, 3000, "highpass", fs=SR, output="sos"), RNG.standard_normal(n)) * env_exp(n, 0.012, 0.0004)
+    scrape = svf_bandpass(RNG.standard_normal(n), 5200 - 2400 * np.clip(t / 0.25, 0, 1), q=3) * np.exp(-t / 0.08) * 0.5
+    x = norm_peak(ring, -3) + norm_peak(hit, -2) + norm_peak(scrape, -10)
+    st = np.stack([x, np.concatenate([np.zeros(31), x[:-31]])], axis=1)
+    return fade(norm_peak(st, -1), 0.0005, 0.1)
+
+
+def sfx_bow_release():
+    """Twang of a bowstring + arrow whizz flying right."""
+    n = int(0.8 * SR)
+    t = np.arange(n) / SR
+    twang = pluck(98.0, 0.5, 0.993, 0.8)
+    twang = np.pad(twang, (0, n - len(twang)))
+    f = 2200 + 2600 * np.clip((t - 0.05) / 0.5, 0, 1)
+    whizz = svf_bandpass(RNG.standard_normal(n), f, q=4) * np.clip((t - 0.04) / 0.05, 0, 1) * np.exp(-np.clip(t - 0.1, 0, None) / 0.25)
+    st = pan(norm_peak(twang, -3), -0.3) + pan(norm_peak(whizz, -9), np.linspace(-0.3, 0.95, n))
+    return fade(norm_peak(st, -1), 0.001, 0.08)
+
+
+def sfx_ui_alert_ping():
+    """Two-tone game-UI notification ping (strategy HUD toasts / alerts)."""
+    n = int(0.6 * SR)
+    t = np.arange(n) / SR
+    x = np.zeros(n)
+    for f0, d in [(1318.5, 0.0), (1975.5, 0.09)]:
+        k = int(d * SR)
+        tt = t[: n - k]
+        x[k:] += (np.sin(2 * np.pi * f0 * tt) + 0.25 * np.sin(2 * np.pi * f0 * 2 * tt)) * np.exp(-tt / 0.14) * np.clip(tt / 0.002, 0, 1)
+    st = np.stack([x, np.concatenate([np.zeros(40), x[:-40]])], axis=1)
+    return fade(norm_peak(st, -1))
+
+
+def sfx_chat_pop():
+    """Short bubbly chat-message pop (pitch up blip)."""
+    n = int(0.16 * SR)
+    t = np.arange(n) / SR
+    f = 600 + 1400 * (t / 0.16) ** 0.5
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * env_exp(n, 0.04, 0.001)
+    return fade(norm_peak(pan(x, 0.15), -1))
+
+
+def sfx_morale_chime():
+    """Bright rising major arpeggio + shimmer (morale boost / +100)."""
+    n = int(1.4 * SR)
+    t = np.arange(n) / SR
+    out = np.zeros((n, 2))
+    for k, (f0, p) in enumerate([(783.99, -0.4), (987.77, -0.1), (1174.66, 0.2), (1567.98, 0.45)]):
+        d = int(k * 0.07 * SR)
+        tt = t[: n - d]
+        tone = (np.sin(2 * np.pi * f0 * tt) + 0.3 * np.sin(2 * np.pi * f0 * 3 * tt)) * np.exp(-tt / 0.5) * np.clip(tt / 0.003, 0, 1)
+        out[d:] += pan(tone, p)
+    out += pan(svf_bandpass(RNG.standard_normal(n), np.full(n, 8500.0), q=2) * np.exp(-t / 0.5) * 0.12, 0)
+    return fade(norm_peak(out, -1), 0.002, 0.2)
+
+
+def sfx_fire_crackle():
+    """Whoomp of ignition + crackling embers (fire-burn transition)."""
+    n = int(1.6 * SR)
+    t = np.arange(n) / SR
+    roar = sosfilt(butter(2, [150, 1400], "bandpass", fs=SR, output="sos"), RNG.standard_normal(n)) * np.clip(t / 0.15, 0, 1) * np.exp(-np.clip(t - 0.3, 0, None) / 0.6)
+    whoomp = np.sin(2 * np.pi * np.cumsum(60 + 80 * np.exp(-t / 0.1)) / SR) * env_exp(n, 0.25, 0.03)
+    crack = np.zeros(n)
+    for _ in range(70):
+        i = int(RNG.uniform(0.05, 1.5) * SR)
+        m = min(n - i, int(0.006 * SR))
+        crack[i : i + m] += RNG.standard_normal(m) * np.exp(-np.arange(m) / (0.0012 * SR)) * RNG.uniform(0.3, 1.0)
+    crack = sosfilt(butter(2, 1800, "highpass", fs=SR, output="sos"), crack)
+    st = pan(norm_peak(roar, -6), 0) + pan(norm_peak(whoomp, -6), 0) + pan(norm_peak(crack, -4), np.sin(t * 9) * 0.6)
+    return fade(norm_peak(st, -1), 0.005, 0.3)
+
+
 SFX_BUILDERS = {
     "whoosh_deep": sfx_whoosh_deep,
+    "whip_pan": sfx_whip_pan,
+    "sword_clash": sfx_sword_clash,
+    "bow_release": sfx_bow_release,
+    "ui_alert_ping": sfx_ui_alert_ping,
+    "chat_pop": sfx_chat_pop,
+    "morale_chime": sfx_morale_chime,
+    "fire_crackle": sfx_fire_crackle,
     "pop_marimba": sfx_pop_marimba,
     "paper_slide": sfx_paper_slide,
     "tug_stretch": sfx_tug_stretch,
@@ -375,6 +483,176 @@ def midi(name, octave):
 
 
 def music_bed(total_s, bpm=112):
+    return bed_curious_marimba(total_s, bpm)
+
+
+def _env_fade(out, fin_s=1.0, fout_s=1.6):
+    fin, fout = int(fin_s * SR), int(fout_s * SR)
+    e = np.ones(len(out))
+    e[:fin] = np.linspace(0, 1, fin) ** 2
+    e[-fout:] = np.minimum(e[-fout:], np.linspace(1, 0, fout) ** 1.5)
+    return out * e[:, None]
+
+
+def _placer(out):
+    n = len(out)
+
+    def place(x, start, gain, p=0.0):
+        i = int(start * SR)
+        if i >= n or i < 0:
+            return
+        seg = x[: n - i]
+        out[i : i + len(seg)] += pan(seg * gain, p) if seg.ndim == 1 else seg * gain
+
+    return place
+
+
+def _saw(freq, n, detune=0.0):
+    t = np.arange(n) / SR
+    ph = (freq * (1 + detune)) * t
+    return 2 * (ph % 1) - 1
+
+
+def timpani(freq=73.4, dur=1.1):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    f = freq * (1 + 0.25 * np.exp(-t / 0.03))
+    body = np.sin(2 * np.pi * np.cumsum(f) / SR) * env_exp(n, 0.35, 0.002)
+    body += 0.4 * np.sin(2 * np.pi * np.cumsum(f * 1.5) / SR) * env_exp(n, 0.18, 0.002)
+    skin = sosfilt(butter(2, [200, 1800], "bandpass", fs=SR, output="sos"), RNG.standard_normal(n)) * env_exp(n, 0.03, 0.001) * 0.6
+    return norm_peak(body + skin, -1)
+
+
+def snare(dur=0.25, ghost=False):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    rattle = sosfilt(butter(2, [1800, 9000], "bandpass", fs=SR, output="sos"), RNG.standard_normal(n)) * env_exp(n, 0.06 if not ghost else 0.03, 0.001)
+    tone = np.sin(2 * np.pi * 190 * t) * env_exp(n, 0.03, 0.001) * 0.6
+    return norm_peak(rattle + tone, -1) * (0.35 if ghost else 1.0)
+
+
+def brass_stab(freqs, dur=0.55):
+    """Sawtooth brass section chord with a filter 'blat' envelope (cheap but reads as orchestral stab)."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    x = sum(_saw(f, n, d) for f in freqs for d in (-0.004, 0.0, 0.005))
+    out = np.zeros(n)
+    cut = 600 + 3200 * np.exp(-t / 0.09)
+    # time-varying one-pole low-pass, block-wise
+    blk = 256
+    y = 0.0
+    for i in range(0, n, blk):
+        a = math.exp(-2 * math.pi * cut[i] / SR)
+        seg = x[i : i + blk]
+        z = lfilter([1 - a], [1, -a], seg, zi=[y * a])[0]
+        out[i : i + blk] = z
+        y = z[-1] if len(z) else y
+    envl = np.clip(t / 0.015, 0, 1) * np.exp(-np.clip(t - 0.05, 0, None) / 0.22)
+    return norm_peak(out * envl, -1)
+
+
+def bed_epic_playful_history(total_s, bpm=104):
+    """Epic-playful history bed: sneaky pizzicato ostinato in D minor, march snare, timpani on the
+    downbeats, brass stabs every 2 bars, a cheeky woodwind-ish (marimba) countermelody."""
+    beat = 60.0 / bpm
+    n = int((total_s + 2) * SR)
+    out = np.zeros((n, 2))
+    place = _placer(out)
+    prog = [("D", ["D", "F", "A"]), ("D", ["D", "F", "A"]), ("Bb", ["Bb", "D", "F"]), ("A", ["A", "C#", "E"])]
+    pizz_cache, marim_cache = {}, {}
+
+    def pizz(f):
+        k = round(f, 2)
+        if k not in pizz_cache:
+            pizz_cache[k] = pluck(f, 0.35, 0.985, 0.75)
+        return pizz_cache[k]
+
+    def mar(f):
+        k = round(f, 2)
+        if k not in marim_cache:
+            marim_cache[k] = marimba_note(f, 0.5, 0.12, 0.9)
+        return marim_cache[k]
+
+    timp_hi, timp_lo = timpani(73.42), timpani(55.0)
+    sn, gh = snare(), snare(ghost=True)
+    bars = int(total_s / (4 * beat)) + 2
+    # sneaky staccato bass line (scale degrees per eighth), playful rests
+    bass_pat = [0, None, 2, None, 0, 1, 2, None]
+    melody = [(0, 2), (1, 1), (1.5, 0), (2.5, 2), (3, 1)]  # (beat, chord tone idx) countermelody
+    for b in range(bars):
+        root, tones = prog[b % 4]
+        t0 = b * 4 * beat
+        for k, deg in enumerate(bass_pat):
+            if deg is None:
+                continue
+            place(pizz(midi(tones[deg], 2 if deg == 0 else 3)), t0 + k * beat / 2, 0.55 if k % 4 == 0 else 0.4, -0.25)
+        for k in range(8):  # upper pizz chords on off-beats
+            if k % 2 == 1:
+                for j, nm in enumerate(tones):
+                    place(pizz(midi(nm, 4)), t0 + k * beat / 2 + j * 0.004, 0.16, 0.3)
+        if b % 2 == 1:
+            for bt, ti in melody:
+                place(mar(midi(tones[ti], 5)), t0 + bt * beat, 0.18, 0.4)
+        place(timp_hi if b % 4 != 3 else timp_lo, t0, 0.6, 0)
+        place(timp_lo, t0 + 2 * beat, 0.42, 0)
+        for s16 in range(16):  # march snare: backbeat + ghost 16ths
+            if s16 in (4, 12):
+                place(sn, t0 + s16 * beat / 4, 0.35, 0.1)
+            elif s16 % 2 == 1 and (b % 2 == 1 or s16 > 10):
+                place(gh, t0 + s16 * beat / 4, 0.22, 0.1)
+        if b % 4 == 3:  # snare roll into the next phrase
+            for r in range(8):
+                place(gh, t0 + 3 * beat + r * beat / 8, 0.25 + r * 0.04, 0.1)
+        if b % 2 == 0:
+            fr = [midi(x, 3) for x in tones] + [midi(tones[0], 4)]
+            place(brass_stab(fr), t0, 0.32, 0)
+    return _env_fade(out[: int(total_s * SR)])
+
+
+def bed_tense_geopolitics(total_s, bpm=92):
+    """Tense synth bed: low detuned drone, pumping 8th-note pulse, ticking 16th hats, sub kick,
+    slowly opening A-minor arpeggio and a riser every 8 bars."""
+    beat = 60.0 / bpm
+    n = int((total_s + 2) * SR)
+    out = np.zeros((n, 2))
+    place = _placer(out)
+    t = np.arange(n) / SR
+    drone = sum(_saw(55.0, n, d) for d in (-0.006, 0.0, 0.007)) + 0.5 * _saw(82.41, n, 0.003)
+    drone = sosfilt(butter(2, 260, "lowpass", fs=SR, output="sos"), drone)
+    drone *= 0.75 + 0.25 * np.sin(2 * np.pi * t / (8 * beat))
+    out += pan(norm_peak(drone, -1) * 0.35, 0)
+    kick_n = int(0.4 * SR)
+    kt = np.arange(kick_n) / SR
+    kick = np.sin(2 * np.pi * np.cumsum(45 + 90 * np.exp(-kt / 0.04)) / SR) * env_exp(kick_n, 0.18, 0.001)
+    hat_n = int(0.05 * SR)
+    hat = sosfilt(butter(2, 7000, "highpass", fs=SR, output="sos"), RNG.standard_normal(hat_n)) * env_exp(hat_n, 0.012, 0.0005)
+    chords = [["A", "C", "E"], ["F", "A", "C"], ["D", "F", "A"], ["E", "G#", "B"]]
+    bars = int(total_s / (4 * beat)) + 2
+    pulse_n = int(beat / 2 * SR)
+    pt = np.arange(pulse_n) / SR
+    for b in range(bars):
+        t0 = b * 4 * beat
+        tones = chords[(b // 2) % 4]
+        bright = 0.3 + 0.7 * ((b % 8) / 7)
+        for k in range(8):
+            f = midi(tones[0], 2)
+            sq = np.sign(np.sin(2 * np.pi * f * pt)) * 0.6 + _saw(f * 2, pulse_n) * 0.4
+            sq = lfilter(*butter(1, 300 + 1500 * bright, fs=SR), sq) * env_exp(pulse_n, 0.09, 0.004)
+            place(sq, t0 + k * beat / 2, 0.22 if k % 2 == 0 else 0.15, 0)
+            place(pluck(midi(tones[(k * 2) % 3], 4), 0.35, 0.99, 0.3 + 0.5 * bright), t0 + k * beat / 2 + beat / 4, 0.12 * bright, [-0.5, 0.5][k % 2])
+        for s16 in range(16):
+            place(hat, t0 + s16 * beat / 4, 0.12 if s16 % 4 == 2 else 0.06, 0.35)
+        place(kick, t0, 0.6, 0)
+        place(kick, t0 + 2.5 * beat, 0.45, 0)
+        if b % 8 == 7:  # riser into the next 8-bar phrase
+            rn = int(4 * beat * SR)
+            rt = np.arange(rn) / SR
+            riser = svf_bandpass(RNG.standard_normal(rn), 400 + 6000 * (rt / rt[-1]) ** 2, q=2) * (rt / rt[-1]) ** 2
+            place(norm_peak(riser, -1), t0, 0.18, 0)
+    return _env_fade(out[: int(total_s * SR)])
+
+
+def bed_curious_marimba(total_s, bpm=112):
     """Curious, light 112 BPM bed: marimba arpeggios, plucked pulse bass, soft shaker."""
     beat = 60.0 / bpm
     n = int((total_s + 2) * SR)
@@ -420,12 +698,14 @@ def music_bed(total_s, bpm=112):
                 sh = RNG.standard_normal(int(0.05 * SR)) * env_exp(int(0.05 * SR), 0.012, 0.002)
                 sh = sosfilt(butter(2, 6000, "highpass", fs=SR, output="sos"), sh)
                 place(sh, t0 + s * beat / 4, 0.05 if s % 4 == 3 else 0.03, 0.2)
-    out = out[: int(total_s * SR)]
-    fin, fout = int(1.0 * SR), int(1.6 * SR)
-    e = np.ones(len(out))
-    e[:fin] = np.linspace(0, 1, fin) ** 2
-    e[-fout:] = np.linspace(1, 0, fout) ** 1.5
-    return out * e[:, None]
+    return _env_fade(out[: int(total_s * SR)])
+
+
+MUSIC_BEDS = {
+    "curious_marimba": bed_curious_marimba,
+    "epic_playful_history": bed_epic_playful_history,
+    "tense_geopolitics": bed_tense_geopolitics,
+}
 
 
 # =============================================================================== continuous narration
@@ -483,7 +763,14 @@ def build_timeline(sb, vo_clips):
     return {"fps": sb["meta"].get("fps", 30), "total_s": round(t, 3), "scenes": scenes, "words": words}
 
 
+FIRE_DEFAULT_S = 1.3  # engine storyfx.FIRE_DEFAULT_S
+APPROACH_S = 0.4  # engine FlagFighter.APPROACH_S
+
+
 def resolve_cues(sb, ts):
+    style = mx.resolve_style(sb)
+    auto = mx.auto_sfx(sb)
+    default_tr_sfx = style.get("transition_sfx", "whoosh_deep")
     cues = []
     for i, sc in enumerate(sb["scenes"]):
         timing = next(s for s in ts["scenes"] if s["id"] == sc["id"])
@@ -494,28 +781,62 @@ def resolve_cues(sb, ts):
             if name and name in SFX_BUILDERS and 0 <= local_t <= clock.duration:
                 cues.append({"name": name, "t": round(base + local_t, 3), "gain_db": gain, "scene": sc["id"], "source": src})
 
-        tr = sc.get("transition_sfx", "whoosh_deep" if i > 0 else None)
+        entrance = sc.get("transition", style.get("transition", "dip"))
+        tr = sc.get("transition_sfx", ("whip_pan" if entrance == "whip_pan" else "fire_crackle" if entrance == "fire_burn" else default_tr_sfx) if i > 0 else None)
         if tr:
             add(tr, 0.0, -4.0, "transition")
         for m in sc.get("mode_at", []) or []:
-            add("whoosh_deep", clock.at(m), -5.0, "mode_cut")
+            add("whip_pan" if m.get("mode") == "cutaway" or sc.get("mode") == "cutaway" else "whoosh_deep", clock.at(m), -5.0, "mode_cut")
+        for p in (sc.get("cutaway") or {}).get("pans", []) or []:
+            add("whip_pan", clock.at(p), -4.0, "cutaway.pan")
         for c in sc.get("sfx", []) or []:
             add(c["name"], clock.at(c), c.get("gain_db", -4.0), "scene.sfx")
         for el in sc.get("elements", []) or []:
-            name = el["sfx"] if "sfx" in el else mx.AUTO_SFX.get(el["type"])
+            name = el["sfx"] if "sfx" in el else auto.get(el["type"])
             if not name:
                 continue
             g = el.get("sfx_gain_db", -6.0)
-            if el["type"] == "Counter":
+            ty = el["type"]
+            start = clock.at(el)
+            if ty == "Counter":
                 for st in el.get("steps", []):
                     add(name, clock.at(st), g, "Counter.step")
-            elif el["type"] == "ShiftingBorderSpline":
-                start = clock.at(el)
+            elif ty == "ShiftingBorderSpline":
                 period, sweep = el.get("period_s", 1.6), el.get("sweep_s", 0.6)
                 for k in range(el.get("flips", 3)):
                     add(name, start + (k + 1) * round(period * 30) / 30 - round(sweep * 30) / 30, g, "ShiftingBorderSpline.flip")
+            elif ty == "FlagFight":
+                period = el.get("clash_period_s", 0.36)
+                add("whoosh_deep", start, -10.0, "FlagFight.charge")
+                for k in range(el.get("clashes", 4)):
+                    add(name, start + APPROACH_S + k * period, g + (0 if k == 0 else -2), "FlagFight.clash")
+                if el.get("brawl"):
+                    add("paper_slide", start + APPROACH_S + el.get("clashes", 4) * period, -6.0, "FlagFight.brawl")
+            elif ty == "FireBurnTransition":
+                d = el.get("duration_s", FIRE_DEFAULT_S)
+                add(name, start, g, "FireBurn.ignite")
+                add("whoosh_deep", start + d / 2, -6.0, "FireBurn.switch")
+            elif ty == "TerritoryConquestWipe":
+                add(name, start + el.get("delay_s", 0.25), g, "Conquest.start")
+                add("paper_slide", start + el.get("delay_s", 0.25) + el.get("duration_s", 2.0) * 0.5, -10.0, "Conquest.sweep")
+            elif ty == "RpgStatCard":
+                add(name, start, g, "RpgStatCard")
+                for k in range(min(3, len(el.get("stats", [])))):
+                    add("pop_marimba", start + 0.35 + k * el.get("stat_step_s", 0.45), -8.0, "RpgStatCard.stat")
+            elif ty == "StrategyChat":
+                for m in el.get("messages", []):
+                    add(name, clock.at(m), g, "StrategyChat.msg")
+                if el.get("zoom_at_word") or el.get("zoom_t") is not None:
+                    add("whip_pan", clock.at({"at_word": el.get("zoom_at_word"), "t": el.get("zoom_t"), "offset": el.get("zoom_offset", 0)}), -6.0, "StrategyChat.zoom")
+            elif ty == "NationHealthBar":
+                for b in el.get("bars", []) or []:
+                    if b.get("to") is not None:
+                        add(name, clock.at(b) if (b.get("at_word") or b.get("t") is not None) else start, g, "HealthBar.change")
+            elif ty == "CharacterPuppet" and el.get("prop") == "bow" and el.get("pose", "draw_bow") == "draw_bow":
+                add(name, start, g, ty)
+                add("bow_release", start + el.get("release_s", 0.8), -5.0, "CharacterPuppet.bow")
             else:
-                add(name, clock.at(el), g, el["type"])
+                add(name, start, g, ty)
     cues.sort(key=lambda c: c["t"])
     dedup = []
     for c in cues:
@@ -523,6 +844,56 @@ def resolve_cues(sb, ts):
             continue
         dedup.append(c)
     return dedup
+
+
+# =============================================================================== dialogue lines
+def apply_dialogue(sb, ts, vo):
+    """Tag the words of each scene.dialogue line and pitch-shift that slice of the VO in place."""
+    report = []
+    for sc in sb["scenes"]:
+        for line in sc.get("dialogue", []) or []:
+            target = [mx.norm_word(w) for w in line["text"].split() if mx.norm_word(w)]
+            idx = [k for k, w in enumerate(ts["words"]) if w["scene"] == sc["id"]]
+            words = [mx.norm_word(ts["words"][k]["word"]) for k in idx]
+            hit = next((j for j in range(len(words) - len(target) + 1) if words[j : j + len(target)] == target), None)
+            if hit is None:
+                log(f"  dialogue '{line['text']}' not found in narration of scene '{sc['id']}' (must appear verbatim)")
+                continue
+            ks = idx[hit : hit + len(target)]
+            for k in ks:
+                ts["words"][k].update({"style": "line", **({"speaker": line["speaker"]} if line.get("speaker") else {}),
+                                       **({"speaker_country": line["country"]} if line.get("country") else {}), "pitch": line.get("pitch", 0)})
+            a, b = ts["words"][ks[0]]["start"] - 0.03, ts["words"][ks[-1]]["end"] + 0.06
+            i0, i1 = max(0, int(a * SR)), min(len(vo), int(b * SR))
+            semis = float(line.get("pitch", 0))
+            if i1 - i0 > 256 and (semis or line.get("gain_db")):
+                seg = vo[i0:i1].copy()
+                if semis:
+                    seg = pitch_shift(seg, semis)[: i1 - i0]
+                    seg = np.pad(seg, (0, max(0, (i1 - i0) - len(seg))))
+                seg *= 10 ** (line.get("gain_db", 0) / 20)
+                xf = min(int(0.008 * SR), (i1 - i0) // 4)
+                ramp = np.linspace(0, 1, xf)
+                seg[:xf] = seg[:xf] * ramp + vo[i0 : i0 + xf] * (1 - ramp)
+                seg[-xf:] = seg[-xf:] * ramp[::-1] + vo[i1 - xf : i1] * (1 - ramp[::-1])
+                vo[i0:i1] = seg
+            report.append(f"{sc['id']}: \"{line['text']}\" speaker={line.get('speaker')} pitch={semis:+g} st ({a:.2f}-{b:.2f}s)")
+    for r in report:
+        log("  dialogue " + r)
+    return vo
+
+
+def pitch_shift(x, semis):
+    """Duration-preserving pitch shift via ffmpeg rubberband (fallback asetrate+atempo)."""
+    ratio = 2 ** (semis / 12)
+    with tempfile.TemporaryDirectory() as td:
+        src, dst = Path(td) / "a.wav", Path(td) / "b.wav"
+        write_wav(src, x)
+        for flt in (f"rubberband=pitch={ratio:.5f}:formant=preserved", f"asetrate={int(SR * ratio)},aresample={SR},atempo={1 / ratio:.5f}"):
+            r = subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-af", flt, "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", str(dst)], capture_output=True)
+            if r.returncode == 0:
+                return read_wav(dst)
+    return x
 
 
 # =============================================================================== loudness
@@ -650,6 +1021,8 @@ def main():
     if np.any(vo):
         rms = np.sqrt(np.mean(vo[np.abs(vo) > 0.02] ** 2))
         vo *= 10 ** (-18 / 20) / max(rms, 1e-6)
+    if any(sc.get("dialogue") for sc in sb["scenes"]):
+        vo = apply_dialogue(sb, ts, vo)
     write_wav(adir / "vo.wav", vo)
 
     # ---- 3. SFX
@@ -667,14 +1040,17 @@ def main():
         sfx_track[i : i + len(seg)] += seg
     ts["sfx"] = cues
 
-    # ---- 4. music bed with side-chain ducking keyed by the VO
-    music = meta.get("music", {})
+    # ---- 4. music bed with side-chain ducking keyed by the VO (preset defaults <- meta.music)
+    style = mx.resolve_style(sb)
+    music = mx.deep_merge(style.get("music", {}), meta.get("music", {}))
     bed = np.zeros((n, 2))
     if a.no_music or music.get("enabled", True) is False:
         log("music bed disabled -> VO + SFX only")
         (adir / "bed.wav").unlink(missing_ok=True)
     else:
-        bed = music_bed(total, music.get("bpm", 112))[:n]
+        bed_name = music.get("bed", "curious_marimba")
+        log(f"music bed: {bed_name} @ {music.get('bpm')} BPM, {music.get('bed_db', -25)} dB, duck {music.get('duck_db', -6)} dB under VO")
+        bed = MUSIC_BEDS.get(bed_name, bed_curious_marimba)(total, music.get("bpm", 112))[:n]
         if len(bed) < n:
             bed = np.pad(bed, ((0, n - len(bed)), (0, 0)))
         rms = np.sqrt(np.mean(bed ** 2)) or 1
@@ -683,7 +1059,7 @@ def main():
         env = maximum_filter1d(np.abs(vo), size=int(0.12 * SR))
         env = lfilter([1 - math.exp(-1 / (0.08 * SR))], [1, -math.exp(-1 / (0.08 * SR))], env)
         key = np.clip(env / (np.max(env) * 0.25 + 1e-9), 0, 1)
-        gain = 10 ** (music.get("duck_db", -9) * key / 20)
+        gain = 10 ** (music.get("duck_db", -6) * key / 20)
         gain = lfilter([1 - math.exp(-1 / (0.05 * SR))], [1, -math.exp(-1 / (0.05 * SR))], gain)
         bed *= gain[:, None]
 
@@ -694,7 +1070,8 @@ def main():
         write_wav(raw, mix)
         loudnorm(raw, adir / "mix.wav", meta.get("lufs", -15))
     lufs, tp = measure_lufs(adir / "mix.wav")
-    ts["audio"] = {"mix": "assets/audio/mix.wav", "integrated_lufs": lufs, "true_peak_dbfs": tp, "target_lufs": meta.get("lufs", -15)}
+    ts["audio"] = {"mix": "assets/audio/mix.wav", "integrated_lufs": lufs, "true_peak_dbfs": tp, "target_lufs": meta.get("lufs", -15),
+                   "story_style": style["story_style"], "music_bed": (music.get("bed") if music.get("enabled", True) and not a.no_music else None)}
     mx.save_json(paths["timestamps"], ts, indent=1)
     log(f"provider={used_provider}  total={total:.2f}s  scenes={len(ts['scenes'])}  words={len(ts['words'])}  sfx cues={len(cues)}")
     for s in ts["scenes"]:

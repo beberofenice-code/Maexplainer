@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "_doc": "Story-style presets for /map-explainer-pro. Stage 1 picks one per video (meta.story_style) or blends a custom hybrid via meta.style_overrides (deep-merged over the preset). fetch_geo_and_tiles.py resolves the preset into <project>/assets/style.json (fonts, accent, mode palettes) for the engine; sound_engine.py reads music/sfx defaults from it; color_resolver.py always uses flag colors for presets (legacy locked palette only for storyboards without story_style).",
+  "default": "modern-geography",
+  "mode_palettes": {
+    "parchment":     { "ocean": "#7D93A1", "ocean_deep": "#6A8293", "land": "#C9B99B", "border": "#7A6548", "ink": "#3B2F22", "paper": "#E8DCC0", "halo": "#EFE4CC" },
+    "strategy_hud":  { "ocean": "#1E3448", "ocean_deep": "#152636", "land": "#5C6B57", "border": "#1A2026", "ui": "#1C1A17", "ui_edge": "#B08D57", "text": "#F3E9D2" },
+    "dark_tactical": { "background": "#060B14", "land": "#0F1B2B", "border": "#1F3A55", "grid": "#0E2A3F", "glow": "#35D0FF", "text": "#BFEFFF", "alert": "#FF3B3B" }
+  },
+  "presets": {
+    "modern-geography": {
+      "label": "Modern geography (GeoGlobe-style)",
+      "best_for": ["borders", "enclave", "exclave", "true size", "how many fit", "strangest", "geography facts", "rivers", "lakes", "islands", "capitals", "distances"],
+      "map_modes": ["satellite", "dark_cutaway"],
+      "look": "Esri satellite with 0.55 flag tints + dark hatched cutaway for counts/comparisons; rulers, enclaves, true-size overlays, tug-of-war flags.",
+      "fonts": {
+        "title": "Montserrat", "body": "Montserrat", "era": "Montserrat", "ui": "Montserrat",
+        "files": [{ "family": "Montserrat", "weight": 700 }, { "family": "Montserrat", "weight": 900 }]
+      },
+      "accent": "#FFE600",
+      "subtitle_case": "upper",
+      "subtitles": { "max_words": 3, "y_pct": 76 },
+      "music": { "bed": "curious_marimba", "bpm": 112, "enabled": false, "bed_db": -25, "duck_db": -6 },
+      "transition": "dip",
+      "transition_sfx": "whoosh_deep",
+      "auto_sfx": {},
+      "toolkit": ["HookTitle", "Label", "CalloutArrow", "QuestionMarks", "DistanceRuler", "TravelArc", "FlagWithTugArms", "ShiftingBorderSpline", "TrueScaleCityCompare", "StatBadge", "HotspotPin", "GlowingBorderBar", "Counter"]
+    },
+    "history-comedy": {
+      "label": "History comedy (OverSimplified-inspired, original art)",
+      "best_for": ["war", "battle", "empire", "kingdom", "king", "queen", "revolution", "century", "medieval", "ancient", "dynasty", "conquest", "throne", "crusade", "siege", "treaty"],
+      "map_modes": ["satellite", "parchment", "strategy_hud", "cutaway"],
+      "look": "Multi-era maps (satellite hook -> parchment vintage flashbacks -> grand-strategy HUD), Cinzel date labels like ORLÉANS (1429), chibi CharacterPuppets and helmeted FlagFighters, 2.5D parallax cutaways with whip-pans, RPG stat cards, nation health bars, multiplayer chat gag, conquest wipes and fire-burn transitions.",
+      "fonts": {
+        "title": "Montserrat", "body": "Montserrat", "era": "Cinzel", "ui": "Montserrat",
+        "files": [{ "family": "Montserrat", "weight": 700 }, { "family": "Montserrat", "weight": 900 }, { "family": "Cinzel", "weight": 700 }, { "family": "Cinzel", "weight": 900 }]
+      },
+      "accent": "#FFE600",
+      "subtitle_case": "upper",
+      "subtitles": { "max_words": 3, "y_pct": 80 },
+      "music": { "bed": "epic_playful_history", "bpm": 104, "enabled": true, "bed_db": -24, "duck_db": -6 },
+      "transition": "whip_pan",
+      "transition_sfx": "whip_pan",
+      "auto_sfx": {
+        "FlagFight": "sword_clash", "FlagFighter": "pop_marimba", "CharacterPuppet": "pop_marimba", "RpgStatCard": "paper_slide",
+        "MoralePulse": "morale_chime", "StrategyChat": "chat_pop", "NotificationToast": "ui_alert_ping", "NationHealthBar": "ui_alert_ping",
+        "StrategyHud": "paper_slide", "FireBurnTransition": "fire_crackle", "TerritoryConquestWipe": "border_flip", "HookBigStat": "chime_reveal",
+        "EraLabel": "paper_slide", "DateStamp": "paper_slide"
+      },
+      "toolkit": ["HookBigStat", "FlagFight", "FlagFighter", "CharacterPuppet", "EraLabel", "DateStamp", "RpgStatCard", "MoralePulse", "TerritoryConquestWipe", "StrategyHud", "NationHealthBar", "NotificationToast", "StrategyChat", "FireBurnTransition", "Label", "CalloutArrow", "TravelArc"]
+    },
+    "geopolitics-modern": {
+      "label": "Modern geopolitics (tactical briefing)",
+      "best_for": ["sanctions", "trade", "pipeline", "strait", "military", "alliance", "nato", "tension", "election", "oil", "chips", "shipping", "conflict", "border dispute today"],
+      "map_modes": ["satellite", "dark_tactical"],
+      "look": "Satellite establishing shots + dark tactical map (navy land, cyan grid, glowing edges), clean condensed tech typography, trade (marching dashes) and military (arrowhead) arcs, alert banners, stat badges.",
+      "fonts": {
+        "title": "Rajdhani", "body": "Montserrat", "era": "Rajdhani", "ui": "Rajdhani",
+        "files": [{ "family": "Montserrat", "weight": 700 }, { "family": "Montserrat", "weight": 900 }, { "family": "Rajdhani", "weight": 600 }, { "family": "Rajdhani", "weight": 700 }]
+      },
+      "accent": "#35D0FF",
+      "subtitle_case": "upper",
+      "subtitles": { "max_words": 3, "y_pct": 78 },
+      "music": { "bed": "tense_geopolitics", "bpm": 92, "enabled": true, "bed_db": -25, "duck_db": -6 },
+      "transition": "cut",
+      "transition_sfx": "whoosh_deep",
+      "auto_sfx": { "AlertBanner": "ui_alert_ping", "NotificationToast": "ui_alert_ping", "TravelArc": "whoosh_deep" },
+      "toolkit": ["AlertBanner", "TravelArc (variant trade|military)", "StatBadge", "HotspotPin", "Label", "CalloutArrow", "DistanceRuler", "GlowingBorderBar", "NotificationToast", "Counter"]
+    }
+  }
+}

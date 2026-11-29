@@ -1,0 +1,56 @@
+{
+ "video": "/home/user/Maexplainer/projects/hundred-years-war-sample/out/test-history-style.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "12.00s (timeline 0.00->12.00s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.0 LUFS (target -15), true peak -1.2 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.2 dBFS"
+  },
+  {
+   "check": "color hook/england_realm (tint over imagery)",
+   "ok": true,
+   "detail": "#9D3B33 hue Δ11° vs locked #CE1124 (probe 1)"
+  },
+  {
+   "check": "color hook/france_1337 (tint over imagery)",
+   "ok": true,
+   "detail": "#3F516B hue Δ7° vs locked #1C3F94 (probe 0)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [86]"
+  }
+ ]
+}

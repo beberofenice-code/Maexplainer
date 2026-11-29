@@ -102,3 +102,78 @@ export const Flag: React.FC<{ code: string; width: number; wave?: number }> = ({
     </g>
   </svg>
 );
+
+/** Fleur-de-lis glyph centered at 0,0 (~1 unit tall), for royal France banners / tunics. */
+export const FleurPath = "M0,-0.5 C0.12,-0.32 0.13,-0.15 0.04,0 L0.04,0.08 L0.22,0.08 C0.38,-0.02 0.45,-0.25 0.32,-0.3 C0.42,-0.1 0.3,0.02 0.2,0.0 C0.3,-0.12 0.26,-0.22 0.18,-0.2 C0.2,-0.05 0.1,0.05 0.04,0.04 Z M0,-0.5 C-0.12,-0.32 -0.13,-0.15 -0.04,0 L-0.04,0.08 L-0.22,0.08 C-0.38,-0.02 -0.45,-0.25 -0.32,-0.3 C-0.42,-0.1 -0.3,0.02 -0.2,0.0 C-0.3,-0.12 -0.26,-0.22 -0.18,-0.2 C-0.2,-0.05 -0.1,0.05 -0.04,0.04 Z M-0.26,0.12 L0.26,0.12 L0.26,0.2 L-0.26,0.2 Z M-0.06,0.2 L0.06,0.2 L0.1,0.42 L0,0.5 L-0.1,0.42 Z";
+
+/**
+ * Flag artwork for ANY palette key, in a 60x40 box: hand-drawn heraldry for the common
+ * history/geo actors, 2-letter FlagArt codes, otherwise a triband from the resolved flag colors.
+ */
+export const NationFlagArt: React.FC<{ nation: string; colors: string[] }> = ({ nation, colors }) => {
+  const k = nation.toLowerCase();
+  const [p, s, a] = colors;
+  switch (k) {
+    case "england":
+    case "kingdom_of_england":
+      return (
+        <g>
+          <rect width="60" height="40" fill="#FFFFFF" />
+          <rect x="25" width="10" height="40" fill="#CE1124" />
+          <rect y="15" width="60" height="10" fill="#CE1124" />
+        </g>
+      );
+    case "scotland":
+      return (
+        <g>
+          <rect width="60" height="40" fill="#005EB8" />
+          <path d="M0,0 L60,40 M60,0 L0,40" stroke="#FFFFFF" strokeWidth="7" />
+        </g>
+      );
+    case "kingdom_of_france":
+    case "medieval_france":
+      return (
+        <g>
+          <rect width="60" height="40" fill="#1C3F94" />
+          {[[15, 13], [45, 13], [30, 29]].map(([x, y], i) => (
+            <path key={i} d={FleurPath} transform={`translate(${x},${y}) scale(15)`} fill="#F7D117" />
+          ))}
+        </g>
+      );
+    case "burgundy":
+      return (
+        <g>
+          <rect width="60" height="40" fill="#FFFFFF" />
+          <path d="M6,4 L54,36 M54,4 L6,36" stroke="#C8102E" strokeWidth="6" strokeLinecap="round" strokeDasharray="7 3" />
+        </g>
+      );
+    case "united_kingdom":
+    case "uk":
+      return <FlagArt code="GB" />;
+    case "france":
+      return <FlagArt code="FR" />;
+    case "spain":
+      return <FlagArt code="ES" />;
+    case "portugal":
+      return <FlagArt code="PT" />;
+    case "united_states":
+    case "usa":
+      return <FlagArt code="US" />;
+    case "japan":
+      return (
+        <g>
+          <rect width="60" height="40" fill="#FFFFFF" />
+          <circle cx="30" cy="20" r="11" fill="#BC002D" />
+        </g>
+      );
+    default:
+      if (/^[A-Za-z]{2}$/.test(nation)) return <FlagArt code={nation} />;
+      return (
+        <g>
+          <rect width="60" height="14" fill={p} />
+          <rect y="13" width="60" height="14" fill={s} />
+          <rect y="26" width="60" height="14" fill={a} />
+        </g>
+      );
+  }
+};
