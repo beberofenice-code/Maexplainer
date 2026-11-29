@@ -1,0 +1,832 @@
+[
+ {
+  "word": "This",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "tiny",
+  "start": 0.32,
+  "end": 0.64
+ },
+ {
+  "word": "island",
+  "start": 0.72,
+  "end": 1.04
+ },
+ {
+  "word": "is",
+  "start": 1.12,
+  "end": 1.2
+ },
+ {
+  "word": "Spanish",
+  "start": 1.44,
+  "end": 1.68
+ },
+ {
+  "word": "right",
+  "start": 1.76,
+  "end": 1.84
+ },
+ {
+  "word": "now.",
+  "start": 1.92,
+  "end": 2.36
+ },
+ {
+  "word": "But",
+  "start": 2.56,
+  "end": 2.72
+ },
+ {
+  "word": "wait",
+  "start": 2.84,
+  "end": 2.96
+ },
+ {
+  "word": "six",
+  "start": 3.04,
+  "end": 3.28
+ },
+ {
+  "word": "months,",
+  "start": 3.36,
+  "end": 3.92
+ },
+ {
+  "word": "and",
+  "start": 3.96,
+  "end": 4.0
+ },
+ {
+  "word": "it",
+  "start": 4.04,
+  "end": 4.08
+ },
+ {
+  "word": "turns",
+  "start": 4.16,
+  "end": 4.4
+ },
+ {
+  "word": "French.",
+  "start": 4.48,
+  "end": 5.16
+ },
+ {
+  "word": "Is",
+  "start": 5.44,
+  "end": 5.6
+ },
+ {
+  "word": "this",
+  "start": 5.68,
+  "end": 5.84
+ },
+ {
+  "word": "the",
+  "start": 5.92,
+  "end": 6.0
+ },
+ {
+  "word": "weirdest",
+  "start": 6.08,
+  "end": 6.48
+ },
+ {
+  "word": "island",
+  "start": 6.56,
+  "end": 6.8
+ },
+ {
+  "word": "on",
+  "start": 6.88,
+  "end": 6.96
+ },
+ {
+  "word": "Earth?",
+  "start": 7.04,
+  "end": 7.36
+ },
+ {
+  "word": "Meet",
+  "start": 8.0,
+  "end": 8.24
+ },
+ {
+  "word": "Pheasant",
+  "start": 8.4,
+  "end": 8.72
+ },
+ {
+  "word": "Island.",
+  "start": 8.8,
+  "end": 9.4
+ },
+ {
+  "word": "It",
+  "start": 9.6,
+  "end": 9.68
+ },
+ {
+  "word": "floats",
+  "start": 9.84,
+  "end": 10.12
+ },
+ {
+  "word": "in",
+  "start": 10.16,
+  "end": 10.24
+ },
+ {
+  "word": "the",
+  "start": 10.28,
+  "end": 10.32
+ },
+ {
+  "word": "Bidasoa",
+  "start": 10.4,
+  "end": 10.88
+ },
+ {
+  "word": "river,",
+  "start": 10.96,
+  "end": 11.52
+ },
+ {
+  "word": "right",
+  "start": 11.64,
+  "end": 11.76
+ },
+ {
+  "word": "on",
+  "start": 11.8,
+  "end": 11.84
+ },
+ {
+  "word": "the",
+  "start": 11.92,
+  "end": 11.96
+ },
+ {
+  "word": "border",
+  "start": 12.0,
+  "end": 12.24
+ },
+ {
+  "word": "between",
+  "start": 12.32,
+  "end": 12.64
+ },
+ {
+  "word": "Irun",
+  "start": 12.72,
+  "end": 13.12
+ },
+ {
+  "word": "in",
+  "start": 13.16,
+  "end": 13.2
+ },
+ {
+  "word": "Spain",
+  "start": 13.28,
+  "end": 13.76
+ },
+ {
+  "word": "and",
+  "start": 14.0,
+  "end": 14.16
+ },
+ {
+  "word": "Hendaye",
+  "start": 14.24,
+  "end": 14.72
+ },
+ {
+  "word": "in",
+  "start": 14.76,
+  "end": 14.8
+ },
+ {
+  "word": "France.",
+  "start": 14.88,
+  "end": 15.6
+ },
+ {
+  "word": "And",
+  "start": 15.84,
+  "end": 15.92
+ },
+ {
+  "word": "it's",
+  "start": 16.0,
+  "end": 16.24
+ },
+ {
+  "word": "tiny:",
+  "start": 16.48,
+  "end": 17.12
+ },
+ {
+  "word": "just",
+  "start": 17.2,
+  "end": 17.44
+ },
+ {
+  "word": "two",
+  "start": 17.52,
+  "end": 17.6
+ },
+ {
+  "word": "hundred",
+  "start": 17.76,
+  "end": 17.92
+ },
+ {
+  "word": "metres",
+  "start": 18.08,
+  "end": 18.32
+ },
+ {
+  "word": "long",
+  "start": 18.4,
+  "end": 18.72
+ },
+ {
+  "word": "and",
+  "start": 18.88,
+  "end": 18.96
+ },
+ {
+  "word": "forty",
+  "start": 19.12,
+  "end": 19.32
+ },
+ {
+  "word": "metres",
+  "start": 19.36,
+  "end": 19.6
+ },
+ {
+  "word": "wide.",
+  "start": 19.68,
+  "end": 20.08
+ },
+ {
+  "word": "That's",
+  "start": 20.56,
+  "end": 20.8
+ },
+ {
+  "word": "smaller",
+  "start": 20.96,
+  "end": 21.2
+ },
+ {
+  "word": "than",
+  "start": 21.28,
+  "end": 21.36
+ },
+ {
+  "word": "a",
+  "start": 21.44,
+  "end": 21.52
+ },
+ {
+  "word": "single",
+  "start": 21.6,
+  "end": 21.84
+ },
+ {
+  "word": "football",
+  "start": 21.92,
+  "end": 22.24
+ },
+ {
+  "word": "pitch.",
+  "start": 22.32,
+  "end": 22.96
+ },
+ {
+  "word": "Back",
+  "start": 23.28,
+  "end": 23.44
+ },
+ {
+  "word": "in",
+  "start": 23.52,
+  "end": 23.68
+ },
+ {
+  "word": "sixteen",
+  "start": 23.8,
+  "end": 24.08
+ },
+ {
+  "word": "fifty-nine,",
+  "start": 24.16,
+  "end": 25.12
+ },
+ {
+  "word": "France",
+  "start": 25.28,
+  "end": 25.44
+ },
+ {
+  "word": "and",
+  "start": 25.52,
+  "end": 25.6
+ },
+ {
+  "word": "Spain",
+  "start": 25.68,
+  "end": 26.08
+ },
+ {
+  "word": "ended",
+  "start": 26.16,
+  "end": 26.48
+ },
+ {
+  "word": "twenty-four",
+  "start": 26.64,
+  "end": 27.04
+ },
+ {
+  "word": "years",
+  "start": 27.12,
+  "end": 27.28
+ },
+ {
+  "word": "of",
+  "start": 27.36,
+  "end": 27.44
+ },
+ {
+  "word": "war",
+  "start": 27.52,
+  "end": 27.76
+ },
+ {
+  "word": "by",
+  "start": 27.84,
+  "end": 27.92
+ },
+ {
+  "word": "meeting",
+  "start": 28.0,
+  "end": 28.32
+ },
+ {
+  "word": "right",
+  "start": 28.4,
+  "end": 28.56
+ },
+ {
+  "word": "here,",
+  "start": 28.64,
+  "end": 29.2
+ },
+ {
+  "word": "on",
+  "start": 29.28,
+  "end": 29.36
+ },
+ {
+  "word": "neutral",
+  "start": 29.44,
+  "end": 29.68
+ },
+ {
+  "word": "ground.",
+  "start": 29.76,
+  "end": 30.16
+ },
+ {
+  "word": "So",
+  "start": 30.72,
+  "end": 30.8
+ },
+ {
+  "word": "who",
+  "start": 30.88,
+  "end": 30.96
+ },
+ {
+  "word": "gets",
+  "start": 31.04,
+  "end": 31.2
+ },
+ {
+  "word": "the",
+  "start": 31.24,
+  "end": 31.28
+ },
+ {
+  "word": "island?",
+  "start": 31.36,
+  "end": 31.96
+ },
+ {
+  "word": "Let's",
+  "start": 32.16,
+  "end": 32.4
+ },
+ {
+  "word": "share",
+  "start": 32.52,
+  "end": 32.64
+ },
+ {
+  "word": "it!",
+  "start": 32.72,
+  "end": 32.96
+ },
+ {
+  "word": "Deal.",
+  "start": 33.36,
+  "end": 33.76
+ },
+ {
+  "word": "A",
+  "start": 34.32,
+  "end": 34.4
+ },
+ {
+  "word": "year",
+  "start": 34.48,
+  "end": 34.64
+ },
+ {
+  "word": "later,",
+  "start": 34.72,
+  "end": 35.2
+ },
+ {
+  "word": "King",
+  "start": 35.32,
+  "end": 35.44
+ },
+ {
+  "word": "Louis",
+  "start": 35.52,
+  "end": 35.68
+ },
+ {
+  "word": "the",
+  "start": 35.76,
+  "end": 35.84
+ },
+ {
+  "word": "Fourteenth",
+  "start": 36.0,
+  "end": 36.4
+ },
+ {
+  "word": "came",
+  "start": 36.48,
+  "end": 36.72
+ },
+ {
+  "word": "to",
+  "start": 36.76,
+  "end": 36.8
+ },
+ {
+  "word": "the",
+  "start": 36.88,
+  "end": 36.92
+ },
+ {
+  "word": "island",
+  "start": 36.96,
+  "end": 37.28
+ },
+ {
+  "word": "to",
+  "start": 37.36,
+  "end": 37.44
+ },
+ {
+  "word": "meet",
+  "start": 37.52,
+  "end": 37.6
+ },
+ {
+  "word": "his",
+  "start": 37.68,
+  "end": 37.76
+ },
+ {
+  "word": "Spanish",
+  "start": 37.96,
+  "end": 38.16
+ },
+ {
+  "word": "bride,",
+  "start": 38.24,
+  "end": 38.88
+ },
+ {
+  "word": "Maria",
+  "start": 39.04,
+  "end": 39.2
+ },
+ {
+  "word": "Theresa.",
+  "start": 39.28,
+  "end": 39.84
+ },
+ {
+  "word": "Peace,",
+  "start": 40.32,
+  "end": 41.04
+ },
+ {
+  "word": "sealed",
+  "start": 41.12,
+  "end": 41.44
+ },
+ {
+  "word": "with",
+  "start": 41.52,
+  "end": 41.6
+ },
+ {
+  "word": "a",
+  "start": 41.64,
+  "end": 41.68
+ },
+ {
+  "word": "royal",
+  "start": 41.76,
+  "end": 42.0
+ },
+ {
+  "word": "wedding.",
+  "start": 42.08,
+  "end": 42.64
+ },
+ {
+  "word": "Ever",
+  "start": 42.88,
+  "end": 43.12
+ },
+ {
+  "word": "since,",
+  "start": 43.28,
+  "end": 43.76
+ },
+ {
+  "word": "the",
+  "start": 43.8,
+  "end": 43.84
+ },
+ {
+  "word": "island",
+  "start": 43.92,
+  "end": 44.24
+ },
+ {
+  "word": "has",
+  "start": 44.32,
+  "end": 44.4
+ },
+ {
+  "word": "been",
+  "start": 44.48,
+  "end": 44.56
+ },
+ {
+  "word": "shared.",
+  "start": 44.64,
+  "end": 45.12
+ },
+ {
+  "word": "From",
+  "start": 45.52,
+  "end": 45.68
+ },
+ {
+  "word": "February",
+  "start": 45.84,
+  "end": 46.32
+ },
+ {
+  "word": "to",
+  "start": 46.4,
+  "end": 46.48
+ },
+ {
+  "word": "July",
+  "start": 46.56,
+  "end": 46.96
+ },
+ {
+  "word": "it's",
+  "start": 47.12,
+  "end": 47.28
+ },
+ {
+  "word": "Spanish.",
+  "start": 47.56,
+  "end": 48.04
+ },
+ {
+  "word": "From",
+  "start": 48.24,
+  "end": 48.4
+ },
+ {
+  "word": "August",
+  "start": 48.48,
+  "end": 48.8
+ },
+ {
+  "word": "to",
+  "start": 48.84,
+  "end": 48.88
+ },
+ {
+  "word": "January",
+  "start": 48.96,
+  "end": 49.52
+ },
+ {
+  "word": "it's",
+  "start": 49.76,
+  "end": 49.92
+ },
+ {
+  "word": "French.",
+  "start": 50.0,
+  "end": 50.68
+ },
+ {
+  "word": "Two",
+  "start": 50.96,
+  "end": 51.12
+ },
+ {
+  "word": "naval",
+  "start": 51.2,
+  "end": 51.44
+ },
+ {
+  "word": "commanders",
+  "start": 51.52,
+  "end": 52.0
+ },
+ {
+  "word": "take",
+  "start": 52.12,
+  "end": 52.24
+ },
+ {
+  "word": "turns",
+  "start": 52.32,
+  "end": 52.64
+ },
+ {
+  "word": "as",
+  "start": 52.72,
+  "end": 52.8
+ },
+ {
+  "word": "its",
+  "start": 52.88,
+  "end": 52.96
+ },
+ {
+  "word": "viceroy.",
+  "start": 53.0,
+  "end": 53.8
+ },
+ {
+  "word": "Over",
+  "start": 54.08,
+  "end": 54.4
+ },
+ {
+  "word": "three",
+  "start": 54.52,
+  "end": 54.64
+ },
+ {
+  "word": "and",
+  "start": 54.68,
+  "end": 54.72
+ },
+ {
+  "word": "a",
+  "start": 54.8,
+  "end": 54.84
+ },
+ {
+  "word": "half",
+  "start": 54.88,
+  "end": 55.04
+ },
+ {
+  "word": "centuries",
+  "start": 55.12,
+  "end": 55.52
+ },
+ {
+  "word": "of",
+  "start": 55.6,
+  "end": 55.68
+ },
+ {
+  "word": "sharing,",
+  "start": 55.76,
+  "end": 56.56
+ },
+ {
+  "word": "and",
+  "start": 56.6,
+  "end": 56.64
+ },
+ {
+  "word": "the",
+  "start": 56.72,
+  "end": 56.76
+ },
+ {
+  "word": "weirdest",
+  "start": 56.8,
+  "end": 57.12
+ },
+ {
+  "word": "part?",
+  "start": 57.2,
+  "end": 57.52
+ },
+ {
+  "word": "You're",
+  "start": 58.0,
+  "end": 58.08
+ },
+ {
+  "word": "not",
+  "start": 58.16,
+  "end": 58.24
+ },
+ {
+  "word": "even",
+  "start": 58.32,
+  "end": 58.48
+ },
+ {
+  "word": "allowed",
+  "start": 58.64,
+  "end": 58.8
+ },
+ {
+  "word": "to",
+  "start": 58.88,
+  "end": 58.96
+ },
+ {
+  "word": "visit,",
+  "start": 59.12,
+  "end": 59.6
+ },
+ {
+  "word": "except",
+  "start": 59.8,
+  "end": 60.0
+ },
+ {
+  "word": "on",
+  "start": 60.04,
+  "end": 60.08
+ },
+ {
+  "word": "a",
+  "start": 60.16,
+  "end": 60.24
+ },
+ {
+  "word": "few",
+  "start": 60.32,
+  "end": 60.4
+ },
+ {
+  "word": "rare",
+  "start": 60.56,
+  "end": 60.72
+ },
+ {
+  "word": "guided",
+  "start": 60.8,
+  "end": 61.12
+ },
+ {
+  "word": "tours.",
+  "start": 61.16,
+  "end": 61.92
+ }
+]

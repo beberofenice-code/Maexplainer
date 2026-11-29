@@ -1,0 +1,1418 @@
+{
+ "fps": 30,
+ "total_s": 62.586,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 8.18,
+   "vo_start": 0.3,
+   "vo_end": 7.66
+  },
+  {
+   "id": "where",
+   "start": 8.18,
+   "end": 16.02,
+   "vo_start": 8.3,
+   "vo_end": 15.9
+  },
+  {
+   "id": "size",
+   "start": 16.02,
+   "end": 23.46,
+   "vo_start": 16.14,
+   "vo_end": 23.26
+  },
+  {
+   "id": "treaty_1659",
+   "start": 23.46,
+   "end": 34.5,
+   "vo_start": 23.58,
+   "vo_end": 34.06
+  },
+  {
+   "id": "wedding_1660",
+   "start": 34.5,
+   "end": 43.06,
+   "vo_start": 34.62,
+   "vo_end": 42.94
+  },
+  {
+   "id": "switch",
+   "start": 43.06,
+   "end": 54.26,
+   "vo_start": 43.18,
+   "vo_end": 54.1
+  },
+  {
+   "id": "finale",
+   "start": 54.26,
+   "end": 62.586,
+   "vo_start": 54.38,
+   "vo_end": 62.22
+  }
+ ],
+ "words": [
+  {
+   "word": "This",
+   "start": 0.3,
+   "end": 0.54,
+   "scene": "hook"
+  },
+  {
+   "word": "tiny",
+   "start": 0.62,
+   "end": 0.94,
+   "scene": "hook"
+  },
+  {
+   "word": "island",
+   "start": 1.02,
+   "end": 1.34,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 1.42,
+   "end": 1.5,
+   "scene": "hook"
+  },
+  {
+   "word": "Spanish",
+   "start": 1.74,
+   "end": 1.98,
+   "scene": "hook"
+  },
+  {
+   "word": "right",
+   "start": 2.06,
+   "end": 2.14,
+   "scene": "hook"
+  },
+  {
+   "word": "now.",
+   "start": 2.22,
+   "end": 2.66,
+   "scene": "hook"
+  },
+  {
+   "word": "But",
+   "start": 2.86,
+   "end": 3.02,
+   "scene": "hook"
+  },
+  {
+   "word": "wait",
+   "start": 3.14,
+   "end": 3.26,
+   "scene": "hook"
+  },
+  {
+   "word": "six",
+   "start": 3.34,
+   "end": 3.58,
+   "scene": "hook"
+  },
+  {
+   "word": "months,",
+   "start": 3.66,
+   "end": 4.22,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 4.26,
+   "end": 4.3,
+   "scene": "hook"
+  },
+  {
+   "word": "it",
+   "start": 4.34,
+   "end": 4.38,
+   "scene": "hook"
+  },
+  {
+   "word": "turns",
+   "start": 4.46,
+   "end": 4.7,
+   "scene": "hook"
+  },
+  {
+   "word": "French.",
+   "start": 4.78,
+   "end": 5.46,
+   "scene": "hook"
+  },
+  {
+   "word": "Is",
+   "start": 5.74,
+   "end": 5.9,
+   "scene": "hook"
+  },
+  {
+   "word": "this",
+   "start": 5.98,
+   "end": 6.14,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 6.22,
+   "end": 6.3,
+   "scene": "hook"
+  },
+  {
+   "word": "weirdest",
+   "start": 6.38,
+   "end": 6.78,
+   "scene": "hook"
+  },
+  {
+   "word": "island",
+   "start": 6.86,
+   "end": 7.1,
+   "scene": "hook"
+  },
+  {
+   "word": "on",
+   "start": 7.18,
+   "end": 7.26,
+   "scene": "hook"
+  },
+  {
+   "word": "Earth?",
+   "start": 7.34,
+   "end": 7.66,
+   "scene": "hook"
+  },
+  {
+   "word": "Meet",
+   "start": 8.3,
+   "end": 8.54,
+   "scene": "where"
+  },
+  {
+   "word": "Pheasant",
+   "start": 8.7,
+   "end": 9.02,
+   "scene": "where"
+  },
+  {
+   "word": "Island.",
+   "start": 9.1,
+   "end": 9.7,
+   "scene": "where"
+  },
+  {
+   "word": "It",
+   "start": 9.9,
+   "end": 9.98,
+   "scene": "where"
+  },
+  {
+   "word": "floats",
+   "start": 10.14,
+   "end": 10.42,
+   "scene": "where"
+  },
+  {
+   "word": "in",
+   "start": 10.46,
+   "end": 10.54,
+   "scene": "where"
+  },
+  {
+   "word": "the",
+   "start": 10.58,
+   "end": 10.62,
+   "scene": "where"
+  },
+  {
+   "word": "Bidasoa",
+   "start": 10.7,
+   "end": 11.18,
+   "scene": "where"
+  },
+  {
+   "word": "river,",
+   "start": 11.26,
+   "end": 11.82,
+   "scene": "where"
+  },
+  {
+   "word": "right",
+   "start": 11.94,
+   "end": 12.06,
+   "scene": "where"
+  },
+  {
+   "word": "on",
+   "start": 12.1,
+   "end": 12.14,
+   "scene": "where"
+  },
+  {
+   "word": "the",
+   "start": 12.22,
+   "end": 12.26,
+   "scene": "where"
+  },
+  {
+   "word": "border",
+   "start": 12.3,
+   "end": 12.54,
+   "scene": "where"
+  },
+  {
+   "word": "between",
+   "start": 12.62,
+   "end": 12.94,
+   "scene": "where"
+  },
+  {
+   "word": "Irun",
+   "start": 13.02,
+   "end": 13.42,
+   "scene": "where"
+  },
+  {
+   "word": "in",
+   "start": 13.46,
+   "end": 13.5,
+   "scene": "where"
+  },
+  {
+   "word": "Spain",
+   "start": 13.58,
+   "end": 14.06,
+   "scene": "where"
+  },
+  {
+   "word": "and",
+   "start": 14.3,
+   "end": 14.46,
+   "scene": "where"
+  },
+  {
+   "word": "Hendaye",
+   "start": 14.54,
+   "end": 15.02,
+   "scene": "where"
+  },
+  {
+   "word": "in",
+   "start": 15.06,
+   "end": 15.1,
+   "scene": "where"
+  },
+  {
+   "word": "France.",
+   "start": 15.18,
+   "end": 15.9,
+   "scene": "where"
+  },
+  {
+   "word": "And",
+   "start": 16.14,
+   "end": 16.22,
+   "scene": "size"
+  },
+  {
+   "word": "it's",
+   "start": 16.3,
+   "end": 16.54,
+   "scene": "size"
+  },
+  {
+   "word": "tiny:",
+   "start": 16.78,
+   "end": 17.42,
+   "scene": "size"
+  },
+  {
+   "word": "just",
+   "start": 17.5,
+   "end": 17.74,
+   "scene": "size"
+  },
+  {
+   "word": "two",
+   "start": 17.82,
+   "end": 17.9,
+   "scene": "size"
+  },
+  {
+   "word": "hundred",
+   "start": 18.06,
+   "end": 18.22,
+   "scene": "size"
+  },
+  {
+   "word": "metres",
+   "start": 18.38,
+   "end": 18.62,
+   "scene": "size"
+  },
+  {
+   "word": "long",
+   "start": 18.7,
+   "end": 19.02,
+   "scene": "size"
+  },
+  {
+   "word": "and",
+   "start": 19.18,
+   "end": 19.26,
+   "scene": "size"
+  },
+  {
+   "word": "forty",
+   "start": 19.42,
+   "end": 19.62,
+   "scene": "size"
+  },
+  {
+   "word": "metres",
+   "start": 19.66,
+   "end": 19.9,
+   "scene": "size"
+  },
+  {
+   "word": "wide.",
+   "start": 19.98,
+   "end": 20.38,
+   "scene": "size"
+  },
+  {
+   "word": "That's",
+   "start": 20.86,
+   "end": 21.1,
+   "scene": "size"
+  },
+  {
+   "word": "smaller",
+   "start": 21.26,
+   "end": 21.5,
+   "scene": "size"
+  },
+  {
+   "word": "than",
+   "start": 21.58,
+   "end": 21.66,
+   "scene": "size"
+  },
+  {
+   "word": "a",
+   "start": 21.74,
+   "end": 21.82,
+   "scene": "size"
+  },
+  {
+   "word": "single",
+   "start": 21.9,
+   "end": 22.14,
+   "scene": "size"
+  },
+  {
+   "word": "football",
+   "start": 22.22,
+   "end": 22.54,
+   "scene": "size"
+  },
+  {
+   "word": "pitch.",
+   "start": 22.62,
+   "end": 23.26,
+   "scene": "size"
+  },
+  {
+   "word": "Back",
+   "start": 23.58,
+   "end": 23.74,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "in",
+   "start": 23.82,
+   "end": 23.98,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "sixteen",
+   "start": 24.1,
+   "end": 24.38,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "fifty-nine,",
+   "start": 24.46,
+   "end": 25.42,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "France",
+   "start": 25.58,
+   "end": 25.74,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "and",
+   "start": 25.82,
+   "end": 25.9,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "Spain",
+   "start": 25.98,
+   "end": 26.38,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "ended",
+   "start": 26.46,
+   "end": 26.78,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "twenty-four",
+   "start": 26.94,
+   "end": 27.34,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "years",
+   "start": 27.42,
+   "end": 27.58,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "of",
+   "start": 27.66,
+   "end": 27.74,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "war",
+   "start": 27.82,
+   "end": 28.06,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "by",
+   "start": 28.14,
+   "end": 28.22,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "meeting",
+   "start": 28.3,
+   "end": 28.62,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "right",
+   "start": 28.7,
+   "end": 28.86,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "here,",
+   "start": 28.94,
+   "end": 29.5,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "on",
+   "start": 29.58,
+   "end": 29.66,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "neutral",
+   "start": 29.74,
+   "end": 29.98,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "ground.",
+   "start": 30.06,
+   "end": 30.46,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "So",
+   "start": 31.02,
+   "end": 31.1,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "who",
+   "start": 31.18,
+   "end": 31.26,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "gets",
+   "start": 31.34,
+   "end": 31.5,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "the",
+   "start": 31.54,
+   "end": 31.58,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "island?",
+   "start": 31.66,
+   "end": 32.26,
+   "scene": "treaty_1659"
+  },
+  {
+   "word": "Let's",
+   "start": 32.46,
+   "end": 32.7,
+   "scene": "treaty_1659",
+   "style": "line",
+   "speaker": "mazarin",
+   "speaker_country": "kingdom_of_france",
+   "pitch": 3
+  },
+  {
+   "word": "share",
+   "start": 32.82,
+   "end": 32.94,
+   "scene": "treaty_1659",
+   "style": "line",
+   "speaker": "mazarin",
+   "speaker_country": "kingdom_of_france",
+   "pitch": 3
+  },
+  {
+   "word": "it!",
+   "start": 33.02,
+   "end": 33.26,
+   "scene": "treaty_1659",
+   "style": "line",
+   "speaker": "mazarin",
+   "speaker_country": "kingdom_of_france",
+   "pitch": 3
+  },
+  {
+   "word": "Deal.",
+   "start": 33.66,
+   "end": 34.06,
+   "scene": "treaty_1659",
+   "style": "line",
+   "speaker": "haro",
+   "speaker_country": "spain",
+   "pitch": -2
+  },
+  {
+   "word": "A",
+   "start": 34.62,
+   "end": 34.7,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "year",
+   "start": 34.78,
+   "end": 34.94,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "later,",
+   "start": 35.02,
+   "end": 35.5,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "King",
+   "start": 35.62,
+   "end": 35.74,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "Louis",
+   "start": 35.82,
+   "end": 35.98,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "the",
+   "start": 36.06,
+   "end": 36.14,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "Fourteenth",
+   "start": 36.3,
+   "end": 36.7,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "came",
+   "start": 36.78,
+   "end": 37.02,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "to",
+   "start": 37.06,
+   "end": 37.1,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "the",
+   "start": 37.18,
+   "end": 37.22,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "island",
+   "start": 37.26,
+   "end": 37.58,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "to",
+   "start": 37.66,
+   "end": 37.74,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "meet",
+   "start": 37.82,
+   "end": 37.9,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "his",
+   "start": 37.98,
+   "end": 38.06,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "Spanish",
+   "start": 38.26,
+   "end": 38.46,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "bride,",
+   "start": 38.54,
+   "end": 39.18,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "Maria",
+   "start": 39.34,
+   "end": 39.5,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "Theresa.",
+   "start": 39.58,
+   "end": 40.14,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "Peace,",
+   "start": 40.62,
+   "end": 41.34,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "sealed",
+   "start": 41.42,
+   "end": 41.74,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "with",
+   "start": 41.82,
+   "end": 41.9,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "a",
+   "start": 41.94,
+   "end": 41.98,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "royal",
+   "start": 42.06,
+   "end": 42.3,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "wedding.",
+   "start": 42.38,
+   "end": 42.94,
+   "scene": "wedding_1660"
+  },
+  {
+   "word": "Ever",
+   "start": 43.18,
+   "end": 43.42,
+   "scene": "switch"
+  },
+  {
+   "word": "since,",
+   "start": 43.58,
+   "end": 44.06,
+   "scene": "switch"
+  },
+  {
+   "word": "the",
+   "start": 44.1,
+   "end": 44.14,
+   "scene": "switch"
+  },
+  {
+   "word": "island",
+   "start": 44.22,
+   "end": 44.54,
+   "scene": "switch"
+  },
+  {
+   "word": "has",
+   "start": 44.62,
+   "end": 44.7,
+   "scene": "switch"
+  },
+  {
+   "word": "been",
+   "start": 44.78,
+   "end": 44.86,
+   "scene": "switch"
+  },
+  {
+   "word": "shared.",
+   "start": 44.94,
+   "end": 45.42,
+   "scene": "switch"
+  },
+  {
+   "word": "From",
+   "start": 45.82,
+   "end": 45.98,
+   "scene": "switch"
+  },
+  {
+   "word": "February",
+   "start": 46.14,
+   "end": 46.62,
+   "scene": "switch"
+  },
+  {
+   "word": "to",
+   "start": 46.7,
+   "end": 46.78,
+   "scene": "switch"
+  },
+  {
+   "word": "July",
+   "start": 46.86,
+   "end": 47.26,
+   "scene": "switch"
+  },
+  {
+   "word": "it's",
+   "start": 47.42,
+   "end": 47.58,
+   "scene": "switch"
+  },
+  {
+   "word": "Spanish.",
+   "start": 47.86,
+   "end": 48.34,
+   "scene": "switch"
+  },
+  {
+   "word": "From",
+   "start": 48.54,
+   "end": 48.7,
+   "scene": "switch"
+  },
+  {
+   "word": "August",
+   "start": 48.78,
+   "end": 49.1,
+   "scene": "switch"
+  },
+  {
+   "word": "to",
+   "start": 49.14,
+   "end": 49.18,
+   "scene": "switch"
+  },
+  {
+   "word": "January",
+   "start": 49.26,
+   "end": 49.82,
+   "scene": "switch"
+  },
+  {
+   "word": "it's",
+   "start": 50.06,
+   "end": 50.22,
+   "scene": "switch"
+  },
+  {
+   "word": "French.",
+   "start": 50.3,
+   "end": 50.98,
+   "scene": "switch"
+  },
+  {
+   "word": "Two",
+   "start": 51.26,
+   "end": 51.42,
+   "scene": "switch"
+  },
+  {
+   "word": "naval",
+   "start": 51.5,
+   "end": 51.74,
+   "scene": "switch"
+  },
+  {
+   "word": "commanders",
+   "start": 51.82,
+   "end": 52.3,
+   "scene": "switch"
+  },
+  {
+   "word": "take",
+   "start": 52.42,
+   "end": 52.54,
+   "scene": "switch"
+  },
+  {
+   "word": "turns",
+   "start": 52.62,
+   "end": 52.94,
+   "scene": "switch"
+  },
+  {
+   "word": "as",
+   "start": 53.02,
+   "end": 53.1,
+   "scene": "switch"
+  },
+  {
+   "word": "its",
+   "start": 53.18,
+   "end": 53.26,
+   "scene": "switch"
+  },
+  {
+   "word": "viceroy.",
+   "start": 53.3,
+   "end": 54.1,
+   "scene": "switch"
+  },
+  {
+   "word": "Over",
+   "start": 54.38,
+   "end": 54.7,
+   "scene": "finale"
+  },
+  {
+   "word": "three",
+   "start": 54.82,
+   "end": 54.94,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 54.98,
+   "end": 55.02,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 55.1,
+   "end": 55.14,
+   "scene": "finale"
+  },
+  {
+   "word": "half",
+   "start": 55.18,
+   "end": 55.34,
+   "scene": "finale"
+  },
+  {
+   "word": "centuries",
+   "start": 55.42,
+   "end": 55.82,
+   "scene": "finale"
+  },
+  {
+   "word": "of",
+   "start": 55.9,
+   "end": 55.98,
+   "scene": "finale"
+  },
+  {
+   "word": "sharing,",
+   "start": 56.06,
+   "end": 56.86,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 56.9,
+   "end": 56.94,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 57.02,
+   "end": 57.06,
+   "scene": "finale"
+  },
+  {
+   "word": "weirdest",
+   "start": 57.1,
+   "end": 57.42,
+   "scene": "finale"
+  },
+  {
+   "word": "part?",
+   "start": 57.5,
+   "end": 57.82,
+   "scene": "finale"
+  },
+  {
+   "word": "You're",
+   "start": 58.3,
+   "end": 58.38,
+   "scene": "finale"
+  },
+  {
+   "word": "not",
+   "start": 58.46,
+   "end": 58.54,
+   "scene": "finale"
+  },
+  {
+   "word": "even",
+   "start": 58.62,
+   "end": 58.78,
+   "scene": "finale"
+  },
+  {
+   "word": "allowed",
+   "start": 58.94,
+   "end": 59.1,
+   "scene": "finale"
+  },
+  {
+   "word": "to",
+   "start": 59.18,
+   "end": 59.26,
+   "scene": "finale"
+  },
+  {
+   "word": "visit,",
+   "start": 59.42,
+   "end": 59.9,
+   "scene": "finale"
+  },
+  {
+   "word": "except",
+   "start": 60.1,
+   "end": 60.3,
+   "scene": "finale"
+  },
+  {
+   "word": "on",
+   "start": 60.34,
+   "end": 60.38,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 60.46,
+   "end": 60.54,
+   "scene": "finale"
+  },
+  {
+   "word": "few",
+   "start": 60.62,
+   "end": 60.7,
+   "scene": "finale"
+  },
+  {
+   "word": "rare",
+   "start": 60.86,
+   "end": 61.02,
+   "scene": "finale"
+  },
+  {
+   "word": "guided",
+   "start": 61.1,
+   "end": 61.42,
+   "scene": "finale"
+  },
+  {
+   "word": "tours.",
+   "start": 61.46,
+   "end": 62.22,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -3,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "border_flip",
+   "t": 2.8,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "ShiftingBorderSpline.flip"
+  },
+  {
+   "name": "tug_stretch",
+   "t": 3.14,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagWithTugArms"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 6.38,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 8.18,
+   "gain_db": -4.0,
+   "scene": "where",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 8.7,
+   "gain_db": -6.0,
+   "scene": "where",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 12.3,
+   "gain_db": -6.0,
+   "scene": "where",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 13.02,
+   "gain_db": -6.0,
+   "scene": "where",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 14.54,
+   "gain_db": -6.0,
+   "scene": "where",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "paper_slide",
+   "t": 15.18,
+   "gain_db": -6.0,
+   "scene": "where",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 16.02,
+   "gain_db": -4.0,
+   "scene": "size",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 16.78,
+   "gain_db": -6.0,
+   "scene": "size",
+   "source": "StatBadge"
+  },
+  {
+   "name": "paper_slide",
+   "t": 18.06,
+   "gain_db": -6.0,
+   "scene": "size",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "paper_slide",
+   "t": 19.42,
+   "gain_db": -6.0,
+   "scene": "size",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "paper_slide",
+   "t": 22.22,
+   "gain_db": -6.0,
+   "scene": "size",
+   "source": "TrueScaleCityCompare"
+  },
+  {
+   "name": "whip_pan",
+   "t": 23.46,
+   "gain_db": -4.0,
+   "scene": "treaty_1659",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 23.54,
+   "gain_db": -6.0,
+   "scene": "treaty_1659",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 26.94,
+   "gain_db": -6.0,
+   "scene": "treaty_1659",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 26.94,
+   "gain_db": -10.0,
+   "scene": "treaty_1659",
+   "source": "FlagFight.charge"
+  },
+  {
+   "name": "sword_clash",
+   "t": 27.34,
+   "gain_db": -6.0,
+   "scene": "treaty_1659",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 27.66,
+   "gain_db": -8.0,
+   "scene": "treaty_1659",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 27.98,
+   "gain_db": -8.0,
+   "scene": "treaty_1659",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "paper_slide",
+   "t": 28.3,
+   "gain_db": -6.0,
+   "scene": "treaty_1659",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 32.82,
+   "gain_db": -5.0,
+   "scene": "treaty_1659",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 32.82,
+   "gain_db": -6.0,
+   "scene": "treaty_1659",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 33.66,
+   "gain_db": -4.0,
+   "scene": "treaty_1659",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 33.66,
+   "gain_db": -6.0,
+   "scene": "treaty_1659",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 34.5,
+   "gain_db": -4.0,
+   "scene": "wedding_1660",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 34.58,
+   "gain_db": -6.0,
+   "scene": "wedding_1660",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 35.82,
+   "gain_db": -6.0,
+   "scene": "wedding_1660",
+   "source": "EraLabel"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 35.82,
+   "gain_db": -6.0,
+   "scene": "wedding_1660",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 39.34,
+   "gain_db": -4.0,
+   "scene": "wedding_1660",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "morale_chime",
+   "t": 40.62,
+   "gain_db": -6.0,
+   "scene": "wedding_1660",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 43.06,
+   "gain_db": -4.0,
+   "scene": "switch",
+   "source": "transition"
+  },
+  {
+   "name": "border_flip",
+   "t": 44.973,
+   "gain_db": -6.0,
+   "scene": "switch",
+   "source": "ShiftingBorderSpline.flip"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 46.14,
+   "gain_db": -6.0,
+   "scene": "switch",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 48.78,
+   "gain_db": -6.0,
+   "scene": "switch",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "border_flip",
+   "t": 49.03,
+   "gain_db": -6.0,
+   "scene": "switch",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 49.63,
+   "gain_db": -10.0,
+   "scene": "switch",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "tug_stretch",
+   "t": 51.26,
+   "gain_db": -6.0,
+   "scene": "switch",
+   "source": "FlagWithTugArms"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 51.5,
+   "gain_db": -6.0,
+   "scene": "switch",
+   "source": "StatBadge"
+  },
+  {
+   "name": "border_flip",
+   "t": 51.793,
+   "gain_db": -6.0,
+   "scene": "switch",
+   "source": "ShiftingBorderSpline.flip"
+  },
+  {
+   "name": "border_flip",
+   "t": 52.793,
+   "gain_db": -6.0,
+   "scene": "switch",
+   "source": "ShiftingBorderSpline.flip"
+  },
+  {
+   "name": "border_flip",
+   "t": 53.793,
+   "gain_db": -6.0,
+   "scene": "switch",
+   "source": "ShiftingBorderSpline.flip"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 54.26,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 55.42,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 58.94,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 61.46,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HotspotPin"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.4,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}
