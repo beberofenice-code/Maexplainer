@@ -7,6 +7,18 @@
   "style_overrides": {
    "accent": "#35D0FF"
   },
+  "colors": {
+   "priority": [
+    "indonesia",
+    "india",
+    "somalia",
+    "sri_lanka"
+   ],
+   "overrides": {
+    "thailand": "#6A4FD8",
+    "yemen": "#A23BD6"
+   }
+  },
   "fps": 30,
   "width": 1080,
   "height": 1920,

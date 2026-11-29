@@ -239,10 +239,10 @@
   "bangladesh": {
    "name": "Bangladesh",
    "adm0_a3": "BGD",
-   "fill": "#005C6A",
-   "tint": "rgba(0, 92, 106, 0.55)",
+   "fill": "#006A4E",
+   "tint": "rgba(0, 106, 78, 0.55)",
    "border": "#FFFFFF",
-   "glow": "rgba(115, 165, 173, 0.9)",
+   "glow": "rgba(115, 173, 158, 0.9)",
    "stroke": "#003D2D",
    "flag": [
     "#006A4E",
@@ -250,7 +250,7 @@
     "#00513B",
     "#003D2D"
    ],
-   "slot": "shifted+24"
+   "slot": "primary"
   },
   "barbados": {
    "name": "Barbados",
@@ -1202,10 +1202,10 @@
   "indonesia": {
    "name": "Indonesia",
    "adm0_a3": "IDN",
-   "fill": "#D7D7D7",
-   "tint": "rgba(215, 215, 215, 0.55)",
+   "fill": "#CE1126",
+   "tint": "rgba(206, 17, 38, 0.55)",
    "border": "#FFFFFF",
-   "glow": "rgba(233, 233, 233, 0.9)",
+   "glow": "rgba(228, 124, 136, 0.9)",
    "stroke": "#770A16",
    "flag": [
     "#CE1126",
@@ -1213,7 +1213,7 @@
     "#A50E1E",
     "#770A16"
    ],
-   "slot": "secondary"
+   "slot": "primary"
   },
   "iran": {
    "name": "Iran",
@@ -1353,10 +1353,10 @@
   "kenya": {
    "name": "Kenya",
    "adm0_a3": "KEN",
-   "fill": "#006600",
-   "tint": "rgba(0, 102, 0, 0.55)",
+   "fill": "#393939",
+   "tint": "rgba(57, 57, 57, 0.55)",
    "border": "#FFFFFF",
-   "glow": "rgba(115, 171, 115, 0.9)",
+   "glow": "rgba(146, 146, 146, 0.9)",
    "stroke": "#003B00",
    "flag": [
     "#006600",
@@ -1364,7 +1364,7 @@
     "#000000",
     "#003B00"
    ],
-   "slot": "primary"
+   "slot": "accent"
   },
   "kiribati": {
    "name": "Kiribati",
@@ -1609,10 +1609,10 @@
   "malaysia": {
    "name": "Malaysia",
    "adm0_a3": "MYS",
-   "fill": "#CC0001",
-   "tint": "rgba(204, 0, 1, 0.55)",
+   "fill": "#FFCC00",
+   "tint": "rgba(255, 204, 0, 0.55)",
    "border": "#FFFFFF",
-   "glow": "rgba(227, 115, 115, 0.9)",
+   "glow": "rgba(255, 227, 115, 0.9)",
    "stroke": "#01003B",
    "flag": [
     "#010066",
@@ -1620,15 +1620,15 @@
     "#FFCC00",
     "#01003B"
    ],
-   "slot": "secondary"
+   "slot": "accent"
   },
   "maldives": {
    "name": "Maldives",
    "adm0_a3": "MDV",
-   "fill": "#D210CF",
-   "tint": "rgba(210, 16, 207, 0.55)",
+   "fill": "#D7D7D7",
+   "tint": "rgba(215, 215, 215, 0.55)",
    "border": "#FFFFFF",
-   "glow": "rgba(230, 124, 229, 0.9)",
+   "glow": "rgba(233, 233, 233, 0.9)",
    "stroke": "#7A091E",
    "flag": [
     "#D21034",
@@ -1636,7 +1636,7 @@
     "#FFFFFF",
     "#7A091E"
    ],
-   "slot": "shifted-48"
+   "slot": "accent"
   },
   "mali": {
    "name": "Mali",
@@ -1836,10 +1836,10 @@
   "myanmar": {
    "name": "Myanmar",
    "adm0_a3": "MMR",
-   "fill": "#FECB00",
-   "tint": "rgba(254, 203, 0, 0.55)",
+   "fill": "#34B233",
+   "tint": "rgba(52, 178, 51, 0.55)",
    "border": "#FFFFFF",
-   "glow": "rgba(254, 226, 115, 0.9)",
+   "glow": "rgba(143, 213, 143, 0.9)",
    "stroke": "#937600",
    "flag": [
     "#FECB00",
@@ -1847,7 +1847,7 @@
     "#EA2839",
     "#937600"
    ],
-   "slot": "primary"
+   "slot": "secondary"
   },
   "namibia": {
    "name": "Namibia",
@@ -2362,10 +2362,10 @@
   "seychelles": {
    "name": "Seychelles",
    "adm0_a3": "SYC",
-   "fill": "#758700",
-   "tint": "rgba(117, 135, 0, 0.55)",
+   "fill": "#003F87",
+   "tint": "rgba(0, 63, 135, 0.55)",
    "border": "#FFFFFF",
-   "glow": "rgba(179, 189, 115, 0.9)",
+   "glow": "rgba(115, 149, 189, 0.9)",
    "stroke": "#00254E",
    "flag": [
     "#003F87",
@@ -2373,7 +2373,7 @@
     "#D62828",
     "#00254E"
    ],
-   "slot": "shifted-144"
+   "slot": "primary"
   },
   "sierra_leone": {
    "name": "Sierra Leone",
@@ -2469,10 +2469,10 @@
   "south_africa": {
    "name": "South Africa",
    "adm0_a3": "ZAF",
-   "fill": "#2200A0",
-   "tint": "rgba(34, 0, 160, 0.55)",
+   "fill": "#9EA000",
+   "tint": "rgba(158, 160, 0, 0.55)",
    "border": "#FFFFFF",
-   "glow": "rgba(133, 115, 203, 0.9)",
+   "glow": "rgba(202, 203, 115, 0.9)",
    "stroke": "#00452A",
    "flag": [
     "#007749",
@@ -2480,7 +2480,7 @@
     "#002395",
     "#00452A"
    ],
-   "slot": "shifted+96"
+   "slot": "shifted-96"
   },
   "south_sudan": {
    "name": "South Sudan",
@@ -2515,10 +2515,10 @@
   "sri_lanka": {
    "name": "Sri Lanka",
    "adm0_a3": "LKA",
-   "fill": "#8D153A",
-   "tint": "rgba(141, 21, 58, 0.55)",
+   "fill": "#8D156A",
+   "tint": "rgba(141, 21, 106, 0.55)",
    "border": "#FFFFFF",
-   "glow": "rgba(192, 126, 147, 0.9)",
+   "glow": "rgba(192, 126, 173, 0.9)",
    "stroke": "#520C22",
    "flag": [
     "#8D153A",
@@ -2526,7 +2526,7 @@
     "#FFBE29",
     "#520C22"
    ],
-   "slot": "primary"
+   "slot": "shifted-24"
   },
   "sudan": {
    "name": "Sudan",
@@ -2636,10 +2636,10 @@
   "tanzania": {
    "name": "Tanzania",
    "adm0_a3": "TZA",
-   "fill": "#1EB576",
-   "tint": "rgba(30, 181, 118, 0.55)",
+   "fill": "#1EB5B3",
+   "tint": "rgba(30, 181, 179, 0.55)",
    "border": "#FFFFFF",
-   "glow": "rgba(131, 214, 180, 0.9)",
+   "glow": "rgba(131, 214, 213, 0.9)",
    "stroke": "#116922",
    "flag": [
     "#1EB53A",
@@ -2647,15 +2647,15 @@
     "#FCD116",
     "#116922"
    ],
-   "slot": "shifted+24"
+   "slot": "shifted+48"
   },
   "thailand": {
    "name": "Thailand",
    "adm0_a3": "THA",
-   "fill": "#393556",
-   "tint": "rgba(57, 53, 86, 0.55)",
+   "fill": "#6A4FD8",
+   "tint": "rgba(106, 79, 216, 0.55)",
    "border": "#FFFFFF",
-   "glow": "rgba(146, 144, 162, 0.9)",
+   "glow": "rgba(173, 158, 234, 0.9)",
    "stroke": "#1A182B",
    "flag": [
     "#2D2A4A",
@@ -2663,7 +2663,7 @@
     "#F4F5F8",
     "#1A182B"
    ],
-   "slot": "primary"
+   "slot": "override"
   },
   "timor_leste": {
    "name": "Timor-Leste",
@@ -2954,10 +2954,10 @@
   "yemen": {
    "name": "Yemen",
    "adm0_a3": "YEM",
-   "fill": "#86EC1C",
-   "tint": "rgba(134, 236, 28, 0.55)",
+   "fill": "#A23BD6",
+   "tint": "rgba(162, 59, 214, 0.55)",
    "border": "#FFFFFF",
-   "glow": "rgba(188, 245, 130, 0.9)",
+   "glow": "rgba(204, 147, 232, 0.9)",
    "stroke": "#770A16",
    "flag": [
     "#CE1126",
@@ -2965,7 +2965,7 @@
     "#FFFFFF",
     "#770A16"
    ],
-   "slot": "shifted+96"
+   "slot": "override"
   },
   "zambia": {
    "name": "Zambia",
@@ -4842,95 +4842,87 @@
   "story_style": "modern-geography",
   "legacy_locked": false,
   "assigned": {
+   "indonesia": {
+    "fill": "#CE1126",
+    "slot": "primary",
+    "avoided": []
+   },
    "india": {
     "fill": "#FF9933",
     "slot": "primary",
     "avoided": []
-   },
-   "sri_lanka": {
-    "fill": "#8D153A",
-    "slot": "primary",
-    "avoided": []
-   },
-   "thailand": {
-    "fill": "#393556",
-    "slot": "primary",
-    "avoided": []
-   },
-   "indonesia": {
-    "fill": "#D7D7D7",
-    "slot": "secondary",
-    "avoided": [
-     "sri_lanka"
-    ]
    },
    "somalia": {
     "fill": "#4189DD",
     "slot": "primary",
     "avoided": []
    },
+   "sri_lanka": {
+    "fill": "#8D156A",
+    "slot": "shifted-24",
+    "avoided": [
+     "indonesia"
+    ]
+   },
+   "thailand": {
+    "fill": "#6A4FD8",
+    "slot": "override"
+   },
    "malaysia": {
-    "fill": "#CC0001",
-    "slot": "secondary",
+    "fill": "#FFCC00",
+    "slot": "accent",
     "avoided": [
      "thailand"
     ]
    },
    "myanmar": {
-    "fill": "#FECB00",
-    "slot": "primary",
-    "avoided": []
+    "fill": "#34B233",
+    "slot": "secondary",
+    "avoided": [
+     "malaysia"
+    ]
    },
    "kenya": {
-    "fill": "#006600",
-    "slot": "primary",
-    "avoided": []
+    "fill": "#393939",
+    "slot": "accent",
+    "avoided": [
+     "myanmar"
+    ]
    },
    "tanzania": {
-    "fill": "#1EB576",
-    "slot": "shifted+24",
+    "fill": "#1EB5B3",
+    "slot": "shifted+48",
     "avoided": [
-     "kenya"
+     "myanmar"
     ]
    },
    "bangladesh": {
-    "fill": "#005C6A",
-    "slot": "shifted+24",
-    "avoided": [
-     "kenya",
-     "tanzania"
-    ]
+    "fill": "#006A4E",
+    "slot": "primary",
+    "avoided": []
    },
    "maldives": {
-    "fill": "#D210CF",
-    "slot": "shifted-48",
+    "fill": "#D7D7D7",
+    "slot": "accent",
     "avoided": [
-     "malaysia",
-     "sri_lanka"
+     "indonesia"
     ]
    },
    "seychelles": {
-    "fill": "#758700",
-    "slot": "shifted-144",
-    "avoided": [
-     "thailand"
-    ]
+    "fill": "#003F87",
+    "slot": "primary",
+    "avoided": []
    },
    "south_africa": {
-    "fill": "#2200A0",
-    "slot": "shifted+96",
+    "fill": "#9EA000",
+    "slot": "shifted-96",
     "avoided": [
-     "kenya",
-     "tanzania"
+     "bangladesh"
     ]
    },
    "yemen": {
-    "fill": "#86EC1C",
-    "slot": "shifted+96",
-    "avoided": [
-     "malaysia",
-     "sri_lanka"
-    ]
+    "fill": "#A23BD6",
+    "slot": "override"
    },
    "canada": {
     "fill": "#D80621",
