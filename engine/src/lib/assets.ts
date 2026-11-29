@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { cancelRender, continueRender, delayRender, staticFile } from "remotion";
-import { geoMercator } from "d3-geo";
+import { lngLatToNorm } from "./mercator";
 import type { CountryColors, GeoFeature, StyleSpec } from "../types";
 import { DEFAULT_STYLE } from "./style";
 
@@ -44,8 +44,9 @@ const loadStyleFonts = async (style: StyleSpec) => {
   );
 };
 
-// d3 Mercator scaled so that the whole world maps to the unit square (== Web Mercator / 512px tiles).
-const unitMercator = geoMercator().scale(1 / (2 * Math.PI)).translate([0.5, 0.5]).precision(0);
+// Web Mercator to the unit square (== 512px tiles). Unlike d3.geoMercator this does NOT wrap longitudes,
+// so geometry shifted past 180° (geo.lng_wrap_below, Pacific-centred videos) stays continuous.
+export const unitMercator = (ll: [number, number]): [number, number] => lngLatToNorm(ll);
 
 const mapCoords = (c: any, depth: number): any =>
   depth === 0 ? unitMercator(c as [number, number]) : (c as any[]).map((x) => mapCoords(x, depth - 1));

@@ -1,0 +1,1582 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "ring-of-fire",
+    "title": "What Is the Ring of Fire?",
+    "story_style": "modern-geography",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 9,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.5,
+      "similarity_boost": 0.8,
+      "style": 0.3,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": false,
+      "bpm": 112,
+      "bed_db": -25,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 78
+    },
+    "colors": {
+      "priority": [
+        "japan",
+        "united_states",
+        "chile",
+        "indonesia"
+      ]
+    }
+  },
+  "geo": {
+    "lng_wrap_below": -25,
+    "context": [
+      "JPN",
+      "CHN",
+      "KOR",
+      "PRK",
+      "RUS",
+      "TWN",
+      "PHL",
+      "IDN",
+      "MYS",
+      "SGP",
+      "BRN",
+      "TLS",
+      "PNG",
+      "AUS",
+      "NZL",
+      "SLB",
+      "VUT",
+      "FJI",
+      "USA",
+      "CAN",
+      "MEX",
+      "GTM",
+      "BLZ",
+      "SLV",
+      "HND",
+      "NIC",
+      "CRI",
+      "PAN",
+      "COL",
+      "VEN",
+      "ECU",
+      "PER",
+      "BOL",
+      "CHL",
+      "ARG",
+      "BRA",
+      "PRY",
+      "URY",
+      "MNG",
+      "VNM",
+      "LAO",
+      "KHM",
+      "THA",
+      "MMR",
+      "IND",
+      "BGD",
+      "NPL",
+      "BTN",
+      "KAZ",
+      "CUB",
+      "GUY",
+      "SUR"
+    ],
+    "context_simplify_deg": 0.01,
+    "features": [
+      {
+        "id": "japan",
+        "source": "natural_earth",
+        "adm0_a3": "JPN",
+        "label": [
+          138.2,
+          36.4
+        ]
+      },
+      {
+        "id": "chile",
+        "source": "natural_earth",
+        "adm0_a3": "CHL",
+        "label": [
+          -70.9,
+          -27.5
+        ]
+      },
+      {
+        "id": "indonesia",
+        "source": "natural_earth",
+        "adm0_a3": "IDN",
+        "label": [
+          113.5,
+          -0.5
+        ]
+      },
+      {
+        "id": "united_states",
+        "source": "natural_earth",
+        "adm0_a3": "USA",
+        "label": [
+          -99.0,
+          39.0
+        ]
+      },
+      {
+        "id": "ring_of_fire",
+        "source": "inline",
+        "type": "MultiLineString",
+        "name": "Ring of Fire",
+        "color": "highlight",
+        "coordinates": [
+          [
+            [
+              -75,
+              -51
+            ],
+            [
+              -75.2,
+              -46
+            ],
+            [
+              -74.4,
+              -41
+            ],
+            [
+              -73.4,
+              -36
+            ],
+            [
+              -72.4,
+              -31
+            ],
+            [
+              -71.6,
+              -25
+            ],
+            [
+              -71.4,
+              -20
+            ],
+            [
+              -73,
+              -16.5
+            ],
+            [
+              -77.5,
+              -12
+            ],
+            [
+              -80.6,
+              -6.5
+            ],
+            [
+              -81.3,
+              -2
+            ],
+            [
+              -80.2,
+              1.5
+            ],
+            [
+              -78.6,
+              4.5
+            ],
+            [
+              -82.5,
+              6.8
+            ],
+            [
+              -86.5,
+              10.5
+            ],
+            [
+              -90.5,
+              13.2
+            ],
+            [
+              -95,
+              15.2
+            ],
+            [
+              -100.5,
+              16.8
+            ],
+            [
+              -105,
+              19.5
+            ],
+            [
+              -109.5,
+              23.2
+            ],
+            [
+              -113.5,
+              28.5
+            ],
+            [
+              -117,
+              32.5
+            ],
+            [
+              -120.5,
+              35.5
+            ],
+            [
+              -124.3,
+              40.4
+            ],
+            [
+              -125.2,
+              44
+            ],
+            [
+              -126.2,
+              48
+            ],
+            [
+              -129.5,
+              51.5
+            ],
+            [
+              -133.5,
+              54.5
+            ],
+            [
+              -138,
+              58.4
+            ],
+            [
+              -145,
+              59.6
+            ],
+            [
+              -152,
+              57.2
+            ],
+            [
+              -158,
+              54.6
+            ],
+            [
+              -164,
+              53.2
+            ],
+            [
+              -170,
+              52.2
+            ],
+            [
+              -176,
+              51.3
+            ],
+            [
+              178,
+              51.1
+            ],
+            [
+              172,
+              52.4
+            ],
+            [
+              166,
+              54.2
+            ],
+            [
+              162.5,
+              54.8
+            ],
+            [
+              160,
+              51.8
+            ],
+            [
+              156,
+              48
+            ],
+            [
+              152,
+              45.4
+            ],
+            [
+              148,
+              43
+            ],
+            [
+              145,
+              40.5
+            ],
+            [
+              143.6,
+              37
+            ],
+            [
+              142.2,
+              34.2
+            ],
+            [
+              139.5,
+              32.3
+            ],
+            [
+              135.5,
+              32.1
+            ],
+            [
+              132,
+              30.4
+            ],
+            [
+              129.5,
+              28
+            ],
+            [
+              126.5,
+              24.8
+            ],
+            [
+              123.5,
+              22.5
+            ],
+            [
+              126.3,
+              13.5
+            ],
+            [
+              127,
+              8.5
+            ],
+            [
+              126.6,
+              4
+            ],
+            [
+              125.7,
+              0.5
+            ],
+            [
+              124.2,
+              -3.5
+            ],
+            [
+              129.5,
+              -5.6
+            ],
+            [
+              131,
+              -8
+            ],
+            [
+              127.8,
+              -9.6
+            ],
+            [
+              122,
+              -11
+            ],
+            [
+              116,
+              -11.2
+            ],
+            [
+              110,
+              -10.2
+            ],
+            [
+              105.5,
+              -8.6
+            ],
+            [
+              102,
+              -6.2
+            ],
+            [
+              98.5,
+              -2.5
+            ],
+            [
+              95.6,
+              1.5
+            ],
+            [
+              94,
+              5.5
+            ],
+            [
+              92.6,
+              9.5
+            ]
+          ],
+          [
+            [
+              142.2,
+              34.2
+            ],
+            [
+              142.3,
+              30
+            ],
+            [
+              142.9,
+              26
+            ],
+            [
+              144.4,
+              21.5
+            ],
+            [
+              147,
+              17.5
+            ],
+            [
+              147.6,
+              13.5
+            ],
+            [
+              145.5,
+              11.6
+            ],
+            [
+              142.5,
+              11.1
+            ],
+            [
+              139.5,
+              9.5
+            ],
+            [
+              137,
+              5.5
+            ],
+            [
+              138.5,
+              -0.8
+            ],
+            [
+              143.5,
+              -3.8
+            ],
+            [
+              149.5,
+              -6
+            ],
+            [
+              154,
+              -6.8
+            ],
+            [
+              158,
+              -9.4
+            ],
+            [
+              162.5,
+              -11.5
+            ],
+            [
+              166.3,
+              -14.8
+            ],
+            [
+              168.6,
+              -18.4
+            ],
+            [
+              170.5,
+              -21.6
+            ],
+            [
+              174.5,
+              -18.5
+            ],
+            [
+              -179.5,
+              -16
+            ],
+            [
+              -174,
+              -15.6
+            ],
+            [
+              -173.4,
+              -19
+            ],
+            [
+              -174.8,
+              -23.5
+            ],
+            [
+              -176.4,
+              -28
+            ],
+            [
+              -177.8,
+              -32
+            ],
+            [
+              -179.2,
+              -35.5
+            ],
+            [
+              178.6,
+              -38.4
+            ],
+            [
+              176.6,
+              -41
+            ],
+            [
+              173.5,
+              -42.4
+            ],
+            [
+              170,
+              -44.6
+            ],
+            [
+              167,
+              -46.7
+            ],
+            [
+              165.5,
+              -49
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "mariana_trench",
+        "source": "inline",
+        "type": "LineString",
+        "name": "Mariana Trench",
+        "color": "highlight",
+        "coordinates": [
+          [
+            142.6,
+            24.5
+          ],
+          [
+            143.5,
+            21.5
+          ],
+          [
+            145.6,
+            18.5
+          ],
+          [
+            147.4,
+            15.5
+          ],
+          [
+            147.2,
+            13
+          ],
+          [
+            145.6,
+            11.7
+          ],
+          [
+            143.2,
+            11.2
+          ],
+          [
+            141,
+            11.4
+          ],
+          [
+            139.6,
+            10.6
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "transition_sfx": null,
+      "narration": "Wrapped around the Pacific is a forty thousand kilometer horseshoe of volcanoes and earthquakes. Welcome to the Ring of Fire.",
+      "camera": [
+        {
+          "center": [
+            195,
+            0
+          ],
+          "zoom": 1.92,
+          "pitch": 0,
+          "bearing": 0,
+          "t": 0
+        },
+        {
+          "center": [
+            195,
+            0
+          ],
+          "zoom": 1.925,
+          "pitch": 0,
+          "bearing": 0,
+          "at_word": "horseshoe",
+          "easing": "easeOutQuart"
+        },
+        {
+          "center": [
+            195,
+            0
+          ],
+          "zoom": 1.93,
+          "pitch": 0,
+          "bearing": 0,
+          "at_word": "Welcome"
+        },
+        {
+          "center": [
+            195,
+            0
+          ],
+          "zoom": 1.933,
+          "pitch": 0,
+          "bearing": 0,
+          "t": 9.5,
+          "easing": "linear"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "What Is The",
+          "text": "Ring of Fire?",
+          "y_pct": 13,
+          "size": 84,
+          "until_word": "forty"
+        },
+        {
+          "type": "Label",
+          "at": [
+            205,
+            -5
+          ],
+          "text": "Pacific Ocean",
+          "size": 54,
+          "at_word": "Pacific",
+          "until_word": "Welcome",
+          "sfx": null
+        },
+        {
+          "type": "GlowingBorderBar",
+          "feature": "ring_of_fire",
+          "t": 0,
+          "draw_s": 1.7,
+          "width": 8,
+          "color": "#FF5A1F",
+          "sfx": "whoosh_deep",
+          "at_word": "horseshoe"
+        },
+        {
+          "type": "StatBadge",
+          "value": 40000,
+          "suffix": " km",
+          "label": "horseshoe of fire",
+          "at_pct": [
+            50,
+            17
+          ],
+          "size": 64,
+          "at_word": "forty",
+          "until_word": "Welcome",
+          "color": "#FF5A1F"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            138.73,
+            35.36
+          ],
+          "label": "Volcanoes",
+          "size": 0.75,
+          "label_size": 38,
+          "at_word": "volcanoes",
+          "until_word": "Welcome"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            212.3,
+            61.0
+          ],
+          "label": "Earthquakes",
+          "size": 0.75,
+          "label_size": 38,
+          "at_word": "earthquakes",
+          "until_word": "Welcome",
+          "sfx": null
+        },
+        {
+          "type": "HookTitle",
+          "accent": "The",
+          "text": "Ring of Fire",
+          "y_pct": 14,
+          "size": 92,
+          "at_word": "Welcome",
+          "offset": 0.3
+        }
+      ]
+    },
+    {
+      "id": "volcanoes",
+      "mode": "satellite",
+      "transition": "cut",
+      "transition_sfx": null,
+      "narration": "About four hundred and fifty volcanoes line it, from Mount Fuji to Krakatoa to Mount Saint Helens. That's three quarters of Earth's volcanoes.",
+      "camera": [
+        {
+          "center": [
+            195,
+            0
+          ],
+          "zoom": 1.93,
+          "pitch": 0,
+          "bearing": 0,
+          "t": 0
+        },
+        {
+          "center": [
+            195,
+            0
+          ],
+          "zoom": 1.94,
+          "pitch": 0,
+          "bearing": 0,
+          "t": 9.5,
+          "easing": "linear"
+        }
+      ],
+      "elements": [
+        {
+          "type": "GlowingBorderBar",
+          "feature": "ring_of_fire",
+          "t": 0,
+          "draw_s": 0.2,
+          "width": 7,
+          "color": "#FF5A1F",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "value": 450,
+          "suffix": "",
+          "label": "volcanoes",
+          "at_pct": [
+            50,
+            16
+          ],
+          "size": 76,
+          "at_word": "four",
+          "until_word": "That's",
+          "color": "#FF5A1F"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            138.73,
+            35.36
+          ],
+          "label": "Mt. Fuji",
+          "size": 0.8,
+          "label_size": 40,
+          "at_word": "Fuji"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            105.42,
+            -6.1
+          ],
+          "label": "Krakatoa",
+          "size": 0.8,
+          "label_size": 40,
+          "label_dx": 70,
+          "at_word": "Krakatoa"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            237.81,
+            46.2
+          ],
+          "label": "Mt. St. Helens",
+          "size": 0.8,
+          "label_size": 40,
+          "label_dx": -60,
+          "at_word": "Saint"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            120.35,
+            15.14
+          ],
+          "label": "",
+          "size": 0.55,
+          "at_word": "That's",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            261.38,
+            19.02
+          ],
+          "label": "",
+          "size": 0.55,
+          "at_word": "That's",
+          "offset": 0.15,
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            284.68,
+            4.89
+          ],
+          "label": "",
+          "size": 0.55,
+          "at_word": "three",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            175.57,
+            -39.28
+          ],
+          "label": "",
+          "size": 0.55,
+          "at_word": "three",
+          "offset": 0.15,
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            281.56,
+            -0.68
+          ],
+          "label": "",
+          "size": 0.55,
+          "at_word": "quarters",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            159.0,
+            54.0
+          ],
+          "label": "",
+          "size": 0.55,
+          "at_word": "quarters",
+          "offset": 0.15,
+          "sfx": null
+        },
+        {
+          "type": "HookBigStat",
+          "value": 75,
+          "suffix": "%",
+          "text": "of Earth's volcanoes",
+          "at_word": "three",
+          "y_pct": 15,
+          "size": 190,
+          "count_s": 0.7
+        }
+      ]
+    },
+    {
+      "id": "earthquakes",
+      "mode": "dark_cutaway",
+      "narration": "And it shakes. About ninety percent of all earthquakes hit this ring, including the strongest ever recorded: magnitude nine point five, Chile, nineteen sixty.",
+      "camera": [
+        {
+          "center": [
+            195,
+            0
+          ],
+          "zoom": 1.93,
+          "pitch": 0,
+          "bearing": 0,
+          "t": 0
+        },
+        {
+          "center": [
+            289,
+            -33
+          ],
+          "zoom": 3.35,
+          "pitch": 14,
+          "bearing": 0,
+          "at_word": "strongest",
+          "easing": "easeInOutCubic"
+        },
+        {
+          "center": [
+            288.5,
+            -35
+          ],
+          "zoom": 3.5,
+          "pitch": 16,
+          "bearing": 0,
+          "t": 11,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "chile",
+          "style": "hatch",
+          "at_word": "Chile"
+        }
+      ],
+      "elements": [
+        {
+          "type": "GlowingBorderBar",
+          "feature": "ring_of_fire",
+          "t": 0,
+          "draw_s": 0.2,
+          "width": 7,
+          "color": "#FF5A1F",
+          "sfx": null,
+          "until_word": "Chile"
+        },
+        {
+          "type": "StatBadge",
+          "value": 90,
+          "suffix": "%",
+          "label": "of all earthquakes",
+          "at_pct": [
+            50,
+            16
+          ],
+          "size": 84,
+          "at_word": "ninety",
+          "until_word": "strongest",
+          "color": "#FF5A1F"
+        },
+        {
+          "type": "HookBigStat",
+          "big": "9.5",
+          "text": "strongest quake ever",
+          "at_word": "magnitude",
+          "y_pct": 13,
+          "size": 210
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            286.95,
+            -38.24
+          ],
+          "label": "Valdivia, 1960",
+          "size": 0.9,
+          "label_size": 44,
+          "label_dx": 200,
+          "at_word": "Chile"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "mode": "dark_cutaway",
+      "narration": "Why here? The Pacific's tectonic plates slowly dive under the continents around them. The sinking rock melts into magma, and bursts up as volcanoes.",
+      "camera": [
+        {
+          "center": [
+            195,
+            0
+          ],
+          "zoom": 1.92,
+          "pitch": 0,
+          "bearing": 0,
+          "t": 0
+        },
+        {
+          "center": [
+            195,
+            0
+          ],
+          "zoom": 1.937,
+          "pitch": 0,
+          "bearing": 0,
+          "t": 10.5,
+          "easing": "linear"
+        }
+      ],
+      "elements": [
+        {
+          "type": "GlowingBorderBar",
+          "feature": "ring_of_fire",
+          "t": 0,
+          "draw_s": 0.2,
+          "width": 7,
+          "color": "#FF5A1F",
+          "sfx": null
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            195,
+            10
+          ],
+          "count": 3,
+          "radius": 130,
+          "size": 100,
+          "at_word": "Why",
+          "until_word": "tectonic",
+          "sfx": "pop_marimba"
+        },
+        {
+          "type": "Label",
+          "at": [
+            200,
+            10
+          ],
+          "text": "Pacific Plate",
+          "size": 52,
+          "at_word": "tectonic"
+        },
+        {
+          "type": "Label",
+          "at": [
+            258,
+            -16
+          ],
+          "text": "Nazca Plate",
+          "size": 44,
+          "at_word": "plates",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            185,
+            22
+          ],
+          "to": [
+            146,
+            33
+          ],
+          "height": 0.12,
+          "draw_s": 0.8,
+          "color": "#FF5A1F",
+          "at_word": "dive"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            200,
+            30
+          ],
+          "to": [
+            195,
+            49
+          ],
+          "height": 0.12,
+          "draw_s": 0.8,
+          "color": "#FF5A1F",
+          "at_word": "dive",
+          "offset": 0.15,
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            200,
+            -20
+          ],
+          "to": [
+            184,
+            -24
+          ],
+          "height": 0.12,
+          "draw_s": 0.8,
+          "color": "#FF5A1F",
+          "at_word": "under",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            264,
+            -24
+          ],
+          "to": [
+            284,
+            -26
+          ],
+          "height": 0.12,
+          "draw_s": 0.8,
+          "color": "#FF5A1F",
+          "at_word": "continents",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "Rock sinks → melts → magma",
+          "size": 52,
+          "at_word": "sinking",
+          "until_word": "bursts",
+          "sfx": null
+        },
+        {
+          "type": "HookTitle",
+          "accent": "Magma",
+          "text": "Bursts Up",
+          "y_pct": 14,
+          "size": 84,
+          "at_word": "bursts"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            138.73,
+            35.36
+          ],
+          "label": "",
+          "size": 0.6,
+          "at_word": "volcanoes",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            288.07,
+            -39.42
+          ],
+          "label": "",
+          "size": 0.6,
+          "at_word": "volcanoes",
+          "offset": 0.1,
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            237.81,
+            46.2
+          ],
+          "label": "",
+          "size": 0.6,
+          "at_word": "volcanoes",
+          "offset": 0.2,
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            105.42,
+            -6.1
+          ],
+          "label": "",
+          "size": 0.6,
+          "at_word": "volcanoes",
+          "offset": 0.3,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "mariana",
+      "mode": "satellite",
+      "narration": "Those dives carve trenches. The Mariana Trench is nearly eleven kilometers deep, enough to swallow Mount Everest with two to spare.",
+      "camera": [
+        {
+          "center": [
+            160,
+            20
+          ],
+          "zoom": 2.6,
+          "pitch": 0,
+          "bearing": 0,
+          "t": 0
+        },
+        {
+          "center": [
+            144.5,
+            16.5
+          ],
+          "zoom": 4.7,
+          "pitch": 22,
+          "bearing": 0,
+          "at_word": "Mariana",
+          "easing": "easeInOutCubic"
+        },
+        {
+          "center": [
+            144.0,
+            15.5
+          ],
+          "zoom": 4.95,
+          "pitch": 26,
+          "bearing": 0,
+          "t": 10,
+          "easing": "linear"
+        }
+      ],
+      "elements": [
+        {
+          "type": "GlowingBorderBar",
+          "feature": "ring_of_fire",
+          "t": 0,
+          "draw_s": 0.2,
+          "width": 7,
+          "color": "#FF5A1F",
+          "sfx": null,
+          "until_word": "Mariana"
+        },
+        {
+          "type": "GlowingBorderBar",
+          "feature": "mariana_trench",
+          "at_word": "Mariana",
+          "draw_s": 1.2,
+          "width": 10,
+          "color": "#35D0FF"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            142.2,
+            11.35
+          ],
+          "label": "Challenger Deep",
+          "size": 0.85,
+          "label_size": 42,
+          "at_word": "Trench"
+        },
+        {
+          "type": "StatBadge",
+          "value": 10935,
+          "suffix": " m",
+          "label": "deepest point on Earth",
+          "at_pct": [
+            50,
+            15
+          ],
+          "size": 76,
+          "at_word": "eleven",
+          "until_word": "Everest",
+          "color": "#35D0FF"
+        },
+        {
+          "type": "StatBadge",
+          "text": "Everest 8,849 m",
+          "label": "fits inside",
+          "at_pct": [
+            50,
+            15
+          ],
+          "size": 64,
+          "at_word": "Everest",
+          "until_word": "two"
+        },
+        {
+          "type": "HookBigStat",
+          "value": 2,
+          "prefix": "+",
+          "suffix": " km",
+          "text": "to spare",
+          "at_word": "two",
+          "y_pct": 14,
+          "size": 190,
+          "count_s": 0.4
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "mode": "satellite",
+      "narration": "Japan sits where four plates collide, with over a hundred active volcanoes and around fifteen hundred earthquakes a year.",
+      "camera": [
+        {
+          "center": [
+            140,
+            35
+          ],
+          "zoom": 3.6,
+          "pitch": 0,
+          "bearing": 0,
+          "t": 0
+        },
+        {
+          "center": [
+            138.5,
+            36.5
+          ],
+          "zoom": 4.9,
+          "pitch": 18,
+          "bearing": 0,
+          "at_word": "four",
+          "easing": "easeInOutCubic"
+        },
+        {
+          "center": [
+            138.6,
+            36.3
+          ],
+          "zoom": 5.1,
+          "pitch": 22,
+          "bearing": 0,
+          "t": 9,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "japan",
+          "style": "tint",
+          "at_word": "Japan"
+        }
+      ],
+      "elements": [
+        {
+          "type": "GlowingBorderBar",
+          "feature": "ring_of_fire",
+          "t": 0,
+          "draw_s": 0.2,
+          "width": 6,
+          "color": "#FF5A1F",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            130.5,
+            43.5
+          ],
+          "text": "Eurasian",
+          "size": 42,
+          "at_word": "four",
+          "until_word": "hundred",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            145.5,
+            47.5
+          ],
+          "text": "N. American",
+          "size": 42,
+          "at_word": "four",
+          "offset": 0.2,
+          "until_word": "hundred",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            147.0,
+            32.0
+          ],
+          "text": "Pacific",
+          "size": 42,
+          "at_word": "plates",
+          "until_word": "hundred",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            133.0,
+            28.5
+          ],
+          "text": "Philippine Sea",
+          "size": 42,
+          "at_word": "plates",
+          "offset": 0.2,
+          "until_word": "hundred",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "value": 111,
+          "label": "active volcanoes",
+          "at_pct": [
+            50,
+            15
+          ],
+          "size": 80,
+          "at_word": "hundred",
+          "until_word": "fifteen",
+          "color": "#FF5A1F"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            138.73,
+            35.36
+          ],
+          "label": "Mt. Fuji",
+          "size": 0.85,
+          "label_size": 42,
+          "at_word": "active"
+        },
+        {
+          "type": "StatBadge",
+          "value": 1500,
+          "suffix": "",
+          "label": "earthquakes a year",
+          "at_pct": [
+            50,
+            15
+          ],
+          "size": 80,
+          "at_word": "fifteen"
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "mode": "satellite",
+      "tail_s": 0.6,
+      "narration": "From Tokyo to Los Angeles to Santiago, hundreds of millions of people live on this ring. Living on the edge, literally.",
+      "camera": [
+        {
+          "center": [
+            195,
+            0
+          ],
+          "zoom": 1.927,
+          "pitch": 0,
+          "bearing": 0,
+          "t": 0
+        },
+        {
+          "center": [
+            195,
+            0
+          ],
+          "zoom": 1.937,
+          "pitch": 0,
+          "bearing": 0,
+          "t": 9,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "japan",
+          "style": "tint",
+          "at_word": "Tokyo"
+        },
+        {
+          "feature": "united_states",
+          "style": "tint",
+          "at_word": "Los"
+        },
+        {
+          "feature": "chile",
+          "style": "tint",
+          "at_word": "Santiago"
+        },
+        {
+          "feature": "indonesia",
+          "style": "tint",
+          "at_word": "hundreds"
+        }
+      ],
+      "elements": [
+        {
+          "type": "GlowingBorderBar",
+          "feature": "ring_of_fire",
+          "t": 0,
+          "draw_s": 0.2,
+          "width": 7,
+          "color": "#FF5A1F",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            139.69,
+            35.69
+          ],
+          "label": "Tokyo",
+          "size": 0.8,
+          "label_size": 40,
+          "at_word": "Tokyo"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            241.76,
+            34.05
+          ],
+          "label": "Los Angeles",
+          "size": 0.8,
+          "label_size": 40,
+          "at_word": "Los"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            289.35,
+            -33.45
+          ],
+          "label": "Santiago",
+          "size": 0.8,
+          "label_size": 40,
+          "label_dx": -110,
+          "at_word": "Santiago"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            106.85,
+            -6.21
+          ],
+          "label": "Jakarta",
+          "size": 0.8,
+          "label_size": 40,
+          "label_dx": 50,
+          "at_word": "hundreds",
+          "sfx": null
+        },
+        {
+          "type": "HookBigStat",
+          "big": "100s of millions",
+          "text": "live on the ring",
+          "at_word": "hundreds",
+          "until_word": "Living",
+          "y_pct": 14,
+          "size": 110
+        },
+        {
+          "type": "HookTitle",
+          "accent": "Living on",
+          "text": "the Edge",
+          "y_pct": 14,
+          "size": 96,
+          "at_word": "Living"
+        }
+      ]
+    }
+  ]
+}

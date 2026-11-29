@@ -1,0 +1,1192 @@
+{
+ "fps": 30,
+ "total_s": 64.041,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 8.18,
+   "vo_start": 0.3,
+   "vo_end": 8.22
+  },
+  {
+   "id": "volcanoes",
+   "start": 8.18,
+   "end": 17.38,
+   "vo_start": 8.3,
+   "vo_end": 17.22
+  },
+  {
+   "id": "earthquakes",
+   "start": 17.38,
+   "end": 28.9,
+   "vo_start": 17.5,
+   "vo_end": 28.94
+  },
+  {
+   "id": "why",
+   "start": 28.9,
+   "end": 38.82,
+   "vo_start": 29.02,
+   "vo_end": 38.38
+  },
+  {
+   "id": "mariana",
+   "start": 38.82,
+   "end": 47.38,
+   "vo_start": 38.94,
+   "vo_end": 46.94
+  },
+  {
+   "id": "japan",
+   "start": 47.38,
+   "end": 55.22,
+   "vo_start": 47.5,
+   "vo_end": 54.86
+  },
+  {
+   "id": "finale",
+   "start": 55.22,
+   "end": 64.041,
+   "vo_start": 55.34,
+   "vo_end": 63.66
+  }
+ ],
+ "words": [
+  {
+   "word": "Wrapped",
+   "start": 0.3,
+   "end": 0.62,
+   "scene": "hook"
+  },
+  {
+   "word": "around",
+   "start": 0.7,
+   "end": 0.94,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 0.98,
+   "end": 1.02,
+   "scene": "hook"
+  },
+  {
+   "word": "Pacific",
+   "start": 1.1,
+   "end": 1.58,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 1.74,
+   "end": 1.82,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 1.9,
+   "end": 2.06,
+   "scene": "hook"
+  },
+  {
+   "word": "forty",
+   "start": 2.14,
+   "end": 2.42,
+   "scene": "hook"
+  },
+  {
+   "word": "thousand",
+   "start": 2.54,
+   "end": 2.78,
+   "scene": "hook"
+  },
+  {
+   "word": "kilometer",
+   "start": 2.94,
+   "end": 3.42,
+   "scene": "hook"
+  },
+  {
+   "word": "horseshoe",
+   "start": 3.5,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 4.02,
+   "end": 4.06,
+   "scene": "hook"
+  },
+  {
+   "word": "volcanoes",
+   "start": 4.14,
+   "end": 4.86,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 4.94,
+   "end": 5.02,
+   "scene": "hook"
+  },
+  {
+   "word": "earthquakes.",
+   "start": 5.1,
+   "end": 6.22,
+   "scene": "hook"
+  },
+  {
+   "word": "Welcome",
+   "start": 6.42,
+   "end": 6.62,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 6.78,
+   "end": 6.82,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 6.86,
+   "end": 6.94,
+   "scene": "hook"
+  },
+  {
+   "word": "Ring",
+   "start": 7.02,
+   "end": 7.18,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 7.22,
+   "end": 7.26,
+   "scene": "hook"
+  },
+  {
+   "word": "Fire.",
+   "start": 7.34,
+   "end": 8.22,
+   "scene": "hook"
+  },
+  {
+   "word": "About",
+   "start": 8.3,
+   "end": 8.62,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "four",
+   "start": 8.7,
+   "end": 8.86,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "hundred",
+   "start": 8.94,
+   "end": 9.18,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "and",
+   "start": 9.26,
+   "end": 9.42,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "fifty",
+   "start": 9.46,
+   "end": 9.66,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "volcanoes",
+   "start": 9.74,
+   "end": 10.3,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "line",
+   "start": 10.38,
+   "end": 10.62,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "it,",
+   "start": 10.7,
+   "end": 11.1,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "from",
+   "start": 11.18,
+   "end": 11.34,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "Mount",
+   "start": 11.46,
+   "end": 11.58,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "Fuji",
+   "start": 11.66,
+   "end": 12.14,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "to",
+   "start": 12.3,
+   "end": 12.38,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "Krakatoa",
+   "start": 12.46,
+   "end": 13.18,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "to",
+   "start": 13.34,
+   "end": 13.42,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "Mount",
+   "start": 13.5,
+   "end": 13.66,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "Saint",
+   "start": 13.74,
+   "end": 13.9,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "Helens.",
+   "start": 13.98,
+   "end": 14.62,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "That's",
+   "start": 14.86,
+   "end": 15.18,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "three",
+   "start": 15.3,
+   "end": 15.42,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "quarters",
+   "start": 15.5,
+   "end": 15.9,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "of",
+   "start": 15.98,
+   "end": 16.02,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "Earth's",
+   "start": 16.06,
+   "end": 16.26,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "volcanoes.",
+   "start": 16.3,
+   "end": 17.22,
+   "scene": "volcanoes"
+  },
+  {
+   "word": "And",
+   "start": 17.5,
+   "end": 17.74,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "it",
+   "start": 17.82,
+   "end": 17.98,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "shakes.",
+   "start": 18.14,
+   "end": 18.7,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "About",
+   "start": 19.1,
+   "end": 19.42,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "ninety",
+   "start": 19.5,
+   "end": 19.74,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "percent",
+   "start": 19.82,
+   "end": 20.14,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "of",
+   "start": 20.26,
+   "end": 20.38,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "all",
+   "start": 20.46,
+   "end": 20.62,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "earthquakes",
+   "start": 20.7,
+   "end": 21.18,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "hit",
+   "start": 21.26,
+   "end": 21.42,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "this",
+   "start": 21.5,
+   "end": 21.58,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "ring,",
+   "start": 21.66,
+   "end": 22.3,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "including",
+   "start": 22.38,
+   "end": 22.78,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "the",
+   "start": 22.82,
+   "end": 22.86,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "strongest",
+   "start": 22.94,
+   "end": 23.5,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "ever",
+   "start": 23.66,
+   "end": 23.82,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "recorded:",
+   "start": 23.9,
+   "end": 24.86,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "magnitude",
+   "start": 25.14,
+   "end": 25.42,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "nine",
+   "start": 25.58,
+   "end": 25.74,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "point",
+   "start": 25.82,
+   "end": 26.14,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "five,",
+   "start": 26.34,
+   "end": 26.86,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "Chile,",
+   "start": 26.9,
+   "end": 27.58,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "nineteen",
+   "start": 27.62,
+   "end": 27.9,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "sixty.",
+   "start": 28.06,
+   "end": 28.94,
+   "scene": "earthquakes"
+  },
+  {
+   "word": "Why",
+   "start": 29.02,
+   "end": 29.18,
+   "scene": "why"
+  },
+  {
+   "word": "here?",
+   "start": 29.26,
+   "end": 29.66,
+   "scene": "why"
+  },
+  {
+   "word": "The",
+   "start": 30.14,
+   "end": 30.22,
+   "scene": "why"
+  },
+  {
+   "word": "Pacific's",
+   "start": 30.3,
+   "end": 30.86,
+   "scene": "why"
+  },
+  {
+   "word": "tectonic",
+   "start": 30.94,
+   "end": 31.42,
+   "scene": "why"
+  },
+  {
+   "word": "plates",
+   "start": 31.5,
+   "end": 31.9,
+   "scene": "why"
+  },
+  {
+   "word": "slowly",
+   "start": 32.06,
+   "end": 32.54,
+   "scene": "why"
+  },
+  {
+   "word": "dive",
+   "start": 32.62,
+   "end": 32.86,
+   "scene": "why"
+  },
+  {
+   "word": "under",
+   "start": 32.94,
+   "end": 33.1,
+   "scene": "why"
+  },
+  {
+   "word": "the",
+   "start": 33.14,
+   "end": 33.18,
+   "scene": "why"
+  },
+  {
+   "word": "continents",
+   "start": 33.26,
+   "end": 33.66,
+   "scene": "why"
+  },
+  {
+   "word": "around",
+   "start": 33.74,
+   "end": 33.98,
+   "scene": "why"
+  },
+  {
+   "word": "them.",
+   "start": 34.06,
+   "end": 34.22,
+   "scene": "why"
+  },
+  {
+   "word": "The",
+   "start": 34.7,
+   "end": 34.78,
+   "scene": "why"
+  },
+  {
+   "word": "sinking",
+   "start": 34.86,
+   "end": 35.26,
+   "scene": "why"
+  },
+  {
+   "word": "rock",
+   "start": 35.34,
+   "end": 35.58,
+   "scene": "why"
+  },
+  {
+   "word": "melts",
+   "start": 35.66,
+   "end": 35.9,
+   "scene": "why"
+  },
+  {
+   "word": "into",
+   "start": 35.98,
+   "end": 36.14,
+   "scene": "why"
+  },
+  {
+   "word": "magma,",
+   "start": 36.22,
+   "end": 36.78,
+   "scene": "why"
+  },
+  {
+   "word": "and",
+   "start": 36.82,
+   "end": 36.86,
+   "scene": "why"
+  },
+  {
+   "word": "bursts",
+   "start": 37.02,
+   "end": 37.34,
+   "scene": "why"
+  },
+  {
+   "word": "up",
+   "start": 37.42,
+   "end": 37.5,
+   "scene": "why"
+  },
+  {
+   "word": "as",
+   "start": 37.54,
+   "end": 37.58,
+   "scene": "why"
+  },
+  {
+   "word": "volcanoes.",
+   "start": 37.66,
+   "end": 38.38,
+   "scene": "why"
+  },
+  {
+   "word": "Those",
+   "start": 38.94,
+   "end": 39.26,
+   "scene": "mariana"
+  },
+  {
+   "word": "dives",
+   "start": 39.34,
+   "end": 39.74,
+   "scene": "mariana"
+  },
+  {
+   "word": "carve",
+   "start": 39.82,
+   "end": 40.06,
+   "scene": "mariana"
+  },
+  {
+   "word": "trenches.",
+   "start": 40.1,
+   "end": 40.7,
+   "scene": "mariana"
+  },
+  {
+   "word": "The",
+   "start": 41.1,
+   "end": 41.18,
+   "scene": "mariana"
+  },
+  {
+   "word": "Mariana",
+   "start": 41.26,
+   "end": 41.74,
+   "scene": "mariana"
+  },
+  {
+   "word": "Trench",
+   "start": 41.82,
+   "end": 42.14,
+   "scene": "mariana"
+  },
+  {
+   "word": "is",
+   "start": 42.22,
+   "end": 42.3,
+   "scene": "mariana"
+  },
+  {
+   "word": "nearly",
+   "start": 42.38,
+   "end": 42.54,
+   "scene": "mariana"
+  },
+  {
+   "word": "eleven",
+   "start": 42.62,
+   "end": 42.94,
+   "scene": "mariana"
+  },
+  {
+   "word": "kilometers",
+   "start": 43.1,
+   "end": 43.58,
+   "scene": "mariana"
+  },
+  {
+   "word": "deep,",
+   "start": 43.66,
+   "end": 44.3,
+   "scene": "mariana"
+  },
+  {
+   "word": "enough",
+   "start": 44.38,
+   "end": 44.62,
+   "scene": "mariana"
+  },
+  {
+   "word": "to",
+   "start": 44.7,
+   "end": 44.78,
+   "scene": "mariana"
+  },
+  {
+   "word": "swallow",
+   "start": 44.86,
+   "end": 45.18,
+   "scene": "mariana"
+  },
+  {
+   "word": "Mount",
+   "start": 45.26,
+   "end": 45.5,
+   "scene": "mariana"
+  },
+  {
+   "word": "Everest",
+   "start": 45.58,
+   "end": 45.98,
+   "scene": "mariana"
+  },
+  {
+   "word": "with",
+   "start": 46.06,
+   "end": 46.14,
+   "scene": "mariana"
+  },
+  {
+   "word": "two",
+   "start": 46.22,
+   "end": 46.3,
+   "scene": "mariana"
+  },
+  {
+   "word": "to",
+   "start": 46.38,
+   "end": 46.46,
+   "scene": "mariana"
+  },
+  {
+   "word": "spare.",
+   "start": 46.54,
+   "end": 46.94,
+   "scene": "mariana"
+  },
+  {
+   "word": "Japan",
+   "start": 47.5,
+   "end": 47.9,
+   "scene": "japan"
+  },
+  {
+   "word": "sits",
+   "start": 47.98,
+   "end": 48.22,
+   "scene": "japan"
+  },
+  {
+   "word": "where",
+   "start": 48.34,
+   "end": 48.46,
+   "scene": "japan"
+  },
+  {
+   "word": "four",
+   "start": 48.54,
+   "end": 48.7,
+   "scene": "japan"
+  },
+  {
+   "word": "plates",
+   "start": 48.78,
+   "end": 49.02,
+   "scene": "japan"
+  },
+  {
+   "word": "collide,",
+   "start": 49.1,
+   "end": 49.9,
+   "scene": "japan"
+  },
+  {
+   "word": "with",
+   "start": 49.98,
+   "end": 50.06,
+   "scene": "japan"
+  },
+  {
+   "word": "over",
+   "start": 50.14,
+   "end": 50.3,
+   "scene": "japan"
+  },
+  {
+   "word": "a",
+   "start": 50.38,
+   "end": 50.54,
+   "scene": "japan"
+  },
+  {
+   "word": "hundred",
+   "start": 50.58,
+   "end": 50.86,
+   "scene": "japan"
+  },
+  {
+   "word": "active",
+   "start": 51.02,
+   "end": 51.34,
+   "scene": "japan"
+  },
+  {
+   "word": "volcanoes",
+   "start": 51.46,
+   "end": 52.06,
+   "scene": "japan"
+  },
+  {
+   "word": "and",
+   "start": 52.38,
+   "end": 52.46,
+   "scene": "japan"
+  },
+  {
+   "word": "around",
+   "start": 52.54,
+   "end": 52.86,
+   "scene": "japan"
+  },
+  {
+   "word": "fifteen",
+   "start": 52.94,
+   "end": 53.34,
+   "scene": "japan"
+  },
+  {
+   "word": "hundred",
+   "start": 53.5,
+   "end": 53.74,
+   "scene": "japan"
+  },
+  {
+   "word": "earthquakes",
+   "start": 53.9,
+   "end": 54.3,
+   "scene": "japan"
+  },
+  {
+   "word": "a",
+   "start": 54.38,
+   "end": 54.46,
+   "scene": "japan"
+  },
+  {
+   "word": "year.",
+   "start": 54.54,
+   "end": 54.86,
+   "scene": "japan"
+  },
+  {
+   "word": "From",
+   "start": 55.34,
+   "end": 55.5,
+   "scene": "finale"
+  },
+  {
+   "word": "Tokyo",
+   "start": 55.58,
+   "end": 56.14,
+   "scene": "finale"
+  },
+  {
+   "word": "to",
+   "start": 56.22,
+   "end": 56.3,
+   "scene": "finale"
+  },
+  {
+   "word": "Los",
+   "start": 56.38,
+   "end": 56.62,
+   "scene": "finale"
+  },
+  {
+   "word": "Angeles",
+   "start": 56.7,
+   "end": 57.18,
+   "scene": "finale"
+  },
+  {
+   "word": "to",
+   "start": 57.26,
+   "end": 57.34,
+   "scene": "finale"
+  },
+  {
+   "word": "Santiago,",
+   "start": 57.42,
+   "end": 58.54,
+   "scene": "finale"
+  },
+  {
+   "word": "hundreds",
+   "start": 58.62,
+   "end": 59.02,
+   "scene": "finale"
+  },
+  {
+   "word": "of",
+   "start": 59.06,
+   "end": 59.1,
+   "scene": "finale"
+  },
+  {
+   "word": "millions",
+   "start": 59.26,
+   "end": 59.58,
+   "scene": "finale"
+  },
+  {
+   "word": "of",
+   "start": 59.66,
+   "end": 59.7,
+   "scene": "finale"
+  },
+  {
+   "word": "people",
+   "start": 59.74,
+   "end": 60.06,
+   "scene": "finale"
+  },
+  {
+   "word": "live",
+   "start": 60.14,
+   "end": 60.22,
+   "scene": "finale"
+  },
+  {
+   "word": "on",
+   "start": 60.3,
+   "end": 60.38,
+   "scene": "finale"
+  },
+  {
+   "word": "this",
+   "start": 60.46,
+   "end": 60.54,
+   "scene": "finale"
+  },
+  {
+   "word": "ring.",
+   "start": 60.62,
+   "end": 60.94,
+   "scene": "finale"
+  },
+  {
+   "word": "Living",
+   "start": 61.42,
+   "end": 61.66,
+   "scene": "finale"
+  },
+  {
+   "word": "on",
+   "start": 61.74,
+   "end": 61.82,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 61.86,
+   "end": 61.9,
+   "scene": "finale"
+  },
+  {
+   "word": "edge,",
+   "start": 61.98,
+   "end": 62.78,
+   "scene": "finale"
+  },
+  {
+   "word": "literally.",
+   "start": 62.86,
+   "end": 63.66,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "chime_reveal",
+   "t": 2.14,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 3.5,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 4.14,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 8.7,
+   "gain_db": -6.0,
+   "scene": "volcanoes",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 11.66,
+   "gain_db": -6.0,
+   "scene": "volcanoes",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 12.46,
+   "gain_db": -6.0,
+   "scene": "volcanoes",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 13.74,
+   "gain_db": -6.0,
+   "scene": "volcanoes",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 15.3,
+   "gain_db": -6.0,
+   "scene": "volcanoes",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 17.38,
+   "gain_db": -4.0,
+   "scene": "earthquakes",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 19.5,
+   "gain_db": -6.0,
+   "scene": "earthquakes",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 25.14,
+   "gain_db": -6.0,
+   "scene": "earthquakes",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 26.9,
+   "gain_db": -6.0,
+   "scene": "earthquakes",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 28.9,
+   "gain_db": -4.0,
+   "scene": "why",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 29.02,
+   "gain_db": -6.0,
+   "scene": "why",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 32.62,
+   "gain_db": -6.0,
+   "scene": "why",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 38.82,
+   "gain_db": -4.0,
+   "scene": "mariana",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 40.1,
+   "gain_db": -6.0,
+   "scene": "mariana",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 41.26,
+   "gain_db": -6.0,
+   "scene": "mariana",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 42.62,
+   "gain_db": -6.0,
+   "scene": "mariana",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 45.58,
+   "gain_db": -6.0,
+   "scene": "mariana",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 46.22,
+   "gain_db": -6.0,
+   "scene": "mariana",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 47.38,
+   "gain_db": -4.0,
+   "scene": "japan",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 50.58,
+   "gain_db": -6.0,
+   "scene": "japan",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 51.02,
+   "gain_db": -6.0,
+   "scene": "japan",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 52.94,
+   "gain_db": -6.0,
+   "scene": "japan",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 55.22,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 55.58,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 56.38,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 57.42,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 58.62,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

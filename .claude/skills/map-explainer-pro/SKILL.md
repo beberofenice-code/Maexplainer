@@ -77,6 +77,7 @@ Scene entrances default to the preset's `transition` (`whip_pan` here; `dip`, `c
 - Micro-geography: `source: osm` + `osm: "R123"` → Overpass → Nominatim → `fallback_coordinates`; or `inline`. Any polygon may add `clip_to` (needs shapely).
 - Coarse Natural Earth parts/holes for an enclave are replaced by the precise child geometry automatically (historical `country`/`clip_to` regions are overlays and are skipped).
 - Writes `assets/country-colors.json` (resolver report printed) and `assets/style.json`, and caches the preset's Google fonts (Montserrat / Cinzel / Rajdhani).
+- Pacific / date-line topics: set `geo.lng_wrap_below: -25` and write storyboard longitudes west of -25 as `lng+360`; the engine projects without wrapping, tiles wrap automatically.
 - Tiles only for `satellite` scenes, planned from the camera path. `--scenes 1-2` limits tiles; `--dry-run` prints the plan. `MXP_NO_OVERPASS=1` skips Overpass.
 
 ## Stage 4 — audio

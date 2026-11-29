@@ -1,5 +1,5 @@
 import React, { useMemo } from "react";
-import { geoMercator } from "d3-geo";
+import { unitMercator } from "../lib/assets";
 import { clamp01, presence } from "../lib/anim";
 import { resolveColor } from "../lib/colors";
 import { featurePath, geometryPath } from "../lib/paths";
@@ -8,7 +8,6 @@ import type { LngLat } from "../types";
 
 /* Elements rendered INSIDE the pitched/rotated map plane SVG (they stick to the ground). */
 
-const unitMercator = geoMercator().scale(1 / (2 * Math.PI)).translate([0.5, 0.5]).precision(0);
 
 /** Animated glowing bar along a border line feature (or inline coordinates). */
 export const GlowingBorderBar: React.FC<ElementProps> = ({ spec, ctx, startF, endF }) => {

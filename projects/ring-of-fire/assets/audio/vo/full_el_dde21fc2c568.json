@@ -1,0 +1,762 @@
+[
+ {
+  "word": "Wrapped",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "around",
+  "start": 0.4,
+  "end": 0.64
+ },
+ {
+  "word": "the",
+  "start": 0.68,
+  "end": 0.72
+ },
+ {
+  "word": "Pacific",
+  "start": 0.8,
+  "end": 1.28
+ },
+ {
+  "word": "is",
+  "start": 1.44,
+  "end": 1.52
+ },
+ {
+  "word": "a",
+  "start": 1.6,
+  "end": 1.76
+ },
+ {
+  "word": "forty",
+  "start": 1.84,
+  "end": 2.12
+ },
+ {
+  "word": "thousand",
+  "start": 2.24,
+  "end": 2.48
+ },
+ {
+  "word": "kilometer",
+  "start": 2.64,
+  "end": 3.12
+ },
+ {
+  "word": "horseshoe",
+  "start": 3.2,
+  "end": 3.68
+ },
+ {
+  "word": "of",
+  "start": 3.72,
+  "end": 3.76
+ },
+ {
+  "word": "volcanoes",
+  "start": 3.84,
+  "end": 4.56
+ },
+ {
+  "word": "and",
+  "start": 4.64,
+  "end": 4.72
+ },
+ {
+  "word": "earthquakes.",
+  "start": 4.8,
+  "end": 5.92
+ },
+ {
+  "word": "Welcome",
+  "start": 6.12,
+  "end": 6.32
+ },
+ {
+  "word": "to",
+  "start": 6.48,
+  "end": 6.52
+ },
+ {
+  "word": "the",
+  "start": 6.56,
+  "end": 6.64
+ },
+ {
+  "word": "Ring",
+  "start": 6.72,
+  "end": 6.88
+ },
+ {
+  "word": "of",
+  "start": 6.92,
+  "end": 6.96
+ },
+ {
+  "word": "Fire.",
+  "start": 7.04,
+  "end": 7.92
+ },
+ {
+  "word": "About",
+  "start": 8.0,
+  "end": 8.32
+ },
+ {
+  "word": "four",
+  "start": 8.4,
+  "end": 8.56
+ },
+ {
+  "word": "hundred",
+  "start": 8.64,
+  "end": 8.88
+ },
+ {
+  "word": "and",
+  "start": 8.96,
+  "end": 9.12
+ },
+ {
+  "word": "fifty",
+  "start": 9.16,
+  "end": 9.36
+ },
+ {
+  "word": "volcanoes",
+  "start": 9.44,
+  "end": 10.0
+ },
+ {
+  "word": "line",
+  "start": 10.08,
+  "end": 10.32
+ },
+ {
+  "word": "it,",
+  "start": 10.4,
+  "end": 10.8
+ },
+ {
+  "word": "from",
+  "start": 10.88,
+  "end": 11.04
+ },
+ {
+  "word": "Mount",
+  "start": 11.16,
+  "end": 11.28
+ },
+ {
+  "word": "Fuji",
+  "start": 11.36,
+  "end": 11.84
+ },
+ {
+  "word": "to",
+  "start": 12.0,
+  "end": 12.08
+ },
+ {
+  "word": "Krakatoa",
+  "start": 12.16,
+  "end": 12.88
+ },
+ {
+  "word": "to",
+  "start": 13.04,
+  "end": 13.12
+ },
+ {
+  "word": "Mount",
+  "start": 13.2,
+  "end": 13.36
+ },
+ {
+  "word": "Saint",
+  "start": 13.44,
+  "end": 13.6
+ },
+ {
+  "word": "Helens.",
+  "start": 13.68,
+  "end": 14.32
+ },
+ {
+  "word": "That's",
+  "start": 14.56,
+  "end": 14.88
+ },
+ {
+  "word": "three",
+  "start": 15.0,
+  "end": 15.12
+ },
+ {
+  "word": "quarters",
+  "start": 15.2,
+  "end": 15.6
+ },
+ {
+  "word": "of",
+  "start": 15.68,
+  "end": 15.72
+ },
+ {
+  "word": "Earth's",
+  "start": 15.76,
+  "end": 15.96
+ },
+ {
+  "word": "volcanoes.",
+  "start": 16.0,
+  "end": 16.92
+ },
+ {
+  "word": "And",
+  "start": 17.2,
+  "end": 17.44
+ },
+ {
+  "word": "it",
+  "start": 17.52,
+  "end": 17.68
+ },
+ {
+  "word": "shakes.",
+  "start": 17.84,
+  "end": 18.4
+ },
+ {
+  "word": "About",
+  "start": 18.8,
+  "end": 19.12
+ },
+ {
+  "word": "ninety",
+  "start": 19.2,
+  "end": 19.44
+ },
+ {
+  "word": "percent",
+  "start": 19.52,
+  "end": 19.84
+ },
+ {
+  "word": "of",
+  "start": 19.96,
+  "end": 20.08
+ },
+ {
+  "word": "all",
+  "start": 20.16,
+  "end": 20.32
+ },
+ {
+  "word": "earthquakes",
+  "start": 20.4,
+  "end": 20.88
+ },
+ {
+  "word": "hit",
+  "start": 20.96,
+  "end": 21.12
+ },
+ {
+  "word": "this",
+  "start": 21.2,
+  "end": 21.28
+ },
+ {
+  "word": "ring,",
+  "start": 21.36,
+  "end": 22.0
+ },
+ {
+  "word": "including",
+  "start": 22.08,
+  "end": 22.48
+ },
+ {
+  "word": "the",
+  "start": 22.52,
+  "end": 22.56
+ },
+ {
+  "word": "strongest",
+  "start": 22.64,
+  "end": 23.2
+ },
+ {
+  "word": "ever",
+  "start": 23.36,
+  "end": 23.52
+ },
+ {
+  "word": "recorded:",
+  "start": 23.6,
+  "end": 24.56
+ },
+ {
+  "word": "magnitude",
+  "start": 24.84,
+  "end": 25.12
+ },
+ {
+  "word": "nine",
+  "start": 25.28,
+  "end": 25.44
+ },
+ {
+  "word": "point",
+  "start": 25.52,
+  "end": 25.84
+ },
+ {
+  "word": "five,",
+  "start": 26.04,
+  "end": 26.56
+ },
+ {
+  "word": "Chile,",
+  "start": 26.6,
+  "end": 27.28
+ },
+ {
+  "word": "nineteen",
+  "start": 27.32,
+  "end": 27.6
+ },
+ {
+  "word": "sixty.",
+  "start": 27.76,
+  "end": 28.64
+ },
+ {
+  "word": "Why",
+  "start": 28.72,
+  "end": 28.88
+ },
+ {
+  "word": "here?",
+  "start": 28.96,
+  "end": 29.36
+ },
+ {
+  "word": "The",
+  "start": 29.84,
+  "end": 29.92
+ },
+ {
+  "word": "Pacific's",
+  "start": 30.0,
+  "end": 30.56
+ },
+ {
+  "word": "tectonic",
+  "start": 30.64,
+  "end": 31.12
+ },
+ {
+  "word": "plates",
+  "start": 31.2,
+  "end": 31.6
+ },
+ {
+  "word": "slowly",
+  "start": 31.76,
+  "end": 32.24
+ },
+ {
+  "word": "dive",
+  "start": 32.32,
+  "end": 32.56
+ },
+ {
+  "word": "under",
+  "start": 32.64,
+  "end": 32.8
+ },
+ {
+  "word": "the",
+  "start": 32.84,
+  "end": 32.88
+ },
+ {
+  "word": "continents",
+  "start": 32.96,
+  "end": 33.36
+ },
+ {
+  "word": "around",
+  "start": 33.44,
+  "end": 33.68
+ },
+ {
+  "word": "them.",
+  "start": 33.76,
+  "end": 33.92
+ },
+ {
+  "word": "The",
+  "start": 34.4,
+  "end": 34.48
+ },
+ {
+  "word": "sinking",
+  "start": 34.56,
+  "end": 34.96
+ },
+ {
+  "word": "rock",
+  "start": 35.04,
+  "end": 35.28
+ },
+ {
+  "word": "melts",
+  "start": 35.36,
+  "end": 35.6
+ },
+ {
+  "word": "into",
+  "start": 35.68,
+  "end": 35.84
+ },
+ {
+  "word": "magma,",
+  "start": 35.92,
+  "end": 36.48
+ },
+ {
+  "word": "and",
+  "start": 36.52,
+  "end": 36.56
+ },
+ {
+  "word": "bursts",
+  "start": 36.72,
+  "end": 37.04
+ },
+ {
+  "word": "up",
+  "start": 37.12,
+  "end": 37.2
+ },
+ {
+  "word": "as",
+  "start": 37.24,
+  "end": 37.28
+ },
+ {
+  "word": "volcanoes.",
+  "start": 37.36,
+  "end": 38.08
+ },
+ {
+  "word": "Those",
+  "start": 38.64,
+  "end": 38.96
+ },
+ {
+  "word": "dives",
+  "start": 39.04,
+  "end": 39.44
+ },
+ {
+  "word": "carve",
+  "start": 39.52,
+  "end": 39.76
+ },
+ {
+  "word": "trenches.",
+  "start": 39.8,
+  "end": 40.4
+ },
+ {
+  "word": "The",
+  "start": 40.8,
+  "end": 40.88
+ },
+ {
+  "word": "Mariana",
+  "start": 40.96,
+  "end": 41.44
+ },
+ {
+  "word": "Trench",
+  "start": 41.52,
+  "end": 41.84
+ },
+ {
+  "word": "is",
+  "start": 41.92,
+  "end": 42.0
+ },
+ {
+  "word": "nearly",
+  "start": 42.08,
+  "end": 42.24
+ },
+ {
+  "word": "eleven",
+  "start": 42.32,
+  "end": 42.64
+ },
+ {
+  "word": "kilometers",
+  "start": 42.8,
+  "end": 43.28
+ },
+ {
+  "word": "deep,",
+  "start": 43.36,
+  "end": 44.0
+ },
+ {
+  "word": "enough",
+  "start": 44.08,
+  "end": 44.32
+ },
+ {
+  "word": "to",
+  "start": 44.4,
+  "end": 44.48
+ },
+ {
+  "word": "swallow",
+  "start": 44.56,
+  "end": 44.88
+ },
+ {
+  "word": "Mount",
+  "start": 44.96,
+  "end": 45.2
+ },
+ {
+  "word": "Everest",
+  "start": 45.28,
+  "end": 45.68
+ },
+ {
+  "word": "with",
+  "start": 45.76,
+  "end": 45.84
+ },
+ {
+  "word": "two",
+  "start": 45.92,
+  "end": 46.0
+ },
+ {
+  "word": "to",
+  "start": 46.08,
+  "end": 46.16
+ },
+ {
+  "word": "spare.",
+  "start": 46.24,
+  "end": 46.64
+ },
+ {
+  "word": "Japan",
+  "start": 47.2,
+  "end": 47.6
+ },
+ {
+  "word": "sits",
+  "start": 47.68,
+  "end": 47.92
+ },
+ {
+  "word": "where",
+  "start": 48.04,
+  "end": 48.16
+ },
+ {
+  "word": "four",
+  "start": 48.24,
+  "end": 48.4
+ },
+ {
+  "word": "plates",
+  "start": 48.48,
+  "end": 48.72
+ },
+ {
+  "word": "collide,",
+  "start": 48.8,
+  "end": 49.6
+ },
+ {
+  "word": "with",
+  "start": 49.68,
+  "end": 49.76
+ },
+ {
+  "word": "over",
+  "start": 49.84,
+  "end": 50.0
+ },
+ {
+  "word": "a",
+  "start": 50.08,
+  "end": 50.24
+ },
+ {
+  "word": "hundred",
+  "start": 50.28,
+  "end": 50.56
+ },
+ {
+  "word": "active",
+  "start": 50.72,
+  "end": 51.04
+ },
+ {
+  "word": "volcanoes",
+  "start": 51.16,
+  "end": 51.76
+ },
+ {
+  "word": "and",
+  "start": 52.08,
+  "end": 52.16
+ },
+ {
+  "word": "around",
+  "start": 52.24,
+  "end": 52.56
+ },
+ {
+  "word": "fifteen",
+  "start": 52.64,
+  "end": 53.04
+ },
+ {
+  "word": "hundred",
+  "start": 53.2,
+  "end": 53.44
+ },
+ {
+  "word": "earthquakes",
+  "start": 53.6,
+  "end": 54.0
+ },
+ {
+  "word": "a",
+  "start": 54.08,
+  "end": 54.16
+ },
+ {
+  "word": "year.",
+  "start": 54.24,
+  "end": 54.56
+ },
+ {
+  "word": "From",
+  "start": 55.04,
+  "end": 55.2
+ },
+ {
+  "word": "Tokyo",
+  "start": 55.28,
+  "end": 55.84
+ },
+ {
+  "word": "to",
+  "start": 55.92,
+  "end": 56.0
+ },
+ {
+  "word": "Los",
+  "start": 56.08,
+  "end": 56.32
+ },
+ {
+  "word": "Angeles",
+  "start": 56.4,
+  "end": 56.88
+ },
+ {
+  "word": "to",
+  "start": 56.96,
+  "end": 57.04
+ },
+ {
+  "word": "Santiago,",
+  "start": 57.12,
+  "end": 58.24
+ },
+ {
+  "word": "hundreds",
+  "start": 58.32,
+  "end": 58.72
+ },
+ {
+  "word": "of",
+  "start": 58.76,
+  "end": 58.8
+ },
+ {
+  "word": "millions",
+  "start": 58.96,
+  "end": 59.28
+ },
+ {
+  "word": "of",
+  "start": 59.36,
+  "end": 59.4
+ },
+ {
+  "word": "people",
+  "start": 59.44,
+  "end": 59.76
+ },
+ {
+  "word": "live",
+  "start": 59.84,
+  "end": 59.92
+ },
+ {
+  "word": "on",
+  "start": 60.0,
+  "end": 60.08
+ },
+ {
+  "word": "this",
+  "start": 60.16,
+  "end": 60.24
+ },
+ {
+  "word": "ring.",
+  "start": 60.32,
+  "end": 60.64
+ },
+ {
+  "word": "Living",
+  "start": 61.12,
+  "end": 61.36
+ },
+ {
+  "word": "on",
+  "start": 61.44,
+  "end": 61.52
+ },
+ {
+  "word": "the",
+  "start": 61.56,
+  "end": 61.6
+ },
+ {
+  "word": "edge,",
+  "start": 61.68,
+  "end": 62.48
+ },
+ {
+  "word": "literally.",
+  "start": 62.56,
+  "end": 63.36
+ }
+]

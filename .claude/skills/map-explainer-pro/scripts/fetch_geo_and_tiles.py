@@ -410,6 +410,18 @@ def build_geo(sb, paths):
             "properties": {"id": f"ctx_{code}", "role": "context", "adm0_a3": code, "color_key": resolve_color_key({"id": f"ctx_{code}"}, f["properties"], colors), "name": f["properties"]["NAME"]},
             "geometry": g,
         })
+    wrap = sb["geo"].get("lng_wrap_below")
+    if wrap is not None:
+        # Pacific-centred videos: move every longitude west of `wrap` by +360 so features that straddle the
+        # antimeridian (Pacific Ring of Fire, Bering Strait...) are continuous in the unwrapped Mercator plane.
+        # Camera centers / element coordinates in the storyboard then use the same 0..360-style longitudes.
+        shift = lambda r: [[x + 360 if x < wrap else x, y] for x, y in r]
+        for f in feats:
+            f["geometry"] = map_rings(f["geometry"], shift)
+            lab = f["properties"].get("label")
+            if lab and lab[0] < wrap:
+                f["properties"]["label"] = [lab[0] + 360, lab[1]]
+        log(f"  shifted longitudes < {wrap} by +360 (lng_wrap_below)")
     mx.save_json(paths["geo"] / "features.geojson", {"type": "FeatureCollection", "features": feats})
     for fid, how in report:
         log(f"  {fid:<18} {how}")

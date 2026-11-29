@@ -20,6 +20,9 @@
   "geo": {
     "context": ["ESP", "FRA", "..."],  // NE adm0 codes drawn as backdrop land/borders
     "context_simplify_deg": 0.004,
+    "lng_wrap_below": -25,             // optional, Pacific-centred videos: longitudes < -25 become +360 (Chile -71 -> 289)
+                                       // so the antimeridian is continuous; camera centers / element `at` use the same
+                                       // shifted longitudes. Keep context countries that straddle the cut (Greenland) out.
     "features": [
       { "id": "spain", "source": "natural_earth", "adm0_a3": "ESP" },
       { "id": "pyrenees_border", "source": "ne_boundary", "between": ["ESP", "FRA"], "color": "highlight" },
