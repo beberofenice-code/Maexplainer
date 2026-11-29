@@ -1,0 +1,53 @@
+{
+ "story_style": "modern-geography",
+ "fonts": {
+  "title": "Montserrat",
+  "body": "Montserrat",
+  "era": "Montserrat",
+  "ui": "Montserrat",
+  "files": [
+   {
+    "family": "Montserrat",
+    "weight": 700,
+    "file": "assets/fonts/Montserrat-700.woff2"
+   },
+   {
+    "family": "Montserrat",
+    "weight": 900,
+    "file": "assets/fonts/Montserrat-900.woff2"
+   }
+  ]
+ },
+ "accent": "#35D0FF",
+ "subtitle_case": "upper",
+ "transition": "dip",
+ "mode_palettes": {
+  "parchment": {
+   "ocean": "#7D93A1",
+   "ocean_deep": "#6A8293",
+   "land": "#C9B99B",
+   "border": "#7A6548",
+   "ink": "#3B2F22",
+   "paper": "#E8DCC0",
+   "halo": "#EFE4CC"
+  },
+  "strategy_hud": {
+   "ocean": "#1E3448",
+   "ocean_deep": "#152636",
+   "land": "#5C6B57",
+   "border": "#1A2026",
+   "ui": "#1C1A17",
+   "ui_edge": "#B08D57",
+   "text": "#F3E9D2"
+  },
+  "dark_tactical": {
+   "background": "#060B14",
+   "land": "#0F1B2B",
+   "border": "#1F3A55",
+   "grid": "#0E2A3F",
+   "glow": "#35D0FF",
+   "text": "#BFEFFF",
+   "alert": "#FF3B3B"
+  }
+ }
+}

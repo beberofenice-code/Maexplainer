@@ -1,0 +1,1516 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "super-tsunami",
+  "title": "What Happens When a Super Tsunami Hits 3 Countries or More?",
+  "story_style": "modern-geography",
+  "style_overrides": {
+   "accent": "#35D0FF"
+  },
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 13,
+  "voice": {
+   "provider": "auto",
+   "continuous": true,
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_voice_id": "wfC9TpCSCTGAwxF7hSNi",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%"
+  },
+  "music": {
+   "enabled": false,
+   "bpm": 112,
+   "bed_db": -25,
+   "duck_db": -6
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 77
+  }
+ },
+ "geo": {
+  "context": [
+   "IDN",
+   "MYS",
+   "THA",
+   "MMR",
+   "BGD",
+   "IND",
+   "LKA",
+   "MDV",
+   "SOM",
+   "KEN",
+   "TZA",
+   "MOZ",
+   "ZAF",
+   "MDG",
+   "YEM",
+   "OMN",
+   "SAU",
+   "IRN",
+   "PAK",
+   "AUS",
+   "SGP",
+   "BRN",
+   "PHL",
+   "KHM",
+   "VNM",
+   "LAO",
+   "CHN",
+   "NPL",
+   "BTN",
+   "AFG",
+   "ERI",
+   "ETH",
+   "DJI",
+   "SYC",
+   "ARE",
+   "MUS",
+   "COM",
+   "TLS",
+   "PNG",
+   "SDN",
+   "EGY",
+   "JOR",
+   "IRQ",
+   "KWT",
+   "QAT",
+   "BHR",
+   "ISR",
+   "SSD",
+   "UGA",
+   "RWA",
+   "BDI",
+   "COD",
+   "MWI",
+   "ZMB",
+   "ZWE",
+   "BWA",
+   "NAM",
+   "AGO",
+   "LSO",
+   "SWZ",
+   "TKM",
+   "UZB",
+   "TJK",
+   "KGZ",
+   "KAZ",
+   "MNG",
+   "PRK",
+   "KOR",
+   "JPN",
+   "TWN",
+   "USA",
+   "CAN",
+   "MEX",
+   "RUS"
+  ],
+  "context_simplify_deg": 0.02,
+  "features": [
+   {
+    "id": "indonesia",
+    "source": "natural_earth",
+    "adm0_a3": "IDN",
+    "label": [
+     101.5,
+     -0.5
+    ]
+   },
+   {
+    "id": "sri_lanka",
+    "source": "natural_earth",
+    "adm0_a3": "LKA",
+    "label": [
+     80.7,
+     7.8
+    ]
+   },
+   {
+    "id": "india",
+    "source": "natural_earth",
+    "adm0_a3": "IND",
+    "label": [
+     78.5,
+     20.5
+    ]
+   },
+   {
+    "id": "thailand",
+    "source": "natural_earth",
+    "adm0_a3": "THA",
+    "label": [
+     101.0,
+     15.0
+    ]
+   },
+   {
+    "id": "somalia",
+    "source": "natural_earth",
+    "adm0_a3": "SOM",
+    "label": [
+     46.0,
+     6.0
+    ]
+   },
+   {
+    "id": "maldives",
+    "source": "natural_earth",
+    "adm0_a3": "MDV"
+   },
+   {
+    "id": "malaysia",
+    "source": "natural_earth",
+    "adm0_a3": "MYS",
+    "label": [
+     102.2,
+     4.2
+    ]
+   },
+   {
+    "id": "myanmar",
+    "source": "natural_earth",
+    "adm0_a3": "MMR",
+    "label": [
+     96.0,
+     21.0
+    ]
+   },
+   {
+    "id": "tanzania",
+    "source": "natural_earth",
+    "adm0_a3": "TZA",
+    "label": [
+     35.0,
+     -6.5
+    ]
+   },
+   {
+    "id": "seychelles",
+    "source": "natural_earth",
+    "adm0_a3": "SYC"
+   },
+   {
+    "id": "bangladesh",
+    "source": "natural_earth",
+    "adm0_a3": "BGD",
+    "label": [
+     90.2,
+     23.8
+    ]
+   },
+   {
+    "id": "south_africa",
+    "source": "natural_earth",
+    "adm0_a3": "ZAF",
+    "label": [
+     24.5,
+     -30.0
+    ]
+   },
+   {
+    "id": "yemen",
+    "source": "natural_earth",
+    "adm0_a3": "YEM",
+    "label": [
+     47.5,
+     15.6
+    ]
+   },
+   {
+    "id": "kenya",
+    "source": "natural_earth",
+    "adm0_a3": "KEN",
+    "label": [
+     37.8,
+     0.5
+    ]
+   },
+   {
+    "id": "usa",
+    "source": "natural_earth",
+    "adm0_a3": "USA",
+    "label": [
+     -120.5,
+     44.0
+    ]
+   },
+   {
+    "id": "canada",
+    "source": "natural_earth",
+    "adm0_a3": "CAN",
+    "label": [
+     -123.5,
+     50.5
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "min_duration_s": 6.0,
+   "tail_s": 0.2,
+   "narration": "What happens when one super tsunami hits not one country, not three, but fourteen? In two thousand four, we found out.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      84,
+      6
+     ],
+     "zoom": 3.15,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "fourteen",
+     "center": [
+      86,
+      5
+     ],
+     "zoom": 3.45,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "easeOutQuart"
+    },
+    {
+     "t": 9,
+     "center": [
+      87,
+      5
+     ],
+     "zoom": 3.6,
+     "pitch": 18,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "india",
+     "style": "tint",
+     "at_word": "one",
+     "occurrence": 2
+    },
+    {
+     "feature": "sri_lanka",
+     "style": "tint",
+     "at_word": "three"
+    },
+    {
+     "feature": "thailand",
+     "style": "tint",
+     "at_word": "three",
+     "offset": 0.2
+    },
+    {
+     "feature": "indonesia",
+     "style": "tint",
+     "at_word": "three",
+     "offset": 0.4
+    },
+    {
+     "feature": "somalia",
+     "style": "tint",
+     "at_word": "fourteen"
+    },
+    {
+     "feature": "malaysia",
+     "style": "tint",
+     "at_word": "fourteen",
+     "offset": 0.1
+    },
+    {
+     "feature": "myanmar",
+     "style": "tint",
+     "at_word": "fourteen",
+     "offset": 0.2
+    },
+    {
+     "feature": "kenya",
+     "style": "tint",
+     "at_word": "fourteen",
+     "offset": 0.3
+    },
+    {
+     "feature": "tanzania",
+     "style": "tint",
+     "at_word": "fourteen",
+     "offset": 0.35
+    },
+    {
+     "feature": "bangladesh",
+     "style": "tint",
+     "at_word": "fourteen",
+     "offset": 0.4
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.15,
+     "accent": "SUPER TSUNAMI",
+     "text": "vs. 3+ countries",
+     "y_pct": 14,
+     "until_word": "fourteen"
+    },
+    {
+     "type": "TsunamiWave",
+     "epicenter": [
+      94.2,
+      8.4
+     ],
+     "rupture_km": 1300,
+     "rupture_bearing": 342,
+     "speed_kmh": 700,
+     "t": 0.3,
+     "hours_per_s": 0.35,
+     "rings": 4,
+     "sfx": "whoosh_deep"
+    },
+    {
+     "type": "Counter",
+     "label": "countries hit",
+     "y_pct": 60,
+     "at_word": "one",
+     "occurrence": 2,
+     "sfx": null,
+     "steps": [
+      {
+       "at_word": "one",
+       "occurrence": 2,
+       "value": 1
+      },
+      {
+       "at_word": "three",
+       "value": 3
+      },
+      {
+       "at_word": "fourteen",
+       "value": 14
+      }
+     ],
+     "until_word": "two"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "two",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "26 DEC 2004",
+     "label": "Indian Ocean",
+     "size": 70
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "t": 0.0,
+     "gain_db": -3
+    }
+   ],
+   "transition_sfx": null
+  },
+  {
+   "id": "quake",
+   "mode": "satellite",
+   "min_duration_s": 7.0,
+   "narration": "Off Sumatra, Indonesia, the seafloor ripped open for thirteen hundred kilometres. A magnitude nine point one quake shoved the whole ocean upward.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      94.5,
+      7.0
+     ],
+     "zoom": 4.6,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "ripped",
+     "center": [
+      94.2,
+      8.2
+     ],
+     "zoom": 4.9,
+     "pitch": 24,
+     "bearing": -12,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "magnitude",
+     "center": [
+      95.2,
+      4.2
+     ],
+     "zoom": 5.6,
+     "pitch": 30,
+     "bearing": -6,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "upward",
+     "offset": 1.0,
+     "center": [
+      94.6,
+      5.6
+     ],
+     "zoom": 5.1,
+     "pitch": 26,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "indonesia",
+     "style": "highlight",
+     "at_word": "Indonesia",
+     "until_word": "ripped",
+     "width": 4
+    },
+    {
+     "feature": "indonesia",
+     "style": "tint",
+     "at_word": "ripped"
+    }
+   ],
+   "elements": [
+    {
+     "type": "HotspotPin",
+     "at_word": "Sumatra",
+     "at": [
+      95.85,
+      3.32
+     ],
+     "label": "Epicentre",
+     "until_word": "ripped"
+    },
+    {
+     "type": "GlowingBorderBar",
+     "at_word": "ripped",
+     "coordinates": [
+      [
+       95.8,
+       2.8
+      ],
+      [
+       94.9,
+       5.6
+      ],
+      [
+       93.6,
+       9.0
+      ],
+      [
+       92.6,
+       13.9
+      ]
+     ],
+     "width": 9,
+     "color": "#FF3B3B",
+     "draw_s": 1.4,
+     "until_word": "magnitude",
+     "sfx": "chime_reveal"
+    },
+    {
+     "type": "DistanceRuler",
+     "at_word": "thirteen",
+     "from": [
+      97.6,
+      2.9
+     ],
+     "to": [
+      94.4,
+      13.9
+     ],
+     "label": "1,300 km",
+     "until_word": "magnitude"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "magnitude",
+     "at_pct": [
+      50,
+      14
+     ],
+     "value": 9.1,
+     "decimals": 1,
+     "prefix": "M ",
+     "label": "3rd largest ever recorded",
+     "size": 90
+    },
+    {
+     "type": "TsunamiWave",
+     "epicenter": [
+      94.2,
+      8.4
+     ],
+     "rupture_km": 1300,
+     "rupture_bearing": 342,
+     "speed_kmh": 700,
+     "at_word": "shoved",
+     "hours_per_s": 0.12,
+     "rings": 3,
+     "ring_gap_km": 60,
+     "sfx": "whoosh_deep"
+    }
+   ]
+  },
+  {
+   "id": "race",
+   "mode": "dark_tactical",
+   "min_duration_s": 8.0,
+   "narration": "In deep water the wave raced at seven hundred kilometres an hour, as fast as a jet. Indonesia was hit in twenty minutes. Thailand and Sri Lanka within two hours, then India.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      90,
+      8
+     ],
+     "zoom": 3.9,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Thailand",
+     "center": [
+      88,
+      9
+     ],
+     "zoom": 3.75,
+     "pitch": 12,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "India",
+     "offset": 1.5,
+     "center": [
+      86,
+      10
+     ],
+     "zoom": 3.6,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "indonesia",
+     "at_word": "Indonesia"
+    },
+    {
+     "feature": "thailand",
+     "at_word": "Thailand"
+    },
+    {
+     "feature": "sri_lanka",
+     "at_word": "Lanka"
+    },
+    {
+     "feature": "india",
+     "at_word": "India"
+    }
+   ],
+   "elements": [
+    {
+     "type": "TsunamiWave",
+     "epicenter": [
+      94.2,
+      8.4
+     ],
+     "rupture_km": 1300,
+     "rupture_bearing": 342,
+     "speed_kmh": 700,
+     "t": 0.0,
+     "hours_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       5.36,
+       0.33
+      ],
+      [
+       7.72,
+       1.5
+      ],
+      [
+       8.48,
+       2.0
+      ],
+      [
+       11.2,
+       2.5
+      ]
+     ],
+     "rings": 4,
+     "sfx": null
+    },
+    {
+     "type": "WaveClock",
+     "t": 0.0,
+     "hours_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       5.36,
+       0.33
+      ],
+      [
+       7.72,
+       1.5
+      ],
+      [
+       8.48,
+       2.0
+      ],
+      [
+       11.2,
+       2.5
+      ]
+     ],
+     "y_pct": 10,
+     "label": "time since quake"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "seven",
+     "at_pct": [
+      50,
+      66
+     ],
+     "value": 700,
+     "suffix": " km/h",
+     "label": "jet-plane speed",
+     "size": 66,
+     "until_word": "Indonesia",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Indonesia",
+     "at": [
+      95.32,
+      5.55
+     ],
+     "label": "Aceh · 20 min",
+     "label_size": 36,
+     "size": 0.7
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Thailand",
+     "at": [
+      98.3,
+      7.9
+     ],
+     "label": "Phuket",
+     "label_size": 36,
+     "size": 0.7
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Lanka",
+     "at": [
+      81.2,
+      8.0
+     ],
+     "label": "Sri Lanka · 2 h",
+     "label_size": 36,
+     "size": 0.7,
+     "label_dx": -40
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "India",
+     "at": [
+      80.27,
+      13.08
+     ],
+     "label": "Chennai",
+     "label_size": 36,
+     "size": 0.7
+    }
+   ]
+  },
+  {
+   "id": "reach",
+   "mode": "dark_tactical",
+   "min_duration_s": 7.5,
+   "transition": "cut",
+   "narration": "And it didn't stop. It crossed the entire ocean and slammed into Somalia, in Africa, almost five thousand kilometres away.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      84,
+      7
+     ],
+     "zoom": 3.45,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "crossed",
+     "center": [
+      72,
+      4
+     ],
+     "zoom": 3.05,
+     "pitch": 8,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "Somalia",
+     "center": [
+      66,
+      5
+     ],
+     "zoom": 3.0,
+     "pitch": 12,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "indonesia",
+     "t": 0
+    },
+    {
+     "feature": "thailand",
+     "t": 0
+    },
+    {
+     "feature": "sri_lanka",
+     "t": 0
+    },
+    {
+     "feature": "india",
+     "t": 0
+    },
+    {
+     "feature": "maldives",
+     "at_word": "crossed"
+    },
+    {
+     "feature": "somalia",
+     "at_word": "Somalia"
+    }
+   ],
+   "elements": [
+    {
+     "type": "TsunamiWave",
+     "epicenter": [
+      94.2,
+      8.4
+     ],
+     "rupture_km": 1300,
+     "rupture_bearing": 342,
+     "speed_kmh": 700,
+     "t": 0.0,
+     "hours_keys": [
+      [
+       0,
+       2.5
+      ],
+      [
+       3.84,
+       6.9
+      ],
+      [
+       7.8,
+       8.4
+      ]
+     ],
+     "rings": 4,
+     "sfx": null
+    },
+    {
+     "type": "WaveClock",
+     "t": 0.0,
+     "hours_keys": [
+      [
+       0,
+       2.5
+      ],
+      [
+       3.84,
+       6.9
+      ],
+      [
+       7.8,
+       8.4
+      ]
+     ],
+     "y_pct": 10,
+     "label": "time since quake"
+    },
+    {
+     "type": "DistanceRuler",
+     "at_word": "five",
+     "from": [
+      94.6,
+      5.0
+     ],
+     "to": [
+      51.3,
+      10.4
+     ],
+     "label": "≈ 5,000 km"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Somalia",
+     "at": [
+      51.3,
+      10.4
+     ],
+     "label": "Hafun",
+     "label_size": 36,
+     "size": 0.7
+    }
+   ]
+  },
+  {
+   "id": "toll",
+   "mode": "dark_cutaway",
+   "min_duration_s": 7.5,
+   "narration": "Fourteen countries were hit, from Indonesia all the way to South Africa, and about two hundred and thirty thousand people lost their lives.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      64,
+      -11
+     ],
+     "zoom": 2.4,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 9,
+     "center": [
+      64,
+      -11
+     ],
+     "zoom": 2.55,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "indonesia",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 0.0
+    },
+    {
+     "feature": "sri_lanka",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 0.12
+    },
+    {
+     "feature": "india",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 0.24
+    },
+    {
+     "feature": "thailand",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 0.36
+    },
+    {
+     "feature": "somalia",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 0.48
+    },
+    {
+     "feature": "maldives",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 0.6
+    },
+    {
+     "feature": "malaysia",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 0.72
+    },
+    {
+     "feature": "myanmar",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 0.84
+    },
+    {
+     "feature": "tanzania",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 0.96
+    },
+    {
+     "feature": "seychelles",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 1.08
+    },
+    {
+     "feature": "bangladesh",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 1.2
+    },
+    {
+     "feature": "south_africa",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 1.32
+    },
+    {
+     "feature": "yemen",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 1.44
+    },
+    {
+     "feature": "kenya",
+     "style": "hatch",
+     "lift": 8,
+     "at_word": "Fourteen",
+     "offset": 1.56
+    }
+   ],
+   "elements": [
+    {
+     "type": "StatBadge",
+     "at_word": "Fourteen",
+     "at_pct": [
+      50,
+      13
+     ],
+     "value": 14,
+     "label": "countries hit",
+     "size": 96,
+     "until_word": "about"
+    },
+    {
+     "type": "Label",
+     "at_word": "Indonesia",
+     "at": [
+      113,
+      -3
+     ],
+     "text": "Indonesia",
+     "size": 44,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "South",
+     "at": [
+      24.5,
+      -31.5
+     ],
+     "text": "South Africa",
+     "size": 44,
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "about",
+     "at_pct": [
+      50,
+      13
+     ],
+     "value": 230000,
+     "prefix": "≈ ",
+     "label": "lives lost",
+     "size": 96,
+     "color": "#FF3B3B"
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "mode": "satellite",
+   "min_duration_s": 8.0,
+   "narration": "Why so deadly? Out at sea the wave was under a metre tall. Ships barely noticed. But near shore it slowed and piled up, as high as thirty metres in Aceh. And there was no warning system.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      93.5,
+      5.2
+     ],
+     "zoom": 6.2,
+     "pitch": 20,
+     "bearing": 0
+    },
+    {
+     "at_word": "shore",
+     "center": [
+      95.3,
+      5.45
+     ],
+     "zoom": 9.2,
+     "pitch": 30,
+     "bearing": 15,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "thirty",
+     "center": [
+      95.27,
+      5.47
+     ],
+     "zoom": 10.6,
+     "pitch": 32,
+     "bearing": 20,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "warning",
+     "offset": 1.5,
+     "center": [
+      95.3,
+      5.5
+     ],
+     "zoom": 10.0,
+     "pitch": 28,
+     "bearing": 18,
+     "easing": "linear"
+    }
+   ],
+   "elements": [
+    {
+     "type": "QuestionMarks",
+     "at_word": "Why",
+     "at": [
+      93.6,
+      5.2
+     ],
+     "count": 3,
+     "radius": 170,
+     "until_word": "Out"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "under",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "< 1 m",
+     "label": "wave height at sea",
+     "size": 92,
+     "until_word": "shore"
+    },
+    {
+     "type": "Label",
+     "at_word": "Ships",
+     "at": [
+      92.8,
+      5.6
+     ],
+     "text": "🚢 barely felt it",
+     "size": 46,
+     "until_word": "shore",
+     "sfx": "pop_marimba"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "thirty",
+     "at_pct": [
+      50,
+      15
+     ],
+     "value": 30,
+     "suffix": " m",
+     "label": "run-up in Aceh",
+     "size": 110,
+     "color": "#FF3B3B",
+     "until_word": "warning"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Aceh",
+     "at": [
+      95.25,
+      5.47
+     ],
+     "label": "Lhoknga, Aceh",
+     "label_size": 36,
+     "size": 0.8
+    },
+    {
+     "type": "AlertBanner",
+     "at_word": "warning",
+     "tag": "✕ 2004",
+     "text": "No warning system",
+     "y_pct": 12,
+     "color": "#FF3B3B"
+    }
+   ]
+  },
+  {
+   "id": "today",
+   "mode": "dark_tactical",
+   "min_duration_s": 7.0,
+   "narration": "Today, seafloor sensors and buoys guard the whole Indian Ocean, so warnings go out within minutes.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      82,
+      0
+     ],
+     "zoom": 3.1,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 8,
+     "center": [
+      84,
+      1
+     ],
+     "zoom": 3.3,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [],
+   "elements": [
+    {
+     "type": "HotspotPin",
+     "at_word": "sensors",
+     "offset": 0.0,
+     "at": [
+      89.0,
+      0.0
+     ],
+     "label": "",
+     "size": 0.55,
+     "color": "#35D0FF",
+     "sfx": "pop_marimba"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "sensors",
+     "offset": 0.18,
+     "at": [
+      88.5,
+      10.0
+     ],
+     "label": "",
+     "size": 0.55,
+     "color": "#35D0FF",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "sensors",
+     "offset": 0.36,
+     "at": [
+      96.0,
+      -5.0
+     ],
+     "label": "",
+     "size": 0.55,
+     "color": "#35D0FF",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "buoys",
+     "offset": 0.54,
+     "at": [
+      70.0,
+      -5.0
+     ],
+     "label": "",
+     "size": 0.55,
+     "color": "#35D0FF",
+     "sfx": "pop_marimba"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "buoys",
+     "offset": 0.0,
+     "at": [
+      65.0,
+      12.0
+     ],
+     "label": "",
+     "size": 0.55,
+     "color": "#35D0FF",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "buoys",
+     "offset": 0.18,
+     "at": [
+      105.0,
+      -12.0
+     ],
+     "label": "",
+     "size": 0.55,
+     "color": "#35D0FF",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "buoys",
+     "offset": 0.36,
+     "at": [
+      80.0,
+      -15.0
+     ],
+     "label": "",
+     "size": 0.55,
+     "color": "#35D0FF",
+     "sfx": null
+    },
+    {
+     "type": "AlertBanner",
+     "at_word": "warnings",
+     "tag": "⚠ ALERT",
+     "text": "Tsunami warning",
+     "y_pct": 12,
+     "color": "#35D0FF"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "minutes",
+     "at_pct": [
+      50,
+      64
+     ],
+     "text": "10–20 min",
+     "label": "to first warning",
+     "size": 72,
+     "sfx": "chime_reveal"
+    }
+   ]
+  },
+  {
+   "id": "next",
+   "mode": "satellite",
+   "min_duration_s": 9.0,
+   "narration": "Could it happen again? Off North America lies the Cascadia fault. In seventeen hundred, its tsunami hit what's now Canada, the United States, and even Japan, ten hours later. Experts say it's not if, but when.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -126.5,
+      46.0
+     ],
+     "zoom": 4.1,
+     "pitch": 6,
+     "bearing": 0
+    },
+    {
+     "at_word": "Cascadia",
+     "center": [
+      -125.0,
+      45.0
+     ],
+     "zoom": 4.9,
+     "pitch": 22,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "seventeen",
+     "center": [
+      -130.0,
+      45.0
+     ],
+     "zoom": 4.0,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "Experts",
+     "offset": 2.0,
+     "center": [
+      -131.0,
+      45.0
+     ],
+     "zoom": 3.85,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "canada",
+     "style": "tint",
+     "at_word": "Canada"
+    },
+    {
+     "feature": "usa",
+     "style": "tint",
+     "at_word": "United"
+    }
+   ],
+   "elements": [
+    {
+     "type": "QuestionMarks",
+     "at_word": "again",
+     "at": [
+      -134,
+      45
+     ],
+     "count": 3,
+     "radius": 160,
+     "until_word": "Off"
+    },
+    {
+     "type": "GlowingBorderBar",
+     "at_word": "Cascadia",
+     "coordinates": [
+      [
+       -124.6,
+       40.3
+      ],
+      [
+       -125.0,
+       43.0
+      ],
+      [
+       -125.5,
+       46.5
+      ],
+      [
+       -126.6,
+       49.0
+      ],
+      [
+       -128.2,
+       50.6
+      ]
+     ],
+     "width": 9,
+     "color": "#FF3B3B",
+     "draw_s": 1.2,
+     "until_word": "seventeen"
+    },
+    {
+     "type": "Label",
+     "at_word": "Cascadia",
+     "offset": 0.4,
+     "at": [
+      -129.6,
+      44.3
+     ],
+     "text": "Cascadia fault",
+     "size": 46,
+     "until_word": "seventeen",
+     "sfx": null
+    },
+    {
+     "type": "TsunamiWave",
+     "epicenter": [
+      -125.6,
+      45.4
+     ],
+     "rupture_km": 1050,
+     "rupture_bearing": 345,
+     "speed_kmh": 720,
+     "at_word": "tsunami",
+     "hours_per_s": 0.9,
+     "rings": 4,
+     "sfx": "whoosh_deep"
+    },
+    {
+     "type": "Counter",
+     "label": "countries hit",
+     "y_pct": 13,
+     "at_word": "Canada",
+     "sfx": null,
+     "until_word": "Experts",
+     "steps": [
+      {
+       "at_word": "Canada",
+       "value": 1
+      },
+      {
+       "at_word": "United",
+       "value": 2
+      },
+      {
+       "at_word": "Japan",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "type": "CalloutArrow",
+     "at_word": "Japan",
+     "from": [
+      -133.5,
+      41.5
+     ],
+     "to_pct": [
+      3,
+      50
+     ],
+     "curve": 0.25,
+     "label": "Japan · 10 h"
+    },
+    {
+     "type": "HookTitle",
+     "at_word": "Experts",
+     "offset": 0.3,
+     "accent": "NOT IF,",
+     "text": "but WHEN",
+     "y_pct": 14
+    }
+   ]
+  }
+ ]
+}

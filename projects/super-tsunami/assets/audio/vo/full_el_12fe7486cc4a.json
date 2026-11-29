@@ -1,0 +1,1037 @@
+[
+ {
+  "word": "What",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "happens",
+  "start": 0.32,
+  "end": 0.72
+ },
+ {
+  "word": "when",
+  "start": 0.8,
+  "end": 0.88
+ },
+ {
+  "word": "one",
+  "start": 1.04,
+  "end": 1.2
+ },
+ {
+  "word": "super",
+  "start": 1.36,
+  "end": 1.6
+ },
+ {
+  "word": "tsunami",
+  "start": 1.68,
+  "end": 2.08
+ },
+ {
+  "word": "hits",
+  "start": 2.16,
+  "end": 2.4
+ },
+ {
+  "word": "not",
+  "start": 2.48,
+  "end": 2.64
+ },
+ {
+  "word": "one",
+  "start": 2.8,
+  "end": 2.96
+ },
+ {
+  "word": "country,",
+  "start": 3.04,
+  "end": 3.76
+ },
+ {
+  "word": "not",
+  "start": 3.88,
+  "end": 4.0
+ },
+ {
+  "word": "three,",
+  "start": 4.08,
+  "end": 4.8
+ },
+ {
+  "word": "but",
+  "start": 4.88,
+  "end": 5.04
+ },
+ {
+  "word": "fourteen?",
+  "start": 5.2,
+  "end": 6.4
+ },
+ {
+  "word": "In",
+  "start": 6.48,
+  "end": 6.56
+ },
+ {
+  "word": "two",
+  "start": 6.6,
+  "end": 6.64
+ },
+ {
+  "word": "thousand",
+  "start": 6.72,
+  "end": 7.12
+ },
+ {
+  "word": "four,",
+  "start": 7.24,
+  "end": 7.68
+ },
+ {
+  "word": "we",
+  "start": 7.76,
+  "end": 7.84
+ },
+ {
+  "word": "found",
+  "start": 7.96,
+  "end": 8.08
+ },
+ {
+  "word": "out.",
+  "start": 8.16,
+  "end": 8.72
+ },
+ {
+  "word": "Off",
+  "start": 8.8,
+  "end": 8.96
+ },
+ {
+  "word": "Sumatra,",
+  "start": 9.04,
+  "end": 9.56
+ },
+ {
+  "word": "Indonesia,",
+  "start": 9.6,
+  "end": 10.48
+ },
+ {
+  "word": "the",
+  "start": 10.56,
+  "end": 10.64
+ },
+ {
+  "word": "seafloor",
+  "start": 10.72,
+  "end": 11.2
+ },
+ {
+  "word": "ripped",
+  "start": 11.36,
+  "end": 11.6
+ },
+ {
+  "word": "open",
+  "start": 11.68,
+  "end": 11.92
+ },
+ {
+  "word": "for",
+  "start": 12.0,
+  "end": 12.24
+ },
+ {
+  "word": "thirteen",
+  "start": 12.28,
+  "end": 12.64
+ },
+ {
+  "word": "hundred",
+  "start": 12.8,
+  "end": 13.04
+ },
+ {
+  "word": "kilometres.",
+  "start": 13.2,
+  "end": 14.08
+ },
+ {
+  "word": "A",
+  "start": 14.12,
+  "end": 14.16
+ },
+ {
+  "word": "magnitude",
+  "start": 14.24,
+  "end": 14.72
+ },
+ {
+  "word": "nine",
+  "start": 14.88,
+  "end": 15.04
+ },
+ {
+  "word": "point",
+  "start": 15.2,
+  "end": 15.44
+ },
+ {
+  "word": "one",
+  "start": 15.48,
+  "end": 15.52
+ },
+ {
+  "word": "quake",
+  "start": 15.68,
+  "end": 16.0
+ },
+ {
+  "word": "shoved",
+  "start": 16.16,
+  "end": 16.48
+ },
+ {
+  "word": "the",
+  "start": 16.56,
+  "end": 16.64
+ },
+ {
+  "word": "whole",
+  "start": 16.72,
+  "end": 16.96
+ },
+ {
+  "word": "ocean",
+  "start": 17.0,
+  "end": 17.28
+ },
+ {
+  "word": "upward.",
+  "start": 17.36,
+  "end": 18.0
+ },
+ {
+  "word": "In",
+  "start": 18.12,
+  "end": 18.24
+ },
+ {
+  "word": "deep",
+  "start": 18.36,
+  "end": 18.48
+ },
+ {
+  "word": "water",
+  "start": 18.56,
+  "end": 18.88
+ },
+ {
+  "word": "the",
+  "start": 18.96,
+  "end": 19.04
+ },
+ {
+  "word": "wave",
+  "start": 19.12,
+  "end": 19.36
+ },
+ {
+  "word": "raced",
+  "start": 19.4,
+  "end": 19.68
+ },
+ {
+  "word": "at",
+  "start": 19.8,
+  "end": 19.92
+ },
+ {
+  "word": "seven",
+  "start": 20.08,
+  "end": 20.24
+ },
+ {
+  "word": "hundred",
+  "start": 20.32,
+  "end": 20.56
+ },
+ {
+  "word": "kilometres",
+  "start": 20.72,
+  "end": 21.12
+ },
+ {
+  "word": "an",
+  "start": 21.2,
+  "end": 21.28
+ },
+ {
+  "word": "hour,",
+  "start": 21.4,
+  "end": 21.76
+ },
+ {
+  "word": "as",
+  "start": 21.84,
+  "end": 21.92
+ },
+ {
+  "word": "fast",
+  "start": 22.0,
+  "end": 22.24
+ },
+ {
+  "word": "as",
+  "start": 22.32,
+  "end": 22.4
+ },
+ {
+  "word": "a",
+  "start": 22.48,
+  "end": 22.56
+ },
+ {
+  "word": "jet.",
+  "start": 22.72,
+  "end": 23.28
+ },
+ {
+  "word": "Indonesia",
+  "start": 23.36,
+  "end": 23.92
+ },
+ {
+  "word": "was",
+  "start": 24.0,
+  "end": 24.08
+ },
+ {
+  "word": "hit",
+  "start": 24.2,
+  "end": 24.32
+ },
+ {
+  "word": "in",
+  "start": 24.4,
+  "end": 24.56
+ },
+ {
+  "word": "twenty",
+  "start": 24.72,
+  "end": 24.88
+ },
+ {
+  "word": "minutes.",
+  "start": 24.96,
+  "end": 25.68
+ },
+ {
+  "word": "Thailand",
+  "start": 25.72,
+  "end": 26.16
+ },
+ {
+  "word": "and",
+  "start": 26.2,
+  "end": 26.24
+ },
+ {
+  "word": "Sri",
+  "start": 26.32,
+  "end": 26.4
+ },
+ {
+  "word": "Lanka",
+  "start": 26.48,
+  "end": 26.88
+ },
+ {
+  "word": "within",
+  "start": 26.96,
+  "end": 27.2
+ },
+ {
+  "word": "two",
+  "start": 27.28,
+  "end": 27.44
+ },
+ {
+  "word": "hours,",
+  "start": 27.64,
+  "end": 28.08
+ },
+ {
+  "word": "then",
+  "start": 28.16,
+  "end": 28.48
+ },
+ {
+  "word": "India.",
+  "start": 28.68,
+  "end": 29.28
+ },
+ {
+  "word": "And",
+  "start": 29.32,
+  "end": 29.36
+ },
+ {
+  "word": "it",
+  "start": 29.44,
+  "end": 29.52
+ },
+ {
+  "word": "didn't",
+  "start": 29.6,
+  "end": 29.84
+ },
+ {
+  "word": "stop.",
+  "start": 30.0,
+  "end": 30.48
+ },
+ {
+  "word": "It",
+  "start": 30.56,
+  "end": 30.64
+ },
+ {
+  "word": "crossed",
+  "start": 30.72,
+  "end": 30.96
+ },
+ {
+  "word": "the",
+  "start": 31.04,
+  "end": 31.08
+ },
+ {
+  "word": "entire",
+  "start": 31.12,
+  "end": 31.6
+ },
+ {
+  "word": "ocean",
+  "start": 31.68,
+  "end": 32.0
+ },
+ {
+  "word": "and",
+  "start": 32.12,
+  "end": 32.24
+ },
+ {
+  "word": "slammed",
+  "start": 32.32,
+  "end": 32.72
+ },
+ {
+  "word": "into",
+  "start": 32.84,
+  "end": 32.96
+ },
+ {
+  "word": "Somalia,",
+  "start": 33.04,
+  "end": 33.68
+ },
+ {
+  "word": "in",
+  "start": 33.72,
+  "end": 33.76
+ },
+ {
+  "word": "Africa,",
+  "start": 33.84,
+  "end": 34.48
+ },
+ {
+  "word": "almost",
+  "start": 34.64,
+  "end": 34.8
+ },
+ {
+  "word": "five",
+  "start": 34.96,
+  "end": 35.12
+ },
+ {
+  "word": "thousand",
+  "start": 35.28,
+  "end": 35.6
+ },
+ {
+  "word": "kilometres",
+  "start": 35.76,
+  "end": 36.16
+ },
+ {
+  "word": "away.",
+  "start": 36.24,
+  "end": 36.96
+ },
+ {
+  "word": "Fourteen",
+  "start": 37.04,
+  "end": 37.52
+ },
+ {
+  "word": "countries",
+  "start": 37.6,
+  "end": 38.0
+ },
+ {
+  "word": "were",
+  "start": 38.08,
+  "end": 38.16
+ },
+ {
+  "word": "hit,",
+  "start": 38.28,
+  "end": 38.64
+ },
+ {
+  "word": "from",
+  "start": 38.72,
+  "end": 38.8
+ },
+ {
+  "word": "Indonesia",
+  "start": 38.88,
+  "end": 39.52
+ },
+ {
+  "word": "all",
+  "start": 39.6,
+  "end": 39.76
+ },
+ {
+  "word": "the",
+  "start": 39.84,
+  "end": 39.88
+ },
+ {
+  "word": "way",
+  "start": 39.92,
+  "end": 40.08
+ },
+ {
+  "word": "to",
+  "start": 40.16,
+  "end": 40.32
+ },
+ {
+  "word": "South",
+  "start": 40.44,
+  "end": 40.56
+ },
+ {
+  "word": "Africa,",
+  "start": 40.64,
+  "end": 41.28
+ },
+ {
+  "word": "and",
+  "start": 41.32,
+  "end": 41.36
+ },
+ {
+  "word": "about",
+  "start": 41.52,
+  "end": 41.68
+ },
+ {
+  "word": "two",
+  "start": 41.76,
+  "end": 41.92
+ },
+ {
+  "word": "hundred",
+  "start": 42.0,
+  "end": 42.24
+ },
+ {
+  "word": "and",
+  "start": 42.36,
+  "end": 42.48
+ },
+ {
+  "word": "thirty",
+  "start": 42.52,
+  "end": 42.8
+ },
+ {
+  "word": "thousand",
+  "start": 42.96,
+  "end": 43.36
+ },
+ {
+  "word": "people",
+  "start": 43.44,
+  "end": 43.76
+ },
+ {
+  "word": "lost",
+  "start": 43.84,
+  "end": 44.0
+ },
+ {
+  "word": "their",
+  "start": 44.08,
+  "end": 44.24
+ },
+ {
+  "word": "lives.",
+  "start": 44.28,
+  "end": 45.12
+ },
+ {
+  "word": "Why",
+  "start": 45.2,
+  "end": 45.28
+ },
+ {
+  "word": "so",
+  "start": 45.36,
+  "end": 45.52
+ },
+ {
+  "word": "deadly?",
+  "start": 45.6,
+  "end": 46.4
+ },
+ {
+  "word": "Out",
+  "start": 46.52,
+  "end": 46.64
+ },
+ {
+  "word": "at",
+  "start": 46.72,
+  "end": 46.8
+ },
+ {
+  "word": "sea",
+  "start": 46.88,
+  "end": 47.12
+ },
+ {
+  "word": "the",
+  "start": 47.2,
+  "end": 47.28
+ },
+ {
+  "word": "wave",
+  "start": 47.4,
+  "end": 47.52
+ },
+ {
+  "word": "was",
+  "start": 47.6,
+  "end": 47.68
+ },
+ {
+  "word": "under",
+  "start": 47.76,
+  "end": 47.92
+ },
+ {
+  "word": "a",
+  "start": 48.0,
+  "end": 48.08
+ },
+ {
+  "word": "metre",
+  "start": 48.2,
+  "end": 48.4
+ },
+ {
+  "word": "tall.",
+  "start": 48.48,
+  "end": 49.04
+ },
+ {
+  "word": "Ships",
+  "start": 49.08,
+  "end": 49.44
+ },
+ {
+  "word": "barely",
+  "start": 49.52,
+  "end": 49.76
+ },
+ {
+  "word": "noticed.",
+  "start": 50.0,
+  "end": 50.56
+ },
+ {
+  "word": "But",
+  "start": 50.64,
+  "end": 50.72
+ },
+ {
+  "word": "near",
+  "start": 50.8,
+  "end": 51.04
+ },
+ {
+  "word": "shore",
+  "start": 51.12,
+  "end": 51.36
+ },
+ {
+  "word": "it",
+  "start": 51.44,
+  "end": 51.6
+ },
+ {
+  "word": "slowed",
+  "start": 51.68,
+  "end": 52.08
+ },
+ {
+  "word": "and",
+  "start": 52.2,
+  "end": 52.32
+ },
+ {
+  "word": "piled",
+  "start": 52.36,
+  "end": 52.64
+ },
+ {
+  "word": "up,",
+  "start": 52.72,
+  "end": 53.12
+ },
+ {
+  "word": "as",
+  "start": 53.2,
+  "end": 53.28
+ },
+ {
+  "word": "high",
+  "start": 53.36,
+  "end": 53.44
+ },
+ {
+  "word": "as",
+  "start": 53.52,
+  "end": 53.68
+ },
+ {
+  "word": "thirty",
+  "start": 53.76,
+  "end": 54.08
+ },
+ {
+  "word": "metres",
+  "start": 54.16,
+  "end": 54.48
+ },
+ {
+  "word": "in",
+  "start": 54.56,
+  "end": 54.64
+ },
+ {
+  "word": "Aceh.",
+  "start": 54.72,
+  "end": 55.36
+ },
+ {
+  "word": "And",
+  "start": 55.4,
+  "end": 55.44
+ },
+ {
+  "word": "there",
+  "start": 55.48,
+  "end": 55.52
+ },
+ {
+  "word": "was",
+  "start": 55.6,
+  "end": 55.76
+ },
+ {
+  "word": "no",
+  "start": 55.88,
+  "end": 56.0
+ },
+ {
+  "word": "warning",
+  "start": 56.16,
+  "end": 56.32
+ },
+ {
+  "word": "system.",
+  "start": 56.4,
+  "end": 57.2
+ },
+ {
+  "word": "Today,",
+  "start": 57.4,
+  "end": 57.76
+ },
+ {
+  "word": "seafloor",
+  "start": 57.84,
+  "end": 58.24
+ },
+ {
+  "word": "sensors",
+  "start": 58.32,
+  "end": 58.72
+ },
+ {
+  "word": "and",
+  "start": 58.8,
+  "end": 58.88
+ },
+ {
+  "word": "buoys",
+  "start": 58.96,
+  "end": 59.36
+ },
+ {
+  "word": "guard",
+  "start": 59.48,
+  "end": 59.6
+ },
+ {
+  "word": "the",
+  "start": 59.72,
+  "end": 59.84
+ },
+ {
+  "word": "whole",
+  "start": 59.96,
+  "end": 60.08
+ },
+ {
+  "word": "Indian",
+  "start": 60.24,
+  "end": 60.4
+ },
+ {
+  "word": "Ocean,",
+  "start": 60.48,
+  "end": 60.96
+ },
+ {
+  "word": "so",
+  "start": 61.04,
+  "end": 61.2
+ },
+ {
+  "word": "warnings",
+  "start": 61.4,
+  "end": 61.6
+ },
+ {
+  "word": "go",
+  "start": 61.68,
+  "end": 61.76
+ },
+ {
+  "word": "out",
+  "start": 61.84,
+  "end": 61.92
+ },
+ {
+  "word": "within",
+  "start": 62.08,
+  "end": 62.24
+ },
+ {
+  "word": "minutes.",
+  "start": 62.32,
+  "end": 63.12
+ },
+ {
+  "word": "Could",
+  "start": 63.16,
+  "end": 63.2
+ },
+ {
+  "word": "it",
+  "start": 63.28,
+  "end": 63.36
+ },
+ {
+  "word": "happen",
+  "start": 63.4,
+  "end": 63.6
+ },
+ {
+  "word": "again?",
+  "start": 63.8,
+  "end": 64.4
+ },
+ {
+  "word": "Off",
+  "start": 64.48,
+  "end": 64.64
+ },
+ {
+  "word": "North",
+  "start": 64.72,
+  "end": 64.88
+ },
+ {
+  "word": "America",
+  "start": 64.96,
+  "end": 65.44
+ },
+ {
+  "word": "lies",
+  "start": 65.52,
+  "end": 65.76
+ },
+ {
+  "word": "the",
+  "start": 65.84,
+  "end": 65.92
+ },
+ {
+  "word": "Cascadia",
+  "start": 66.027,
+  "end": 66.56
+ },
+ {
+  "word": "fault.",
+  "start": 66.64,
+  "end": 67.2
+ },
+ {
+  "word": "In",
+  "start": 67.28,
+  "end": 67.44
+ },
+ {
+  "word": "seventeen",
+  "start": 67.48,
+  "end": 67.92
+ },
+ {
+  "word": "hundred,",
+  "start": 67.96,
+  "end": 68.4
+ },
+ {
+  "word": "its",
+  "start": 68.52,
+  "end": 68.64
+ },
+ {
+  "word": "tsunami",
+  "start": 68.68,
+  "end": 69.04
+ },
+ {
+  "word": "hit",
+  "start": 69.12,
+  "end": 69.36
+ },
+ {
+  "word": "what's",
+  "start": 69.44,
+  "end": 69.6
+ },
+ {
+  "word": "now",
+  "start": 69.68,
+  "end": 69.84
+ },
+ {
+  "word": "Canada,",
+  "start": 69.92,
+  "end": 70.48
+ },
+ {
+  "word": "the",
+  "start": 70.52,
+  "end": 70.56
+ },
+ {
+  "word": "United",
+  "start": 70.76,
+  "end": 70.96
+ },
+ {
+  "word": "States,",
+  "start": 71.04,
+  "end": 71.52
+ },
+ {
+  "word": "and",
+  "start": 71.56,
+  "end": 71.6
+ },
+ {
+  "word": "even",
+  "start": 71.68,
+  "end": 71.84
+ },
+ {
+  "word": "Japan,",
+  "start": 71.92,
+  "end": 72.56
+ },
+ {
+  "word": "ten",
+  "start": 72.64,
+  "end": 72.72
+ },
+ {
+  "word": "hours",
+  "start": 72.8,
+  "end": 73.04
+ },
+ {
+  "word": "later.",
+  "start": 73.24,
+  "end": 73.84
+ },
+ {
+  "word": "Experts",
+  "start": 74.08,
+  "end": 74.32
+ },
+ {
+  "word": "say",
+  "start": 74.4,
+  "end": 74.56
+ },
+ {
+  "word": "it's",
+  "start": 74.72,
+  "end": 74.88
+ },
+ {
+  "word": "not",
+  "start": 75.0,
+  "end": 75.12
+ },
+ {
+  "word": "if,",
+  "start": 75.28,
+  "end": 75.76
+ },
+ {
+  "word": "but",
+  "start": 75.88,
+  "end": 76.0
+ },
+ {
+  "word": "when.",
+  "start": 76.08,
+  "end": 76.64
+ }
+]

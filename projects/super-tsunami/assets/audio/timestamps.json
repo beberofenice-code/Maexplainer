@@ -1,0 +1,1578 @@
+{
+ "fps": 30,
+ "total_s": 77.574,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 8.98,
+   "vo_start": 0.3,
+   "vo_end": 9.02
+  },
+  {
+   "id": "quake",
+   "start": 8.98,
+   "end": 18.3,
+   "vo_start": 9.1,
+   "vo_end": 18.3
+  },
+  {
+   "id": "race",
+   "start": 18.3,
+   "end": 29.5,
+   "vo_start": 18.42,
+   "vo_end": 29.58
+  },
+  {
+   "id": "reach",
+   "start": 29.5,
+   "end": 37.22,
+   "vo_start": 29.62,
+   "vo_end": 37.26
+  },
+  {
+   "id": "toll",
+   "start": 37.22,
+   "end": 45.38,
+   "vo_start": 37.34,
+   "vo_end": 45.42
+  },
+  {
+   "id": "why",
+   "start": 45.38,
+   "end": 57.58,
+   "vo_start": 45.5,
+   "vo_end": 57.5
+  },
+  {
+   "id": "today",
+   "start": 57.58,
+   "end": 63.34,
+   "vo_start": 57.7,
+   "vo_end": 63.42
+  },
+  {
+   "id": "next",
+   "start": 63.34,
+   "end": 77.574,
+   "vo_start": 63.46,
+   "vo_end": 76.94
+  }
+ ],
+ "words": [
+  {
+   "word": "What",
+   "start": 0.3,
+   "end": 0.54,
+   "scene": "hook"
+  },
+  {
+   "word": "happens",
+   "start": 0.62,
+   "end": 1.02,
+   "scene": "hook"
+  },
+  {
+   "word": "when",
+   "start": 1.1,
+   "end": 1.18,
+   "scene": "hook"
+  },
+  {
+   "word": "one",
+   "start": 1.34,
+   "end": 1.5,
+   "scene": "hook"
+  },
+  {
+   "word": "super",
+   "start": 1.66,
+   "end": 1.9,
+   "scene": "hook"
+  },
+  {
+   "word": "tsunami",
+   "start": 1.98,
+   "end": 2.38,
+   "scene": "hook"
+  },
+  {
+   "word": "hits",
+   "start": 2.46,
+   "end": 2.7,
+   "scene": "hook"
+  },
+  {
+   "word": "not",
+   "start": 2.78,
+   "end": 2.94,
+   "scene": "hook"
+  },
+  {
+   "word": "one",
+   "start": 3.1,
+   "end": 3.26,
+   "scene": "hook"
+  },
+  {
+   "word": "country,",
+   "start": 3.34,
+   "end": 4.06,
+   "scene": "hook"
+  },
+  {
+   "word": "not",
+   "start": 4.18,
+   "end": 4.3,
+   "scene": "hook"
+  },
+  {
+   "word": "three,",
+   "start": 4.38,
+   "end": 5.1,
+   "scene": "hook"
+  },
+  {
+   "word": "but",
+   "start": 5.18,
+   "end": 5.34,
+   "scene": "hook"
+  },
+  {
+   "word": "fourteen?",
+   "start": 5.5,
+   "end": 6.7,
+   "scene": "hook"
+  },
+  {
+   "word": "In",
+   "start": 6.78,
+   "end": 6.86,
+   "scene": "hook"
+  },
+  {
+   "word": "two",
+   "start": 6.9,
+   "end": 6.94,
+   "scene": "hook"
+  },
+  {
+   "word": "thousand",
+   "start": 7.02,
+   "end": 7.42,
+   "scene": "hook"
+  },
+  {
+   "word": "four,",
+   "start": 7.54,
+   "end": 7.98,
+   "scene": "hook"
+  },
+  {
+   "word": "we",
+   "start": 8.06,
+   "end": 8.14,
+   "scene": "hook"
+  },
+  {
+   "word": "found",
+   "start": 8.26,
+   "end": 8.38,
+   "scene": "hook"
+  },
+  {
+   "word": "out.",
+   "start": 8.46,
+   "end": 9.02,
+   "scene": "hook"
+  },
+  {
+   "word": "Off",
+   "start": 9.1,
+   "end": 9.26,
+   "scene": "quake"
+  },
+  {
+   "word": "Sumatra,",
+   "start": 9.34,
+   "end": 9.86,
+   "scene": "quake"
+  },
+  {
+   "word": "Indonesia,",
+   "start": 9.9,
+   "end": 10.78,
+   "scene": "quake"
+  },
+  {
+   "word": "the",
+   "start": 10.86,
+   "end": 10.94,
+   "scene": "quake"
+  },
+  {
+   "word": "seafloor",
+   "start": 11.02,
+   "end": 11.5,
+   "scene": "quake"
+  },
+  {
+   "word": "ripped",
+   "start": 11.66,
+   "end": 11.9,
+   "scene": "quake"
+  },
+  {
+   "word": "open",
+   "start": 11.98,
+   "end": 12.22,
+   "scene": "quake"
+  },
+  {
+   "word": "for",
+   "start": 12.3,
+   "end": 12.54,
+   "scene": "quake"
+  },
+  {
+   "word": "thirteen",
+   "start": 12.58,
+   "end": 12.94,
+   "scene": "quake"
+  },
+  {
+   "word": "hundred",
+   "start": 13.1,
+   "end": 13.34,
+   "scene": "quake"
+  },
+  {
+   "word": "kilometres.",
+   "start": 13.5,
+   "end": 14.38,
+   "scene": "quake"
+  },
+  {
+   "word": "A",
+   "start": 14.42,
+   "end": 14.46,
+   "scene": "quake"
+  },
+  {
+   "word": "magnitude",
+   "start": 14.54,
+   "end": 15.02,
+   "scene": "quake"
+  },
+  {
+   "word": "nine",
+   "start": 15.18,
+   "end": 15.34,
+   "scene": "quake"
+  },
+  {
+   "word": "point",
+   "start": 15.5,
+   "end": 15.74,
+   "scene": "quake"
+  },
+  {
+   "word": "one",
+   "start": 15.78,
+   "end": 15.82,
+   "scene": "quake"
+  },
+  {
+   "word": "quake",
+   "start": 15.98,
+   "end": 16.3,
+   "scene": "quake"
+  },
+  {
+   "word": "shoved",
+   "start": 16.46,
+   "end": 16.78,
+   "scene": "quake"
+  },
+  {
+   "word": "the",
+   "start": 16.86,
+   "end": 16.94,
+   "scene": "quake"
+  },
+  {
+   "word": "whole",
+   "start": 17.02,
+   "end": 17.26,
+   "scene": "quake"
+  },
+  {
+   "word": "ocean",
+   "start": 17.3,
+   "end": 17.58,
+   "scene": "quake"
+  },
+  {
+   "word": "upward.",
+   "start": 17.66,
+   "end": 18.3,
+   "scene": "quake"
+  },
+  {
+   "word": "In",
+   "start": 18.42,
+   "end": 18.54,
+   "scene": "race"
+  },
+  {
+   "word": "deep",
+   "start": 18.66,
+   "end": 18.78,
+   "scene": "race"
+  },
+  {
+   "word": "water",
+   "start": 18.86,
+   "end": 19.18,
+   "scene": "race"
+  },
+  {
+   "word": "the",
+   "start": 19.26,
+   "end": 19.34,
+   "scene": "race"
+  },
+  {
+   "word": "wave",
+   "start": 19.42,
+   "end": 19.66,
+   "scene": "race"
+  },
+  {
+   "word": "raced",
+   "start": 19.7,
+   "end": 19.98,
+   "scene": "race"
+  },
+  {
+   "word": "at",
+   "start": 20.1,
+   "end": 20.22,
+   "scene": "race"
+  },
+  {
+   "word": "seven",
+   "start": 20.38,
+   "end": 20.54,
+   "scene": "race"
+  },
+  {
+   "word": "hundred",
+   "start": 20.62,
+   "end": 20.86,
+   "scene": "race"
+  },
+  {
+   "word": "kilometres",
+   "start": 21.02,
+   "end": 21.42,
+   "scene": "race"
+  },
+  {
+   "word": "an",
+   "start": 21.5,
+   "end": 21.58,
+   "scene": "race"
+  },
+  {
+   "word": "hour,",
+   "start": 21.7,
+   "end": 22.06,
+   "scene": "race"
+  },
+  {
+   "word": "as",
+   "start": 22.14,
+   "end": 22.22,
+   "scene": "race"
+  },
+  {
+   "word": "fast",
+   "start": 22.3,
+   "end": 22.54,
+   "scene": "race"
+  },
+  {
+   "word": "as",
+   "start": 22.62,
+   "end": 22.7,
+   "scene": "race"
+  },
+  {
+   "word": "a",
+   "start": 22.78,
+   "end": 22.86,
+   "scene": "race"
+  },
+  {
+   "word": "jet.",
+   "start": 23.02,
+   "end": 23.58,
+   "scene": "race"
+  },
+  {
+   "word": "Indonesia",
+   "start": 23.66,
+   "end": 24.22,
+   "scene": "race"
+  },
+  {
+   "word": "was",
+   "start": 24.3,
+   "end": 24.38,
+   "scene": "race"
+  },
+  {
+   "word": "hit",
+   "start": 24.5,
+   "end": 24.62,
+   "scene": "race"
+  },
+  {
+   "word": "in",
+   "start": 24.7,
+   "end": 24.86,
+   "scene": "race"
+  },
+  {
+   "word": "twenty",
+   "start": 25.02,
+   "end": 25.18,
+   "scene": "race"
+  },
+  {
+   "word": "minutes.",
+   "start": 25.26,
+   "end": 25.98,
+   "scene": "race"
+  },
+  {
+   "word": "Thailand",
+   "start": 26.02,
+   "end": 26.46,
+   "scene": "race"
+  },
+  {
+   "word": "and",
+   "start": 26.5,
+   "end": 26.54,
+   "scene": "race"
+  },
+  {
+   "word": "Sri",
+   "start": 26.62,
+   "end": 26.7,
+   "scene": "race"
+  },
+  {
+   "word": "Lanka",
+   "start": 26.78,
+   "end": 27.18,
+   "scene": "race"
+  },
+  {
+   "word": "within",
+   "start": 27.26,
+   "end": 27.5,
+   "scene": "race"
+  },
+  {
+   "word": "two",
+   "start": 27.58,
+   "end": 27.74,
+   "scene": "race"
+  },
+  {
+   "word": "hours,",
+   "start": 27.94,
+   "end": 28.38,
+   "scene": "race"
+  },
+  {
+   "word": "then",
+   "start": 28.46,
+   "end": 28.78,
+   "scene": "race"
+  },
+  {
+   "word": "India.",
+   "start": 28.98,
+   "end": 29.58,
+   "scene": "race"
+  },
+  {
+   "word": "And",
+   "start": 29.62,
+   "end": 29.66,
+   "scene": "reach"
+  },
+  {
+   "word": "it",
+   "start": 29.74,
+   "end": 29.82,
+   "scene": "reach"
+  },
+  {
+   "word": "didn't",
+   "start": 29.9,
+   "end": 30.14,
+   "scene": "reach"
+  },
+  {
+   "word": "stop.",
+   "start": 30.3,
+   "end": 30.78,
+   "scene": "reach"
+  },
+  {
+   "word": "It",
+   "start": 30.86,
+   "end": 30.94,
+   "scene": "reach"
+  },
+  {
+   "word": "crossed",
+   "start": 31.02,
+   "end": 31.26,
+   "scene": "reach"
+  },
+  {
+   "word": "the",
+   "start": 31.34,
+   "end": 31.38,
+   "scene": "reach"
+  },
+  {
+   "word": "entire",
+   "start": 31.42,
+   "end": 31.9,
+   "scene": "reach"
+  },
+  {
+   "word": "ocean",
+   "start": 31.98,
+   "end": 32.3,
+   "scene": "reach"
+  },
+  {
+   "word": "and",
+   "start": 32.42,
+   "end": 32.54,
+   "scene": "reach"
+  },
+  {
+   "word": "slammed",
+   "start": 32.62,
+   "end": 33.02,
+   "scene": "reach"
+  },
+  {
+   "word": "into",
+   "start": 33.14,
+   "end": 33.26,
+   "scene": "reach"
+  },
+  {
+   "word": "Somalia,",
+   "start": 33.34,
+   "end": 33.98,
+   "scene": "reach"
+  },
+  {
+   "word": "in",
+   "start": 34.02,
+   "end": 34.06,
+   "scene": "reach"
+  },
+  {
+   "word": "Africa,",
+   "start": 34.14,
+   "end": 34.78,
+   "scene": "reach"
+  },
+  {
+   "word": "almost",
+   "start": 34.94,
+   "end": 35.1,
+   "scene": "reach"
+  },
+  {
+   "word": "five",
+   "start": 35.26,
+   "end": 35.42,
+   "scene": "reach"
+  },
+  {
+   "word": "thousand",
+   "start": 35.58,
+   "end": 35.9,
+   "scene": "reach"
+  },
+  {
+   "word": "kilometres",
+   "start": 36.06,
+   "end": 36.46,
+   "scene": "reach"
+  },
+  {
+   "word": "away.",
+   "start": 36.54,
+   "end": 37.26,
+   "scene": "reach"
+  },
+  {
+   "word": "Fourteen",
+   "start": 37.34,
+   "end": 37.82,
+   "scene": "toll"
+  },
+  {
+   "word": "countries",
+   "start": 37.9,
+   "end": 38.3,
+   "scene": "toll"
+  },
+  {
+   "word": "were",
+   "start": 38.38,
+   "end": 38.46,
+   "scene": "toll"
+  },
+  {
+   "word": "hit,",
+   "start": 38.58,
+   "end": 38.94,
+   "scene": "toll"
+  },
+  {
+   "word": "from",
+   "start": 39.02,
+   "end": 39.1,
+   "scene": "toll"
+  },
+  {
+   "word": "Indonesia",
+   "start": 39.18,
+   "end": 39.82,
+   "scene": "toll"
+  },
+  {
+   "word": "all",
+   "start": 39.9,
+   "end": 40.06,
+   "scene": "toll"
+  },
+  {
+   "word": "the",
+   "start": 40.14,
+   "end": 40.18,
+   "scene": "toll"
+  },
+  {
+   "word": "way",
+   "start": 40.22,
+   "end": 40.38,
+   "scene": "toll"
+  },
+  {
+   "word": "to",
+   "start": 40.46,
+   "end": 40.62,
+   "scene": "toll"
+  },
+  {
+   "word": "South",
+   "start": 40.74,
+   "end": 40.86,
+   "scene": "toll"
+  },
+  {
+   "word": "Africa,",
+   "start": 40.94,
+   "end": 41.58,
+   "scene": "toll"
+  },
+  {
+   "word": "and",
+   "start": 41.62,
+   "end": 41.66,
+   "scene": "toll"
+  },
+  {
+   "word": "about",
+   "start": 41.82,
+   "end": 41.98,
+   "scene": "toll"
+  },
+  {
+   "word": "two",
+   "start": 42.06,
+   "end": 42.22,
+   "scene": "toll"
+  },
+  {
+   "word": "hundred",
+   "start": 42.3,
+   "end": 42.54,
+   "scene": "toll"
+  },
+  {
+   "word": "and",
+   "start": 42.66,
+   "end": 42.78,
+   "scene": "toll"
+  },
+  {
+   "word": "thirty",
+   "start": 42.82,
+   "end": 43.1,
+   "scene": "toll"
+  },
+  {
+   "word": "thousand",
+   "start": 43.26,
+   "end": 43.66,
+   "scene": "toll"
+  },
+  {
+   "word": "people",
+   "start": 43.74,
+   "end": 44.06,
+   "scene": "toll"
+  },
+  {
+   "word": "lost",
+   "start": 44.14,
+   "end": 44.3,
+   "scene": "toll"
+  },
+  {
+   "word": "their",
+   "start": 44.38,
+   "end": 44.54,
+   "scene": "toll"
+  },
+  {
+   "word": "lives.",
+   "start": 44.58,
+   "end": 45.42,
+   "scene": "toll"
+  },
+  {
+   "word": "Why",
+   "start": 45.5,
+   "end": 45.58,
+   "scene": "why"
+  },
+  {
+   "word": "so",
+   "start": 45.66,
+   "end": 45.82,
+   "scene": "why"
+  },
+  {
+   "word": "deadly?",
+   "start": 45.9,
+   "end": 46.7,
+   "scene": "why"
+  },
+  {
+   "word": "Out",
+   "start": 46.82,
+   "end": 46.94,
+   "scene": "why"
+  },
+  {
+   "word": "at",
+   "start": 47.02,
+   "end": 47.1,
+   "scene": "why"
+  },
+  {
+   "word": "sea",
+   "start": 47.18,
+   "end": 47.42,
+   "scene": "why"
+  },
+  {
+   "word": "the",
+   "start": 47.5,
+   "end": 47.58,
+   "scene": "why"
+  },
+  {
+   "word": "wave",
+   "start": 47.7,
+   "end": 47.82,
+   "scene": "why"
+  },
+  {
+   "word": "was",
+   "start": 47.9,
+   "end": 47.98,
+   "scene": "why"
+  },
+  {
+   "word": "under",
+   "start": 48.06,
+   "end": 48.22,
+   "scene": "why"
+  },
+  {
+   "word": "a",
+   "start": 48.3,
+   "end": 48.38,
+   "scene": "why"
+  },
+  {
+   "word": "metre",
+   "start": 48.5,
+   "end": 48.7,
+   "scene": "why"
+  },
+  {
+   "word": "tall.",
+   "start": 48.78,
+   "end": 49.34,
+   "scene": "why"
+  },
+  {
+   "word": "Ships",
+   "start": 49.38,
+   "end": 49.74,
+   "scene": "why"
+  },
+  {
+   "word": "barely",
+   "start": 49.82,
+   "end": 50.06,
+   "scene": "why"
+  },
+  {
+   "word": "noticed.",
+   "start": 50.3,
+   "end": 50.86,
+   "scene": "why"
+  },
+  {
+   "word": "But",
+   "start": 50.94,
+   "end": 51.02,
+   "scene": "why"
+  },
+  {
+   "word": "near",
+   "start": 51.1,
+   "end": 51.34,
+   "scene": "why"
+  },
+  {
+   "word": "shore",
+   "start": 51.42,
+   "end": 51.66,
+   "scene": "why"
+  },
+  {
+   "word": "it",
+   "start": 51.74,
+   "end": 51.9,
+   "scene": "why"
+  },
+  {
+   "word": "slowed",
+   "start": 51.98,
+   "end": 52.38,
+   "scene": "why"
+  },
+  {
+   "word": "and",
+   "start": 52.5,
+   "end": 52.62,
+   "scene": "why"
+  },
+  {
+   "word": "piled",
+   "start": 52.66,
+   "end": 52.94,
+   "scene": "why"
+  },
+  {
+   "word": "up,",
+   "start": 53.02,
+   "end": 53.42,
+   "scene": "why"
+  },
+  {
+   "word": "as",
+   "start": 53.5,
+   "end": 53.58,
+   "scene": "why"
+  },
+  {
+   "word": "high",
+   "start": 53.66,
+   "end": 53.74,
+   "scene": "why"
+  },
+  {
+   "word": "as",
+   "start": 53.82,
+   "end": 53.98,
+   "scene": "why"
+  },
+  {
+   "word": "thirty",
+   "start": 54.06,
+   "end": 54.38,
+   "scene": "why"
+  },
+  {
+   "word": "metres",
+   "start": 54.46,
+   "end": 54.78,
+   "scene": "why"
+  },
+  {
+   "word": "in",
+   "start": 54.86,
+   "end": 54.94,
+   "scene": "why"
+  },
+  {
+   "word": "Aceh.",
+   "start": 55.02,
+   "end": 55.66,
+   "scene": "why"
+  },
+  {
+   "word": "And",
+   "start": 55.7,
+   "end": 55.74,
+   "scene": "why"
+  },
+  {
+   "word": "there",
+   "start": 55.78,
+   "end": 55.82,
+   "scene": "why"
+  },
+  {
+   "word": "was",
+   "start": 55.9,
+   "end": 56.06,
+   "scene": "why"
+  },
+  {
+   "word": "no",
+   "start": 56.18,
+   "end": 56.3,
+   "scene": "why"
+  },
+  {
+   "word": "warning",
+   "start": 56.46,
+   "end": 56.62,
+   "scene": "why"
+  },
+  {
+   "word": "system.",
+   "start": 56.7,
+   "end": 57.5,
+   "scene": "why"
+  },
+  {
+   "word": "Today,",
+   "start": 57.7,
+   "end": 58.06,
+   "scene": "today"
+  },
+  {
+   "word": "seafloor",
+   "start": 58.14,
+   "end": 58.54,
+   "scene": "today"
+  },
+  {
+   "word": "sensors",
+   "start": 58.62,
+   "end": 59.02,
+   "scene": "today"
+  },
+  {
+   "word": "and",
+   "start": 59.1,
+   "end": 59.18,
+   "scene": "today"
+  },
+  {
+   "word": "buoys",
+   "start": 59.26,
+   "end": 59.66,
+   "scene": "today"
+  },
+  {
+   "word": "guard",
+   "start": 59.78,
+   "end": 59.9,
+   "scene": "today"
+  },
+  {
+   "word": "the",
+   "start": 60.02,
+   "end": 60.14,
+   "scene": "today"
+  },
+  {
+   "word": "whole",
+   "start": 60.26,
+   "end": 60.38,
+   "scene": "today"
+  },
+  {
+   "word": "Indian",
+   "start": 60.54,
+   "end": 60.7,
+   "scene": "today"
+  },
+  {
+   "word": "Ocean,",
+   "start": 60.78,
+   "end": 61.26,
+   "scene": "today"
+  },
+  {
+   "word": "so",
+   "start": 61.34,
+   "end": 61.5,
+   "scene": "today"
+  },
+  {
+   "word": "warnings",
+   "start": 61.7,
+   "end": 61.9,
+   "scene": "today"
+  },
+  {
+   "word": "go",
+   "start": 61.98,
+   "end": 62.06,
+   "scene": "today"
+  },
+  {
+   "word": "out",
+   "start": 62.14,
+   "end": 62.22,
+   "scene": "today"
+  },
+  {
+   "word": "within",
+   "start": 62.38,
+   "end": 62.54,
+   "scene": "today"
+  },
+  {
+   "word": "minutes.",
+   "start": 62.62,
+   "end": 63.42,
+   "scene": "today"
+  },
+  {
+   "word": "Could",
+   "start": 63.46,
+   "end": 63.5,
+   "scene": "next"
+  },
+  {
+   "word": "it",
+   "start": 63.58,
+   "end": 63.66,
+   "scene": "next"
+  },
+  {
+   "word": "happen",
+   "start": 63.7,
+   "end": 63.9,
+   "scene": "next"
+  },
+  {
+   "word": "again?",
+   "start": 64.1,
+   "end": 64.7,
+   "scene": "next"
+  },
+  {
+   "word": "Off",
+   "start": 64.78,
+   "end": 64.94,
+   "scene": "next"
+  },
+  {
+   "word": "North",
+   "start": 65.02,
+   "end": 65.18,
+   "scene": "next"
+  },
+  {
+   "word": "America",
+   "start": 65.26,
+   "end": 65.74,
+   "scene": "next"
+  },
+  {
+   "word": "lies",
+   "start": 65.82,
+   "end": 66.06,
+   "scene": "next"
+  },
+  {
+   "word": "the",
+   "start": 66.14,
+   "end": 66.22,
+   "scene": "next"
+  },
+  {
+   "word": "Cascadia",
+   "start": 66.327,
+   "end": 66.86,
+   "scene": "next"
+  },
+  {
+   "word": "fault.",
+   "start": 66.94,
+   "end": 67.5,
+   "scene": "next"
+  },
+  {
+   "word": "In",
+   "start": 67.58,
+   "end": 67.74,
+   "scene": "next"
+  },
+  {
+   "word": "seventeen",
+   "start": 67.78,
+   "end": 68.22,
+   "scene": "next"
+  },
+  {
+   "word": "hundred,",
+   "start": 68.26,
+   "end": 68.7,
+   "scene": "next"
+  },
+  {
+   "word": "its",
+   "start": 68.82,
+   "end": 68.94,
+   "scene": "next"
+  },
+  {
+   "word": "tsunami",
+   "start": 68.98,
+   "end": 69.34,
+   "scene": "next"
+  },
+  {
+   "word": "hit",
+   "start": 69.42,
+   "end": 69.66,
+   "scene": "next"
+  },
+  {
+   "word": "what's",
+   "start": 69.74,
+   "end": 69.9,
+   "scene": "next"
+  },
+  {
+   "word": "now",
+   "start": 69.98,
+   "end": 70.14,
+   "scene": "next"
+  },
+  {
+   "word": "Canada,",
+   "start": 70.22,
+   "end": 70.78,
+   "scene": "next"
+  },
+  {
+   "word": "the",
+   "start": 70.82,
+   "end": 70.86,
+   "scene": "next"
+  },
+  {
+   "word": "United",
+   "start": 71.06,
+   "end": 71.26,
+   "scene": "next"
+  },
+  {
+   "word": "States,",
+   "start": 71.34,
+   "end": 71.82,
+   "scene": "next"
+  },
+  {
+   "word": "and",
+   "start": 71.86,
+   "end": 71.9,
+   "scene": "next"
+  },
+  {
+   "word": "even",
+   "start": 71.98,
+   "end": 72.14,
+   "scene": "next"
+  },
+  {
+   "word": "Japan,",
+   "start": 72.22,
+   "end": 72.86,
+   "scene": "next"
+  },
+  {
+   "word": "ten",
+   "start": 72.94,
+   "end": 73.02,
+   "scene": "next"
+  },
+  {
+   "word": "hours",
+   "start": 73.1,
+   "end": 73.34,
+   "scene": "next"
+  },
+  {
+   "word": "later.",
+   "start": 73.54,
+   "end": 74.14,
+   "scene": "next"
+  },
+  {
+   "word": "Experts",
+   "start": 74.38,
+   "end": 74.62,
+   "scene": "next"
+  },
+  {
+   "word": "say",
+   "start": 74.7,
+   "end": 74.86,
+   "scene": "next"
+  },
+  {
+   "word": "it's",
+   "start": 75.02,
+   "end": 75.18,
+   "scene": "next"
+  },
+  {
+   "word": "not",
+   "start": 75.3,
+   "end": 75.42,
+   "scene": "next"
+  },
+  {
+   "word": "if,",
+   "start": 75.58,
+   "end": 76.06,
+   "scene": "next"
+  },
+  {
+   "word": "but",
+   "start": 76.18,
+   "end": 76.3,
+   "scene": "next"
+  },
+  {
+   "word": "when.",
+   "start": 76.38,
+   "end": 76.94,
+   "scene": "next"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -3,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 0.3,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "TsunamiWave"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 6.9,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 8.98,
+   "gain_db": -4.0,
+   "scene": "quake",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 9.34,
+   "gain_db": -6.0,
+   "scene": "quake",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 11.66,
+   "gain_db": -6.0,
+   "scene": "quake",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "paper_slide",
+   "t": 12.58,
+   "gain_db": -6.0,
+   "scene": "quake",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 14.54,
+   "gain_db": -6.0,
+   "scene": "quake",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 16.46,
+   "gain_db": -6.0,
+   "scene": "quake",
+   "source": "TsunamiWave"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 18.3,
+   "gain_db": -4.0,
+   "scene": "race",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 23.66,
+   "gain_db": -6.0,
+   "scene": "race",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 26.02,
+   "gain_db": -6.0,
+   "scene": "race",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 26.78,
+   "gain_db": -6.0,
+   "scene": "race",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 28.98,
+   "gain_db": -6.0,
+   "scene": "race",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 29.5,
+   "gain_db": -4.0,
+   "scene": "reach",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 33.34,
+   "gain_db": -6.0,
+   "scene": "reach",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "paper_slide",
+   "t": 35.26,
+   "gain_db": -6.0,
+   "scene": "reach",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 37.22,
+   "gain_db": -4.0,
+   "scene": "toll",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 37.34,
+   "gain_db": -6.0,
+   "scene": "toll",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 41.82,
+   "gain_db": -6.0,
+   "scene": "toll",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 45.38,
+   "gain_db": -4.0,
+   "scene": "why",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 45.5,
+   "gain_db": -6.0,
+   "scene": "why",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 48.06,
+   "gain_db": -6.0,
+   "scene": "why",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 49.38,
+   "gain_db": -6.0,
+   "scene": "why",
+   "source": "Label"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 54.06,
+   "gain_db": -6.0,
+   "scene": "why",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 55.02,
+   "gain_db": -6.0,
+   "scene": "why",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 56.46,
+   "gain_db": -6.0,
+   "scene": "why",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 57.58,
+   "gain_db": -4.0,
+   "scene": "today",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 58.62,
+   "gain_db": -6.0,
+   "scene": "today",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 59.8,
+   "gain_db": -6.0,
+   "scene": "today",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 61.7,
+   "gain_db": -6.0,
+   "scene": "today",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 62.62,
+   "gain_db": -6.0,
+   "scene": "today",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 63.34,
+   "gain_db": -4.0,
+   "scene": "next",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 64.1,
+   "gain_db": -6.0,
+   "scene": "next",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 66.327,
+   "gain_db": -6.0,
+   "scene": "next",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 68.98,
+   "gain_db": -6.0,
+   "scene": "next",
+   "source": "TsunamiWave"
+  },
+  {
+   "name": "paper_slide",
+   "t": 72.22,
+   "gain_db": -6.0,
+   "scene": "next",
+   "source": "CalloutArrow"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.1,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

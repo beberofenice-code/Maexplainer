@@ -49,6 +49,9 @@ AUTO_SFX = {
     "EraLabel": "paper_slide",
     "DateStamp": "paper_slide",
     "AlertBanner": "ui_alert_ping",
+    # natural hazards
+    "TsunamiWave": "whoosh_deep",
+    "WaveClock": None,
 }
 
 

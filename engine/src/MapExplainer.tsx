@@ -17,6 +17,7 @@ import { SceneCutaway, stageAt } from "./components/SceneCutaway";
 import { AlertBanner, DateStamp, EraLabel, FIRE_DEFAULT_S, FireBurnTransition, HookBigStat, MoralePulse, RpgStatCard } from "./components/storyfx";
 import { NationHealthBar, NotificationToast, StrategyChat, StrategyHud } from "./components/StrategyHud";
 import { flagOf, type ElementProps } from "./components/ctx";
+import { TsunamiWave, WaveClock } from "./components/tsunami";
 import { palette } from "./lib/style";
 import type { MapMode, ProjectData, SceneSpec, SceneTiming } from "./types";
 
@@ -45,6 +46,7 @@ export const SCREEN_ELEMENTS: Record<string, React.FC<ElementProps>> = {
   NationHealthBar,
   NotificationToast,
   StrategyChat,
+  WaveClock,
 };
 /** Drawn last, above subtitles-level UI (full-screen transitions). */
 export const TOP_ELEMENTS: Record<string, React.FC<ElementProps>> = { FireBurnTransition };
@@ -55,6 +57,7 @@ export const PLANE_ELEMENTS: Record<string, React.FC<ElementProps>> = {
   ShiftingBorderSpline,
   TrueScaleCityCompare,
   TerritoryConquestWipe,
+  TsunamiWave,
 };
 
 /** Mode at scene-local time t: scene.mode, then mode_at cuts, then FireBurnTransition midpoints. */
