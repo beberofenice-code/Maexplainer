@@ -1,0 +1,1278 @@
+{
+ "fps": 30,
+ "total_s": 68.446,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 7.38,
+   "vo_start": 0.3,
+   "vo_end": 6.78
+  },
+  {
+   "id": "myth",
+   "start": 7.38,
+   "end": 13.86,
+   "vo_start": 7.5,
+   "vo_end": 13.9
+  },
+  {
+   "id": "champion",
+   "start": 13.86,
+   "end": 21.62,
+   "vo_start": 13.98,
+   "vo_end": 21.3
+  },
+  {
+   "id": "airmasses",
+   "start": 21.62,
+   "end": 38.82,
+   "vo_start": 21.74,
+   "vo_end": 38.78
+  },
+  {
+   "id": "jetstream",
+   "start": 38.82,
+   "end": 50.42,
+   "vo_start": 38.94,
+   "vo_end": 50.46
+  },
+  {
+   "id": "westeast",
+   "start": 50.42,
+   "end": 61.62,
+   "vo_start": 50.54,
+   "vo_end": 61.66
+  },
+  {
+   "id": "payoff",
+   "start": 61.62,
+   "end": 68.446,
+   "vo_start": 61.74,
+   "vo_end": 67.34
+  }
+ ],
+ "words": [
+  {
+   "word": "Britain",
+   "start": 0.3,
+   "end": 0.671,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 0.7,
+   "end": 0.86,
+   "scene": "hook"
+  },
+  {
+   "word": "famous",
+   "start": 0.94,
+   "end": 1.356,
+   "scene": "hook"
+  },
+  {
+   "word": "for",
+   "start": 1.42,
+   "end": 1.58,
+   "scene": "hook"
+  },
+  {
+   "word": "being",
+   "start": 1.66,
+   "end": 1.82,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 1.86,
+   "end": 1.9,
+   "scene": "hook"
+  },
+  {
+   "word": "rainiest",
+   "start": 2.06,
+   "end": 2.54,
+   "scene": "hook"
+  },
+  {
+   "word": "country",
+   "start": 2.7,
+   "end": 2.86,
+   "scene": "hook"
+  },
+  {
+   "word": "on",
+   "start": 2.94,
+   "end": 3.02,
+   "scene": "hook"
+  },
+  {
+   "word": "earth.",
+   "start": 3.1,
+   "end": 3.62,
+   "scene": "hook"
+  },
+  {
+   "word": "But",
+   "start": 3.82,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "that's",
+   "start": 4.06,
+   "end": 4.18,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 4.22,
+   "end": 4.3,
+   "scene": "hook"
+  },
+  {
+   "word": "myth,",
+   "start": 4.38,
+   "end": 5.1,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 5.18,
+   "end": 5.26,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 5.3,
+   "end": 5.34,
+   "scene": "hook"
+  },
+  {
+   "word": "truth",
+   "start": 5.42,
+   "end": 5.74,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 5.82,
+   "end": 5.9,
+   "scene": "hook"
+  },
+  {
+   "word": "way",
+   "start": 6.06,
+   "end": 6.3,
+   "scene": "hook"
+  },
+  {
+   "word": "weirder.",
+   "start": 6.38,
+   "end": 6.78,
+   "scene": "hook"
+  },
+  {
+   "word": "London",
+   "start": 7.5,
+   "end": 7.82,
+   "scene": "myth"
+  },
+  {
+   "word": "gets",
+   "start": 7.9,
+   "end": 8.06,
+   "scene": "myth"
+  },
+  {
+   "word": "about",
+   "start": 8.22,
+   "end": 8.38,
+   "scene": "myth"
+  },
+  {
+   "word": "six",
+   "start": 8.46,
+   "end": 8.62,
+   "scene": "myth"
+  },
+  {
+   "word": "hundred",
+   "start": 8.7,
+   "end": 8.94,
+   "scene": "myth"
+  },
+  {
+   "word": "millimeters",
+   "start": 9.1,
+   "end": 9.58,
+   "scene": "myth"
+  },
+  {
+   "word": "of",
+   "start": 9.62,
+   "end": 9.66,
+   "scene": "myth"
+  },
+  {
+   "word": "rain",
+   "start": 9.74,
+   "end": 9.9,
+   "scene": "myth"
+  },
+  {
+   "word": "a",
+   "start": 9.98,
+   "end": 10.02,
+   "scene": "myth"
+  },
+  {
+   "word": "year.",
+   "start": 10.06,
+   "end": 10.38,
+   "scene": "myth"
+  },
+  {
+   "word": "Rome",
+   "start": 10.94,
+   "end": 11.26,
+   "scene": "myth"
+  },
+  {
+   "word": "actually",
+   "start": 11.42,
+   "end": 11.58,
+   "scene": "myth"
+  },
+  {
+   "word": "gets",
+   "start": 11.66,
+   "end": 11.74,
+   "scene": "myth"
+  },
+  {
+   "word": "more,",
+   "start": 11.9,
+   "end": 12.38,
+   "scene": "myth"
+  },
+  {
+   "word": "around",
+   "start": 12.46,
+   "end": 12.7,
+   "scene": "myth"
+  },
+  {
+   "word": "eight",
+   "start": 12.78,
+   "end": 12.94,
+   "scene": "myth"
+  },
+  {
+   "word": "hundred.",
+   "start": 13.02,
+   "end": 13.9,
+   "scene": "myth"
+  },
+  {
+   "word": "The",
+   "start": 13.98,
+   "end": 14.06,
+   "scene": "champion"
+  },
+  {
+   "word": "real",
+   "start": 14.14,
+   "end": 14.3,
+   "scene": "champion"
+  },
+  {
+   "word": "champion",
+   "start": 14.46,
+   "end": 14.86,
+   "scene": "champion"
+  },
+  {
+   "word": "is",
+   "start": 14.9,
+   "end": 14.94,
+   "scene": "champion"
+  },
+  {
+   "word": "Colombia,",
+   "start": 15.02,
+   "end": 15.98,
+   "scene": "champion"
+  },
+  {
+   "word": "soaking",
+   "start": 16.14,
+   "end": 16.46,
+   "scene": "champion"
+  },
+  {
+   "word": "up",
+   "start": 16.54,
+   "end": 16.62,
+   "scene": "champion"
+  },
+  {
+   "word": "over",
+   "start": 16.7,
+   "end": 16.86,
+   "scene": "champion"
+  },
+  {
+   "word": "three",
+   "start": 17.02,
+   "end": 17.18,
+   "scene": "champion"
+  },
+  {
+   "word": "thousand",
+   "start": 17.42,
+   "end": 17.74,
+   "scene": "champion"
+  },
+  {
+   "word": "millimeters,",
+   "start": 17.82,
+   "end": 18.78,
+   "scene": "champion"
+  },
+  {
+   "word": "nearly",
+   "start": 18.86,
+   "end": 19.18,
+   "scene": "champion"
+  },
+  {
+   "word": "three",
+   "start": 19.26,
+   "end": 19.42,
+   "scene": "champion"
+  },
+  {
+   "word": "times",
+   "start": 19.58,
+   "end": 19.9,
+   "scene": "champion"
+  },
+  {
+   "word": "the",
+   "start": 19.98,
+   "end": 20.02,
+   "scene": "champion"
+  },
+  {
+   "word": "UK",
+   "start": 20.06,
+   "end": 20.38,
+   "scene": "champion"
+  },
+  {
+   "word": "average.",
+   "start": 20.46,
+   "end": 21.3,
+   "scene": "champion"
+  },
+  {
+   "word": "So",
+   "start": 21.74,
+   "end": 21.82,
+   "scene": "airmasses"
+  },
+  {
+   "word": "why",
+   "start": 21.98,
+   "end": 22.06,
+   "scene": "airmasses"
+  },
+  {
+   "word": "does",
+   "start": 22.14,
+   "end": 22.22,
+   "scene": "airmasses"
+  },
+  {
+   "word": "British",
+   "start": 22.54,
+   "end": 22.62,
+   "scene": "airmasses"
+  },
+  {
+   "word": "weather",
+   "start": 22.86,
+   "end": 22.94,
+   "scene": "airmasses"
+  },
+  {
+   "word": "change",
+   "start": 23.26,
+   "end": 23.42,
+   "scene": "airmasses"
+  },
+  {
+   "word": "every",
+   "start": 23.66,
+   "end": 23.74,
+   "scene": "airmasses"
+  },
+  {
+   "word": "hour?",
+   "start": 24.06,
+   "end": 24.78,
+   "scene": "airmasses"
+  },
+  {
+   "word": "The",
+   "start": 24.94,
+   "end": 25.02,
+   "scene": "airmasses"
+  },
+  {
+   "word": "UK",
+   "start": 25.1,
+   "end": 25.5,
+   "scene": "airmasses"
+  },
+  {
+   "word": "sits",
+   "start": 25.58,
+   "end": 25.82,
+   "scene": "airmasses"
+  },
+  {
+   "word": "right",
+   "start": 25.98,
+   "end": 26.06,
+   "scene": "airmasses"
+  },
+  {
+   "word": "where",
+   "start": 26.22,
+   "end": 26.3,
+   "scene": "airmasses"
+  },
+  {
+   "word": "five",
+   "start": 26.54,
+   "end": 26.62,
+   "scene": "airmasses"
+  },
+  {
+   "word": "air",
+   "start": 26.78,
+   "end": 26.86,
+   "scene": "airmasses"
+  },
+  {
+   "word": "masses",
+   "start": 27.1,
+   "end": 27.34,
+   "scene": "airmasses"
+  },
+  {
+   "word": "collide:",
+   "start": 27.5,
+   "end": 28.38,
+   "scene": "airmasses"
+  },
+  {
+   "word": "freezing",
+   "start": 28.54,
+   "end": 28.86,
+   "scene": "airmasses"
+  },
+  {
+   "word": "Arctic",
+   "start": 28.94,
+   "end": 29.26,
+   "scene": "airmasses"
+  },
+  {
+   "word": "air,",
+   "start": 29.5,
+   "end": 29.98,
+   "scene": "airmasses"
+  },
+  {
+   "word": "wet",
+   "start": 30.06,
+   "end": 30.22,
+   "scene": "airmasses"
+  },
+  {
+   "word": "polar",
+   "start": 30.3,
+   "end": 30.62,
+   "scene": "airmasses"
+  },
+  {
+   "word": "air",
+   "start": 30.7,
+   "end": 30.78,
+   "scene": "airmasses"
+  },
+  {
+   "word": "from",
+   "start": 30.94,
+   "end": 31.02,
+   "scene": "airmasses"
+  },
+  {
+   "word": "Greenland,",
+   "start": 31.26,
+   "end": 32.14,
+   "scene": "airmasses"
+  },
+  {
+   "word": "warm",
+   "start": 32.3,
+   "end": 32.38,
+   "scene": "airmasses"
+  },
+  {
+   "word": "tropical",
+   "start": 32.62,
+   "end": 32.94,
+   "scene": "airmasses"
+  },
+  {
+   "word": "air",
+   "start": 33.1,
+   "end": 33.18,
+   "scene": "airmasses"
+  },
+  {
+   "word": "off",
+   "start": 33.26,
+   "end": 33.3,
+   "scene": "airmasses"
+  },
+  {
+   "word": "the",
+   "start": 33.34,
+   "end": 33.42,
+   "scene": "airmasses"
+  },
+  {
+   "word": "Atlantic,",
+   "start": 33.98,
+   "end": 34.58,
+   "scene": "airmasses"
+  },
+  {
+   "word": "hot",
+   "start": 34.7,
+   "end": 34.86,
+   "scene": "airmasses"
+  },
+  {
+   "word": "dust",
+   "start": 34.98,
+   "end": 35.18,
+   "scene": "airmasses"
+  },
+  {
+   "word": "from",
+   "start": 35.26,
+   "end": 35.3,
+   "scene": "airmasses"
+  },
+  {
+   "word": "the",
+   "start": 35.34,
+   "end": 35.42,
+   "scene": "airmasses"
+  },
+  {
+   "word": "Sahara,",
+   "start": 35.5,
+   "end": 36.38,
+   "scene": "airmasses"
+  },
+  {
+   "word": "and",
+   "start": 36.46,
+   "end": 36.62,
+   "scene": "airmasses"
+  },
+  {
+   "word": "bitter",
+   "start": 36.74,
+   "end": 36.94,
+   "scene": "airmasses"
+  },
+  {
+   "word": "cold",
+   "start": 37.26,
+   "end": 37.34,
+   "scene": "airmasses"
+  },
+  {
+   "word": "from",
+   "start": 37.42,
+   "end": 37.5,
+   "scene": "airmasses"
+  },
+  {
+   "word": "Siberia.",
+   "start": 37.7,
+   "end": 38.78,
+   "scene": "airmasses"
+  },
+  {
+   "word": "High",
+   "start": 38.94,
+   "end": 39.02,
+   "scene": "jetstream"
+  },
+  {
+   "word": "above,",
+   "start": 39.5,
+   "end": 39.7,
+   "scene": "jetstream"
+  },
+  {
+   "word": "the",
+   "start": 39.74,
+   "end": 39.82,
+   "scene": "jetstream"
+  },
+  {
+   "word": "jet",
+   "start": 39.98,
+   "end": 40.06,
+   "scene": "jetstream"
+  },
+  {
+   "word": "stream",
+   "start": 40.38,
+   "end": 40.46,
+   "scene": "jetstream"
+  },
+  {
+   "word": "fires",
+   "start": 40.78,
+   "end": 40.86,
+   "scene": "jetstream"
+  },
+  {
+   "word": "storm",
+   "start": 41.26,
+   "end": 41.34,
+   "scene": "jetstream"
+  },
+  {
+   "word": "after",
+   "start": 41.5,
+   "end": 41.58,
+   "scene": "jetstream"
+  },
+  {
+   "word": "storm",
+   "start": 41.98,
+   "end": 42.14,
+   "scene": "jetstream"
+  },
+  {
+   "word": "straight",
+   "start": 42.38,
+   "end": 42.46,
+   "scene": "jetstream"
+  },
+  {
+   "word": "off",
+   "start": 42.54,
+   "end": 42.58,
+   "scene": "jetstream"
+  },
+  {
+   "word": "the",
+   "start": 42.62,
+   "end": 42.9,
+   "scene": "jetstream"
+  },
+  {
+   "word": "Atlantic.",
+   "start": 43.18,
+   "end": 43.82,
+   "scene": "jetstream"
+  },
+  {
+   "word": "On",
+   "start": 43.98,
+   "end": 44.06,
+   "scene": "jetstream"
+  },
+  {
+   "word": "an",
+   "start": 44.14,
+   "end": 44.22,
+   "scene": "jetstream"
+  },
+  {
+   "word": "island",
+   "start": 44.38,
+   "end": 44.62,
+   "scene": "jetstream"
+  },
+  {
+   "word": "this",
+   "start": 44.7,
+   "end": 44.9,
+   "scene": "jetstream"
+  },
+  {
+   "word": "small,",
+   "start": 45.1,
+   "end": 45.42,
+   "scene": "jetstream"
+  },
+  {
+   "word": "the",
+   "start": 45.46,
+   "end": 45.5,
+   "scene": "jetstream"
+  },
+  {
+   "word": "sky",
+   "start": 45.82,
+   "end": 45.9,
+   "scene": "jetstream"
+  },
+  {
+   "word": "can",
+   "start": 46.06,
+   "end": 46.18,
+   "scene": "jetstream"
+  },
+  {
+   "word": "flip",
+   "start": 46.3,
+   "end": 46.34,
+   "scene": "jetstream"
+  },
+  {
+   "word": "in",
+   "start": 46.38,
+   "end": 46.54,
+   "scene": "jetstream"
+  },
+  {
+   "word": "minutes,",
+   "start": 46.94,
+   "end": 47.42,
+   "scene": "jetstream"
+  },
+  {
+   "word": "so",
+   "start": 47.5,
+   "end": 47.58,
+   "scene": "jetstream"
+  },
+  {
+   "word": "it",
+   "start": 47.66,
+   "end": 47.74,
+   "scene": "jetstream"
+  },
+  {
+   "word": "rains",
+   "start": 47.86,
+   "end": 48.06,
+   "scene": "jetstream"
+  },
+  {
+   "word": "on",
+   "start": 48.14,
+   "end": 48.26,
+   "scene": "jetstream"
+  },
+  {
+   "word": "about",
+   "start": 48.38,
+   "end": 48.42,
+   "scene": "jetstream"
+  },
+  {
+   "word": "a",
+   "start": 48.46,
+   "end": 48.54,
+   "scene": "jetstream"
+  },
+  {
+   "word": "hundred",
+   "start": 48.66,
+   "end": 48.86,
+   "scene": "jetstream"
+  },
+  {
+   "word": "and",
+   "start": 48.94,
+   "end": 48.98,
+   "scene": "jetstream"
+  },
+  {
+   "word": "fifty",
+   "start": 49.02,
+   "end": 49.26,
+   "scene": "jetstream"
+  },
+  {
+   "word": "days",
+   "start": 49.42,
+   "end": 49.5,
+   "scene": "jetstream"
+  },
+  {
+   "word": "a",
+   "start": 49.54,
+   "end": 49.58,
+   "scene": "jetstream"
+  },
+  {
+   "word": "year.",
+   "start": 49.82,
+   "end": 50.46,
+   "scene": "jetstream"
+  },
+  {
+   "word": "And",
+   "start": 50.54,
+   "end": 50.58,
+   "scene": "westeast"
+  },
+  {
+   "word": "the",
+   "start": 50.62,
+   "end": 50.7,
+   "scene": "westeast"
+  },
+  {
+   "word": "rain",
+   "start": 50.94,
+   "end": 51.02,
+   "scene": "westeast"
+  },
+  {
+   "word": "isn't",
+   "start": 51.1,
+   "end": 51.26,
+   "scene": "westeast"
+  },
+  {
+   "word": "shared",
+   "start": 51.5,
+   "end": 51.66,
+   "scene": "westeast"
+  },
+  {
+   "word": "fairly.",
+   "start": 51.82,
+   "end": 52.62,
+   "scene": "westeast"
+  },
+  {
+   "word": "Western",
+   "start": 53.02,
+   "end": 53.1,
+   "scene": "westeast"
+  },
+  {
+   "word": "mountains",
+   "start": 53.34,
+   "end": 53.66,
+   "scene": "westeast"
+  },
+  {
+   "word": "wring",
+   "start": 53.74,
+   "end": 53.9,
+   "scene": "westeast"
+  },
+  {
+   "word": "the",
+   "start": 53.94,
+   "end": 53.98,
+   "scene": "westeast"
+  },
+  {
+   "word": "clouds",
+   "start": 54.3,
+   "end": 54.38,
+   "scene": "westeast"
+  },
+  {
+   "word": "dry,",
+   "start": 54.78,
+   "end": 55.26,
+   "scene": "westeast"
+  },
+  {
+   "word": "so",
+   "start": 55.42,
+   "end": 55.5,
+   "scene": "westeast"
+  },
+  {
+   "word": "Seathwaite",
+   "start": 55.66,
+   "end": 56.1,
+   "scene": "westeast"
+  },
+  {
+   "word": "in",
+   "start": 56.14,
+   "end": 56.18,
+   "scene": "westeast"
+  },
+  {
+   "word": "the",
+   "start": 56.22,
+   "end": 56.3,
+   "scene": "westeast"
+  },
+  {
+   "word": "Lake",
+   "start": 56.46,
+   "end": 56.54,
+   "scene": "westeast"
+  },
+  {
+   "word": "District",
+   "start": 56.94,
+   "end": 57.02,
+   "scene": "westeast"
+  },
+  {
+   "word": "gets",
+   "start": 57.1,
+   "end": 57.18,
+   "scene": "westeast"
+  },
+  {
+   "word": "over",
+   "start": 57.42,
+   "end": 57.5,
+   "scene": "westeast"
+  },
+  {
+   "word": "three",
+   "start": 57.58,
+   "end": 57.74,
+   "scene": "westeast"
+  },
+  {
+   "word": "thousand",
+   "start": 57.82,
+   "end": 58.14,
+   "scene": "westeast"
+  },
+  {
+   "word": "millimeters,",
+   "start": 58.22,
+   "end": 59.18,
+   "scene": "westeast"
+  },
+  {
+   "word": "while",
+   "start": 59.34,
+   "end": 59.42,
+   "scene": "westeast"
+  },
+  {
+   "word": "Cambridge",
+   "start": 59.66,
+   "end": 60.02,
+   "scene": "westeast"
+  },
+  {
+   "word": "gets",
+   "start": 60.14,
+   "end": 60.22,
+   "scene": "westeast"
+  },
+  {
+   "word": "under",
+   "start": 60.3,
+   "end": 60.38,
+   "scene": "westeast"
+  },
+  {
+   "word": "six",
+   "start": 60.54,
+   "end": 60.62,
+   "scene": "westeast"
+  },
+  {
+   "word": "hundred.",
+   "start": 60.78,
+   "end": 61.66,
+   "scene": "westeast"
+  },
+  {
+   "word": "So",
+   "start": 61.74,
+   "end": 61.9,
+   "scene": "payoff"
+  },
+  {
+   "word": "Britain",
+   "start": 62.22,
+   "end": 62.38,
+   "scene": "payoff"
+  },
+  {
+   "word": "isn't",
+   "start": 62.46,
+   "end": 62.7,
+   "scene": "payoff"
+  },
+  {
+   "word": "the",
+   "start": 62.78,
+   "end": 62.9,
+   "scene": "payoff"
+  },
+  {
+   "word": "rainiest",
+   "start": 63.02,
+   "end": 63.34,
+   "scene": "payoff"
+  },
+  {
+   "word": "country",
+   "start": 63.5,
+   "end": 63.58,
+   "scene": "payoff"
+  },
+  {
+   "word": "on",
+   "start": 63.66,
+   "end": 63.74,
+   "scene": "payoff"
+  },
+  {
+   "word": "earth.",
+   "start": 63.98,
+   "end": 64.5,
+   "scene": "payoff"
+  },
+  {
+   "word": "It's",
+   "start": 64.54,
+   "end": 64.78,
+   "scene": "payoff"
+  },
+  {
+   "word": "just",
+   "start": 64.94,
+   "end": 65.02,
+   "scene": "payoff"
+  },
+  {
+   "word": "the",
+   "start": 65.1,
+   "end": 65.18,
+   "scene": "payoff"
+  },
+  {
+   "word": "one",
+   "start": 65.26,
+   "end": 65.34,
+   "scene": "payoff"
+  },
+  {
+   "word": "that",
+   "start": 65.5,
+   "end": 65.66,
+   "scene": "payoff"
+  },
+  {
+   "word": "never",
+   "start": 65.9,
+   "end": 65.98,
+   "scene": "payoff"
+  },
+  {
+   "word": "knows",
+   "start": 66.06,
+   "end": 66.22,
+   "scene": "payoff"
+  },
+  {
+   "word": "what's",
+   "start": 66.3,
+   "end": 66.5,
+   "scene": "payoff"
+  },
+  {
+   "word": "coming",
+   "start": 66.62,
+   "end": 66.7,
+   "scene": "payoff"
+  },
+  {
+   "word": "next.",
+   "start": 67.02,
+   "end": 67.34,
+   "scene": "payoff"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 6.38,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 7.38,
+   "gain_db": -4.0,
+   "scene": "myth",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 13.86,
+   "gain_db": -4.0,
+   "scene": "champion",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 14.14,
+   "gain_db": -6.0,
+   "scene": "champion",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 21.62,
+   "gain_db": -4.0,
+   "scene": "airmasses",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 28.94,
+   "gain_db": -6.0,
+   "scene": "airmasses",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 31.26,
+   "gain_db": -6.0,
+   "scene": "airmasses",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 33.98,
+   "gain_db": -6.0,
+   "scene": "airmasses",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 35.5,
+   "gain_db": -6.0,
+   "scene": "airmasses",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 37.7,
+   "gain_db": -6.0,
+   "scene": "airmasses",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 38.82,
+   "gain_db": -4.0,
+   "scene": "jetstream",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 39.98,
+   "gain_db": -6.0,
+   "scene": "jetstream",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 41.26,
+   "gain_db": -6.0,
+   "scene": "jetstream",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 50.42,
+   "gain_db": -4.0,
+   "scene": "westeast",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 53.02,
+   "gain_db": -6.0,
+   "scene": "westeast",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 55.66,
+   "gain_db": -6.0,
+   "scene": "westeast",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 59.66,
+   "gain_db": -6.0,
+   "scene": "westeast",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 61.62,
+   "gain_db": -4.0,
+   "scene": "payoff",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 66.62,
+   "gain_db": -6.0,
+   "scene": "payoff",
+   "source": "QuestionMarks"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.4,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

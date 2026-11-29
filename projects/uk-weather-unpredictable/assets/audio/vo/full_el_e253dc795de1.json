@@ -1,0 +1,892 @@
+[
+ {
+  "word": "Britain",
+  "start": 0.0,
+  "end": 0.371
+ },
+ {
+  "word": "is",
+  "start": 0.4,
+  "end": 0.56
+ },
+ {
+  "word": "famous",
+  "start": 0.64,
+  "end": 1.056
+ },
+ {
+  "word": "for",
+  "start": 1.12,
+  "end": 1.28
+ },
+ {
+  "word": "being",
+  "start": 1.36,
+  "end": 1.52
+ },
+ {
+  "word": "the",
+  "start": 1.56,
+  "end": 1.6
+ },
+ {
+  "word": "rainiest",
+  "start": 1.76,
+  "end": 2.24
+ },
+ {
+  "word": "country",
+  "start": 2.4,
+  "end": 2.56
+ },
+ {
+  "word": "on",
+  "start": 2.64,
+  "end": 2.72
+ },
+ {
+  "word": "earth.",
+  "start": 2.8,
+  "end": 3.32
+ },
+ {
+  "word": "But",
+  "start": 3.52,
+  "end": 3.68
+ },
+ {
+  "word": "that's",
+  "start": 3.76,
+  "end": 3.88
+ },
+ {
+  "word": "a",
+  "start": 3.92,
+  "end": 4.0
+ },
+ {
+  "word": "myth,",
+  "start": 4.08,
+  "end": 4.8
+ },
+ {
+  "word": "and",
+  "start": 4.88,
+  "end": 4.96
+ },
+ {
+  "word": "the",
+  "start": 5.0,
+  "end": 5.04
+ },
+ {
+  "word": "truth",
+  "start": 5.12,
+  "end": 5.44
+ },
+ {
+  "word": "is",
+  "start": 5.52,
+  "end": 5.6
+ },
+ {
+  "word": "way",
+  "start": 5.76,
+  "end": 6.0
+ },
+ {
+  "word": "weirder.",
+  "start": 6.08,
+  "end": 6.48
+ },
+ {
+  "word": "London",
+  "start": 7.2,
+  "end": 7.52
+ },
+ {
+  "word": "gets",
+  "start": 7.6,
+  "end": 7.76
+ },
+ {
+  "word": "about",
+  "start": 7.92,
+  "end": 8.08
+ },
+ {
+  "word": "six",
+  "start": 8.16,
+  "end": 8.32
+ },
+ {
+  "word": "hundred",
+  "start": 8.4,
+  "end": 8.64
+ },
+ {
+  "word": "millimeters",
+  "start": 8.8,
+  "end": 9.28
+ },
+ {
+  "word": "of",
+  "start": 9.32,
+  "end": 9.36
+ },
+ {
+  "word": "rain",
+  "start": 9.44,
+  "end": 9.6
+ },
+ {
+  "word": "a",
+  "start": 9.68,
+  "end": 9.72
+ },
+ {
+  "word": "year.",
+  "start": 9.76,
+  "end": 10.08
+ },
+ {
+  "word": "Rome",
+  "start": 10.64,
+  "end": 10.96
+ },
+ {
+  "word": "actually",
+  "start": 11.12,
+  "end": 11.28
+ },
+ {
+  "word": "gets",
+  "start": 11.36,
+  "end": 11.44
+ },
+ {
+  "word": "more,",
+  "start": 11.6,
+  "end": 12.08
+ },
+ {
+  "word": "around",
+  "start": 12.16,
+  "end": 12.4
+ },
+ {
+  "word": "eight",
+  "start": 12.48,
+  "end": 12.64
+ },
+ {
+  "word": "hundred.",
+  "start": 12.72,
+  "end": 13.6
+ },
+ {
+  "word": "The",
+  "start": 13.68,
+  "end": 13.76
+ },
+ {
+  "word": "real",
+  "start": 13.84,
+  "end": 14.0
+ },
+ {
+  "word": "champion",
+  "start": 14.16,
+  "end": 14.56
+ },
+ {
+  "word": "is",
+  "start": 14.6,
+  "end": 14.64
+ },
+ {
+  "word": "Colombia,",
+  "start": 14.72,
+  "end": 15.68
+ },
+ {
+  "word": "soaking",
+  "start": 15.84,
+  "end": 16.16
+ },
+ {
+  "word": "up",
+  "start": 16.24,
+  "end": 16.32
+ },
+ {
+  "word": "over",
+  "start": 16.4,
+  "end": 16.56
+ },
+ {
+  "word": "three",
+  "start": 16.72,
+  "end": 16.88
+ },
+ {
+  "word": "thousand",
+  "start": 17.12,
+  "end": 17.44
+ },
+ {
+  "word": "millimeters,",
+  "start": 17.52,
+  "end": 18.48
+ },
+ {
+  "word": "nearly",
+  "start": 18.56,
+  "end": 18.88
+ },
+ {
+  "word": "three",
+  "start": 18.96,
+  "end": 19.12
+ },
+ {
+  "word": "times",
+  "start": 19.28,
+  "end": 19.6
+ },
+ {
+  "word": "the",
+  "start": 19.68,
+  "end": 19.72
+ },
+ {
+  "word": "UK",
+  "start": 19.76,
+  "end": 20.08
+ },
+ {
+  "word": "average.",
+  "start": 20.16,
+  "end": 21.0
+ },
+ {
+  "word": "So",
+  "start": 21.44,
+  "end": 21.52
+ },
+ {
+  "word": "why",
+  "start": 21.68,
+  "end": 21.76
+ },
+ {
+  "word": "does",
+  "start": 21.84,
+  "end": 21.92
+ },
+ {
+  "word": "British",
+  "start": 22.24,
+  "end": 22.32
+ },
+ {
+  "word": "weather",
+  "start": 22.56,
+  "end": 22.64
+ },
+ {
+  "word": "change",
+  "start": 22.96,
+  "end": 23.12
+ },
+ {
+  "word": "every",
+  "start": 23.36,
+  "end": 23.44
+ },
+ {
+  "word": "hour?",
+  "start": 23.76,
+  "end": 24.48
+ },
+ {
+  "word": "The",
+  "start": 24.64,
+  "end": 24.72
+ },
+ {
+  "word": "UK",
+  "start": 24.8,
+  "end": 25.2
+ },
+ {
+  "word": "sits",
+  "start": 25.28,
+  "end": 25.52
+ },
+ {
+  "word": "right",
+  "start": 25.68,
+  "end": 25.76
+ },
+ {
+  "word": "where",
+  "start": 25.92,
+  "end": 26.0
+ },
+ {
+  "word": "five",
+  "start": 26.24,
+  "end": 26.32
+ },
+ {
+  "word": "air",
+  "start": 26.48,
+  "end": 26.56
+ },
+ {
+  "word": "masses",
+  "start": 26.8,
+  "end": 27.04
+ },
+ {
+  "word": "collide:",
+  "start": 27.2,
+  "end": 28.08
+ },
+ {
+  "word": "freezing",
+  "start": 28.24,
+  "end": 28.56
+ },
+ {
+  "word": "Arctic",
+  "start": 28.64,
+  "end": 28.96
+ },
+ {
+  "word": "air,",
+  "start": 29.2,
+  "end": 29.68
+ },
+ {
+  "word": "wet",
+  "start": 29.76,
+  "end": 29.92
+ },
+ {
+  "word": "polar",
+  "start": 30.0,
+  "end": 30.32
+ },
+ {
+  "word": "air",
+  "start": 30.4,
+  "end": 30.48
+ },
+ {
+  "word": "from",
+  "start": 30.64,
+  "end": 30.72
+ },
+ {
+  "word": "Greenland,",
+  "start": 30.96,
+  "end": 31.84
+ },
+ {
+  "word": "warm",
+  "start": 32.0,
+  "end": 32.08
+ },
+ {
+  "word": "tropical",
+  "start": 32.32,
+  "end": 32.64
+ },
+ {
+  "word": "air",
+  "start": 32.8,
+  "end": 32.88
+ },
+ {
+  "word": "off",
+  "start": 32.96,
+  "end": 33.0
+ },
+ {
+  "word": "the",
+  "start": 33.04,
+  "end": 33.12
+ },
+ {
+  "word": "Atlantic,",
+  "start": 33.68,
+  "end": 34.28
+ },
+ {
+  "word": "hot",
+  "start": 34.4,
+  "end": 34.56
+ },
+ {
+  "word": "dust",
+  "start": 34.68,
+  "end": 34.88
+ },
+ {
+  "word": "from",
+  "start": 34.96,
+  "end": 35.0
+ },
+ {
+  "word": "the",
+  "start": 35.04,
+  "end": 35.12
+ },
+ {
+  "word": "Sahara,",
+  "start": 35.2,
+  "end": 36.08
+ },
+ {
+  "word": "and",
+  "start": 36.16,
+  "end": 36.32
+ },
+ {
+  "word": "bitter",
+  "start": 36.44,
+  "end": 36.64
+ },
+ {
+  "word": "cold",
+  "start": 36.96,
+  "end": 37.04
+ },
+ {
+  "word": "from",
+  "start": 37.12,
+  "end": 37.2
+ },
+ {
+  "word": "Siberia.",
+  "start": 37.4,
+  "end": 38.48
+ },
+ {
+  "word": "High",
+  "start": 38.64,
+  "end": 38.72
+ },
+ {
+  "word": "above,",
+  "start": 39.2,
+  "end": 39.4
+ },
+ {
+  "word": "the",
+  "start": 39.44,
+  "end": 39.52
+ },
+ {
+  "word": "jet",
+  "start": 39.68,
+  "end": 39.76
+ },
+ {
+  "word": "stream",
+  "start": 40.08,
+  "end": 40.16
+ },
+ {
+  "word": "fires",
+  "start": 40.48,
+  "end": 40.56
+ },
+ {
+  "word": "storm",
+  "start": 40.96,
+  "end": 41.04
+ },
+ {
+  "word": "after",
+  "start": 41.2,
+  "end": 41.28
+ },
+ {
+  "word": "storm",
+  "start": 41.68,
+  "end": 41.84
+ },
+ {
+  "word": "straight",
+  "start": 42.08,
+  "end": 42.16
+ },
+ {
+  "word": "off",
+  "start": 42.24,
+  "end": 42.28
+ },
+ {
+  "word": "the",
+  "start": 42.32,
+  "end": 42.6
+ },
+ {
+  "word": "Atlantic.",
+  "start": 42.88,
+  "end": 43.52
+ },
+ {
+  "word": "On",
+  "start": 43.68,
+  "end": 43.76
+ },
+ {
+  "word": "an",
+  "start": 43.84,
+  "end": 43.92
+ },
+ {
+  "word": "island",
+  "start": 44.08,
+  "end": 44.32
+ },
+ {
+  "word": "this",
+  "start": 44.4,
+  "end": 44.6
+ },
+ {
+  "word": "small,",
+  "start": 44.8,
+  "end": 45.12
+ },
+ {
+  "word": "the",
+  "start": 45.16,
+  "end": 45.2
+ },
+ {
+  "word": "sky",
+  "start": 45.52,
+  "end": 45.6
+ },
+ {
+  "word": "can",
+  "start": 45.76,
+  "end": 45.88
+ },
+ {
+  "word": "flip",
+  "start": 46.0,
+  "end": 46.04
+ },
+ {
+  "word": "in",
+  "start": 46.08,
+  "end": 46.24
+ },
+ {
+  "word": "minutes,",
+  "start": 46.64,
+  "end": 47.12
+ },
+ {
+  "word": "so",
+  "start": 47.2,
+  "end": 47.28
+ },
+ {
+  "word": "it",
+  "start": 47.36,
+  "end": 47.44
+ },
+ {
+  "word": "rains",
+  "start": 47.56,
+  "end": 47.76
+ },
+ {
+  "word": "on",
+  "start": 47.84,
+  "end": 47.96
+ },
+ {
+  "word": "about",
+  "start": 48.08,
+  "end": 48.12
+ },
+ {
+  "word": "a",
+  "start": 48.16,
+  "end": 48.24
+ },
+ {
+  "word": "hundred",
+  "start": 48.36,
+  "end": 48.56
+ },
+ {
+  "word": "and",
+  "start": 48.64,
+  "end": 48.68
+ },
+ {
+  "word": "fifty",
+  "start": 48.72,
+  "end": 48.96
+ },
+ {
+  "word": "days",
+  "start": 49.12,
+  "end": 49.2
+ },
+ {
+  "word": "a",
+  "start": 49.24,
+  "end": 49.28
+ },
+ {
+  "word": "year.",
+  "start": 49.52,
+  "end": 50.16
+ },
+ {
+  "word": "And",
+  "start": 50.24,
+  "end": 50.28
+ },
+ {
+  "word": "the",
+  "start": 50.32,
+  "end": 50.4
+ },
+ {
+  "word": "rain",
+  "start": 50.64,
+  "end": 50.72
+ },
+ {
+  "word": "isn't",
+  "start": 50.8,
+  "end": 50.96
+ },
+ {
+  "word": "shared",
+  "start": 51.2,
+  "end": 51.36
+ },
+ {
+  "word": "fairly.",
+  "start": 51.52,
+  "end": 52.32
+ },
+ {
+  "word": "Western",
+  "start": 52.72,
+  "end": 52.8
+ },
+ {
+  "word": "mountains",
+  "start": 53.04,
+  "end": 53.36
+ },
+ {
+  "word": "wring",
+  "start": 53.44,
+  "end": 53.6
+ },
+ {
+  "word": "the",
+  "start": 53.64,
+  "end": 53.68
+ },
+ {
+  "word": "clouds",
+  "start": 54.0,
+  "end": 54.08
+ },
+ {
+  "word": "dry,",
+  "start": 54.48,
+  "end": 54.96
+ },
+ {
+  "word": "so",
+  "start": 55.12,
+  "end": 55.2
+ },
+ {
+  "word": "Seathwaite",
+  "start": 55.36,
+  "end": 55.8
+ },
+ {
+  "word": "in",
+  "start": 55.84,
+  "end": 55.88
+ },
+ {
+  "word": "the",
+  "start": 55.92,
+  "end": 56.0
+ },
+ {
+  "word": "Lake",
+  "start": 56.16,
+  "end": 56.24
+ },
+ {
+  "word": "District",
+  "start": 56.64,
+  "end": 56.72
+ },
+ {
+  "word": "gets",
+  "start": 56.8,
+  "end": 56.88
+ },
+ {
+  "word": "over",
+  "start": 57.12,
+  "end": 57.2
+ },
+ {
+  "word": "three",
+  "start": 57.28,
+  "end": 57.44
+ },
+ {
+  "word": "thousand",
+  "start": 57.52,
+  "end": 57.84
+ },
+ {
+  "word": "millimeters,",
+  "start": 57.92,
+  "end": 58.88
+ },
+ {
+  "word": "while",
+  "start": 59.04,
+  "end": 59.12
+ },
+ {
+  "word": "Cambridge",
+  "start": 59.36,
+  "end": 59.72
+ },
+ {
+  "word": "gets",
+  "start": 59.84,
+  "end": 59.92
+ },
+ {
+  "word": "under",
+  "start": 60.0,
+  "end": 60.08
+ },
+ {
+  "word": "six",
+  "start": 60.24,
+  "end": 60.32
+ },
+ {
+  "word": "hundred.",
+  "start": 60.48,
+  "end": 61.36
+ },
+ {
+  "word": "So",
+  "start": 61.44,
+  "end": 61.6
+ },
+ {
+  "word": "Britain",
+  "start": 61.92,
+  "end": 62.08
+ },
+ {
+  "word": "isn't",
+  "start": 62.16,
+  "end": 62.4
+ },
+ {
+  "word": "the",
+  "start": 62.48,
+  "end": 62.6
+ },
+ {
+  "word": "rainiest",
+  "start": 62.72,
+  "end": 63.04
+ },
+ {
+  "word": "country",
+  "start": 63.2,
+  "end": 63.28
+ },
+ {
+  "word": "on",
+  "start": 63.36,
+  "end": 63.44
+ },
+ {
+  "word": "earth.",
+  "start": 63.68,
+  "end": 64.2
+ },
+ {
+  "word": "It's",
+  "start": 64.24,
+  "end": 64.48
+ },
+ {
+  "word": "just",
+  "start": 64.64,
+  "end": 64.72
+ },
+ {
+  "word": "the",
+  "start": 64.8,
+  "end": 64.88
+ },
+ {
+  "word": "one",
+  "start": 64.96,
+  "end": 65.04
+ },
+ {
+  "word": "that",
+  "start": 65.2,
+  "end": 65.36
+ },
+ {
+  "word": "never",
+  "start": 65.6,
+  "end": 65.68
+ },
+ {
+  "word": "knows",
+  "start": 65.76,
+  "end": 65.92
+ },
+ {
+  "word": "what's",
+  "start": 66.0,
+  "end": 66.2
+ },
+ {
+  "word": "coming",
+  "start": 66.32,
+  "end": 66.4
+ },
+ {
+  "word": "next.",
+  "start": 66.72,
+  "end": 67.04
+ }
+]

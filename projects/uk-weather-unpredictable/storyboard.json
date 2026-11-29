@@ -1,0 +1,1058 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "uk-weather-unpredictable",
+    "title": "Why UK Weather is So Unpredictable 🇬🇧 The Rainiest Country? 🤯",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 12,
+    "voice": {
+      "provider": "auto",
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.5,
+      "similarity_boost": 0.8,
+      "style": 0.3,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%",
+      "continuous": true
+    },
+    "music": {
+      "enabled": false,
+      "bpm": 112,
+      "bed_db": -25,
+      "duck_db": -9
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 76
+    },
+    "story_style": "modern-geography",
+    "colors": {
+      "priority": [
+        "united_kingdom",
+        "italy",
+        "colombia"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "GBR",
+      "IRL",
+      "FRA",
+      "BEL",
+      "NLD",
+      "DEU",
+      "DNK",
+      "NOR",
+      "SWE",
+      "FIN",
+      "ISL",
+      "ESP",
+      "PRT",
+      "ITA",
+      "CHE",
+      "AUT",
+      "POL",
+      "CZE",
+      "RUS",
+      "BLR",
+      "UKR",
+      "MAR",
+      "DZA",
+      "TUN",
+      "LBY",
+      "COL",
+      "VEN",
+      "PAN",
+      "ECU",
+      "PER",
+      "BRA",
+      "USA",
+      "CAN",
+      "MEX",
+      "GRL",
+      "EST",
+      "LVA",
+      "LTU"
+    ],
+    "features": [
+      {
+        "id": "united_kingdom",
+        "source": "natural_earth",
+        "adm0_a3": "GBR",
+        "label": [
+          -1.6,
+          52.8
+        ]
+      },
+      {
+        "id": "italy",
+        "source": "natural_earth",
+        "adm0_a3": "ITA",
+        "label": [
+          10.6,
+          45.3
+        ]
+      },
+      {
+        "id": "colombia",
+        "source": "natural_earth",
+        "adm0_a3": "COL",
+        "label": [
+          -73.5,
+          4.0
+        ]
+      },
+      {
+        "id": "jet_stream",
+        "source": "inline",
+        "type": "LineString",
+        "color": "#19C3E6",
+        "name": "Jet stream",
+        "coordinates": [
+          [
+            -68,
+            39
+          ],
+          [
+            -60,
+            43.5
+          ],
+          [
+            -52,
+            47
+          ],
+          [
+            -44,
+            47.5
+          ],
+          [
+            -36,
+            45
+          ],
+          [
+            -28,
+            46
+          ],
+          [
+            -20,
+            50
+          ],
+          [
+            -13,
+            53.5
+          ],
+          [
+            -6,
+            55
+          ],
+          [
+            1,
+            55.5
+          ],
+          [
+            8,
+            54
+          ],
+          [
+            15,
+            51.5
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "Britain is famous for being the rainiest country on earth. But that's a myth, and the truth is way weirder.",
+      "min_duration_s": 6.0,
+      "tail_s": 0.35,
+      "transition_sfx": null,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -3.0,
+            54.0
+          ],
+          "zoom": 3.7,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 2.2,
+          "center": [
+            -2.6,
+            54.6
+          ],
+          "zoom": 5.15,
+          "pitch": 18,
+          "bearing": -3,
+          "easing": "easeOutQuart"
+        },
+        {
+          "t": 8.0,
+          "center": [
+            -2.6,
+            54.5
+          ],
+          "zoom": 5.35,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_kingdom",
+          "style": "tint",
+          "at_word": "Britain",
+          "offset": 0.1
+        },
+        {
+          "feature": "united_kingdom",
+          "style": "highlight",
+          "at_word": "rainiest",
+          "until_word": "myth",
+          "width": 5
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.2,
+          "accent": "UK Weather",
+          "text": "The Rainiest Country?",
+          "y_pct": 14,
+          "until_word": "myth"
+        },
+        {
+          "type": "Label",
+          "at_word": "myth",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "MYTH?",
+          "size": 96,
+          "text_color": "#FFE600",
+          "until_word": "weirder"
+        },
+        {
+          "type": "QuestionMarks",
+          "at_word": "weirder",
+          "at": [
+            -2.2,
+            54.0
+          ],
+          "count": 3,
+          "radius": 200,
+          "sfx": "pop_marimba"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.0,
+          "gain_db": -2
+        }
+      ]
+    },
+    {
+      "id": "myth",
+      "mode": "dark_cutaway",
+      "narration": "London gets about six hundred millimeters of rain a year. Rome actually gets more, around eight hundred.",
+      "min_duration_s": 6.5,
+      "tail_s": 0.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            4.5,
+            47.2
+          ],
+          "zoom": 4.35,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 9.0,
+          "center": [
+            5.0,
+            47.0
+          ],
+          "zoom": 4.5,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_kingdom",
+          "style": "hatch",
+          "at_word": "London",
+          "lift": 12
+        },
+        {
+          "feature": "italy",
+          "style": "hatch",
+          "at_word": "Rome",
+          "lift": 12
+        }
+      ],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at_word": "London",
+          "at": [
+            -0.128,
+            51.507
+          ],
+          "label": "London",
+          "label_size": 42,
+          "size": 0.8,
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "six",
+          "at_pct": [
+            50,
+            15
+          ],
+          "value": 600,
+          "prefix": "≈ ",
+          "suffix": " mm",
+          "label": "London rain per year",
+          "color": "united_kingdom",
+          "size": 62,
+          "until_word": "Rome",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "Rome",
+          "at": [
+            12.496,
+            41.903
+          ],
+          "label": "Rome",
+          "label_size": 42,
+          "size": 0.8,
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "eight",
+          "at_pct": [
+            50,
+            15
+          ],
+          "value": 800,
+          "prefix": "≈ ",
+          "suffix": " mm",
+          "label": "Rome rain per year",
+          "color": "italy",
+          "size": 62,
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at_word": "eight",
+          "at_pct": [
+            50,
+            24
+          ],
+          "text": "Rome is wetter!",
+          "size": 50,
+          "text_color": "#FFE600",
+          "uppercase": false,
+          "offset": 0.7
+        }
+      ]
+    },
+    {
+      "id": "champion",
+      "mode": "satellite",
+      "narration": "The real champion is Colombia, soaking up over three thousand millimeters, nearly three times the UK average.",
+      "min_duration_s": 7.0,
+      "tail_s": 0.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -10,
+            45
+          ],
+          "zoom": 3.2,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Colombia",
+          "center": [
+            -40,
+            30
+          ],
+          "zoom": 2.45,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "soaking",
+          "center": [
+            -70,
+            8
+          ],
+          "zoom": 4.3,
+          "pitch": 16,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 10.0,
+          "center": [
+            -71,
+            7
+          ],
+          "zoom": 4.5,
+          "pitch": 20,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_kingdom",
+          "style": "tint",
+          "t": 0,
+          "until_word": "soaking"
+        },
+        {
+          "feature": "colombia",
+          "style": "highlight",
+          "at_word": "Colombia",
+          "width": 5
+        }
+      ],
+      "elements": [
+        {
+          "type": "TravelArc",
+          "at_word": "real",
+          "from": [
+            -0.128,
+            51.507
+          ],
+          "to": [
+            -74.07,
+            4.71
+          ],
+          "height": 0.25,
+          "draw_s": 1.0,
+          "until_word": "soaking"
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "soaking",
+          "at_pct": [
+            50,
+            15
+          ],
+          "value": 3240,
+          "suffix": " mm",
+          "label": "Colombia · world's wettest country",
+          "color": "colombia",
+          "size": 62,
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at_word": "three",
+          "occurrence": 2,
+          "at_pct": [
+            50,
+            24
+          ],
+          "text": "≈ 3× the UK average",
+          "size": 50,
+          "text_color": "#FFE600",
+          "uppercase": false
+        }
+      ]
+    },
+    {
+      "id": "airmasses",
+      "mode": "dark_cutaway",
+      "narration": "So why does British weather change every hour? The UK sits right where five air masses collide: freezing Arctic air, wet polar air from Greenland, warm tropical air off the Atlantic, hot dust from the Sahara, and bitter cold from Siberia.",
+      "min_duration_s": 13.0,
+      "tail_s": 0.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -2.5,
+            54.5
+          ],
+          "zoom": 4.8,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "five",
+          "center": [
+            -3.0,
+            54.0
+          ],
+          "zoom": 3.6,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 17.0,
+          "center": [
+            -3.0,
+            53.8
+          ],
+          "zoom": 3.7,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_kingdom",
+          "style": "hatch",
+          "t": 0,
+          "lift": 14
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "t": 0.2,
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "Weather changes hourly?",
+          "size": 52,
+          "uppercase": false,
+          "until_word": "five"
+        },
+        {
+          "type": "Counter",
+          "label": "air masses",
+          "y_pct": 12,
+          "at_word": "Arctic",
+          "sfx": null,
+          "steps": [
+            {
+              "at_word": "Arctic",
+              "value": 1
+            },
+            {
+              "at_word": "polar",
+              "value": 2
+            },
+            {
+              "at_word": "tropical",
+              "value": 3
+            },
+            {
+              "at_word": "Sahara",
+              "value": 4
+            },
+            {
+              "at_word": "Siberia",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "at_word": "Arctic",
+          "from": [
+            -4,
+            66
+          ],
+          "to": [
+            -3,
+            59.3
+          ],
+          "height": 0.05,
+          "draw_s": 0.8,
+          "color": "#8FE3FF"
+        },
+        {
+          "type": "Label",
+          "at_word": "Arctic",
+          "at": [
+            -4,
+            67.6
+          ],
+          "text": "Arctic",
+          "size": 40,
+          "text_color": "#8FE3FF",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "at_word": "Greenland",
+          "from": [
+            -26,
+            61
+          ],
+          "to": [
+            -7.5,
+            56
+          ],
+          "height": 0.08,
+          "draw_s": 0.8,
+          "color": "#3D9BFF"
+        },
+        {
+          "type": "Label",
+          "at_word": "Greenland",
+          "at": [
+            -26,
+            62.8
+          ],
+          "text": "Polar",
+          "size": 40,
+          "text_color": "#3D9BFF",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "at_word": "Atlantic",
+          "from": [
+            -24,
+            44
+          ],
+          "to": [
+            -6.5,
+            50.3
+          ],
+          "height": 0.08,
+          "draw_s": 0.8,
+          "color": "#FF9F43"
+        },
+        {
+          "type": "Label",
+          "at_word": "Atlantic",
+          "at": [
+            -24,
+            42.4
+          ],
+          "text": "Tropical",
+          "size": 40,
+          "text_color": "#FF9F43",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "at_word": "Sahara",
+          "from": [
+            2,
+            42
+          ],
+          "to": [
+            0.2,
+            50.2
+          ],
+          "height": 0.08,
+          "draw_s": 0.8,
+          "color": "#FF4D3D"
+        },
+        {
+          "type": "Label",
+          "at_word": "Sahara",
+          "at": [
+            2,
+            40.6
+          ],
+          "text": "Sahara",
+          "size": 40,
+          "text_color": "#FF4D3D",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "at_word": "Siberia",
+          "from": [
+            24,
+            57.5
+          ],
+          "to": [
+            2.5,
+            53.5
+          ],
+          "height": 0.08,
+          "draw_s": 0.8,
+          "color": "#C3A6FF"
+        },
+        {
+          "type": "Label",
+          "at_word": "Siberia",
+          "at": [
+            19.5,
+            59.6
+          ],
+          "text": "Siberia",
+          "size": 40,
+          "text_color": "#C3A6FF",
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "jetstream",
+      "mode": "satellite",
+      "narration": "High above, the jet stream fires storm after storm straight off the Atlantic. On an island this small, the sky can flip in minutes, so it rains on about a hundred and fifty days a year.",
+      "min_duration_s": 11.0,
+      "tail_s": 0.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -25,
+            49
+          ],
+          "zoom": 3.0,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Atlantic",
+          "center": [
+            -20,
+            51
+          ],
+          "zoom": 3.3,
+          "pitch": 10,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "island",
+          "center": [
+            -2.8,
+            54.4
+          ],
+          "zoom": 5.2,
+          "pitch": 20,
+          "bearing": -3,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 15.0,
+          "center": [
+            -2.6,
+            54.3
+          ],
+          "zoom": 5.4,
+          "pitch": 24,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_kingdom",
+          "style": "tint",
+          "t": 0
+        },
+        {
+          "feature": "united_kingdom",
+          "style": "highlight",
+          "at_word": "island",
+          "until_word": "rains",
+          "width": 5
+        }
+      ],
+      "elements": [
+        {
+          "type": "GlowingBorderBar",
+          "feature": "jet_stream",
+          "at_word": "jet",
+          "width": 10,
+          "draw_s": 1.6,
+          "color": "#19C3E6",
+          "until_word": "island"
+        },
+        {
+          "type": "Label",
+          "at_word": "jet",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "JET STREAM",
+          "size": 62,
+          "text_color": "#19C3E6",
+          "until_word": "island",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "at_word": "storm",
+          "from": [
+            -45,
+            46
+          ],
+          "to": [
+            -6,
+            54
+          ],
+          "height": 0.12,
+          "draw_s": 1.0,
+          "color": "#FFFFFF",
+          "until_word": "island"
+        },
+        {
+          "type": "Label",
+          "at_word": "minutes",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "☀️ → 🌧️ → ☀️",
+          "size": 72,
+          "until_word": "rains",
+          "uppercase": false
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "hundred",
+          "at_pct": [
+            50,
+            15
+          ],
+          "value": 150,
+          "prefix": "≈ ",
+          "suffix": " days",
+          "label": "of rain every year",
+          "size": 64,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "westeast",
+      "mode": "dark_cutaway",
+      "narration": "And the rain isn't shared fairly. Western mountains wring the clouds dry, so Seathwaite in the Lake District gets over three thousand millimeters, while Cambridge gets under six hundred.",
+      "min_duration_s": 11.0,
+      "tail_s": 0.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -3.0,
+            54.6
+          ],
+          "zoom": 5.4,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Seathwaite",
+          "center": [
+            -2.4,
+            53.8
+          ],
+          "zoom": 5.9,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 15.0,
+          "center": [
+            -2.2,
+            53.6
+          ],
+          "zoom": 6.0,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_kingdom",
+          "style": "hatch",
+          "t": 0,
+          "lift": 12
+        }
+      ],
+      "elements": [
+        {
+          "type": "CalloutArrow",
+          "at_word": "Western",
+          "from_pct": [
+            24,
+            30
+          ],
+          "to": [
+            -4.6,
+            55.2
+          ],
+          "curve": -0.3,
+          "label": "Atlantic clouds",
+          "until_word": "Seathwaite"
+        },
+        {
+          "type": "Label",
+          "at_word": "wring",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "WEST = WET",
+          "size": 64,
+          "text_color": "#19C3E6",
+          "until_word": "Seathwaite"
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "Seathwaite",
+          "at": [
+            -3.181,
+            54.497
+          ],
+          "label": "Seathwaite",
+          "label_size": 40,
+          "size": 0.8,
+          "color": "#19C3E6"
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "three",
+          "at_pct": [
+            50,
+            14
+          ],
+          "value": 3000,
+          "prefix": "> ",
+          "suffix": " mm",
+          "label": "Seathwaite · Lake District",
+          "color": "#19C3E6",
+          "size": 62,
+          "until_word": "Cambridge",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "Cambridge",
+          "at": [
+            0.119,
+            52.205
+          ],
+          "label": "Cambridge",
+          "label_size": 40,
+          "size": 0.8,
+          "color": "#FF9F43"
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "Cambridge",
+          "at_pct": [
+            50,
+            14
+          ],
+          "value": 600,
+          "prefix": "< ",
+          "suffix": " mm",
+          "label": "Cambridge · East of England",
+          "color": "#FF9F43",
+          "size": 62,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "mode": "satellite",
+      "narration": "So Britain isn't the rainiest country on earth. It's just the one that never knows what's coming next.",
+      "min_duration_s": 6.0,
+      "tail_s": 1.3,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -2.6,
+            54.4
+          ],
+          "zoom": 5.6,
+          "pitch": 24,
+          "bearing": 0
+        },
+        {
+          "t": 8.0,
+          "center": [
+            -2.8,
+            54.6
+          ],
+          "zoom": 4.9,
+          "pitch": 10,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_kingdom",
+          "style": "tint",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at_word": "rainiest",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "Not the rainiest…",
+          "size": 60,
+          "uppercase": false,
+          "until_word": "just"
+        },
+        {
+          "type": "HookTitle",
+          "at_word": "just",
+          "accent": "Just Unpredictable",
+          "text": "UK Weather 🇬🇧",
+          "y_pct": 14
+        },
+        {
+          "type": "QuestionMarks",
+          "at_word": "coming",
+          "at": [
+            -2.2,
+            54.2
+          ],
+          "count": 3,
+          "radius": 200
+        }
+      ]
+    }
+  ]
+}
