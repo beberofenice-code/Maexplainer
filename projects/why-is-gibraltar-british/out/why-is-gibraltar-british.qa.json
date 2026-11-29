@@ -1,0 +1,111 @@
+{
+ "video": "/home/antigravity/beberofenice-code/Maexplainer/projects/why-is-gibraltar-british/out/why-is-gibraltar-british.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "61.17s (timeline 0.00->61.17s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.0 LUFS (target -15), true peak -1.4 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.4 dBFS"
+  },
+  {
+   "check": "color hook/spain (tint over imagery)",
+   "ok": true,
+   "detail": "#AB4E3E hue Δ11° vs locked #AA151B (probe 0)"
+  },
+  {
+   "check": "color hook/gibraltar (highlight)",
+   "ok": true,
+   "detail": "skipped: only 2px on screen"
+  },
+  {
+   "check": "color chokepoint/morocco (tactical fill)",
+   "ok": true,
+   "detail": "#07332C hue Δ19° vs locked #006233 (probe 0)"
+  },
+  {
+   "check": "color chokepoint/gibraltar (flat)",
+   "ok": true,
+   "detail": "skipped: only 7px on screen"
+  },
+  {
+   "check": "scene capture_1704",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "scene treaty_1713",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "color great_siege/spain (game)",
+   "ok": true,
+   "detail": "got #A5171C vs locked #AA151B (ΔRGB 5, probe 0)"
+  },
+  {
+   "check": "color great_siege/gibraltar (game)",
+   "ok": true,
+   "detail": "skipped: only 1px on screen"
+  },
+  {
+   "check": "color great_siege/france_1779 (game)",
+   "ok": true,
+   "detail": "got #EDCA19 vs locked #F7D117 (ΔRGB 12, probe 2)"
+  },
+  {
+   "check": "color referendum/gibraltar (tint over imagery)",
+   "ok": true,
+   "detail": "#263256 hue Δ6° vs locked #24327D (probe 3)"
+  },
+  {
+   "check": "color finale/spain (tint over imagery)",
+   "ok": true,
+   "detail": "#993D2C hue Δ12° vs locked #AA151B (probe 1)"
+  },
+  {
+   "check": "color finale/gibraltar (highlight)",
+   "ok": true,
+   "detail": "skipped: only 1px on screen"
+  },
+  {
+   "check": "color finale/united_kingdom (tint over imagery)",
+   "ok": true,
+   "detail": "#545C7A hue Δ3° vs locked #24327D (probe 4)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [110, 37, 143, 61, 63, 41, 98]"
+  }
+ ]
+}

@@ -1,0 +1,1540 @@
+{
+ "fps": 30,
+ "total_s": 61.178,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 8.214,
+   "vo_start": 0.4,
+   "vo_end": 7.992
+  },
+  {
+   "id": "chokepoint",
+   "start": 8.214,
+   "end": 16.846,
+   "vo_start": 8.334,
+   "vo_end": 16.624
+  },
+  {
+   "id": "capture_1704",
+   "start": 16.846,
+   "end": 27.211,
+   "vo_start": 16.966,
+   "vo_end": 26.989
+  },
+  {
+   "id": "treaty_1713",
+   "start": 27.211,
+   "end": 36.173,
+   "vo_start": 27.331,
+   "vo_end": 35.951
+  },
+  {
+   "id": "great_siege",
+   "start": 36.173,
+   "end": 44.982,
+   "vo_start": 36.293,
+   "vo_end": 44.76
+  },
+  {
+   "id": "referendum",
+   "start": 44.982,
+   "end": 53.567,
+   "vo_start": 45.102,
+   "vo_end": 53.345
+  },
+  {
+   "id": "finale",
+   "start": 53.567,
+   "end": 61.178,
+   "vo_start": 53.687,
+   "vo_end": 60.503
+  }
+ ],
+ "words": [
+  {
+   "word": "Stick",
+   "start": 0.4,
+   "end": 0.695,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 0.707,
+   "end": 0.754,
+   "scene": "hook"
+  },
+  {
+   "word": "tiny",
+   "start": 0.766,
+   "end": 1.108,
+   "scene": "hook"
+  },
+  {
+   "word": "rock",
+   "start": 1.119,
+   "end": 1.379,
+   "scene": "hook"
+  },
+  {
+   "word": "onto",
+   "start": 1.391,
+   "end": 1.544,
+   "scene": "hook"
+  },
+  {
+   "word": "southern",
+   "start": 1.556,
+   "end": 1.898,
+   "scene": "hook"
+  },
+  {
+   "word": "Spain,",
+   "start": 1.909,
+   "end": 2.287,
+   "scene": "hook"
+  },
+  {
+   "word": "over",
+   "start": 2.641,
+   "end": 2.865,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 2.876,
+   "end": 2.935,
+   "scene": "hook"
+  },
+  {
+   "word": "thousand",
+   "start": 2.947,
+   "end": 3.372,
+   "scene": "hook"
+  },
+  {
+   "word": "miles",
+   "start": 3.383,
+   "end": 3.666,
+   "scene": "hook"
+  },
+  {
+   "word": "from",
+   "start": 3.678,
+   "end": 3.832,
+   "scene": "hook"
+  },
+  {
+   "word": "London,",
+   "start": 3.843,
+   "end": 4.174,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 4.492,
+   "end": 4.551,
+   "scene": "hook"
+  },
+  {
+   "word": "somehow",
+   "start": 4.563,
+   "end": 4.917,
+   "scene": "hook"
+  },
+  {
+   "word": "it",
+   "start": 4.928,
+   "end": 4.975,
+   "scene": "hook"
+  },
+  {
+   "word": "belongs",
+   "start": 4.987,
+   "end": 5.365,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 5.376,
+   "end": 5.447,
+   "scene": "hook"
+  },
+  {
+   "word": "Britain.",
+   "start": 5.459,
+   "end": 5.813,
+   "scene": "hook"
+  },
+  {
+   "word": "Why",
+   "start": 6.152,
+   "end": 6.364,
+   "scene": "hook"
+  },
+  {
+   "word": "does",
+   "start": 6.376,
+   "end": 6.494,
+   "scene": "hook"
+  },
+  {
+   "word": "Spain",
+   "start": 6.506,
+   "end": 6.8,
+   "scene": "hook"
+  },
+  {
+   "word": "still",
+   "start": 6.812,
+   "end": 7.06,
+   "scene": "hook"
+  },
+  {
+   "word": "want",
+   "start": 7.072,
+   "end": 7.201,
+   "scene": "hook"
+  },
+  {
+   "word": "Gibraltar",
+   "start": 7.213,
+   "end": 7.661,
+   "scene": "hook"
+  },
+  {
+   "word": "back?",
+   "start": 7.673,
+   "end": 7.992,
+   "scene": "hook"
+  },
+  {
+   "word": "Because",
+   "start": 8.334,
+   "end": 8.652,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "Gibraltar",
+   "start": 8.664,
+   "end": 9.171,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "guards",
+   "start": 9.183,
+   "end": 9.489,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "the",
+   "start": 9.501,
+   "end": 9.583,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "Strait",
+   "start": 9.595,
+   "end": 9.902,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "of",
+   "start": 9.914,
+   "end": 9.996,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "Gibraltar,",
+   "start": 10.008,
+   "end": 10.609,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "just",
+   "start": 10.916,
+   "end": 11.105,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "fourteen",
+   "start": 11.117,
+   "end": 11.553,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "kilometers",
+   "start": 11.565,
+   "end": 12.131,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "wide",
+   "start": 12.142,
+   "end": 12.39,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "between",
+   "start": 12.402,
+   "end": 12.779,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "Europe",
+   "start": 12.791,
+   "end": 13.133,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "and",
+   "start": 13.204,
+   "end": 13.333,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "Africa.",
+   "start": 13.345,
+   "end": 13.864,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "Over",
+   "start": 14.206,
+   "end": 14.525,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "a",
+   "start": 14.536,
+   "end": 14.56,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "hundred",
+   "start": 14.572,
+   "end": 14.855,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "thousand",
+   "start": 14.867,
+   "end": 15.244,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "ships",
+   "start": 15.256,
+   "end": 15.515,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "squeeze",
+   "start": 15.527,
+   "end": 15.845,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "through",
+   "start": 15.857,
+   "end": 15.963,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "here",
+   "start": 15.975,
+   "end": 16.14,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "every",
+   "start": 16.152,
+   "end": 16.305,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "year.",
+   "start": 16.317,
+   "end": 16.624,
+   "scene": "chokepoint"
+  },
+  {
+   "word": "Rewind",
+   "start": 16.966,
+   "end": 17.437,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "to",
+   "start": 17.449,
+   "end": 17.496,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "1704.",
+   "start": 17.508,
+   "end": 18.546,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "Spain",
+   "start": 18.888,
+   "end": 19.324,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "was",
+   "start": 19.336,
+   "end": 19.466,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "torn",
+   "start": 19.477,
+   "end": 19.725,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "apart",
+   "start": 19.737,
+   "end": 20.067,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "by",
+   "start": 20.079,
+   "end": 20.197,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "a",
+   "start": 20.209,
+   "end": 20.256,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "royal",
+   "start": 20.267,
+   "end": 20.621,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "succession",
+   "start": 20.633,
+   "end": 21.14,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "war,",
+   "start": 21.152,
+   "end": 21.423,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "so",
+   "start": 21.789,
+   "end": 21.907,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "a",
+   "start": 21.918,
+   "end": 21.977,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "British",
+   "start": 22.001,
+   "end": 22.449,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "and",
+   "start": 22.579,
+   "end": 22.661,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "Dutch",
+   "start": 22.673,
+   "end": 22.956,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "fleet",
+   "start": 22.968,
+   "end": 23.286,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "sailed",
+   "start": 23.298,
+   "end": 23.581,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "south",
+   "start": 23.593,
+   "end": 23.97,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "and",
+   "start": 23.982,
+   "end": 24.124,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "captured",
+   "start": 24.135,
+   "end": 24.572,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "the",
+   "start": 24.584,
+   "end": 24.678,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "undefended",
+   "start": 24.69,
+   "end": 25.185,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "Rock",
+   "start": 25.197,
+   "end": 25.491,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "in",
+   "start": 25.503,
+   "end": 25.574,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "three",
+   "start": 25.586,
+   "end": 25.798,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "days.",
+   "start": 25.81,
+   "end": 26.211,
+   "scene": "capture_1704"
+  },
+  {
+   "word": "Yoink!",
+   "start": 26.553,
+   "end": 26.989,
+   "scene": "capture_1704",
+   "style": "line",
+   "speaker": "rooke",
+   "speaker_country": "united_kingdom",
+   "pitch": 3
+  },
+  {
+   "word": "Nine",
+   "start": 27.331,
+   "end": 27.673,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "years",
+   "start": 27.685,
+   "end": 27.897,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "later,",
+   "start": 27.909,
+   "end": 28.239,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "an",
+   "start": 28.487,
+   "end": 28.558,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "exhausted",
+   "start": 28.569,
+   "end": 29.053,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "Spain",
+   "start": 29.065,
+   "end": 29.418,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "signed",
+   "start": 29.43,
+   "end": 29.69,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "the",
+   "start": 29.701,
+   "end": 29.76,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "Treaty",
+   "start": 29.772,
+   "end": 30.102,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "of",
+   "start": 30.114,
+   "end": 30.185,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "Utrecht,",
+   "start": 30.197,
+   "end": 30.716,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "handing",
+   "start": 31.093,
+   "end": 31.305,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "Gibraltar",
+   "start": 31.317,
+   "end": 31.836,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "to",
+   "start": 31.871,
+   "end": 31.942,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "Britain",
+   "start": 31.954,
+   "end": 32.213,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "forever.",
+   "start": 32.225,
+   "end": 32.709,
+   "scene": "treaty_1713"
+  },
+  {
+   "word": "Wait,",
+   "start": 33.05,
+   "end": 33.392,
+   "scene": "treaty_1713",
+   "style": "line",
+   "speaker": "spain_king",
+   "speaker_country": "spain",
+   "pitch": 3
+  },
+  {
+   "word": "forever?",
+   "start": 33.734,
+   "end": 34.135,
+   "scene": "treaty_1713",
+   "style": "line",
+   "speaker": "spain_king",
+   "speaker_country": "spain",
+   "pitch": 3
+  },
+  {
+   "word": "Yep,",
+   "start": 34.477,
+   "end": 34.796,
+   "scene": "treaty_1713",
+   "style": "line",
+   "speaker": "uk_envoy",
+   "speaker_country": "united_kingdom",
+   "pitch": -2
+  },
+  {
+   "word": "signed",
+   "start": 35.15,
+   "end": 35.468,
+   "scene": "treaty_1713",
+   "style": "line",
+   "speaker": "uk_envoy",
+   "speaker_country": "united_kingdom",
+   "pitch": -2
+  },
+  {
+   "word": "and",
+   "start": 35.48,
+   "end": 35.574,
+   "scene": "treaty_1713",
+   "style": "line",
+   "speaker": "uk_envoy",
+   "speaker_country": "united_kingdom",
+   "pitch": -2
+  },
+  {
+   "word": "sealed!",
+   "start": 35.586,
+   "end": 35.951,
+   "scene": "treaty_1713",
+   "style": "line",
+   "speaker": "uk_envoy",
+   "speaker_country": "united_kingdom",
+   "pitch": -2
+  },
+  {
+   "word": "Spain",
+   "start": 36.293,
+   "end": 36.742,
+   "scene": "great_siege"
+  },
+  {
+   "word": "immediately",
+   "start": 36.753,
+   "end": 37.343,
+   "scene": "great_siege"
+  },
+  {
+   "word": "regretted",
+   "start": 37.355,
+   "end": 37.756,
+   "scene": "great_siege"
+  },
+  {
+   "word": "it.",
+   "start": 37.767,
+   "end": 37.897,
+   "scene": "great_siege"
+  },
+  {
+   "word": "They",
+   "start": 38.239,
+   "end": 38.392,
+   "scene": "great_siege"
+  },
+  {
+   "word": "besieged",
+   "start": 38.404,
+   "end": 38.829,
+   "scene": "great_siege"
+  },
+  {
+   "word": "the",
+   "start": 38.841,
+   "end": 38.911,
+   "scene": "great_siege"
+  },
+  {
+   "word": "Rock",
+   "start": 38.923,
+   "end": 39.194,
+   "scene": "great_siege"
+  },
+  {
+   "word": "three",
+   "start": 39.206,
+   "end": 39.442,
+   "scene": "great_siege"
+  },
+  {
+   "word": "times,",
+   "start": 39.454,
+   "end": 39.937,
+   "scene": "great_siege"
+  },
+  {
+   "word": "even",
+   "start": 40.15,
+   "end": 40.303,
+   "scene": "great_siege"
+  },
+  {
+   "word": "teaming",
+   "start": 40.315,
+   "end": 40.609,
+   "scene": "great_siege"
+  },
+  {
+   "word": "up",
+   "start": 40.621,
+   "end": 40.751,
+   "scene": "great_siege"
+  },
+  {
+   "word": "with",
+   "start": 40.763,
+   "end": 40.869,
+   "scene": "great_siege"
+  },
+  {
+   "word": "France",
+   "start": 40.881,
+   "end": 41.246,
+   "scene": "great_siege"
+  },
+  {
+   "word": "for",
+   "start": 41.258,
+   "end": 41.388,
+   "scene": "great_siege"
+  },
+  {
+   "word": "a",
+   "start": 41.4,
+   "end": 41.458,
+   "scene": "great_siege"
+  },
+  {
+   "word": "brutal",
+   "start": 41.47,
+   "end": 41.848,
+   "scene": "great_siege"
+  },
+  {
+   "word": "three",
+   "start": 41.859,
+   "end": 42.107,
+   "scene": "great_siege"
+  },
+  {
+   "word": "year",
+   "start": 42.119,
+   "end": 42.308,
+   "scene": "great_siege"
+  },
+  {
+   "word": "siege.",
+   "start": 42.319,
+   "end": 42.744,
+   "scene": "great_siege"
+  },
+  {
+   "word": "Give",
+   "start": 43.086,
+   "end": 43.274,
+   "scene": "great_siege",
+   "style": "line",
+   "speaker": "spain_player",
+   "speaker_country": "spain",
+   "pitch": 2
+  },
+  {
+   "word": "it",
+   "start": 43.286,
+   "end": 43.357,
+   "scene": "great_siege",
+   "style": "line",
+   "speaker": "spain_player",
+   "speaker_country": "spain",
+   "pitch": 2
+  },
+  {
+   "word": "back!",
+   "start": 43.369,
+   "end": 43.699,
+   "scene": "great_siege",
+   "style": "line",
+   "speaker": "spain_player",
+   "speaker_country": "spain",
+   "pitch": 2
+  },
+  {
+   "word": "No",
+   "start": 44.041,
+   "end": 44.277,
+   "scene": "great_siege",
+   "style": "line",
+   "speaker": "uk_player",
+   "speaker_country": "united_kingdom",
+   "pitch": -3
+  },
+  {
+   "word": "chance.",
+   "start": 44.289,
+   "end": 44.76,
+   "scene": "great_siege",
+   "style": "line",
+   "speaker": "uk_player",
+   "speaker_country": "united_kingdom",
+   "pitch": -3
+  },
+  {
+   "word": "Today,",
+   "start": 45.102,
+   "end": 45.55,
+   "scene": "referendum"
+  },
+  {
+   "word": "Spain",
+   "start": 45.692,
+   "end": 46.022,
+   "scene": "referendum"
+  },
+  {
+   "word": "still",
+   "start": 46.034,
+   "end": 46.293,
+   "scene": "referendum"
+  },
+  {
+   "word": "calls",
+   "start": 46.305,
+   "end": 46.553,
+   "scene": "referendum"
+  },
+  {
+   "word": "Gibraltar",
+   "start": 46.565,
+   "end": 47.06,
+   "scene": "referendum"
+  },
+  {
+   "word": "a",
+   "start": 47.072,
+   "end": 47.119,
+   "scene": "referendum"
+  },
+  {
+   "word": "colony.",
+   "start": 47.131,
+   "end": 47.543,
+   "scene": "referendum"
+  },
+  {
+   "word": "There",
+   "start": 47.885,
+   "end": 48.098,
+   "scene": "referendum"
+  },
+  {
+   "word": "is",
+   "start": 48.109,
+   "end": 48.192,
+   "scene": "referendum"
+  },
+  {
+   "word": "just",
+   "start": 48.204,
+   "end": 48.404,
+   "scene": "referendum"
+  },
+  {
+   "word": "one",
+   "start": 48.416,
+   "end": 48.593,
+   "scene": "referendum"
+  },
+  {
+   "word": "catch:",
+   "start": 48.605,
+   "end": 49.088,
+   "scene": "referendum"
+  },
+  {
+   "word": "Britain",
+   "start": 49.324,
+   "end": 49.607,
+   "scene": "referendum"
+  },
+  {
+   "word": "asked",
+   "start": 49.619,
+   "end": 49.914,
+   "scene": "referendum"
+  },
+  {
+   "word": "the",
+   "start": 49.925,
+   "end": 49.996,
+   "scene": "referendum"
+  },
+  {
+   "word": "people",
+   "start": 50.008,
+   "end": 50.326,
+   "scene": "referendum"
+  },
+  {
+   "word": "on",
+   "start": 50.338,
+   "end": 50.409,
+   "scene": "referendum"
+  },
+  {
+   "word": "the",
+   "start": 50.421,
+   "end": 50.503,
+   "scene": "referendum"
+  },
+  {
+   "word": "Rock,",
+   "start": 50.515,
+   "end": 50.845,
+   "scene": "referendum"
+  },
+  {
+   "word": "and",
+   "start": 51.223,
+   "end": 51.305,
+   "scene": "referendum"
+  },
+  {
+   "word": "ninety",
+   "start": 51.317,
+   "end": 51.588,
+   "scene": "referendum"
+  },
+  {
+   "word": "nine",
+   "start": 51.6,
+   "end": 51.848,
+   "scene": "referendum"
+  },
+  {
+   "word": "percent",
+   "start": 51.859,
+   "end": 52.249,
+   "scene": "referendum"
+  },
+  {
+   "word": "voted",
+   "start": 52.26,
+   "end": 52.543,
+   "scene": "referendum"
+  },
+  {
+   "word": "to",
+   "start": 52.555,
+   "end": 52.614,
+   "scene": "referendum"
+  },
+  {
+   "word": "stay",
+   "start": 52.626,
+   "end": 52.862,
+   "scene": "referendum"
+  },
+  {
+   "word": "British.",
+   "start": 52.874,
+   "end": 53.345,
+   "scene": "referendum"
+  },
+  {
+   "word": "Over",
+   "start": 53.687,
+   "end": 53.97,
+   "scene": "finale"
+  },
+  {
+   "word": "three",
+   "start": 53.982,
+   "end": 54.23,
+   "scene": "finale"
+  },
+  {
+   "word": "centuries",
+   "start": 54.241,
+   "end": 54.713,
+   "scene": "finale"
+  },
+  {
+   "word": "later,",
+   "start": 54.725,
+   "end": 55.043,
+   "scene": "finale"
+  },
+  {
+   "word": "this",
+   "start": 55.326,
+   "end": 55.468,
+   "scene": "finale"
+  },
+  {
+   "word": "tiny",
+   "start": 55.48,
+   "end": 55.833,
+   "scene": "finale"
+  },
+  {
+   "word": "rock",
+   "start": 55.845,
+   "end": 56.105,
+   "scene": "finale"
+  },
+  {
+   "word": "still",
+   "start": 56.128,
+   "end": 56.364,
+   "scene": "finale"
+  },
+  {
+   "word": "flies",
+   "start": 56.376,
+   "end": 56.73,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 56.741,
+   "end": 56.8,
+   "scene": "finale"
+  },
+  {
+   "word": "Union",
+   "start": 56.812,
+   "end": 57.131,
+   "scene": "finale"
+  },
+  {
+   "word": "Jack,",
+   "start": 57.142,
+   "end": 57.508,
+   "scene": "finale"
+  },
+  {
+   "word": "guards",
+   "start": 57.897,
+   "end": 58.204,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 58.216,
+   "end": 58.275,
+   "scene": "finale"
+  },
+  {
+   "word": "Mediterranean,",
+   "start": 58.286,
+   "end": 58.97,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 59.336,
+   "end": 59.395,
+   "scene": "finale"
+  },
+  {
+   "word": "drives",
+   "start": 59.407,
+   "end": 59.749,
+   "scene": "finale"
+  },
+  {
+   "word": "Madrid",
+   "start": 59.76,
+   "end": 60.043,
+   "scene": "finale"
+  },
+  {
+   "word": "crazy.",
+   "start": 60.055,
+   "end": 60.503,
+   "scene": "finale"
+  }
+ ],
+ "provider": "edge",
+ "model": null,
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 3.843,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 5.459,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 6.152,
+   "gain_db": -10.0,
+   "scene": "hook",
+   "source": "FlagFight.charge"
+  },
+  {
+   "name": "sword_clash",
+   "t": 6.552,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 6.872,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 7.192,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "paper_slide",
+   "t": 7.512,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagFight.brawl"
+  },
+  {
+   "name": "whip_pan",
+   "t": 8.214,
+   "gain_db": -4.0,
+   "scene": "chokepoint",
+   "source": "transition"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 8.314,
+   "gain_db": -6.0,
+   "scene": "chokepoint",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 8.664,
+   "gain_db": -6.0,
+   "scene": "chokepoint",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "paper_slide",
+   "t": 11.117,
+   "gain_db": -6.0,
+   "scene": "chokepoint",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 14.572,
+   "gain_db": -6.0,
+   "scene": "chokepoint",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 14.572,
+   "gain_db": -6.0,
+   "scene": "chokepoint",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whip_pan",
+   "t": 16.846,
+   "gain_db": -4.0,
+   "scene": "capture_1704",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 16.926,
+   "gain_db": -6.0,
+   "scene": "capture_1704",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 18.888,
+   "gain_db": -6.0,
+   "scene": "capture_1704",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 22.001,
+   "gain_db": -6.0,
+   "scene": "capture_1704",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whip_pan",
+   "t": 23.298,
+   "gain_db": -5.0,
+   "scene": "capture_1704",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 23.298,
+   "gain_db": -6.0,
+   "scene": "capture_1704",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 24.135,
+   "gain_db": -4.0,
+   "scene": "capture_1704",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 24.135,
+   "gain_db": -6.0,
+   "scene": "capture_1704",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "paper_slide",
+   "t": 25.586,
+   "gain_db": -6.0,
+   "scene": "capture_1704",
+   "source": "EraLabel"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 25.586,
+   "gain_db": -6.0,
+   "scene": "capture_1704",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 27.211,
+   "gain_db": -4.0,
+   "scene": "treaty_1713",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 27.291,
+   "gain_db": -6.0,
+   "scene": "treaty_1713",
+   "source": "DateStamp"
+  },
+  {
+   "name": "border_flip",
+   "t": 27.611,
+   "gain_db": -6.0,
+   "scene": "treaty_1713",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 28.361,
+   "gain_db": -10.0,
+   "scene": "treaty_1713",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "whip_pan",
+   "t": 29.772,
+   "gain_db": -5.0,
+   "scene": "treaty_1713",
+   "source": "mode_cut"
+  },
+  {
+   "name": "paper_slide",
+   "t": 29.772,
+   "gain_db": -6.0,
+   "scene": "treaty_1713",
+   "source": "EraLabel"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 29.772,
+   "gain_db": -6.0,
+   "scene": "treaty_1713",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 33.05,
+   "gain_db": -4.0,
+   "scene": "treaty_1713",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 33.05,
+   "gain_db": -6.0,
+   "scene": "treaty_1713",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 36.173,
+   "gain_db": -4.0,
+   "scene": "great_siege",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 36.173,
+   "gain_db": -6.0,
+   "scene": "great_siege",
+   "source": "StrategyHud"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 38.404,
+   "gain_db": -6.0,
+   "scene": "great_siege",
+   "source": "TravelArc"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 40.881,
+   "gain_db": -6.0,
+   "scene": "great_siege",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 41.47,
+   "gain_db": -6.0,
+   "scene": "great_siege",
+   "source": "HealthBar.change"
+  },
+  {
+   "name": "chat_pop",
+   "t": 43.086,
+   "gain_db": -6.0,
+   "scene": "great_siege",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "chat_pop",
+   "t": 43.369,
+   "gain_db": -6.0,
+   "scene": "great_siege",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 43.991,
+   "gain_db": -6.0,
+   "scene": "great_siege",
+   "source": "StrategyChat.zoom"
+  },
+  {
+   "name": "chat_pop",
+   "t": 44.041,
+   "gain_db": -6.0,
+   "scene": "great_siege",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "fire_crackle",
+   "t": 44.982,
+   "gain_db": -4.0,
+   "scene": "referendum",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 45.692,
+   "gain_db": -6.0,
+   "scene": "referendum",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "tug_stretch",
+   "t": 47.131,
+   "gain_db": -6.0,
+   "scene": "referendum",
+   "source": "FlagWithTugArms"
+  },
+  {
+   "name": "paper_slide",
+   "t": 51.317,
+   "gain_db": -6.0,
+   "scene": "referendum",
+   "source": "RpgStatCard"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 51.667,
+   "gain_db": -8.0,
+   "scene": "referendum",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 51.987,
+   "gain_db": -8.0,
+   "scene": "referendum",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "morale_chime",
+   "t": 52.26,
+   "gain_db": -6.0,
+   "scene": "referendum",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 52.307,
+   "gain_db": -8.0,
+   "scene": "referendum",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 53.567,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 54.241,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 58.286,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 59.76,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "QuestionMarks"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "history-comedy",
+  "music_bed": "epic_playful_history"
+ }
+}

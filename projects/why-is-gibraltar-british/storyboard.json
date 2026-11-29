@@ -1,0 +1,1990 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "why-is-gibraltar-british",
+    "title": "Why Is Gibraltar British? The Rock Spain Wants Back",
+    "story_style": "history-comedy",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 15,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.4,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": true,
+      "bed": "epic_playful_history",
+      "bpm": 104,
+      "bed_db": -24,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 80
+    },
+    "colors": {
+      "priority": [
+        "spain",
+        "united_kingdom",
+        "netherlands",
+        "morocco",
+        "kingdom_of_france"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "ESP",
+      "PRT",
+      "FRA",
+      "GBR",
+      "IRL",
+      "BEL",
+      "NLD",
+      "LUX",
+      "DEU",
+      "CHE",
+      "ITA",
+      "AND",
+      "MCO",
+      "MAR",
+      "DZA",
+      "TUN"
+    ],
+    "features": [
+      {
+        "id": "spain",
+        "source": "natural_earth",
+        "adm0_a3": "ESP"
+      },
+      {
+        "id": "united_kingdom",
+        "source": "natural_earth",
+        "adm0_a3": "GBR"
+      },
+      {
+        "id": "gibraltar",
+        "source": "inline",
+        "parent": "united_kingdom",
+        "name": "Gibraltar",
+        "label": [
+          -5.3485,
+          36.1353
+        ],
+        "_note": "High-resolution land peninsula of Gibraltar from geoBoundaries ADM0 (simplified 0.00012 deg).",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5.354408,
+              36.132372
+            ],
+            [
+              -5.355707,
+              36.131754
+            ],
+            [
+              -5.355624,
+              36.131156
+            ],
+            [
+              -5.354187,
+              36.127715
+            ],
+            [
+              -5.354352,
+              36.127413
+            ],
+            [
+              -5.355843,
+              36.126283
+            ],
+            [
+              -5.356605,
+              36.126053
+            ],
+            [
+              -5.356504,
+              36.125594
+            ],
+            [
+              -5.354568,
+              36.123564
+            ],
+            [
+              -5.354136,
+              36.122273
+            ],
+            [
+              -5.353282,
+              36.122353
+            ],
+            [
+              -5.353165,
+              36.122613
+            ],
+            [
+              -5.352411,
+              36.122141
+            ],
+            [
+              -5.352226,
+              36.121637
+            ],
+            [
+              -5.353012,
+              36.120993
+            ],
+            [
+              -5.352152,
+              36.119955
+            ],
+            [
+              -5.351289,
+              36.119546
+            ],
+            [
+              -5.351006,
+              36.118875
+            ],
+            [
+              -5.351215,
+              36.118694
+            ],
+            [
+              -5.351129,
+              36.118295
+            ],
+            [
+              -5.350654,
+              36.117662
+            ],
+            [
+              -5.350168,
+              36.115715
+            ],
+            [
+              -5.34952,
+              36.115093
+            ],
+            [
+              -5.349206,
+              36.114484
+            ],
+            [
+              -5.349957,
+              36.113472
+            ],
+            [
+              -5.350317,
+              36.112419
+            ],
+            [
+              -5.350006,
+              36.110813
+            ],
+            [
+              -5.348569,
+              36.109555
+            ],
+            [
+              -5.346427,
+              36.108887
+            ],
+            [
+              -5.345894,
+              36.108975
+            ],
+            [
+              -5.34462,
+              36.109721
+            ],
+            [
+              -5.344852,
+              36.110808
+            ],
+            [
+              -5.344286,
+              36.112016
+            ],
+            [
+              -5.343306,
+              36.113014
+            ],
+            [
+              -5.343218,
+              36.113283
+            ],
+            [
+              -5.343401,
+              36.113446
+            ],
+            [
+              -5.343193,
+              36.113665
+            ],
+            [
+              -5.343353,
+              36.114565
+            ],
+            [
+              -5.343108,
+              36.115656
+            ],
+            [
+              -5.342681,
+              36.116444
+            ],
+            [
+              -5.341704,
+              36.117042
+            ],
+            [
+              -5.341561,
+              36.117576
+            ],
+            [
+              -5.34206,
+              36.118313
+            ],
+            [
+              -5.341893,
+              36.118776
+            ],
+            [
+              -5.342233,
+              36.119285
+            ],
+            [
+              -5.341806,
+              36.120348
+            ],
+            [
+              -5.341592,
+              36.121951
+            ],
+            [
+              -5.340484,
+              36.123658
+            ],
+            [
+              -5.340484,
+              36.123838
+            ],
+            [
+              -5.340664,
+              36.123838
+            ],
+            [
+              -5.340453,
+              36.123997
+            ],
+            [
+              -5.340753,
+              36.124467
+            ],
+            [
+              -5.340527,
+              36.12537
+            ],
+            [
+              -5.340214,
+              36.125545
+            ],
+            [
+              -5.340125,
+              36.126353
+            ],
+            [
+              -5.341107,
+              36.127579
+            ],
+            [
+              -5.341329,
+              36.128652
+            ],
+            [
+              -5.341472,
+              36.128689
+            ],
+            [
+              -5.341312,
+              36.128829
+            ],
+            [
+              -5.341409,
+              36.129324
+            ],
+            [
+              -5.341179,
+              36.129489
+            ],
+            [
+              -5.341075,
+              36.129979
+            ],
+            [
+              -5.341292,
+              36.130037
+            ],
+            [
+              -5.341111,
+              36.130189
+            ],
+            [
+              -5.341221,
+              36.13068
+            ],
+            [
+              -5.340601,
+              36.131933
+            ],
+            [
+              -5.340843,
+              36.132282
+            ],
+            [
+              -5.34055,
+              36.133503
+            ],
+            [
+              -5.340574,
+              36.134528
+            ],
+            [
+              -5.340367,
+              36.134637
+            ],
+            [
+              -5.340753,
+              36.135067
+            ],
+            [
+              -5.340664,
+              36.136504
+            ],
+            [
+              -5.340352,
+              36.137294
+            ],
+            [
+              -5.340777,
+              36.137864
+            ],
+            [
+              -5.340886,
+              36.138415
+            ],
+            [
+              -5.340609,
+              36.139447
+            ],
+            [
+              -5.340201,
+              36.139831
+            ],
+            [
+              -5.33882,
+              36.13996
+            ],
+            [
+              -5.338303,
+              36.140405
+            ],
+            [
+              -5.338148,
+              36.142523
+            ],
+            [
+              -5.337739,
+              36.144723
+            ],
+            [
+              -5.338433,
+              36.145293
+            ],
+            [
+              -5.339675,
+              36.145308
+            ],
+            [
+              -5.339855,
+              36.146476
+            ],
+            [
+              -5.339224,
+              36.150448
+            ],
+            [
+              -5.338917,
+              36.150953
+            ],
+            [
+              -5.339149,
+              36.151139
+            ],
+            [
+              -5.33899,
+              36.152126
+            ],
+            [
+              -5.338724,
+              36.152339
+            ],
+            [
+              -5.338907,
+              36.153199
+            ],
+            [
+              -5.338729,
+              36.153454
+            ],
+            [
+              -5.351478,
+              36.15255
+            ],
+            [
+              -5.351429,
+              36.152776
+            ],
+            [
+              -5.351691,
+              36.15185
+            ],
+            [
+              -5.352219,
+              36.151656
+            ],
+            [
+              -5.353534,
+              36.151762
+            ],
+            [
+              -5.353691,
+              36.15158
+            ],
+            [
+              -5.356023,
+              36.151465
+            ],
+            [
+              -5.3571,
+              36.151559
+            ],
+            [
+              -5.357527,
+              36.151797
+            ],
+            [
+              -5.35872,
+              36.151327
+            ],
+            [
+              -5.35963,
+              36.151275
+            ],
+            [
+              -5.359798,
+              36.150698
+            ],
+            [
+              -5.359393,
+              36.150223
+            ],
+            [
+              -5.353197,
+              36.1503
+            ],
+            [
+              -5.353001,
+              36.147689
+            ],
+            [
+              -5.353211,
+              36.148209
+            ],
+            [
+              -5.35454,
+              36.148481
+            ],
+            [
+              -5.354544,
+              36.148301
+            ],
+            [
+              -5.353645,
+              36.147558
+            ],
+            [
+              -5.354302,
+              36.146848
+            ],
+            [
+              -5.356608,
+              36.148742
+            ],
+            [
+              -5.357399,
+              36.148945
+            ],
+            [
+              -5.362999,
+              36.149112
+            ],
+            [
+              -5.364409,
+              36.149574
+            ],
+            [
+              -5.365763,
+              36.149465
+            ],
+            [
+              -5.365906,
+              36.148182
+            ],
+            [
+              -5.365762,
+              36.14733
+            ],
+            [
+              -5.365525,
+              36.147452
+            ],
+            [
+              -5.365399,
+              36.148227
+            ],
+            [
+              -5.364972,
+              36.14808
+            ],
+            [
+              -5.364614,
+              36.147335
+            ],
+            [
+              -5.364502,
+              36.148137
+            ],
+            [
+              -5.364064,
+              36.148049
+            ],
+            [
+              -5.363872,
+              36.14737
+            ],
+            [
+              -5.363076,
+              36.14715
+            ],
+            [
+              -5.362799,
+              36.146481
+            ],
+            [
+              -5.362619,
+              36.148137
+            ],
+            [
+              -5.362177,
+              36.148049
+            ],
+            [
+              -5.362061,
+              36.147333
+            ],
+            [
+              -5.361728,
+              36.147326
+            ],
+            [
+              -5.361631,
+              36.148227
+            ],
+            [
+              -5.361189,
+              36.148138
+            ],
+            [
+              -5.361094,
+              36.146971
+            ],
+            [
+              -5.360571,
+              36.147328
+            ],
+            [
+              -5.360203,
+              36.146858
+            ],
+            [
+              -5.360635,
+              36.146602
+            ],
+            [
+              -5.361273,
+              36.146615
+            ],
+            [
+              -5.361548,
+              36.146351
+            ],
+            [
+              -5.361655,
+              36.144148
+            ],
+            [
+              -5.361458,
+              36.143736
+            ],
+            [
+              -5.361636,
+              36.143564
+            ],
+            [
+              -5.361646,
+              36.143069
+            ],
+            [
+              -5.360443,
+              36.142602
+            ],
+            [
+              -5.359393,
+              36.141671
+            ],
+            [
+              -5.358917,
+              36.140945
+            ],
+            [
+              -5.358316,
+              36.140957
+            ],
+            [
+              -5.358764,
+              36.140654
+            ],
+            [
+              -5.357754,
+              36.139225
+            ],
+            [
+              -5.358386,
+              36.139009
+            ],
+            [
+              -5.358707,
+              36.139872
+            ],
+            [
+              -5.358981,
+              36.139771
+            ],
+            [
+              -5.358316,
+              36.138442
+            ],
+            [
+              -5.359595,
+              36.137934
+            ],
+            [
+              -5.360876,
+              36.140637
+            ],
+            [
+              -5.360293,
+              36.138793
+            ],
+            [
+              -5.35955,
+              36.137674
+            ],
+            [
+              -5.358381,
+              36.13798
+            ],
+            [
+              -5.357768,
+              36.136685
+            ],
+            [
+              -5.35749,
+              36.136538
+            ],
+            [
+              -5.35688,
+              36.13654
+            ],
+            [
+              -5.356864,
+              36.136956
+            ],
+            [
+              -5.357634,
+              36.138377
+            ],
+            [
+              -5.356812,
+              36.138592
+            ],
+            [
+              -5.356068,
+              36.136896
+            ],
+            [
+              -5.355626,
+              36.136914
+            ],
+            [
+              -5.355613,
+              36.136578
+            ],
+            [
+              -5.356509,
+              36.136294
+            ],
+            [
+              -5.356697,
+              36.135939
+            ],
+            [
+              -5.356416,
+              36.135874
+            ],
+            [
+              -5.355372,
+              36.136277
+            ],
+            [
+              -5.354579,
+              36.134347
+            ],
+            [
+              -5.356517,
+              36.133559
+            ],
+            [
+              -5.35634,
+              36.132872
+            ],
+            [
+              -5.355971,
+              36.132857
+            ],
+            [
+              -5.355992,
+              36.1334
+            ],
+            [
+              -5.355088,
+              36.133606
+            ],
+            [
+              -5.354993,
+              36.132954
+            ],
+            [
+              -5.354846,
+              36.13296
+            ],
+            [
+              -5.354634,
+              36.132415
+            ],
+            [
+              -5.354408,
+              36.132372
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "gibraltar_border",
+        "source": "inline",
+        "color": "highlight",
+        "name": "Gibraltar-Spain Border",
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.3518,
+            36.1526
+          ],
+          [
+            -5.3452,
+            36.1531
+          ],
+          [
+            -5.3387,
+            36.1535
+          ]
+        ]
+      },
+      {
+        "id": "morocco",
+        "source": "natural_earth",
+        "adm0_a3": "MAR",
+        "label": [
+          -5.4,
+          35.35
+        ]
+      },
+      {
+        "id": "netherlands",
+        "source": "natural_earth",
+        "adm0_a3": "NLD"
+      },
+      {
+        "id": "france_1779",
+        "source": "inline",
+        "country": "kingdom_of_france",
+        "clip_to": [
+          "FRA"
+        ],
+        "label": [
+          1.8,
+          45.2
+        ],
+        "_note": "Metropolitan Kingdom of France (1779 Great Siege ally of Spain).",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5.6,
+              41.2
+            ],
+            [
+              10.0,
+              41.2
+            ],
+            [
+              10.0,
+              51.6
+            ],
+            [
+              -5.6,
+              51.6
+            ],
+            [
+              -5.6,
+              41.2
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "Stick a tiny rock onto southern Spain, over a thousand miles from London, and somehow it belongs to Britain. Why does Spain still want Gibraltar back?",
+      "tail_s": 0.3,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -3.2,
+            45.8
+          ],
+          "zoom": 3.65,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Britain",
+          "center": [
+            -4.6,
+            38.2
+          ],
+          "zoom": 5.2,
+          "pitch": 20,
+          "bearing": -3,
+          "easing": "easeOutQuart"
+        },
+        {
+          "t": 9.5,
+          "center": [
+            -4.7,
+            37.9
+          ],
+          "zoom": 5.4,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "spain",
+          "style": "tint",
+          "at_word": "Spain"
+        },
+        {
+          "feature": "united_kingdom",
+          "style": "tint",
+          "at_word": "London"
+        },
+        {
+          "feature": "gibraltar",
+          "style": "highlight",
+          "at_word": "Britain",
+          "width": 5
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "Why Is Gibraltar",
+          "text": "British?",
+          "y_pct": 14,
+          "size": 80,
+          "until_word": "Why"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -3.6,
+            40.3
+          ],
+          "text": "Spain",
+          "size": 56,
+          "at_word": "Spain",
+          "until_word": "Why",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            -1.6,
+            52.3
+          ],
+          "text": "UK",
+          "size": 54,
+          "at_word": "London",
+          "until_word": "Britain",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            -0.13,
+            51.51
+          ],
+          "to": [
+            -5.35,
+            36.14
+          ],
+          "label": "auto",
+          "height": 0.25,
+          "draw_s": 1.1,
+          "color": "highlight",
+          "at_word": "London",
+          "until_word": "Why"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -5.35,
+            36.14
+          ],
+          "label": "Gibraltar (UK)",
+          "size": 0.85,
+          "label_size": 46,
+          "at_word": "Britain",
+          "until_word": "Why"
+        },
+        {
+          "type": "FlagFight",
+          "left": "united_kingdom",
+          "right": "spain",
+          "at_pct": [
+            50,
+            62
+          ],
+          "scale": 1.45,
+          "gap": 155,
+          "clashes": 3,
+          "clash_period_s": 0.32,
+          "brawl": true,
+          "at_word": "Why"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.0,
+          "gain_db": -2
+        }
+      ],
+      "transition_sfx": null
+    },
+    {
+      "id": "chokepoint",
+      "mode": "dark_tactical",
+      "narration": "Because Gibraltar guards the Strait of Gibraltar, just fourteen kilometers wide between Europe and Africa. Over a hundred thousand ships squeeze through here every year.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -5.35,
+            36.2
+          ],
+          "zoom": 6.75,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "hundred",
+          "center": [
+            -5.35,
+            36.0
+          ],
+          "zoom": 7.35,
+          "pitch": 14,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "spain",
+          "style": "tactical",
+          "t": 0
+        },
+        {
+          "feature": "morocco",
+          "style": "tactical",
+          "t": 0
+        },
+        {
+          "feature": "gibraltar",
+          "style": "flat",
+          "t": 0.1
+        }
+      ],
+      "elements": [
+        {
+          "type": "AlertBanner",
+          "tag": "⚠ CHOKEPOINT",
+          "text": "Strait of Gibraltar",
+          "color": "#35D0FF",
+          "y_pct": 9,
+          "t": 0.1,
+          "until_word": "hundred"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -5.348,
+            36.135
+          ],
+          "label": "Gibraltar",
+          "size": 0.8,
+          "label_size": 42,
+          "label_dx": 145,
+          "label_dy": -25,
+          "at_word": "Gibraltar",
+          "occurrence": 1,
+          "until_word": "hundred"
+        },
+        {
+          "type": "DistanceRuler",
+          "from": [
+            -5.605,
+            36.001
+          ],
+          "to": [
+            -5.485,
+            35.91
+          ],
+          "label": "14 km (9 mi)",
+          "label_offset": 120,
+          "at_word": "fourteen",
+          "until_word": "hundred"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -5.2,
+            37.15
+          ],
+          "text": "Europe",
+          "size": 56,
+          "at_word": "Europe",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            -5.35,
+            34.7
+          ],
+          "text": "Africa",
+          "size": 56,
+          "at_word": "Africa",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            -6.85,
+            35.93
+          ],
+          "to": [
+            -3.75,
+            36.04
+          ],
+          "height": 0.04,
+          "draw_s": 1.1,
+          "color": "highlight",
+          "at_word": "hundred",
+          "side": 1
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            -3.75,
+            35.96
+          ],
+          "to": [
+            -6.85,
+            35.86
+          ],
+          "height": 0.04,
+          "side": -1,
+          "draw_s": 1.1,
+          "color": "#35D0FF",
+          "at_word": "ships",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "value": 100000,
+          "suffix": "+ ships/yr",
+          "label": "Atlantic ⇄ Mediterranean",
+          "at_pct": [
+            50,
+            20
+          ],
+          "size": 56,
+          "color": "#35D0FF",
+          "at_word": "hundred"
+        }
+      ]
+    },
+    {
+      "id": "capture_1704",
+      "mode": "parchment",
+      "mode_at": [
+        {
+          "at_word": "sailed",
+          "mode": "cutaway"
+        }
+      ],
+      "narration": "Rewind to 1704. Spain was torn apart by a royal succession war, so a British and Dutch fleet sailed south and captured the undefended Rock in three days. Yoink!",
+      "dialogue": [
+        {
+          "text": "Yoink!",
+          "speaker": "rooke",
+          "country": "united_kingdom",
+          "pitch": 3
+        }
+      ],
+      "cutaway": {
+        "backdrop": "fleet",
+        "panels": 2,
+        "start_panel": 0,
+        "time_of_day": "day",
+        "drift": 3,
+        "pans": [
+          {
+            "at_word": "captured",
+            "panel": 1,
+            "duration_s": 0.32
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -1.8,
+            44.8
+          ],
+          "zoom": 4.05,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "sailed",
+          "center": [
+            -4.5,
+            38.0
+          ],
+          "zoom": 5.3,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "spain",
+          "t": 0
+        },
+        {
+          "feature": "united_kingdom",
+          "at_word": "British"
+        },
+        {
+          "feature": "netherlands",
+          "at_word": "Dutch"
+        },
+        {
+          "feature": "gibraltar",
+          "at_word": "British"
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1704",
+          "t": 0.08,
+          "until_word": "sailed",
+          "y_pct": 13
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -3.7,
+            40.4
+          ],
+          "text": "Spain",
+          "date": "1704",
+          "pin": true,
+          "at_word": "Spain",
+          "until_word": "sailed",
+          "size": 58
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -1.1,
+            50.8
+          ],
+          "to": [
+            -5.35,
+            36.14
+          ],
+          "color": "united_kingdom",
+          "height": 0.22,
+          "draw_s": 0.9,
+          "at_word": "British",
+          "until_word": "sailed"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            4.9,
+            52.3
+          ],
+          "to": [
+            -5.35,
+            36.14
+          ],
+          "color": "netherlands",
+          "height": 0.3,
+          "draw_s": 1.0,
+          "at_word": "Dutch",
+          "until_word": "sailed",
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Anglo-Dutch Fleet",
+          "date": "1704",
+          "tone": "white",
+          "at_word": "sailed",
+          "until_word": "captured",
+          "size": 54,
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "united_kingdom",
+          "panel": 0,
+          "at_pct": [
+            35,
+            75
+          ],
+          "scale": 1.45,
+          "headwear": "knight_helmet",
+          "expression": "smug",
+          "pose": "point",
+          "prop": "sword",
+          "at_word": "sailed"
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "netherlands",
+          "panel": 0,
+          "at_pct": [
+            69,
+            76
+          ],
+          "scale": 1.35,
+          "headwear": "hood",
+          "expression": "happy",
+          "pose": "hold",
+          "prop": "banner",
+          "at_word": "sailed",
+          "offset": 0.12,
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "Gibraltar Taken",
+          "date": "3 Days",
+          "tone": "white",
+          "at_word": "three",
+          "size": 56
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "spain",
+          "panel": 1,
+          "at_pct": [
+            73,
+            75
+          ],
+          "scale": 1.4,
+          "facing": "left",
+          "headwear": "knight_helmet",
+          "expression": "shocked",
+          "pose": "shrug",
+          "at_word": "captured"
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "rooke",
+          "speaker": "rooke",
+          "country": "united_kingdom",
+          "panel": 1,
+          "at_pct": [
+            33,
+            75
+          ],
+          "scale": 1.45,
+          "headwear": "knight_helmet",
+          "expression": "smug",
+          "pose": "wave",
+          "prop": "banner",
+          "bubble": "Yoink!",
+          "enter": "slide",
+          "at_word": "three"
+        }
+      ]
+    },
+    {
+      "id": "treaty_1713",
+      "mode": "parchment",
+      "mode_at": [
+        {
+          "at_word": "Treaty",
+          "mode": "cutaway"
+        }
+      ],
+      "narration": "Nine years later, an exhausted Spain signed the Treaty of Utrecht, handing Gibraltar to Britain forever. Wait, forever? Yep, signed and sealed!",
+      "dialogue": [
+        {
+          "text": "Wait, forever?",
+          "speaker": "spain_king",
+          "country": "spain",
+          "pitch": 3
+        },
+        {
+          "text": "Yep, signed and sealed!",
+          "speaker": "uk_envoy",
+          "country": "united_kingdom",
+          "pitch": -2
+        }
+      ],
+      "cutaway": {
+        "backdrop": "court",
+        "panels": 2,
+        "start_panel": 0,
+        "drift": 2,
+        "pans": [
+          {
+            "at_word": "Wait",
+            "panel": 1,
+            "duration_s": 0.3
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -5.349,
+            36.133
+          ],
+          "zoom": 12.1,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Treaty",
+          "center": [
+            -5.349,
+            36.133
+          ],
+          "zoom": 12.6,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1713",
+          "t": 0.08,
+          "until_word": "Treaty",
+          "y_pct": 13
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "gibraltar",
+          "from": "spain",
+          "to": "united_kingdom",
+          "t": 0.15,
+          "delay_s": 0.25,
+          "duration_s": 1.5,
+          "direction_deg": 270,
+          "until_word": "Treaty"
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -5.349,
+            36.133
+          ],
+          "text": "Gibraltar",
+          "date": "1713",
+          "pin": true,
+          "t": 0.2,
+          "until_word": "Treaty",
+          "size": 58,
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Treaty of Utrecht",
+          "date": "1713",
+          "tone": "gold",
+          "at_word": "Treaty",
+          "size": 56
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "spain",
+          "panel": 0,
+          "at_pct": [
+            32,
+            78
+          ],
+          "scale": 1.45,
+          "headwear": "crown",
+          "hair": "long",
+          "expression": "worried",
+          "pose": "hold",
+          "prop": "scroll",
+          "at_word": "Treaty"
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "united_kingdom",
+          "panel": 0,
+          "at_pct": [
+            70,
+            78
+          ],
+          "scale": 1.45,
+          "facing": "left",
+          "headwear": "crown",
+          "hair": "short",
+          "beard": true,
+          "expression": "smug",
+          "pose": "point",
+          "at_word": "handing",
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "spain_king",
+          "speaker": "spain_king",
+          "country": "spain",
+          "panel": 1,
+          "at_pct": [
+            31,
+            70
+          ],
+          "scale": 1.32,
+          "headwear": "crown",
+          "hair": "long",
+          "expression": "shocked",
+          "pose": "shrug",
+          "bubble": "Wait, forever?!",
+          "at_word": "Wait"
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "uk_envoy",
+          "speaker": "uk_envoy",
+          "country": "united_kingdom",
+          "panel": 1,
+          "at_pct": [
+            69,
+            70
+          ],
+          "scale": 1.32,
+          "facing": "left",
+          "headwear": "crown",
+          "hair": "short",
+          "beard": true,
+          "expression": "smug",
+          "pose": "hold",
+          "prop": "scroll",
+          "bubble": "Signed & sealed!",
+          "at_word": "Wait",
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "great_siege",
+      "mode": "strategy_hud",
+      "narration": "Spain immediately regretted it. They besieged the Rock three times, even teaming up with France for a brutal three year siege. Give it back! No chance.",
+      "dialogue": [
+        {
+          "text": "Give it back!",
+          "speaker": "spain_player",
+          "country": "spain",
+          "pitch": 2
+        },
+        {
+          "text": "No chance.",
+          "speaker": "uk_player",
+          "country": "united_kingdom",
+          "pitch": -3
+        }
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -4.6,
+            35.0
+          ],
+          "zoom": 4.9,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 10.0,
+          "center": [
+            -4.8,
+            34.4
+          ],
+          "zoom": 5.05,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "spain",
+          "t": 0
+        },
+        {
+          "feature": "gibraltar",
+          "t": 0
+        },
+        {
+          "feature": "france_1779",
+          "at_word": "France"
+        }
+      ],
+      "elements": [
+        {
+          "type": "StrategyHud",
+          "player": "spain",
+          "date": [
+            1779,
+            6,
+            24
+          ],
+          "days_per_s": 45,
+          "resources": {
+            "gold": 840,
+            "men": 61000,
+            "prestige": 12
+          },
+          "minimap": {
+            "center": [
+              -4.5,
+              38.0
+            ],
+            "zoom": 3.0
+          },
+          "t": 0
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -5.35,
+            36.14
+          ],
+          "label": "Gibraltar",
+          "size": 0.72,
+          "label_size": 38,
+          "at_word": "Rock",
+          "until_word": "Give",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -4.2,
+            37.6
+          ],
+          "to": [
+            -5.35,
+            36.14
+          ],
+          "color": "spain",
+          "height": 0.35,
+          "draw_s": 0.9,
+          "at_word": "besieged",
+          "until_word": "Give"
+        },
+        {
+          "type": "NotificationToast",
+          "country": "kingdom_of_france",
+          "title": "GREAT SIEGE (1779)",
+          "text": "France joined Spain against Gibraltar",
+          "tone": "bad",
+          "at_word": "France",
+          "until_word": "Give",
+          "y_pct": 14
+        },
+        {
+          "type": "NationHealthBar",
+          "y_pct": 52,
+          "width": 650,
+          "at_word": "brutal",
+          "until_word": "Give",
+          "bars": [
+            {
+              "country": "united_kingdom",
+              "label": "Gibraltar Garrison",
+              "value": 100,
+              "to": 88,
+              "at_word": "brutal",
+              "duration_s": 1.2
+            }
+          ]
+        },
+        {
+          "type": "StrategyChat",
+          "at_word": "Give",
+          "zoom_at_word": "No",
+          "zoom_offset": -0.05,
+          "messages": [
+            {
+              "from": "SPAIN",
+              "country": "spain",
+              "text": "Give it back!",
+              "at_word": "Give"
+            },
+            {
+              "from": "FRANCE",
+              "country": "kingdom_of_france",
+              "text": "just surrender bro",
+              "at_word": "back"
+            },
+            {
+              "from": "BRITAIN",
+              "country": "united_kingdom",
+              "text": "No chance.",
+              "at_word": "No"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "referendum",
+      "mode": "satellite",
+      "transition": "fire_burn",
+      "narration": "Today, Spain still calls Gibraltar a colony. There is just one catch: Britain asked the people on the Rock, and ninety nine percent voted to stay British.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -5.349,
+            36.138
+          ],
+          "zoom": 11.75,
+          "pitch": 12,
+          "bearing": 0
+        },
+        {
+          "at_word": "catch",
+          "center": [
+            -5.349,
+            36.139
+          ],
+          "zoom": 12.95,
+          "pitch": 24,
+          "bearing": -6,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 10.5,
+          "center": [
+            -5.349,
+            36.138
+          ],
+          "zoom": 13.15,
+          "pitch": 26,
+          "bearing": -2,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "gibraltar",
+          "style": "highlight",
+          "t": 0.25,
+          "width": 5
+        }
+      ],
+      "elements": [
+        {
+          "type": "GlowingBorderBar",
+          "feature": "gibraltar_border",
+          "at_word": "Spain",
+          "width": 9,
+          "color": "highlight"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -5.345,
+            36.158
+          ],
+          "text": "1.2 km border",
+          "size": 40,
+          "at_word": "Spain",
+          "until_word": "ninety",
+          "sfx": null
+        },
+        {
+          "type": "FlagWithTugArms",
+          "left": "ES",
+          "right": "GB",
+          "at_pct": [
+            50,
+            25
+          ],
+          "scale": 0.92,
+          "spread": 250,
+          "at_word": "colony",
+          "until_word": "asked"
+        },
+        {
+          "type": "RpgStatCard",
+          "title": "GIBRALTAR VOTE",
+          "subtitle": "2002 Referendum",
+          "country": "united_kingdom",
+          "at_pct": [
+            50,
+            21
+          ],
+          "at_word": "ninety",
+          "width": 860,
+          "stats": [
+            {
+              "icon": "people",
+              "label": "Residents",
+              "value": 34,
+              "suffix": "k"
+            },
+            {
+              "icon": "shield",
+              "label": "Shared Rule",
+              "value": 1,
+              "suffix": "%"
+            },
+            {
+              "icon": "star",
+              "label": "Stay British",
+              "value": 99,
+              "suffix": "%"
+            }
+          ],
+          "stat_step_s": 0.32
+        },
+        {
+          "type": "MoralePulse",
+          "country": "united_kingdom",
+          "at": [
+            -5.349,
+            36.133
+          ],
+          "text": "99%",
+          "at_word": "voted",
+          "rings": 3,
+          "popups": 3
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "mode": "satellite",
+      "transition": "dip",
+      "narration": "Over three centuries later, this tiny rock still flies the Union Jack, guards the Mediterranean, and drives Madrid crazy.",
+      "tail_s": 0.55,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -5.35,
+            36.14
+          ],
+          "zoom": 7.3,
+          "pitch": 20,
+          "bearing": 0
+        },
+        {
+          "at_word": "Union",
+          "center": [
+            -3.6,
+            44.8
+          ],
+          "zoom": 4.15,
+          "pitch": 12,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "spain",
+          "style": "tint",
+          "t": 0
+        },
+        {
+          "feature": "gibraltar",
+          "style": "highlight",
+          "t": 0,
+          "width": 5
+        },
+        {
+          "feature": "united_kingdom",
+          "style": "tint",
+          "at_word": "Union"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookBigStat",
+          "value": 320,
+          "suffix": "+",
+          "text": "years british",
+          "at_word": "centuries",
+          "y_pct": 14,
+          "size": 200,
+          "count_s": 0.85
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -5.35,
+            36.14
+          ],
+          "label": "Gibraltar (UK)",
+          "size": 0.82,
+          "label_size": 42,
+          "t": 0.1,
+          "sfx": null,
+          "label_dy": 185,
+          "label_dx": 0
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            -7.2,
+            36.0
+          ],
+          "to": [
+            -2.0,
+            36.4
+          ],
+          "height": 0.18,
+          "draw_s": 0.9,
+          "color": "highlight",
+          "at_word": "Mediterranean"
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            -3.7,
+            40.42
+          ],
+          "at_word": "Madrid",
+          "count": 3,
+          "radius": 130,
+          "size": 105,
+          "sfx": "pop_marimba"
+        }
+      ]
+    }
+  ]
+}
