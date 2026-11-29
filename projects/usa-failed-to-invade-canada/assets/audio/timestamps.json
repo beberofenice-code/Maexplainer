@@ -1,0 +1,1321 @@
+{
+ "fps": 30,
+ "total_s": 63.45,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 7.94,
+   "vo_start": 0.3,
+   "vo_end": 7.58
+  },
+  {
+   "id": "quebec_1775",
+   "start": 7.94,
+   "end": 19.22,
+   "vo_start": 8.06,
+   "vo_end": 19.1
+  },
+  {
+   "id": "jefferson_1812",
+   "start": 19.22,
+   "end": 27.06,
+   "vo_start": 19.34,
+   "vo_end": 26.7
+  },
+  {
+   "id": "detroit",
+   "start": 27.06,
+   "end": 36.26,
+   "vo_start": 27.18,
+   "vo_end": 36.22
+  },
+  {
+   "id": "queenston",
+   "start": 36.26,
+   "end": 43.86,
+   "vo_start": 36.38,
+   "vo_end": 43.9
+  },
+  {
+   "id": "burning",
+   "start": 43.86,
+   "end": 53.62,
+   "vo_start": 43.98,
+   "vo_end": 53.58
+  },
+  {
+   "id": "finale",
+   "start": 53.62,
+   "end": 63.45,
+   "vo_start": 53.74,
+   "vo_end": 62.86
+  }
+ ],
+ "words": [
+  {
+   "word": "America",
+   "start": 0.3,
+   "end": 0.86,
+   "scene": "hook"
+  },
+  {
+   "word": "versus",
+   "start": 1.02,
+   "end": 1.34,
+   "scene": "hook"
+  },
+  {
+   "word": "Canada.",
+   "start": 1.42,
+   "end": 2.18,
+   "scene": "hook"
+  },
+  {
+   "word": "The",
+   "start": 2.46,
+   "end": 2.54,
+   "scene": "hook"
+  },
+  {
+   "word": "United",
+   "start": 2.62,
+   "end": 2.94,
+   "scene": "hook"
+  },
+  {
+   "word": "States",
+   "start": 3.02,
+   "end": 3.34,
+   "scene": "hook"
+  },
+  {
+   "word": "tried",
+   "start": 3.42,
+   "end": 3.66,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 3.7,
+   "end": 3.74,
+   "scene": "hook"
+  },
+  {
+   "word": "invade",
+   "start": 3.82,
+   "end": 4.14,
+   "scene": "hook"
+  },
+  {
+   "word": "its",
+   "start": 4.22,
+   "end": 4.3,
+   "scene": "hook"
+  },
+  {
+   "word": "northern",
+   "start": 4.38,
+   "end": 4.7,
+   "scene": "hook"
+  },
+  {
+   "word": "neighbour",
+   "start": 4.74,
+   "end": 5.02,
+   "scene": "hook"
+  },
+  {
+   "word": "twice,",
+   "start": 5.14,
+   "end": 5.82,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 5.94,
+   "end": 6.06,
+   "scene": "hook"
+  },
+  {
+   "word": "failed",
+   "start": 6.22,
+   "end": 6.38,
+   "scene": "hook"
+  },
+  {
+   "word": "both",
+   "start": 6.5,
+   "end": 6.62,
+   "scene": "hook"
+  },
+  {
+   "word": "times.",
+   "start": 6.86,
+   "end": 7.58,
+   "scene": "hook"
+  },
+  {
+   "word": "1775:",
+   "start": 8.06,
+   "end": 9.9,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "American",
+   "start": 10.38,
+   "end": 10.46,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "rebels",
+   "start": 10.62,
+   "end": 10.94,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "march",
+   "start": 11.06,
+   "end": 11.26,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "north",
+   "start": 11.5,
+   "end": 11.54,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "to",
+   "start": 11.58,
+   "end": 11.66,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "grab",
+   "start": 11.82,
+   "end": 11.9,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "Quebec,",
+   "start": 12.06,
+   "end": 12.78,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "sure",
+   "start": 13.02,
+   "end": 13.06,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "the",
+   "start": 13.1,
+   "end": 13.26,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "locals",
+   "start": 13.42,
+   "end": 13.5,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "will",
+   "start": 13.58,
+   "end": 13.66,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "join",
+   "start": 13.82,
+   "end": 13.9,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "them.",
+   "start": 14.06,
+   "end": 14.82,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "Instead,",
+   "start": 15.1,
+   "end": 15.42,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "they",
+   "start": 15.5,
+   "end": 15.58,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "got",
+   "start": 15.66,
+   "end": 15.687,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "a",
+   "start": 15.713,
+   "end": 15.74,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "blizzard,",
+   "start": 15.9,
+   "end": 16.66,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "smallpox,",
+   "start": 16.86,
+   "end": 17.38,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "and",
+   "start": 17.42,
+   "end": 17.5,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "a",
+   "start": 17.58,
+   "end": 17.66,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "crushing",
+   "start": 17.74,
+   "end": 18.06,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "defeat.",
+   "start": 18.22,
+   "end": 19.1,
+   "scene": "quebec_1775"
+  },
+  {
+   "word": "Then",
+   "start": 19.34,
+   "end": 19.38,
+   "scene": "jefferson_1812"
+  },
+  {
+   "word": "in",
+   "start": 19.42,
+   "end": 19.5,
+   "scene": "jefferson_1812"
+  },
+  {
+   "word": "1812,",
+   "start": 19.66,
+   "end": 20.78,
+   "scene": "jefferson_1812"
+  },
+  {
+   "word": "America",
+   "start": 21.02,
+   "end": 21.1,
+   "scene": "jefferson_1812"
+  },
+  {
+   "word": "declared",
+   "start": 21.26,
+   "end": 21.5,
+   "scene": "jefferson_1812"
+  },
+  {
+   "word": "war",
+   "start": 21.66,
+   "end": 21.74,
+   "scene": "jefferson_1812"
+  },
+  {
+   "word": "on",
+   "start": 21.82,
+   "end": 21.9,
+   "scene": "jefferson_1812"
+  },
+  {
+   "word": "Britain,",
+   "start": 22.22,
+   "end": 22.62,
+   "scene": "jefferson_1812"
+  },
+  {
+   "word": "and",
+   "start": 22.7,
+   "end": 22.78,
+   "scene": "jefferson_1812"
+  },
+  {
+   "word": "Thomas",
+   "start": 23.1,
+   "end": 23.18,
+   "scene": "jefferson_1812"
+  },
+  {
+   "word": "Jefferson",
+   "start": 23.42,
+   "end": 23.74,
+   "scene": "jefferson_1812"
+  },
+  {
+   "word": "bragged:",
+   "start": 23.82,
+   "end": 24.58,
+   "scene": "jefferson_1812"
+  },
+  {
+   "word": "A",
+   "start": 24.62,
+   "end": 24.78,
+   "scene": "jefferson_1812",
+   "style": "line",
+   "speaker": "jefferson",
+   "speaker_country": "united_states",
+   "pitch": -2
+  },
+  {
+   "word": "mere",
+   "start": 24.94,
+   "end": 25.1,
+   "scene": "jefferson_1812",
+   "style": "line",
+   "speaker": "jefferson",
+   "speaker_country": "united_states",
+   "pitch": -2
+  },
+  {
+   "word": "matter",
+   "start": 25.34,
+   "end": 25.42,
+   "scene": "jefferson_1812",
+   "style": "line",
+   "speaker": "jefferson",
+   "speaker_country": "united_states",
+   "pitch": -2
+  },
+  {
+   "word": "of",
+   "start": 25.5,
+   "end": 25.58,
+   "scene": "jefferson_1812",
+   "style": "line",
+   "speaker": "jefferson",
+   "speaker_country": "united_states",
+   "pitch": -2
+  },
+  {
+   "word": "marching!",
+   "start": 25.82,
+   "end": 26.7,
+   "scene": "jefferson_1812",
+   "style": "line",
+   "speaker": "jefferson",
+   "speaker_country": "united_states",
+   "pitch": -2
+  },
+  {
+   "word": "Reality",
+   "start": 27.18,
+   "end": 27.26,
+   "scene": "detroit"
+  },
+  {
+   "word": "check.",
+   "start": 27.58,
+   "end": 28.14,
+   "scene": "detroit"
+  },
+  {
+   "word": "General",
+   "start": 28.46,
+   "end": 28.54,
+   "scene": "detroit"
+  },
+  {
+   "word": "Hull",
+   "start": 28.62,
+   "end": 28.9,
+   "scene": "detroit"
+  },
+  {
+   "word": "marched",
+   "start": 28.94,
+   "end": 29.26,
+   "scene": "detroit"
+  },
+  {
+   "word": "into",
+   "start": 29.34,
+   "end": 29.42,
+   "scene": "detroit"
+  },
+  {
+   "word": "Canada,",
+   "start": 29.82,
+   "end": 30.22,
+   "scene": "detroit"
+  },
+  {
+   "word": "panicked,",
+   "start": 30.38,
+   "end": 30.78,
+   "scene": "detroit"
+  },
+  {
+   "word": "and",
+   "start": 30.86,
+   "end": 30.94,
+   "scene": "detroit"
+  },
+  {
+   "word": "surrendered",
+   "start": 31.06,
+   "end": 31.42,
+   "scene": "detroit"
+  },
+  {
+   "word": "Detroit",
+   "start": 31.82,
+   "end": 31.94,
+   "scene": "detroit"
+  },
+  {
+   "word": "without",
+   "start": 32.06,
+   "end": 32.14,
+   "scene": "detroit"
+  },
+  {
+   "word": "a",
+   "start": 32.18,
+   "end": 32.22,
+   "scene": "detroit"
+  },
+  {
+   "word": "fight.",
+   "start": 32.54,
+   "end": 33.1,
+   "scene": "detroit"
+  },
+  {
+   "word": "Any",
+   "start": 33.26,
+   "end": 33.34,
+   "scene": "detroit"
+  },
+  {
+   "word": "plan",
+   "start": 33.5,
+   "end": 33.66,
+   "scene": "detroit"
+  },
+  {
+   "word": "B?",
+   "start": 33.9,
+   "end": 34.38,
+   "scene": "detroit"
+  },
+  {
+   "word": "Uh,",
+   "start": 34.7,
+   "end": 35.02,
+   "scene": "detroit",
+   "style": "line",
+   "speaker": "usa_player",
+   "speaker_country": "united_states",
+   "pitch": 4
+  },
+  {
+   "word": "march",
+   "start": 35.1,
+   "end": 35.26,
+   "scene": "detroit",
+   "style": "line",
+   "speaker": "usa_player",
+   "speaker_country": "united_states",
+   "pitch": 4
+  },
+  {
+   "word": "again?",
+   "start": 35.58,
+   "end": 36.22,
+   "scene": "detroit",
+   "style": "line",
+   "speaker": "usa_player",
+   "speaker_country": "united_states",
+   "pitch": 4
+  },
+  {
+   "word": "At",
+   "start": 36.38,
+   "end": 36.46,
+   "scene": "queenston"
+  },
+  {
+   "word": "Queenston",
+   "start": 36.62,
+   "end": 36.94,
+   "scene": "queenston"
+  },
+  {
+   "word": "Heights,",
+   "start": 37.02,
+   "end": 37.54,
+   "scene": "queenston"
+  },
+  {
+   "word": "the",
+   "start": 37.58,
+   "end": 37.66,
+   "scene": "queenston"
+  },
+  {
+   "word": "New",
+   "start": 37.74,
+   "end": 37.82,
+   "scene": "queenston"
+  },
+  {
+   "word": "York",
+   "start": 37.98,
+   "end": 38.06,
+   "scene": "queenston"
+  },
+  {
+   "word": "militia",
+   "start": 38.22,
+   "end": 38.62,
+   "scene": "queenston"
+  },
+  {
+   "word": "simply",
+   "start": 38.78,
+   "end": 39.02,
+   "scene": "queenston"
+  },
+  {
+   "word": "refused",
+   "start": 39.26,
+   "end": 39.5,
+   "scene": "queenston"
+  },
+  {
+   "word": "to",
+   "start": 39.58,
+   "end": 39.7,
+   "scene": "queenston"
+  },
+  {
+   "word": "cross",
+   "start": 39.82,
+   "end": 39.9,
+   "scene": "queenston"
+  },
+  {
+   "word": "the",
+   "start": 39.94,
+   "end": 39.98,
+   "scene": "queenston"
+  },
+  {
+   "word": "river.",
+   "start": 40.22,
+   "end": 40.78,
+   "scene": "queenston"
+  },
+  {
+   "word": "Their",
+   "start": 40.86,
+   "end": 40.94,
+   "scene": "queenston"
+  },
+  {
+   "word": "excuse?",
+   "start": 41.18,
+   "end": 41.98,
+   "scene": "queenston"
+  },
+  {
+   "word": "We",
+   "start": 42.06,
+   "end": 42.22,
+   "scene": "queenston",
+   "style": "line",
+   "speaker": "militia",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "only",
+   "start": 42.38,
+   "end": 42.46,
+   "scene": "queenston",
+   "style": "line",
+   "speaker": "militia",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "defend",
+   "start": 42.62,
+   "end": 42.86,
+   "scene": "queenston",
+   "style": "line",
+   "speaker": "militia",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "New",
+   "start": 42.94,
+   "end": 43.1,
+   "scene": "queenston",
+   "style": "line",
+   "speaker": "militia",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "York.",
+   "start": 43.26,
+   "end": 43.9,
+   "scene": "queenston",
+   "style": "line",
+   "speaker": "militia",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "So",
+   "start": 43.98,
+   "end": 44.06,
+   "scene": "burning"
+  },
+  {
+   "word": "the",
+   "start": 44.1,
+   "end": 44.14,
+   "scene": "burning"
+  },
+  {
+   "word": "Americans",
+   "start": 44.7,
+   "end": 44.78,
+   "scene": "burning"
+  },
+  {
+   "word": "burned",
+   "start": 44.94,
+   "end": 45.1,
+   "scene": "burning"
+  },
+  {
+   "word": "York,",
+   "start": 45.42,
+   "end": 45.7,
+   "scene": "burning"
+  },
+  {
+   "word": "the",
+   "start": 45.74,
+   "end": 45.82,
+   "scene": "burning"
+  },
+  {
+   "word": "capital",
+   "start": 46.22,
+   "end": 46.26,
+   "scene": "burning"
+  },
+  {
+   "word": "of",
+   "start": 46.3,
+   "end": 46.38,
+   "scene": "burning"
+  },
+  {
+   "word": "Upper",
+   "start": 46.54,
+   "end": 46.62,
+   "scene": "burning"
+  },
+  {
+   "word": "Canada.",
+   "start": 47.02,
+   "end": 47.66,
+   "scene": "burning"
+  },
+  {
+   "word": "Britain's",
+   "start": 47.9,
+   "end": 48.06,
+   "scene": "burning"
+  },
+  {
+   "word": "revenge?",
+   "start": 48.14,
+   "end": 49.1,
+   "scene": "burning"
+  },
+  {
+   "word": "In",
+   "start": 49.18,
+   "end": 49.26,
+   "scene": "burning"
+  },
+  {
+   "word": "1814,",
+   "start": 49.5,
+   "end": 50.54,
+   "scene": "burning"
+  },
+  {
+   "word": "they",
+   "start": 50.62,
+   "end": 50.7,
+   "scene": "burning"
+  },
+  {
+   "word": "marched",
+   "start": 50.78,
+   "end": 51.02,
+   "scene": "burning"
+  },
+  {
+   "word": "on",
+   "start": 51.1,
+   "end": 51.18,
+   "scene": "burning"
+  },
+  {
+   "word": "Washington",
+   "start": 51.74,
+   "end": 51.82,
+   "scene": "burning"
+  },
+  {
+   "word": "and",
+   "start": 51.98,
+   "end": 52.06,
+   "scene": "burning"
+  },
+  {
+   "word": "torched",
+   "start": 52.22,
+   "end": 52.42,
+   "scene": "burning"
+  },
+  {
+   "word": "the",
+   "start": 52.46,
+   "end": 52.54,
+   "scene": "burning"
+  },
+  {
+   "word": "White",
+   "start": 52.62,
+   "end": 52.7,
+   "scene": "burning"
+  },
+  {
+   "word": "House.",
+   "start": 53.02,
+   "end": 53.58,
+   "scene": "burning"
+  },
+  {
+   "word": "By",
+   "start": 53.74,
+   "end": 53.82,
+   "scene": "finale"
+  },
+  {
+   "word": "1815,",
+   "start": 54.06,
+   "end": 55.1,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 55.18,
+   "end": 55.26,
+   "scene": "finale"
+  },
+  {
+   "word": "war",
+   "start": 55.42,
+   "end": 55.58,
+   "scene": "finale"
+  },
+  {
+   "word": "ended",
+   "start": 55.82,
+   "end": 55.86,
+   "scene": "finale"
+  },
+  {
+   "word": "in",
+   "start": 55.9,
+   "end": 55.98,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 56.02,
+   "end": 56.06,
+   "scene": "finale"
+  },
+  {
+   "word": "draw.",
+   "start": 56.38,
+   "end": 56.94,
+   "scene": "finale"
+  },
+  {
+   "word": "Not",
+   "start": 57.18,
+   "end": 57.34,
+   "scene": "finale"
+  },
+  {
+   "word": "one",
+   "start": 57.5,
+   "end": 57.58,
+   "scene": "finale"
+  },
+  {
+   "word": "border",
+   "start": 57.82,
+   "end": 57.9,
+   "scene": "finale"
+  },
+  {
+   "word": "moved.",
+   "start": 58.3,
+   "end": 58.7,
+   "scene": "finale"
+  },
+  {
+   "word": "Canada",
+   "start": 59.1,
+   "end": 59.18,
+   "scene": "finale"
+  },
+  {
+   "word": "stayed",
+   "start": 59.26,
+   "end": 59.5,
+   "scene": "finale"
+  },
+  {
+   "word": "Canadian,",
+   "start": 59.98,
+   "end": 60.38,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 60.46,
+   "end": 60.54,
+   "scene": "finale"
+  },
+  {
+   "word": "most",
+   "start": 60.7,
+   "end": 60.78,
+   "scene": "finale"
+  },
+  {
+   "word": "Americans",
+   "start": 61.26,
+   "end": 61.34,
+   "scene": "finale"
+  },
+  {
+   "word": "have",
+   "start": 61.5,
+   "end": 61.66,
+   "scene": "finale"
+  },
+  {
+   "word": "never",
+   "start": 61.9,
+   "end": 61.98,
+   "scene": "finale"
+  },
+  {
+   "word": "even",
+   "start": 62.14,
+   "end": 62.22,
+   "scene": "finale"
+  },
+  {
+   "word": "heard",
+   "start": 62.38,
+   "end": 62.42,
+   "scene": "finale"
+  },
+  {
+   "word": "of",
+   "start": 62.46,
+   "end": 62.54,
+   "scene": "finale"
+  },
+  {
+   "word": "it.",
+   "start": 62.62,
+   "end": 62.86,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 1.02,
+   "gain_db": -10.0,
+   "scene": "hook",
+   "source": "FlagFight.charge"
+  },
+  {
+   "name": "sword_clash",
+   "t": 1.42,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 1.78,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 2.14,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 2.5,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "paper_slide",
+   "t": 2.86,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagFight.brawl"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 5.04,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 7.94,
+   "gain_db": -4.0,
+   "scene": "quebec_1775",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 8.04,
+   "gain_db": -6.0,
+   "scene": "quebec_1775",
+   "source": "DateStamp"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 11.06,
+   "gain_db": -6.0,
+   "scene": "quebec_1775",
+   "source": "TravelArc"
+  },
+  {
+   "name": "paper_slide",
+   "t": 12.06,
+   "gain_db": -6.0,
+   "scene": "quebec_1775",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 15.1,
+   "gain_db": -5.0,
+   "scene": "quebec_1775",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 15.2,
+   "gain_db": -6.0,
+   "scene": "quebec_1775",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 17.74,
+   "gain_db": -4.0,
+   "scene": "quebec_1775",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "whip_pan",
+   "t": 19.22,
+   "gain_db": -4.0,
+   "scene": "jefferson_1812",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 19.66,
+   "gain_db": -6.0,
+   "scene": "jefferson_1812",
+   "source": "DateStamp"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 23.1,
+   "gain_db": -6.0,
+   "scene": "jefferson_1812",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 27.06,
+   "gain_db": -4.0,
+   "scene": "detroit",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 27.06,
+   "gain_db": -6.0,
+   "scene": "detroit",
+   "source": "StrategyHud"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 30.38,
+   "gain_db": -6.0,
+   "scene": "detroit",
+   "source": "HealthBar.change"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 31.06,
+   "gain_db": -6.0,
+   "scene": "detroit",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "chat_pop",
+   "t": 33.26,
+   "gain_db": -6.0,
+   "scene": "detroit",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "chat_pop",
+   "t": 33.5,
+   "gain_db": -6.0,
+   "scene": "detroit",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 34.65,
+   "gain_db": -6.0,
+   "scene": "detroit",
+   "source": "StrategyChat.zoom"
+  },
+  {
+   "name": "chat_pop",
+   "t": 34.7,
+   "gain_db": -6.0,
+   "scene": "detroit",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 36.26,
+   "gain_db": -4.0,
+   "scene": "queenston",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 36.36,
+   "gain_db": -6.0,
+   "scene": "queenston",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 36.56,
+   "gain_db": -6.0,
+   "scene": "queenston",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "paper_slide",
+   "t": 36.62,
+   "gain_db": -6.0,
+   "scene": "queenston",
+   "source": "EraLabel"
+  },
+  {
+   "name": "bow_release",
+   "t": 37.26,
+   "gain_db": -5.0,
+   "scene": "queenston",
+   "source": "CharacterPuppet.bow"
+  },
+  {
+   "name": "whip_pan",
+   "t": 38.22,
+   "gain_db": -4.0,
+   "scene": "queenston",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "paper_slide",
+   "t": 39.26,
+   "gain_db": -6.0,
+   "scene": "queenston",
+   "source": "RpgStatCard"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 39.61,
+   "gain_db": -8.0,
+   "scene": "queenston",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 40.06,
+   "gain_db": -8.0,
+   "scene": "queenston",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 40.51,
+   "gain_db": -8.0,
+   "scene": "queenston",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 43.86,
+   "gain_db": -4.0,
+   "scene": "burning",
+   "source": "transition"
+  },
+  {
+   "name": "fire_crackle",
+   "t": 44.94,
+   "gain_db": -6.0,
+   "scene": "burning",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "paper_slide",
+   "t": 45.42,
+   "gain_db": -6.0,
+   "scene": "burning",
+   "source": "EraLabel"
+  },
+  {
+   "name": "paper_slide",
+   "t": 49.5,
+   "gain_db": -6.0,
+   "scene": "burning",
+   "source": "DateStamp"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 50.78,
+   "gain_db": -6.0,
+   "scene": "burning",
+   "source": "TravelArc"
+  },
+  {
+   "name": "fire_crackle",
+   "t": 51.84,
+   "gain_db": -6.0,
+   "scene": "burning",
+   "source": "FireBurn.ignite"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 52.39,
+   "gain_db": -6.0,
+   "scene": "burning",
+   "source": "FireBurn.switch"
+  },
+  {
+   "name": "whip_pan",
+   "t": 53.62,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 54.06,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "DateStamp"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 57.18,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "morale_chime",
+   "t": 59.98,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 61.26,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "CharacterPuppet"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.3,
+  "target_lufs": -15,
+  "story_style": "history-comedy",
+  "music_bed": "epic_playful_history"
+ }
+}

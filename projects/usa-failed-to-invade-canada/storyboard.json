@@ -1,0 +1,975 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "usa-failed-to-invade-canada",
+    "title": "How the USA Failed to Invade Canada",
+    "story_style": "history-comedy",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 8,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.4,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": true,
+      "bed": "epic_playful_history",
+      "bpm": 104,
+      "bed_db": -24,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 80
+    },
+    "colors": {
+      "priority": [
+        "united_states",
+        "canada"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "USA",
+      "CAN",
+      "MEX",
+      "CUB",
+      "BHS"
+    ],
+    "features": [
+      {
+        "id": "usa",
+        "source": "natural_earth",
+        "adm0_a3": "USA",
+        "label": [
+          -98.5,
+          39.5
+        ]
+      },
+      {
+        "id": "canada",
+        "source": "natural_earth",
+        "adm0_a3": "CAN",
+        "label": [
+          -100.0,
+          56.0
+        ]
+      },
+      {
+        "id": "us_1812",
+        "source": "inline",
+        "country": "united_states",
+        "clip_to": [
+          "USA"
+        ],
+        "label": [
+          -79.5,
+          40.5
+        ],
+        "_note": "United States east of the Mississippi c.1812 (Louisiana Purchase omitted for the east-coast frame)",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -91.0,
+              29.0
+            ],
+            [
+              -66.5,
+              29.0
+            ],
+            [
+              -66.5,
+              47.6
+            ],
+            [
+              -91.0,
+              47.6
+            ],
+            [
+              -91.0,
+              29.0
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "british_canada",
+        "source": "inline",
+        "country": "canada",
+        "clip_to": [
+          "CAN"
+        ],
+        "label": [
+          -76.5,
+          46.5
+        ],
+        "_note": "Upper + Lower Canada and the Maritimes (British North America), simplified band",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -91.0,
+              41.5
+            ],
+            [
+              -59.0,
+              41.5
+            ],
+            [
+              -59.0,
+              50.5
+            ],
+            [
+              -91.0,
+              50.5
+            ],
+            [
+              -91.0,
+              41.5
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "upper_canada",
+        "source": "inline",
+        "country": "canada",
+        "clip_to": [
+          "CAN"
+        ],
+        "label": [
+          -80.3,
+          44.2
+        ],
+        "_note": "southern Upper Canada (Ontario peninsula)",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.6,
+              41.6
+            ],
+            [
+              -74.4,
+              41.6
+            ],
+            [
+              -74.4,
+              46.2
+            ],
+            [
+              -83.6,
+              46.2
+            ],
+            [
+              -83.6,
+              41.6
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "America versus Canada. The United States tried to invade its northern neighbour twice, and failed both times.",
+      "tail_s": 0.3,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -92.0,
+            46.0
+          ],
+          "zoom": 2.9,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 2.4,
+          "center": [
+            -88.0,
+            45.0
+          ],
+          "zoom": 3.35,
+          "pitch": 18,
+          "bearing": -3,
+          "easing": "easeOutQuart"
+        },
+        {
+          "t": 8.0,
+          "center": [
+            -86.0,
+            44.6
+          ],
+          "zoom": 3.5,
+          "pitch": 20,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "usa",
+          "style": "tint",
+          "at_word": "America"
+        },
+        {
+          "feature": "canada",
+          "style": "tint",
+          "at_word": "Canada"
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at": [
+            -98.0,
+            38.5
+          ],
+          "text": "USA",
+          "size": 60,
+          "at_word": "America",
+          "until_word": "twice"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -100.0,
+            56.5
+          ],
+          "text": "Canada",
+          "size": 60,
+          "at_word": "Canada",
+          "until_word": "twice"
+        },
+        {
+          "type": "FlagFight",
+          "left": "united_states",
+          "right": "canada",
+          "at_pct": [
+            50,
+            66
+          ],
+          "scale": 1.55,
+          "gap": 165,
+          "at_word": "versus",
+          "until_word": "failed",
+          "clashes": 4,
+          "brawl": true
+        },
+        {
+          "type": "HookBigStat",
+          "value": 2,
+          "text": "failed invasions",
+          "at_word": "twice",
+          "offset": -0.1,
+          "y_pct": 24,
+          "size": 260,
+          "count": false
+        }
+      ]
+    },
+    {
+      "id": "quebec_1775",
+      "mode": "parchment",
+      "mode_at": [
+        {
+          "at_word": "Instead",
+          "mode": "cutaway"
+        }
+      ],
+      "narration": "1775: American rebels march north to grab Quebec, sure the locals will join them. Instead, they got a blizzard, smallpox, and a crushing defeat.",
+      "cutaway": {
+        "backdrop": "village",
+        "panels": 2,
+        "start_panel": 0,
+        "time_of_day": "night",
+        "drift": 10,
+        "pans": [
+          {
+            "at_word": "crushing",
+            "panel": 1,
+            "duration_s": 0.35
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -72.6,
+            44.8
+          ],
+          "zoom": 5.6,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Quebec",
+          "center": [
+            -72.0,
+            45.7
+          ],
+          "zoom": 6.0,
+          "pitch": 10,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "us_1812",
+          "t": 0.1
+        },
+        {
+          "feature": "british_canada",
+          "t": 0.1
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1775",
+          "t": 0.1,
+          "until_word": "Instead",
+          "y_pct": 13
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -73.4,
+            43.6
+          ],
+          "to": [
+            -71.21,
+            46.81
+          ],
+          "height": 0.2,
+          "draw_s": 1.6,
+          "at_word": "march",
+          "until_word": "Instead",
+          "color": "united_states"
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -71.21,
+            46.81
+          ],
+          "text": "Québec",
+          "date": "1775",
+          "pin": true,
+          "at_word": "Quebec",
+          "until_word": "Instead",
+          "size": 62
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "united_states",
+          "panel": 0,
+          "at_pct": [
+            50,
+            84
+          ],
+          "scale": 1.55,
+          "headwear": "peasant_scarf",
+          "expression": "worried",
+          "pose": "shrug",
+          "prop": "sword",
+          "at_word": "Instead",
+          "offset": 0.1
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Blizzard",
+          "date": "Dec 31, 1775",
+          "tone": "white",
+          "at_word": "blizzard",
+          "until_word": "crushing",
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "canada",
+          "panel": 1,
+          "at_pct": [
+            50,
+            84
+          ],
+          "scale": 1.55,
+          "headwear": "knight_helmet",
+          "expression": "smug",
+          "pose": "cross",
+          "facing": "left",
+          "at_word": "crushing",
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "jefferson_1812",
+      "mode": "cutaway",
+      "narration": "Then in 1812, America declared war on Britain, and Thomas Jefferson bragged: A mere matter of marching!",
+      "dialogue": [
+        {
+          "text": "A mere matter of marching!",
+          "speaker": "jefferson",
+          "country": "united_states",
+          "pitch": -2
+        }
+      ],
+      "cutaway": {
+        "backdrop": "parliament",
+        "panels": 1,
+        "drift": 12
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -77.0,
+            38.9
+          ],
+          "zoom": 5,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1812",
+          "at_word": "1812",
+          "until_word": "Thomas",
+          "y_pct": 13
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "jefferson",
+          "speaker": "jefferson",
+          "country": "united_states",
+          "at_pct": [
+            50,
+            78
+          ],
+          "scale": 1.75,
+          "headwear": "none",
+          "hair": "long",
+          "hair_color": "#D9D2C5",
+          "expression": "smug",
+          "pose": "point",
+          "prop": "scroll",
+          "enter": "drop",
+          "at_word": "Thomas"
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Thomas Jefferson",
+          "date": "ex-President",
+          "tone": "white",
+          "at_word": "Thomas",
+          "size": 54,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "detroit",
+      "mode": "strategy_hud",
+      "narration": "Reality check. General Hull marched into Canada, panicked, and surrendered Detroit without a fight. Any plan B? Uh, march again?",
+      "dialogue": [
+        {
+          "text": "Uh, march again?",
+          "speaker": "usa_player",
+          "country": "united_states",
+          "pitch": 4
+        }
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -81.0,
+            43.4
+          ],
+          "zoom": 5.5,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Detroit",
+          "center": [
+            -82.6,
+            42.6
+          ],
+          "zoom": 6.4,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "us_1812",
+          "t": 0
+        },
+        {
+          "feature": "british_canada",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "StrategyHud",
+          "player": "united_states",
+          "date": [
+            1812,
+            7,
+            12
+          ],
+          "days_per_s": 5,
+          "resources": {
+            "gold": 140,
+            "men": 2500,
+            "prestige": -12
+          },
+          "minimap": {
+            "center": [
+              -80.0,
+              44.0
+            ],
+            "zoom": 2.6
+          },
+          "t": 0
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -83.05,
+            42.3
+          ],
+          "to": [
+            -82.95,
+            42.55
+          ],
+          "height": 0.15,
+          "draw_s": 1.0,
+          "at_word": "marched",
+          "until_word": "surrendered",
+          "color": "united_states",
+          "sfx": null
+        },
+        {
+          "type": "NationHealthBar",
+          "y_pct": 14,
+          "width": 640,
+          "at_word": "Hull",
+          "until_word": "surrendered",
+          "bars": [
+            {
+              "country": "united_states",
+              "label": "USA morale",
+              "value": 100,
+              "to": 12,
+              "at_word": "panicked"
+            }
+          ]
+        },
+        {
+          "type": "NotificationToast",
+          "country": "canada",
+          "title": "DETROIT LOST",
+          "text": "General Hull surrendered without a fight",
+          "tone": "bad",
+          "at_word": "surrendered",
+          "until_word": "Any",
+          "y_pct": 14
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -83.05,
+            42.33
+          ],
+          "text": "Detroit",
+          "date": "1812",
+          "pin": true,
+          "at_word": "Detroit",
+          "size": 58,
+          "sfx": null
+        },
+        {
+          "type": "StrategyChat",
+          "at_word": "Any",
+          "zoom_at_word": "Uh",
+          "zoom_offset": -0.05,
+          "messages": [
+            {
+              "from": "BRITAIN",
+              "country": "canada",
+              "text": "gg ez",
+              "at_word": "Any"
+            },
+            {
+              "from": "CANADA",
+              "country": "canada",
+              "text": "sorry, eh",
+              "at_word": "plan"
+            },
+            {
+              "from": "USA",
+              "country": "united_states",
+              "text": "uh, march again?",
+              "at_word": "Uh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "queenston",
+      "mode": "cutaway",
+      "narration": "At Queenston Heights, the New York militia simply refused to cross the river. Their excuse? We only defend New York.",
+      "dialogue": [
+        {
+          "text": "We only defend New York.",
+          "speaker": "militia",
+          "country": "united_states",
+          "pitch": 3
+        }
+      ],
+      "cutaway": {
+        "backdrop": "battlefield",
+        "panels": 2,
+        "start_panel": 1,
+        "time_of_day": "dusk",
+        "pans": [
+          {
+            "at_word": "militia",
+            "panel": 0,
+            "duration_s": 0.35
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -79.05,
+            43.16
+          ],
+          "zoom": 6,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Queenston Heights",
+          "date": "1812",
+          "tone": "white",
+          "at_word": "Queenston",
+          "until_word": "militia",
+          "size": 56
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "canada",
+          "panel": 1,
+          "at_pct": [
+            32,
+            80
+          ],
+          "scale": 1.3,
+          "headwear": "knight_helmet",
+          "expression": "determined",
+          "prop": "sword",
+          "pose": "raise",
+          "facing": "left",
+          "t": 0.1
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "canada",
+          "panel": 1,
+          "at_pct": [
+            70,
+            83
+          ],
+          "scale": 1.35,
+          "headwear": "hood",
+          "expression": "smug",
+          "prop": "bow",
+          "pose": "draw_bow",
+          "facing": "left",
+          "t": 0.3,
+          "release_s": 0.7
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "militia",
+          "speaker": "militia",
+          "country": "united_states",
+          "panel": 0,
+          "at_pct": [
+            50,
+            84
+          ],
+          "scale": 1.5,
+          "headwear": "peasant_scarf",
+          "expression": "smug",
+          "pose": "cross",
+          "at_word": "militia",
+          "sfx": null
+        },
+        {
+          "type": "RpgStatCard",
+          "title": "NEW YORK MILITIA",
+          "subtitle": "Invasion force · 1812",
+          "country": "united_states",
+          "at_pct": [
+            50,
+            26
+          ],
+          "at_word": "refused",
+          "width": 880,
+          "stats": [
+            {
+              "icon": "heart",
+              "label": "Motivation",
+              "value": 0
+            },
+            {
+              "icon": "horse",
+              "label": "Rivers crossed",
+              "value": 0
+            },
+            {
+              "icon": "book",
+              "label": "Excuses",
+              "value": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burning",
+      "mode": "parchment",
+      "narration": "So the Americans burned York, the capital of Upper Canada. Britain's revenge? In 1814, they marched on Washington and torched the White House.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -79.2,
+            43.9
+          ],
+          "zoom": 6.6,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "revenge",
+          "center": [
+            -76.9,
+            38.75
+          ],
+          "zoom": 6.7,
+          "pitch": 14,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "us_1812",
+          "t": 0
+        },
+        {
+          "feature": "british_canada",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "EraLabel",
+          "at": [
+            -79.38,
+            43.65
+          ],
+          "text": "York",
+          "date": "1813",
+          "pin": true,
+          "at_word": "York",
+          "until_word": "revenge",
+          "size": 64
+        },
+        {
+          "type": "MoralePulse",
+          "color": "#FF7A1A",
+          "at": [
+            -79.38,
+            43.65
+          ],
+          "text": "🔥",
+          "at_word": "burned",
+          "until_word": "revenge",
+          "sfx": "fire_crackle"
+        },
+        {
+          "type": "DateStamp",
+          "text": "1814",
+          "at_word": "1814",
+          "until_word": "White",
+          "y_pct": 13
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -76.4,
+            38.3
+          ],
+          "to": [
+            -77.04,
+            38.89
+          ],
+          "height": 0.25,
+          "draw_s": 1.2,
+          "at_word": "marched",
+          "color": "canada"
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -77.04,
+            38.89
+          ],
+          "text": "Washington",
+          "date": "1814",
+          "pin": true,
+          "at_word": "Washington",
+          "size": 60,
+          "sfx": null
+        },
+        {
+          "type": "FireBurnTransition",
+          "at_word": "Washington",
+          "duration_s": 1.1,
+          "switch_to": "parchment",
+          "offset": 0.1
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "mode": "parchment",
+      "narration": "By 1815, the war ended in a draw. Not one border moved. Canada stayed Canadian, and most Americans have never even heard of it.",
+      "transition": "dip",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -77.5,
+            44.0
+          ],
+          "zoom": 4.7,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Canada",
+          "center": [
+            -78.0,
+            44.6
+          ],
+          "zoom": 5.0,
+          "pitch": 10,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "us_1812",
+          "t": 0
+        },
+        {
+          "feature": "british_canada",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1815",
+          "at_word": "1815",
+          "until_word": "Not",
+          "y_pct": 13
+        },
+        {
+          "type": "HookBigStat",
+          "value": 0,
+          "text": "borders moved",
+          "at_word": "Not",
+          "until_word": "Canada",
+          "y_pct": 26,
+          "size": 260,
+          "count": false
+        },
+        {
+          "type": "MoralePulse",
+          "country": "canada",
+          "at": [
+            -76.5,
+            46.5
+          ],
+          "text": "+1 country",
+          "at_word": "Canadian"
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "united_states",
+          "at_pct": [
+            50,
+            66
+          ],
+          "scale": 1.2,
+          "headwear": "modern_suit",
+          "expression": "worried",
+          "pose": "shrug",
+          "at_word": "Americans"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+[
+ {
+  "word": "America",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "word": "versus",
+  "start": 0.72,
+  "end": 1.04
+ },
+ {
+  "word": "Canada.",
+  "start": 1.12,
+  "end": 1.88
+ },
+ {
+  "word": "The",
+  "start": 2.16,
+  "end": 2.24
+ },
+ {
+  "word": "United",
+  "start": 2.32,
+  "end": 2.64
+ },
+ {
+  "word": "States",
+  "start": 2.72,
+  "end": 3.04
+ },
+ {
+  "word": "tried",
+  "start": 3.12,
+  "end": 3.36
+ },
+ {
+  "word": "to",
+  "start": 3.4,
+  "end": 3.44
+ },
+ {
+  "word": "invade",
+  "start": 3.52,
+  "end": 3.84
+ },
+ {
+  "word": "its",
+  "start": 3.92,
+  "end": 4.0
+ },
+ {
+  "word": "northern",
+  "start": 4.08,
+  "end": 4.4
+ },
+ {
+  "word": "neighbour",
+  "start": 4.44,
+  "end": 4.72
+ },
+ {
+  "word": "twice,",
+  "start": 4.84,
+  "end": 5.52
+ },
+ {
+  "word": "and",
+  "start": 5.64,
+  "end": 5.76
+ },
+ {
+  "word": "failed",
+  "start": 5.92,
+  "end": 6.08
+ },
+ {
+  "word": "both",
+  "start": 6.2,
+  "end": 6.32
+ },
+ {
+  "word": "times.",
+  "start": 6.56,
+  "end": 7.28
+ },
+ {
+  "word": "1775:",
+  "start": 7.76,
+  "end": 9.6
+ },
+ {
+  "word": "American",
+  "start": 10.08,
+  "end": 10.16
+ },
+ {
+  "word": "rebels",
+  "start": 10.32,
+  "end": 10.64
+ },
+ {
+  "word": "march",
+  "start": 10.76,
+  "end": 10.96
+ },
+ {
+  "word": "north",
+  "start": 11.2,
+  "end": 11.24
+ },
+ {
+  "word": "to",
+  "start": 11.28,
+  "end": 11.36
+ },
+ {
+  "word": "grab",
+  "start": 11.52,
+  "end": 11.6
+ },
+ {
+  "word": "Quebec,",
+  "start": 11.76,
+  "end": 12.48
+ },
+ {
+  "word": "sure",
+  "start": 12.72,
+  "end": 12.76
+ },
+ {
+  "word": "the",
+  "start": 12.8,
+  "end": 12.96
+ },
+ {
+  "word": "locals",
+  "start": 13.12,
+  "end": 13.2
+ },
+ {
+  "word": "will",
+  "start": 13.28,
+  "end": 13.36
+ },
+ {
+  "word": "join",
+  "start": 13.52,
+  "end": 13.6
+ },
+ {
+  "word": "them.",
+  "start": 13.76,
+  "end": 14.52
+ },
+ {
+  "word": "Instead,",
+  "start": 14.8,
+  "end": 15.12
+ },
+ {
+  "word": "they",
+  "start": 15.2,
+  "end": 15.28
+ },
+ {
+  "word": "got",
+  "start": 15.36,
+  "end": 15.387
+ },
+ {
+  "word": "a",
+  "start": 15.413,
+  "end": 15.44
+ },
+ {
+  "word": "blizzard,",
+  "start": 15.6,
+  "end": 16.36
+ },
+ {
+  "word": "smallpox,",
+  "start": 16.56,
+  "end": 17.08
+ },
+ {
+  "word": "and",
+  "start": 17.12,
+  "end": 17.2
+ },
+ {
+  "word": "a",
+  "start": 17.28,
+  "end": 17.36
+ },
+ {
+  "word": "crushing",
+  "start": 17.44,
+  "end": 17.76
+ },
+ {
+  "word": "defeat.",
+  "start": 17.92,
+  "end": 18.8
+ },
+ {
+  "word": "Then",
+  "start": 19.04,
+  "end": 19.08
+ },
+ {
+  "word": "in",
+  "start": 19.12,
+  "end": 19.2
+ },
+ {
+  "word": "1812,",
+  "start": 19.36,
+  "end": 20.48
+ },
+ {
+  "word": "America",
+  "start": 20.72,
+  "end": 20.8
+ },
+ {
+  "word": "declared",
+  "start": 20.96,
+  "end": 21.2
+ },
+ {
+  "word": "war",
+  "start": 21.36,
+  "end": 21.44
+ },
+ {
+  "word": "on",
+  "start": 21.52,
+  "end": 21.6
+ },
+ {
+  "word": "Britain,",
+  "start": 21.92,
+  "end": 22.32
+ },
+ {
+  "word": "and",
+  "start": 22.4,
+  "end": 22.48
+ },
+ {
+  "word": "Thomas",
+  "start": 22.8,
+  "end": 22.88
+ },
+ {
+  "word": "Jefferson",
+  "start": 23.12,
+  "end": 23.44
+ },
+ {
+  "word": "bragged:",
+  "start": 23.52,
+  "end": 24.28
+ },
+ {
+  "word": "A",
+  "start": 24.32,
+  "end": 24.48
+ },
+ {
+  "word": "mere",
+  "start": 24.64,
+  "end": 24.8
+ },
+ {
+  "word": "matter",
+  "start": 25.04,
+  "end": 25.12
+ },
+ {
+  "word": "of",
+  "start": 25.2,
+  "end": 25.28
+ },
+ {
+  "word": "marching!",
+  "start": 25.52,
+  "end": 26.4
+ },
+ {
+  "word": "Reality",
+  "start": 26.88,
+  "end": 26.96
+ },
+ {
+  "word": "check.",
+  "start": 27.28,
+  "end": 27.84
+ },
+ {
+  "word": "General",
+  "start": 28.16,
+  "end": 28.24
+ },
+ {
+  "word": "Hull",
+  "start": 28.32,
+  "end": 28.6
+ },
+ {
+  "word": "marched",
+  "start": 28.64,
+  "end": 28.96
+ },
+ {
+  "word": "into",
+  "start": 29.04,
+  "end": 29.12
+ },
+ {
+  "word": "Canada,",
+  "start": 29.52,
+  "end": 29.92
+ },
+ {
+  "word": "panicked,",
+  "start": 30.08,
+  "end": 30.48
+ },
+ {
+  "word": "and",
+  "start": 30.56,
+  "end": 30.64
+ },
+ {
+  "word": "surrendered",
+  "start": 30.76,
+  "end": 31.12
+ },
+ {
+  "word": "Detroit",
+  "start": 31.52,
+  "end": 31.64
+ },
+ {
+  "word": "without",
+  "start": 31.76,
+  "end": 31.84
+ },
+ {
+  "word": "a",
+  "start": 31.88,
+  "end": 31.92
+ },
+ {
+  "word": "fight.",
+  "start": 32.24,
+  "end": 32.8
+ },
+ {
+  "word": "Any",
+  "start": 32.96,
+  "end": 33.04
+ },
+ {
+  "word": "plan",
+  "start": 33.2,
+  "end": 33.36
+ },
+ {
+  "word": "B?",
+  "start": 33.6,
+  "end": 34.08
+ },
+ {
+  "word": "Uh,",
+  "start": 34.4,
+  "end": 34.72
+ },
+ {
+  "word": "march",
+  "start": 34.8,
+  "end": 34.96
+ },
+ {
+  "word": "again?",
+  "start": 35.28,
+  "end": 35.92
+ },
+ {
+  "word": "At",
+  "start": 36.08,
+  "end": 36.16
+ },
+ {
+  "word": "Queenston",
+  "start": 36.32,
+  "end": 36.64
+ },
+ {
+  "word": "Heights,",
+  "start": 36.72,
+  "end": 37.24
+ },
+ {
+  "word": "the",
+  "start": 37.28,
+  "end": 37.36
+ },
+ {
+  "word": "New",
+  "start": 37.44,
+  "end": 37.52
+ },
+ {
+  "word": "York",
+  "start": 37.68,
+  "end": 37.76
+ },
+ {
+  "word": "militia",
+  "start": 37.92,
+  "end": 38.32
+ },
+ {
+  "word": "simply",
+  "start": 38.48,
+  "end": 38.72
+ },
+ {
+  "word": "refused",
+  "start": 38.96,
+  "end": 39.2
+ },
+ {
+  "word": "to",
+  "start": 39.28,
+  "end": 39.4
+ },
+ {
+  "word": "cross",
+  "start": 39.52,
+  "end": 39.6
+ },
+ {
+  "word": "the",
+  "start": 39.64,
+  "end": 39.68
+ },
+ {
+  "word": "river.",
+  "start": 39.92,
+  "end": 40.48
+ },
+ {
+  "word": "Their",
+  "start": 40.56,
+  "end": 40.64
+ },
+ {
+  "word": "excuse?",
+  "start": 40.88,
+  "end": 41.68
+ },
+ {
+  "word": "We",
+  "start": 41.76,
+  "end": 41.92
+ },
+ {
+  "word": "only",
+  "start": 42.08,
+  "end": 42.16
+ },
+ {
+  "word": "defend",
+  "start": 42.32,
+  "end": 42.56
+ },
+ {
+  "word": "New",
+  "start": 42.64,
+  "end": 42.8
+ },
+ {
+  "word": "York.",
+  "start": 42.96,
+  "end": 43.6
+ },
+ {
+  "word": "So",
+  "start": 43.68,
+  "end": 43.76
+ },
+ {
+  "word": "the",
+  "start": 43.8,
+  "end": 43.84
+ },
+ {
+  "word": "Americans",
+  "start": 44.4,
+  "end": 44.48
+ },
+ {
+  "word": "burned",
+  "start": 44.64,
+  "end": 44.8
+ },
+ {
+  "word": "York,",
+  "start": 45.12,
+  "end": 45.4
+ },
+ {
+  "word": "the",
+  "start": 45.44,
+  "end": 45.52
+ },
+ {
+  "word": "capital",
+  "start": 45.92,
+  "end": 45.96
+ },
+ {
+  "word": "of",
+  "start": 46.0,
+  "end": 46.08
+ },
+ {
+  "word": "Upper",
+  "start": 46.24,
+  "end": 46.32
+ },
+ {
+  "word": "Canada.",
+  "start": 46.72,
+  "end": 47.36
+ },
+ {
+  "word": "Britain's",
+  "start": 47.6,
+  "end": 47.76
+ },
+ {
+  "word": "revenge?",
+  "start": 47.84,
+  "end": 48.8
+ },
+ {
+  "word": "In",
+  "start": 48.88,
+  "end": 48.96
+ },
+ {
+  "word": "1814,",
+  "start": 49.2,
+  "end": 50.24
+ },
+ {
+  "word": "they",
+  "start": 50.32,
+  "end": 50.4
+ },
+ {
+  "word": "marched",
+  "start": 50.48,
+  "end": 50.72
+ },
+ {
+  "word": "on",
+  "start": 50.8,
+  "end": 50.88
+ },
+ {
+  "word": "Washington",
+  "start": 51.44,
+  "end": 51.52
+ },
+ {
+  "word": "and",
+  "start": 51.68,
+  "end": 51.76
+ },
+ {
+  "word": "torched",
+  "start": 51.92,
+  "end": 52.12
+ },
+ {
+  "word": "the",
+  "start": 52.16,
+  "end": 52.24
+ },
+ {
+  "word": "White",
+  "start": 52.32,
+  "end": 52.4
+ },
+ {
+  "word": "House.",
+  "start": 52.72,
+  "end": 53.28
+ },
+ {
+  "word": "By",
+  "start": 53.44,
+  "end": 53.52
+ },
+ {
+  "word": "1815,",
+  "start": 53.76,
+  "end": 54.8
+ },
+ {
+  "word": "the",
+  "start": 54.88,
+  "end": 54.96
+ },
+ {
+  "word": "war",
+  "start": 55.12,
+  "end": 55.28
+ },
+ {
+  "word": "ended",
+  "start": 55.52,
+  "end": 55.56
+ },
+ {
+  "word": "in",
+  "start": 55.6,
+  "end": 55.68
+ },
+ {
+  "word": "a",
+  "start": 55.72,
+  "end": 55.76
+ },
+ {
+  "word": "draw.",
+  "start": 56.08,
+  "end": 56.64
+ },
+ {
+  "word": "Not",
+  "start": 56.88,
+  "end": 57.04
+ },
+ {
+  "word": "one",
+  "start": 57.2,
+  "end": 57.28
+ },
+ {
+  "word": "border",
+  "start": 57.52,
+  "end": 57.6
+ },
+ {
+  "word": "moved.",
+  "start": 58.0,
+  "end": 58.4
+ },
+ {
+  "word": "Canada",
+  "start": 58.8,
+  "end": 58.88
+ },
+ {
+  "word": "stayed",
+  "start": 58.96,
+  "end": 59.2
+ },
+ {
+  "word": "Canadian,",
+  "start": 59.68,
+  "end": 60.08
+ },
+ {
+  "word": "and",
+  "start": 60.16,
+  "end": 60.24
+ },
+ {
+  "word": "most",
+  "start": 60.4,
+  "end": 60.48
+ },
+ {
+  "word": "Americans",
+  "start": 60.96,
+  "end": 61.04
+ },
+ {
+  "word": "have",
+  "start": 61.2,
+  "end": 61.36
+ },
+ {
+  "word": "never",
+  "start": 61.6,
+  "end": 61.68
+ },
+ {
+  "word": "even",
+  "start": 61.84,
+  "end": 61.92
+ },
+ {
+  "word": "heard",
+  "start": 62.08,
+  "end": 62.12
+ },
+ {
+  "word": "of",
+  "start": 62.16,
+  "end": 62.24
+ },
+ {
+  "word": "it.",
+  "start": 62.32,
+  "end": 62.56
+ }
+]

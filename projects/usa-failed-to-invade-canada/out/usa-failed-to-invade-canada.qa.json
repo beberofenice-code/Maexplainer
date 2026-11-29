@@ -1,0 +1,91 @@
+{
+ "video": "/home/user/Maexplainer/projects/usa-failed-to-invade-canada/out/usa-failed-to-invade-canada.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "63.45s (timeline 0.00->63.45s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.1 LUFS (target -15), true peak -1.1 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.1 dBFS"
+  },
+  {
+   "check": "color hook/usa (tint)",
+   "ok": true,
+   "detail": "skipped: only 6px on screen"
+  },
+  {
+   "check": "color hook/canada (tint over imagery)",
+   "ok": true,
+   "detail": "#8A2021 hue Δ7° vs locked #D80621 (probe 4)"
+  },
+  {
+   "check": "scene quebec_1775",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "scene jefferson_1812",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "color detroit/us_1812 (game)",
+   "ok": true,
+   "detail": "got #3D3B6C vs locked #3C3B6E (ΔRGB 2, probe 0)"
+  },
+  {
+   "check": "scene queenston",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "color burning/us_1812 (fill over parchment)",
+   "ok": true,
+   "detail": "#534F71 hue Δ6° vs locked #3C3B6E (probe 1)"
+  },
+  {
+   "check": "color finale/us_1812 (fill over parchment)",
+   "ok": true,
+   "detail": "#4A4666 hue Δ6° vs locked #3C3B6E (probe 3)"
+  },
+  {
+   "check": "color finale/british_canada (fill over parchment)",
+   "ok": true,
+   "detail": "#D12434 hue Δ2° vs locked #D80621 (probe 0)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [88, 88, 60, 62, 85, 96, 116]"
+  }
+ ]
+}
