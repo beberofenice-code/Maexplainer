@@ -1,0 +1,76 @@
+{
+ "video": "/home/user/Maexplainer/projects/ring-of-fire/out/ring-of-fire.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "64.03s (timeline 0.00->64.03s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.0 LUFS (target -15), true peak -1.2 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.2 dBFS"
+  },
+  {
+   "check": "color earthquakes/chile (hatch)",
+   "ok": true,
+   "detail": "got #D7D7D7 vs locked #D7D7D7 (ΔRGB 0, probe 3)"
+  },
+  {
+   "check": "color japan/japan (tint over imagery)",
+   "ok": true,
+   "detail": "#8A2A33 hue Δ9° vs locked #BC002D (probe 2)"
+  },
+  {
+   "check": "color finale/japan (tint)",
+   "ok": true,
+   "detail": "skipped: only 89px on screen"
+  },
+  {
+   "check": "color finale/united_states (tint)",
+   "ok": true,
+   "detail": "skipped: only 0px on screen"
+  },
+  {
+   "check": "color finale/chile (tint)",
+   "ok": true,
+   "detail": "skipped: only 61px on screen"
+  },
+  {
+   "check": "color finale/indonesia (tint)",
+   "ok": true,
+   "detail": "skipped: only 81px on screen"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [97, 99, 26, 25, 51, 59, 100]"
+  }
+ ]
+}
