@@ -1,0 +1,960 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "debug-mosquitoes",
+    "title": "Why Google is Releasing Millions of Mosquitoes 🦟🤯 Debug Project 🇺🇸",
+    "story_style": "modern-geography",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 17,
+    "colors": {
+      "priority": [
+        "united_states"
+      ],
+      "overrides": {
+        "united_states": "secondary"
+      }
+    },
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_voice_id": "wfC9TpCSCTGAwxF7hSNi",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.5,
+      "similarity_boost": 0.8,
+      "style": 0.3,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": false
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 76
+    }
+  },
+  "geo": {
+    "context": [
+      "USA",
+      "MEX",
+      "CAN",
+      "AUS",
+      "SGP",
+      "MYS",
+      "IDN",
+      "PNG",
+      "NZL",
+      "THA",
+      "PHL",
+      "TLS",
+      "BRN",
+      "VNM",
+      "KHM"
+    ],
+    "context_simplify_deg": 0.004,
+    "features": [
+      {
+        "id": "usa",
+        "source": "natural_earth",
+        "adm0_a3": "USA",
+        "label": [
+          -98.5,
+          39.5
+        ]
+      },
+      {
+        "id": "australia",
+        "source": "natural_earth",
+        "adm0_a3": "AUS",
+        "label": [
+          134.0,
+          -25.0
+        ]
+      },
+      {
+        "id": "singapore",
+        "source": "natural_earth",
+        "adm0_a3": "SGP",
+        "label": [
+          103.82,
+          1.35
+        ]
+      },
+      {
+        "id": "california",
+        "source": "nominatim",
+        "nominatim": "California, United States",
+        "parent": "usa",
+        "label": [
+          -119.5,
+          37.0
+        ]
+      },
+      {
+        "id": "fresno",
+        "source": "nominatim",
+        "nominatim": "Fresno, Fresno County, California, United States",
+        "parent": "usa",
+        "label": [
+          -119.79,
+          36.78
+        ]
+      },
+      {
+        "id": "zone_fancher",
+        "source": "inline",
+        "type": "Polygon",
+        "color": "highlight",
+        "label": [
+          -119.705,
+          36.738
+        ],
+        "coordinates": [
+          [
+            [
+              -119.7125,
+              36.7435
+            ],
+            [
+              -119.6975,
+              36.7435
+            ],
+            [
+              -119.6975,
+              36.7325
+            ],
+            [
+              -119.7125,
+              36.7325
+            ],
+            [
+              -119.7125,
+              36.7435
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "zone_calwa",
+        "source": "inline",
+        "type": "Polygon",
+        "color": "highlight",
+        "label": [
+          -119.757,
+          36.711
+        ],
+        "coordinates": [
+          [
+            [
+              -119.7645,
+              36.7165
+            ],
+            [
+              -119.7495,
+              36.7165
+            ],
+            [
+              -119.7495,
+              36.7055
+            ],
+            [
+              -119.7645,
+              36.7055
+            ],
+            [
+              -119.7645,
+              36.7165
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "van_route",
+        "source": "inline",
+        "type": "LineString",
+        "color": "highlight",
+        "name": "Release route",
+        "coordinates": [
+          [
+            -119.7125,
+            36.74
+          ],
+          [
+            -119.6975,
+            36.74
+          ],
+          [
+            -119.6975,
+            36.7362
+          ],
+          [
+            -119.7125,
+            36.7362
+          ],
+          [
+            -119.7125,
+            36.733
+          ],
+          [
+            -119.6975,
+            36.733
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "In twenty seventeen, Google's sister company Verily started releasing a million mosquitoes every week over Fresno, California. On purpose.",
+      "min_duration_s": 7.0,
+      "tail_s": 0.4,
+      "show_context_borders": true,
+      "transition_sfx": null,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -98.5,
+            39.0
+          ],
+          "zoom": 3.2,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Verily",
+          "center": [
+            -119.6,
+            37.2
+          ],
+          "zoom": 5.4,
+          "pitch": 14,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "Fresno",
+          "center": [
+            -119.79,
+            36.76
+          ],
+          "zoom": 10.6,
+          "pitch": 24,
+          "bearing": -4,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 10.0,
+          "center": [
+            -119.78,
+            36.755
+          ],
+          "zoom": 11.0,
+          "pitch": 26,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "usa",
+          "style": "tint",
+          "t": 0.3,
+          "until_word": "Fresno"
+        },
+        {
+          "feature": "fresno",
+          "style": "highlight",
+          "at_word": "Fresno"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.2,
+          "accent": "Google's",
+          "text": "Mosquito Army",
+          "y_pct": 15,
+          "size": 66,
+          "until_word": "million"
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "million",
+          "at_pct": [
+            50,
+            17
+          ],
+          "value": 1000000,
+          "suffix": " / week",
+          "label": "mosquitoes released",
+          "size": 60,
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "California",
+          "at": [
+            -119.79,
+            36.74
+          ],
+          "label": "Fresno, CA",
+          "label_size": 44,
+          "size": 0.9
+        },
+        {
+          "type": "QuestionMarks",
+          "at_word": "purpose",
+          "at": [
+            -119.79,
+            36.74
+          ],
+          "count": 3,
+          "radius": 150,
+          "size": 70
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.0,
+          "gain_db": -2
+        }
+      ]
+    },
+    {
+      "id": "invader",
+      "mode": "dark_cutaway",
+      "narration": "The target is Aedes aegypti, an invasive mosquito that reached California in twenty thirteen. It can spread dengue, Zika, chikungunya, and yellow fever.",
+      "min_duration_s": 9.0,
+      "tail_s": 0.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -119.4,
+            37.0
+          ],
+          "zoom": 5.35,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 12.0,
+          "center": [
+            -119.5,
+            36.9
+          ],
+          "zoom": 5.6,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "california",
+          "style": "hatch",
+          "at_word": "California",
+          "lift": 12
+        },
+        {
+          "feature": "fresno",
+          "style": "flat",
+          "at_word": "California",
+          "color": "highlight"
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at_word": "Aedes",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "AEDES AEGYPTI",
+          "size": 62,
+          "text_color": "#FFE600",
+          "until_word": "dengue",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at_word": "invasive",
+          "at_pct": [
+            50,
+            21
+          ],
+          "text": "invasive • bites by day",
+          "uppercase": false,
+          "size": 40,
+          "until_word": "dengue",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "twenty",
+          "at": [
+            -119.7,
+            36.825
+          ],
+          "label": "First seen: 2013",
+          "label_size": 40,
+          "size": 0.85
+        },
+        {
+          "type": "Counter",
+          "label": "diseases it spreads",
+          "y_pct": 14,
+          "at_word": "dengue",
+          "sfx": null,
+          "steps": [
+            {
+              "at_word": "dengue",
+              "value": 1
+            },
+            {
+              "at_word": "Zika",
+              "value": 2
+            },
+            {
+              "at_word": "chikungunya",
+              "value": 3
+            },
+            {
+              "at_word": "yellow",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "type": "Label",
+          "at_word": "dengue",
+          "at_pct": [
+            27,
+            60
+          ],
+          "text": "Dengue",
+          "size": 44,
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at_word": "Zika",
+          "at_pct": [
+            73,
+            60
+          ],
+          "text": "Zika",
+          "size": 44,
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at_word": "chikungunya",
+          "at_pct": [
+            30,
+            67
+          ],
+          "text": "Chikungunya",
+          "size": 40,
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at_word": "yellow",
+          "at_pct": [
+            72,
+            67
+          ],
+          "text": "Yellow fever",
+          "size": 40,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "lab",
+      "mode": "satellite",
+      "narration": "Verily's Debug project bred them in a lab in South San Francisco, then drove them over two hundred kilometers inland.",
+      "min_duration_s": 7.0,
+      "tail_s": 0.4,
+      "show_context_borders": false,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -122.4,
+            37.655
+          ],
+          "zoom": 11.5,
+          "pitch": 24,
+          "bearing": 0
+        },
+        {
+          "at_word": "drove",
+          "center": [
+            -121.0,
+            37.15
+          ],
+          "zoom": 7.4,
+          "pitch": 10,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 10.0,
+          "center": [
+            -120.95,
+            37.12
+          ],
+          "zoom": 7.5,
+          "pitch": 12,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "fresno",
+          "style": "highlight",
+          "at_word": "drove"
+        }
+      ],
+      "elements": [
+        {
+          "type": "StatBadge",
+          "at_word": "Debug",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "Project Debug",
+          "label": "by Verily (Alphabet)",
+          "size": 60,
+          "until_word": "drove",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "South",
+          "at": [
+            -122.4077,
+            37.6547
+          ],
+          "label": "Mosquito lab",
+          "label_size": 42,
+          "size": 0.9
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "inland",
+          "at": [
+            -119.79,
+            36.74
+          ],
+          "label": "Fresno",
+          "label_size": 42,
+          "size": 0.85
+        },
+        {
+          "type": "TravelArc",
+          "at_word": "drove",
+          "from": [
+            -122.4077,
+            37.6547
+          ],
+          "to": [
+            -119.79,
+            36.74
+          ],
+          "height": 0.3,
+          "draw_s": 1.2,
+          "label": "auto"
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "mode": "satellite",
+      "narration": "The trick? Every one was a male, and males don't bite. Each carried a natural bacterium called Wolbachia. When they mate with wild females, the eggs never hatch.",
+      "min_duration_s": 9.0,
+      "tail_s": 0.4,
+      "show_context_borders": false,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -119.72,
+            36.735
+          ],
+          "zoom": 13.0,
+          "pitch": 20,
+          "bearing": 0
+        },
+        {
+          "at_word": "Wolbachia",
+          "center": [
+            -119.705,
+            36.738
+          ],
+          "zoom": 14.3,
+          "pitch": 28,
+          "bearing": -6,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 13.0,
+          "center": [
+            -119.705,
+            36.738
+          ],
+          "zoom": 14.6,
+          "pitch": 30,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "zone_fancher",
+          "style": "highlight",
+          "at_word": "mate"
+        }
+      ],
+      "elements": [
+        {
+          "type": "StatBadge",
+          "at_word": "male",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "♂ Males only",
+          "label": "males don't bite",
+          "size": 62,
+          "until_word": "carried",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "carried",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "+ Wolbachia",
+          "label": "a natural bacterium",
+          "size": 62,
+          "until_word": "never",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "never",
+          "at_pct": [
+            50,
+            16
+          ],
+          "value": 0,
+          "suffix": "%",
+          "label": "of the eggs hatch",
+          "size": 70,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "mode": "satellite",
+      "narration": "Robots sorted males from females by size, and vans released them street by street, for twenty weeks straight.",
+      "min_duration_s": 7.0,
+      "tail_s": 0.4,
+      "show_context_borders": false,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -119.705,
+            36.7375
+          ],
+          "zoom": 15.2,
+          "pitch": 30,
+          "bearing": 0
+        },
+        {
+          "at_word": "vans",
+          "center": [
+            -119.705,
+            36.7368
+          ],
+          "zoom": 15.4,
+          "pitch": 32,
+          "bearing": 6,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 10.0,
+          "center": [
+            -119.7055,
+            36.737
+          ],
+          "zoom": 15.0,
+          "pitch": 30,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "StatBadge",
+          "at_word": "Robots",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "AI + Robot Sorting",
+          "label": "one biting female = failure",
+          "size": 56,
+          "until_word": "vans",
+          "sfx": null
+        },
+        {
+          "type": "GlowingBorderBar",
+          "feature": "van_route",
+          "at_word": "vans",
+          "width": 9,
+          "draw_s": 2.6
+        },
+        {
+          "type": "Counter",
+          "label": "weeks of releases",
+          "y_pct": 14,
+          "at_word": "street",
+          "sfx": null,
+          "steps": [
+            {
+              "at_word": "street",
+              "value": 5
+            },
+            {
+              "at_word": "by",
+              "occurrence": 2,
+              "value": 10
+            },
+            {
+              "at_word": "twenty",
+              "value": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "mode": "dark_cutaway",
+      "narration": "The result? In the release zones, biting female mosquitoes dropped by more than ninety-five percent.",
+      "min_duration_s": 7.0,
+      "tail_s": 0.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -119.775,
+            36.76
+          ],
+          "zoom": 11.4,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 10.0,
+          "center": [
+            -119.74,
+            36.73
+          ],
+          "zoom": 12.2,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "fresno",
+          "style": "hatch",
+          "t": 0.1,
+          "lift": 10
+        },
+        {
+          "feature": "zone_fancher",
+          "style": "flat",
+          "at_word": "release"
+        },
+        {
+          "feature": "zone_calwa",
+          "style": "flat",
+          "at_word": "zones"
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at_word": "release",
+          "at": [
+            -119.705,
+            36.748
+          ],
+          "text": "Release zone",
+          "size": 38,
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at_word": "zones",
+          "at": [
+            -119.757,
+            36.7
+          ],
+          "text": "Release zone",
+          "size": 38,
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "dropped",
+          "at_pct": [
+            50,
+            17
+          ],
+          "value": 95,
+          "prefix": "−",
+          "suffix": "%",
+          "label": "biting females",
+          "size": 80,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "mode": "satellite",
+      "narration": "Debug has since taken the same trick to Australia and Singapore. Fighting mosquitoes, with even more mosquitoes.",
+      "min_duration_s": 8.0,
+      "tail_s": 1.2,
+      "show_context_borders": true,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            138.0,
+            -21.0
+          ],
+          "zoom": 3.3,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Australia",
+          "center": [
+            136.0,
+            -19.0
+          ],
+          "zoom": 3.5,
+          "pitch": 8,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "Singapore",
+          "center": [
+            124.0,
+            -8.0
+          ],
+          "zoom": 3.4,
+          "pitch": 8,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 11.0,
+          "center": [
+            124.0,
+            -9.0
+          ],
+          "zoom": 3.3,
+          "pitch": 6,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "australia",
+          "style": "flat",
+          "at_word": "Australia"
+        },
+        {
+          "feature": "singapore",
+          "style": "highlight",
+          "at_word": "Singapore"
+        }
+      ],
+      "elements": [
+        {
+          "type": "TravelArc",
+          "at_word": "Singapore",
+          "from": [
+            146.03,
+            -17.52
+          ],
+          "to": [
+            103.82,
+            1.35
+          ],
+          "height": 0.3,
+          "draw_s": 1.0,
+          "variant": "travel"
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "Australia",
+          "at": [
+            146.03,
+            -17.52
+          ],
+          "label": "Innisfail",
+          "label_size": 38,
+          "size": 0.8
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "Singapore",
+          "at": [
+            103.82,
+            1.35
+          ],
+          "label": "Singapore",
+          "label_size": 38,
+          "size": 0.8
+        },
+        {
+          "type": "HookTitle",
+          "at_word": "Fighting",
+          "accent": "Mosquitoes",
+          "text": "vs. Mosquitoes",
+          "y_pct": 15,
+          "size": 68
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+ "video": "/home/user/Maexplainer/projects/debug-mosquitoes/out/debug-mosquitoes.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "57.33s (timeline 0.00->57.33s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.2 LUFS (target -15), true peak -1.2 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.2 dBFS"
+  },
+  {
+   "check": "color hook/fresno (tint over imagery)",
+   "ok": true,
+   "detail": "#713537 hue Δ6° vs locked #B22234 (probe 0)"
+  },
+  {
+   "check": "color invader/california (hatch)",
+   "ok": true,
+   "detail": "got #B12134 vs locked #B22234 (ΔRGB 1, probe 1)"
+  },
+  {
+   "check": "color invader/fresno (flat)",
+   "ok": true,
+   "detail": "skipped: only 19px on screen"
+  },
+  {
+   "check": "color lab/fresno (highlight)",
+   "ok": true,
+   "detail": "skipped: only 71px on screen"
+  },
+  {
+   "check": "color trick/zone_fancher (tint over imagery)",
+   "ok": true,
+   "detail": "#C5B731 hue Δ0° vs locked #FFE600 (probe 3)"
+  },
+  {
+   "check": "color result/fresno (hatch)",
+   "ok": true,
+   "detail": "got #B12134 vs locked #B22234 (ΔRGB 1, probe 0)"
+  },
+  {
+   "check": "color result/zone_fancher (flat)",
+   "ok": true,
+   "detail": "skipped: only 72px on screen"
+  },
+  {
+   "check": "color result/zone_calwa (flat)",
+   "ok": true,
+   "detail": "skipped: only 72px on screen"
+  },
+  {
+   "check": "color world/australia (flat)",
+   "ok": true,
+   "detail": "got #22317C vs locked #24327D (ΔRGB 2, probe 0)"
+  },
+  {
+   "check": "color world/singapore (highlight)",
+   "ok": true,
+   "detail": "skipped: only 3px on screen"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [101, 34, 75, 100, 97, 59, 65]"
+  }
+ ]
+}

@@ -1,0 +1,702 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "word": "twenty",
+  "start": 0.24,
+  "end": 0.4
+ },
+ {
+  "word": "seventeen,",
+  "start": 0.48,
+  "end": 1.36
+ },
+ {
+  "word": "Google's",
+  "start": 1.44,
+  "end": 1.84
+ },
+ {
+  "word": "sister",
+  "start": 1.947,
+  "end": 2.16
+ },
+ {
+  "word": "company",
+  "start": 2.24,
+  "end": 2.56
+ },
+ {
+  "word": "Verily",
+  "start": 2.72,
+  "end": 3.2
+ },
+ {
+  "word": "started",
+  "start": 3.28,
+  "end": 3.68
+ },
+ {
+  "word": "releasing",
+  "start": 3.72,
+  "end": 4.16
+ },
+ {
+  "word": "a",
+  "start": 4.24,
+  "end": 4.32
+ },
+ {
+  "word": "million",
+  "start": 4.4,
+  "end": 4.72
+ },
+ {
+  "word": "mosquitoes",
+  "start": 4.84,
+  "end": 5.52
+ },
+ {
+  "word": "every",
+  "start": 5.68,
+  "end": 5.84
+ },
+ {
+  "word": "week",
+  "start": 6.0,
+  "end": 6.32
+ },
+ {
+  "word": "over",
+  "start": 6.4,
+  "end": 6.64
+ },
+ {
+  "word": "Fresno,",
+  "start": 6.68,
+  "end": 7.08
+ },
+ {
+  "word": "California.",
+  "start": 7.12,
+  "end": 8.0
+ },
+ {
+  "word": "On",
+  "start": 8.24,
+  "end": 8.32
+ },
+ {
+  "word": "purpose.",
+  "start": 8.4,
+  "end": 9.16
+ },
+ {
+  "word": "The",
+  "start": 9.36,
+  "end": 9.44
+ },
+ {
+  "word": "target",
+  "start": 9.52,
+  "end": 9.92
+ },
+ {
+  "word": "is",
+  "start": 10.0,
+  "end": 10.16
+ },
+ {
+  "word": "Aedes",
+  "start": 10.24,
+  "end": 10.56
+ },
+ {
+  "word": "aegypti,",
+  "start": 10.6,
+  "end": 11.36
+ },
+ {
+  "word": "an",
+  "start": 11.4,
+  "end": 11.44
+ },
+ {
+  "word": "invasive",
+  "start": 11.52,
+  "end": 12.0
+ },
+ {
+  "word": "mosquito",
+  "start": 12.12,
+  "end": 12.48
+ },
+ {
+  "word": "that",
+  "start": 12.56,
+  "end": 12.72
+ },
+ {
+  "word": "reached",
+  "start": 12.76,
+  "end": 12.96
+ },
+ {
+  "word": "California",
+  "start": 13.04,
+  "end": 13.6
+ },
+ {
+  "word": "in",
+  "start": 13.68,
+  "end": 13.76
+ },
+ {
+  "word": "twenty",
+  "start": 13.84,
+  "end": 14.0
+ },
+ {
+  "word": "thirteen.",
+  "start": 14.08,
+  "end": 14.96
+ },
+ {
+  "word": "It",
+  "start": 15.0,
+  "end": 15.04
+ },
+ {
+  "word": "can",
+  "start": 15.12,
+  "end": 15.2
+ },
+ {
+  "word": "spread",
+  "start": 15.28,
+  "end": 15.52
+ },
+ {
+  "word": "dengue,",
+  "start": 15.6,
+  "end": 16.32
+ },
+ {
+  "word": "Zika,",
+  "start": 16.36,
+  "end": 16.96
+ },
+ {
+  "word": "chikungunya,",
+  "start": 17.0,
+  "end": 17.84
+ },
+ {
+  "word": "and",
+  "start": 17.88,
+  "end": 17.92
+ },
+ {
+  "word": "yellow",
+  "start": 18.0,
+  "end": 18.24
+ },
+ {
+  "word": "fever.",
+  "start": 18.32,
+  "end": 18.92
+ },
+ {
+  "word": "Verily's",
+  "start": 19.2,
+  "end": 19.68
+ },
+ {
+  "word": "Debug",
+  "start": 19.76,
+  "end": 20.08
+ },
+ {
+  "word": "project",
+  "start": 20.16,
+  "end": 20.56
+ },
+ {
+  "word": "bred",
+  "start": 20.72,
+  "end": 20.88
+ },
+ {
+  "word": "them",
+  "start": 20.96,
+  "end": 21.04
+ },
+ {
+  "word": "in",
+  "start": 21.08,
+  "end": 21.12
+ },
+ {
+  "word": "a",
+  "start": 21.2,
+  "end": 21.24
+ },
+ {
+  "word": "lab",
+  "start": 21.28,
+  "end": 21.52
+ },
+ {
+  "word": "in",
+  "start": 21.6,
+  "end": 21.68
+ },
+ {
+  "word": "South",
+  "start": 21.76,
+  "end": 22.0
+ },
+ {
+  "word": "San",
+  "start": 22.08,
+  "end": 22.16
+ },
+ {
+  "word": "Francisco,",
+  "start": 22.24,
+  "end": 23.04
+ },
+ {
+  "word": "then",
+  "start": 23.12,
+  "end": 23.2
+ },
+ {
+  "word": "drove",
+  "start": 23.28,
+  "end": 23.52
+ },
+ {
+  "word": "them",
+  "start": 23.6,
+  "end": 23.68
+ },
+ {
+  "word": "over",
+  "start": 23.76,
+  "end": 24.0
+ },
+ {
+  "word": "two",
+  "start": 24.08,
+  "end": 24.24
+ },
+ {
+  "word": "hundred",
+  "start": 24.32,
+  "end": 24.56
+ },
+ {
+  "word": "kilometers",
+  "start": 24.64,
+  "end": 25.2
+ },
+ {
+  "word": "inland.",
+  "start": 25.28,
+  "end": 26.08
+ },
+ {
+  "word": "The",
+  "start": 26.12,
+  "end": 26.16
+ },
+ {
+  "word": "trick?",
+  "start": 26.24,
+  "end": 26.76
+ },
+ {
+  "word": "Every",
+  "start": 26.96,
+  "end": 27.2
+ },
+ {
+  "word": "one",
+  "start": 27.36,
+  "end": 27.52
+ },
+ {
+  "word": "was",
+  "start": 27.6,
+  "end": 27.68
+ },
+ {
+  "word": "a",
+  "start": 27.72,
+  "end": 27.76
+ },
+ {
+  "word": "male,",
+  "start": 27.84,
+  "end": 28.4
+ },
+ {
+  "word": "and",
+  "start": 28.44,
+  "end": 28.48
+ },
+ {
+  "word": "males",
+  "start": 28.56,
+  "end": 28.96
+ },
+ {
+  "word": "don't",
+  "start": 29.04,
+  "end": 29.2
+ },
+ {
+  "word": "bite.",
+  "start": 29.36,
+  "end": 29.92
+ },
+ {
+  "word": "Each",
+  "start": 30.04,
+  "end": 30.16
+ },
+ {
+  "word": "carried",
+  "start": 30.24,
+  "end": 30.56
+ },
+ {
+  "word": "a",
+  "start": 30.6,
+  "end": 30.64
+ },
+ {
+  "word": "natural",
+  "start": 30.72,
+  "end": 31.04
+ },
+ {
+  "word": "bacterium",
+  "start": 31.12,
+  "end": 31.68
+ },
+ {
+  "word": "called",
+  "start": 31.76,
+  "end": 32.0
+ },
+ {
+  "word": "Wolbachia.",
+  "start": 32.08,
+  "end": 33.12
+ },
+ {
+  "word": "When",
+  "start": 33.16,
+  "end": 33.2
+ },
+ {
+  "word": "they",
+  "start": 33.28,
+  "end": 33.36
+ },
+ {
+  "word": "mate",
+  "start": 33.44,
+  "end": 33.6
+ },
+ {
+  "word": "with",
+  "start": 33.64,
+  "end": 33.68
+ },
+ {
+  "word": "wild",
+  "start": 33.76,
+  "end": 34.0
+ },
+ {
+  "word": "females,",
+  "start": 34.08,
+  "end": 34.8
+ },
+ {
+  "word": "the",
+  "start": 34.84,
+  "end": 34.88
+ },
+ {
+  "word": "eggs",
+  "start": 35.04,
+  "end": 35.28
+ },
+ {
+  "word": "never",
+  "start": 35.44,
+  "end": 35.6
+ },
+ {
+  "word": "hatch.",
+  "start": 35.68,
+  "end": 36.36
+ },
+ {
+  "word": "Robots",
+  "start": 36.64,
+  "end": 37.12
+ },
+ {
+  "word": "sorted",
+  "start": 37.28,
+  "end": 37.44
+ },
+ {
+  "word": "males",
+  "start": 37.52,
+  "end": 37.76
+ },
+ {
+  "word": "from",
+  "start": 37.84,
+  "end": 37.92
+ },
+ {
+  "word": "females",
+  "start": 38.0,
+  "end": 38.4
+ },
+ {
+  "word": "by",
+  "start": 38.48,
+  "end": 38.56
+ },
+ {
+  "word": "size,",
+  "start": 38.72,
+  "end": 39.28
+ },
+ {
+  "word": "and",
+  "start": 39.36,
+  "end": 39.44
+ },
+ {
+  "word": "vans",
+  "start": 39.52,
+  "end": 39.84
+ },
+ {
+  "word": "released",
+  "start": 40.04,
+  "end": 40.24
+ },
+ {
+  "word": "them",
+  "start": 40.32,
+  "end": 40.4
+ },
+ {
+  "word": "street",
+  "start": 40.48,
+  "end": 40.8
+ },
+ {
+  "word": "by",
+  "start": 40.88,
+  "end": 40.96
+ },
+ {
+  "word": "street,",
+  "start": 41.04,
+  "end": 41.52
+ },
+ {
+  "word": "for",
+  "start": 41.6,
+  "end": 41.68
+ },
+ {
+  "word": "twenty",
+  "start": 41.76,
+  "end": 42.08
+ },
+ {
+  "word": "weeks",
+  "start": 42.16,
+  "end": 42.4
+ },
+ {
+  "word": "straight.",
+  "start": 42.48,
+  "end": 43.2
+ },
+ {
+  "word": "The",
+  "start": 43.24,
+  "end": 43.28
+ },
+ {
+  "word": "result?",
+  "start": 43.36,
+  "end": 43.96
+ },
+ {
+  "word": "In",
+  "start": 44.16,
+  "end": 44.24
+ },
+ {
+  "word": "the",
+  "start": 44.28,
+  "end": 44.32
+ },
+ {
+  "word": "release",
+  "start": 44.48,
+  "end": 44.64
+ },
+ {
+  "word": "zones,",
+  "start": 44.72,
+  "end": 45.2
+ },
+ {
+  "word": "biting",
+  "start": 45.28,
+  "end": 45.6
+ },
+ {
+  "word": "female",
+  "start": 45.68,
+  "end": 46.0
+ },
+ {
+  "word": "mosquitoes",
+  "start": 46.08,
+  "end": 46.56
+ },
+ {
+  "word": "dropped",
+  "start": 46.64,
+  "end": 46.96
+ },
+ {
+  "word": "by",
+  "start": 47.04,
+  "end": 47.12
+ },
+ {
+  "word": "more",
+  "start": 47.2,
+  "end": 47.28
+ },
+ {
+  "word": "than",
+  "start": 47.36,
+  "end": 47.44
+ },
+ {
+  "word": "ninety-five",
+  "start": 47.6,
+  "end": 48.16
+ },
+ {
+  "word": "percent.",
+  "start": 48.32,
+  "end": 49.28
+ },
+ {
+  "word": "Debug",
+  "start": 49.36,
+  "end": 49.68
+ },
+ {
+  "word": "has",
+  "start": 49.76,
+  "end": 49.92
+ },
+ {
+  "word": "since",
+  "start": 50.04,
+  "end": 50.16
+ },
+ {
+  "word": "taken",
+  "start": 50.24,
+  "end": 50.48
+ },
+ {
+  "word": "the",
+  "start": 50.56,
+  "end": 50.64
+ },
+ {
+  "word": "same",
+  "start": 50.76,
+  "end": 50.88
+ },
+ {
+  "word": "trick",
+  "start": 50.96,
+  "end": 51.2
+ },
+ {
+  "word": "to",
+  "start": 51.24,
+  "end": 51.28
+ },
+ {
+  "word": "Australia",
+  "start": 51.36,
+  "end": 51.92
+ },
+ {
+  "word": "and",
+  "start": 52.0,
+  "end": 52.08
+ },
+ {
+  "word": "Singapore.",
+  "start": 52.16,
+  "end": 52.84
+ },
+ {
+  "word": "Fighting",
+  "start": 53.04,
+  "end": 53.28
+ },
+ {
+  "word": "mosquitoes,",
+  "start": 53.36,
+  "end": 54.12
+ },
+ {
+  "word": "with",
+  "start": 54.24,
+  "end": 54.4
+ },
+ {
+  "word": "even",
+  "start": 54.48,
+  "end": 54.72
+ },
+ {
+  "word": "more",
+  "start": 54.88,
+  "end": 55.04
+ },
+ {
+  "word": "mosquitoes.",
+  "start": 55.12,
+  "end": 56.0
+ }
+]

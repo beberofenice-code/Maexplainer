@@ -1,0 +1,1029 @@
+{
+ "fps": 30,
+ "total_s": 57.343,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 9.54,
+   "vo_start": 0.3,
+   "vo_end": 9.46
+  },
+  {
+   "id": "invader",
+   "start": 9.54,
+   "end": 19.38,
+   "vo_start": 9.66,
+   "vo_end": 19.22
+  },
+  {
+   "id": "lab",
+   "start": 19.38,
+   "end": 26.3,
+   "vo_start": 19.5,
+   "vo_end": 26.38
+  },
+  {
+   "id": "trick",
+   "start": 26.3,
+   "end": 36.82,
+   "vo_start": 26.42,
+   "vo_end": 36.66
+  },
+  {
+   "id": "release",
+   "start": 36.82,
+   "end": 43.42,
+   "vo_start": 36.94,
+   "vo_end": 43.5
+  },
+  {
+   "id": "result",
+   "start": 43.42,
+   "end": 49.54,
+   "vo_start": 43.54,
+   "vo_end": 49.58
+  },
+  {
+   "id": "world",
+   "start": 49.54,
+   "end": 57.343,
+   "vo_start": 49.66,
+   "vo_end": 56.3
+  }
+ ],
+ "words": [
+  {
+   "word": "In",
+   "start": 0.3,
+   "end": 0.46,
+   "scene": "hook"
+  },
+  {
+   "word": "twenty",
+   "start": 0.54,
+   "end": 0.7,
+   "scene": "hook"
+  },
+  {
+   "word": "seventeen,",
+   "start": 0.78,
+   "end": 1.66,
+   "scene": "hook"
+  },
+  {
+   "word": "Google's",
+   "start": 1.74,
+   "end": 2.14,
+   "scene": "hook"
+  },
+  {
+   "word": "sister",
+   "start": 2.247,
+   "end": 2.46,
+   "scene": "hook"
+  },
+  {
+   "word": "company",
+   "start": 2.54,
+   "end": 2.86,
+   "scene": "hook"
+  },
+  {
+   "word": "Verily",
+   "start": 3.02,
+   "end": 3.5,
+   "scene": "hook"
+  },
+  {
+   "word": "started",
+   "start": 3.58,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "releasing",
+   "start": 4.02,
+   "end": 4.46,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 4.54,
+   "end": 4.62,
+   "scene": "hook"
+  },
+  {
+   "word": "million",
+   "start": 4.7,
+   "end": 5.02,
+   "scene": "hook"
+  },
+  {
+   "word": "mosquitoes",
+   "start": 5.14,
+   "end": 5.82,
+   "scene": "hook"
+  },
+  {
+   "word": "every",
+   "start": 5.98,
+   "end": 6.14,
+   "scene": "hook"
+  },
+  {
+   "word": "week",
+   "start": 6.3,
+   "end": 6.62,
+   "scene": "hook"
+  },
+  {
+   "word": "over",
+   "start": 6.7,
+   "end": 6.94,
+   "scene": "hook"
+  },
+  {
+   "word": "Fresno,",
+   "start": 6.98,
+   "end": 7.38,
+   "scene": "hook"
+  },
+  {
+   "word": "California.",
+   "start": 7.42,
+   "end": 8.3,
+   "scene": "hook"
+  },
+  {
+   "word": "On",
+   "start": 8.54,
+   "end": 8.62,
+   "scene": "hook"
+  },
+  {
+   "word": "purpose.",
+   "start": 8.7,
+   "end": 9.46,
+   "scene": "hook"
+  },
+  {
+   "word": "The",
+   "start": 9.66,
+   "end": 9.74,
+   "scene": "invader"
+  },
+  {
+   "word": "target",
+   "start": 9.82,
+   "end": 10.22,
+   "scene": "invader"
+  },
+  {
+   "word": "is",
+   "start": 10.3,
+   "end": 10.46,
+   "scene": "invader"
+  },
+  {
+   "word": "Aedes",
+   "start": 10.54,
+   "end": 10.86,
+   "scene": "invader"
+  },
+  {
+   "word": "aegypti,",
+   "start": 10.9,
+   "end": 11.66,
+   "scene": "invader"
+  },
+  {
+   "word": "an",
+   "start": 11.7,
+   "end": 11.74,
+   "scene": "invader"
+  },
+  {
+   "word": "invasive",
+   "start": 11.82,
+   "end": 12.3,
+   "scene": "invader"
+  },
+  {
+   "word": "mosquito",
+   "start": 12.42,
+   "end": 12.78,
+   "scene": "invader"
+  },
+  {
+   "word": "that",
+   "start": 12.86,
+   "end": 13.02,
+   "scene": "invader"
+  },
+  {
+   "word": "reached",
+   "start": 13.06,
+   "end": 13.26,
+   "scene": "invader"
+  },
+  {
+   "word": "California",
+   "start": 13.34,
+   "end": 13.9,
+   "scene": "invader"
+  },
+  {
+   "word": "in",
+   "start": 13.98,
+   "end": 14.06,
+   "scene": "invader"
+  },
+  {
+   "word": "twenty",
+   "start": 14.14,
+   "end": 14.3,
+   "scene": "invader"
+  },
+  {
+   "word": "thirteen.",
+   "start": 14.38,
+   "end": 15.26,
+   "scene": "invader"
+  },
+  {
+   "word": "It",
+   "start": 15.3,
+   "end": 15.34,
+   "scene": "invader"
+  },
+  {
+   "word": "can",
+   "start": 15.42,
+   "end": 15.5,
+   "scene": "invader"
+  },
+  {
+   "word": "spread",
+   "start": 15.58,
+   "end": 15.82,
+   "scene": "invader"
+  },
+  {
+   "word": "dengue,",
+   "start": 15.9,
+   "end": 16.62,
+   "scene": "invader"
+  },
+  {
+   "word": "Zika,",
+   "start": 16.66,
+   "end": 17.26,
+   "scene": "invader"
+  },
+  {
+   "word": "chikungunya,",
+   "start": 17.3,
+   "end": 18.14,
+   "scene": "invader"
+  },
+  {
+   "word": "and",
+   "start": 18.18,
+   "end": 18.22,
+   "scene": "invader"
+  },
+  {
+   "word": "yellow",
+   "start": 18.3,
+   "end": 18.54,
+   "scene": "invader"
+  },
+  {
+   "word": "fever.",
+   "start": 18.62,
+   "end": 19.22,
+   "scene": "invader"
+  },
+  {
+   "word": "Verily's",
+   "start": 19.5,
+   "end": 19.98,
+   "scene": "lab"
+  },
+  {
+   "word": "Debug",
+   "start": 20.06,
+   "end": 20.38,
+   "scene": "lab"
+  },
+  {
+   "word": "project",
+   "start": 20.46,
+   "end": 20.86,
+   "scene": "lab"
+  },
+  {
+   "word": "bred",
+   "start": 21.02,
+   "end": 21.18,
+   "scene": "lab"
+  },
+  {
+   "word": "them",
+   "start": 21.26,
+   "end": 21.34,
+   "scene": "lab"
+  },
+  {
+   "word": "in",
+   "start": 21.38,
+   "end": 21.42,
+   "scene": "lab"
+  },
+  {
+   "word": "a",
+   "start": 21.5,
+   "end": 21.54,
+   "scene": "lab"
+  },
+  {
+   "word": "lab",
+   "start": 21.58,
+   "end": 21.82,
+   "scene": "lab"
+  },
+  {
+   "word": "in",
+   "start": 21.9,
+   "end": 21.98,
+   "scene": "lab"
+  },
+  {
+   "word": "South",
+   "start": 22.06,
+   "end": 22.3,
+   "scene": "lab"
+  },
+  {
+   "word": "San",
+   "start": 22.38,
+   "end": 22.46,
+   "scene": "lab"
+  },
+  {
+   "word": "Francisco,",
+   "start": 22.54,
+   "end": 23.34,
+   "scene": "lab"
+  },
+  {
+   "word": "then",
+   "start": 23.42,
+   "end": 23.5,
+   "scene": "lab"
+  },
+  {
+   "word": "drove",
+   "start": 23.58,
+   "end": 23.82,
+   "scene": "lab"
+  },
+  {
+   "word": "them",
+   "start": 23.9,
+   "end": 23.98,
+   "scene": "lab"
+  },
+  {
+   "word": "over",
+   "start": 24.06,
+   "end": 24.3,
+   "scene": "lab"
+  },
+  {
+   "word": "two",
+   "start": 24.38,
+   "end": 24.54,
+   "scene": "lab"
+  },
+  {
+   "word": "hundred",
+   "start": 24.62,
+   "end": 24.86,
+   "scene": "lab"
+  },
+  {
+   "word": "kilometers",
+   "start": 24.94,
+   "end": 25.5,
+   "scene": "lab"
+  },
+  {
+   "word": "inland.",
+   "start": 25.58,
+   "end": 26.38,
+   "scene": "lab"
+  },
+  {
+   "word": "The",
+   "start": 26.42,
+   "end": 26.46,
+   "scene": "trick"
+  },
+  {
+   "word": "trick?",
+   "start": 26.54,
+   "end": 27.06,
+   "scene": "trick"
+  },
+  {
+   "word": "Every",
+   "start": 27.26,
+   "end": 27.5,
+   "scene": "trick"
+  },
+  {
+   "word": "one",
+   "start": 27.66,
+   "end": 27.82,
+   "scene": "trick"
+  },
+  {
+   "word": "was",
+   "start": 27.9,
+   "end": 27.98,
+   "scene": "trick"
+  },
+  {
+   "word": "a",
+   "start": 28.02,
+   "end": 28.06,
+   "scene": "trick"
+  },
+  {
+   "word": "male,",
+   "start": 28.14,
+   "end": 28.7,
+   "scene": "trick"
+  },
+  {
+   "word": "and",
+   "start": 28.74,
+   "end": 28.78,
+   "scene": "trick"
+  },
+  {
+   "word": "males",
+   "start": 28.86,
+   "end": 29.26,
+   "scene": "trick"
+  },
+  {
+   "word": "don't",
+   "start": 29.34,
+   "end": 29.5,
+   "scene": "trick"
+  },
+  {
+   "word": "bite.",
+   "start": 29.66,
+   "end": 30.22,
+   "scene": "trick"
+  },
+  {
+   "word": "Each",
+   "start": 30.34,
+   "end": 30.46,
+   "scene": "trick"
+  },
+  {
+   "word": "carried",
+   "start": 30.54,
+   "end": 30.86,
+   "scene": "trick"
+  },
+  {
+   "word": "a",
+   "start": 30.9,
+   "end": 30.94,
+   "scene": "trick"
+  },
+  {
+   "word": "natural",
+   "start": 31.02,
+   "end": 31.34,
+   "scene": "trick"
+  },
+  {
+   "word": "bacterium",
+   "start": 31.42,
+   "end": 31.98,
+   "scene": "trick"
+  },
+  {
+   "word": "called",
+   "start": 32.06,
+   "end": 32.3,
+   "scene": "trick"
+  },
+  {
+   "word": "Wolbachia.",
+   "start": 32.38,
+   "end": 33.42,
+   "scene": "trick"
+  },
+  {
+   "word": "When",
+   "start": 33.46,
+   "end": 33.5,
+   "scene": "trick"
+  },
+  {
+   "word": "they",
+   "start": 33.58,
+   "end": 33.66,
+   "scene": "trick"
+  },
+  {
+   "word": "mate",
+   "start": 33.74,
+   "end": 33.9,
+   "scene": "trick"
+  },
+  {
+   "word": "with",
+   "start": 33.94,
+   "end": 33.98,
+   "scene": "trick"
+  },
+  {
+   "word": "wild",
+   "start": 34.06,
+   "end": 34.3,
+   "scene": "trick"
+  },
+  {
+   "word": "females,",
+   "start": 34.38,
+   "end": 35.1,
+   "scene": "trick"
+  },
+  {
+   "word": "the",
+   "start": 35.14,
+   "end": 35.18,
+   "scene": "trick"
+  },
+  {
+   "word": "eggs",
+   "start": 35.34,
+   "end": 35.58,
+   "scene": "trick"
+  },
+  {
+   "word": "never",
+   "start": 35.74,
+   "end": 35.9,
+   "scene": "trick"
+  },
+  {
+   "word": "hatch.",
+   "start": 35.98,
+   "end": 36.66,
+   "scene": "trick"
+  },
+  {
+   "word": "Robots",
+   "start": 36.94,
+   "end": 37.42,
+   "scene": "release"
+  },
+  {
+   "word": "sorted",
+   "start": 37.58,
+   "end": 37.74,
+   "scene": "release"
+  },
+  {
+   "word": "males",
+   "start": 37.82,
+   "end": 38.06,
+   "scene": "release"
+  },
+  {
+   "word": "from",
+   "start": 38.14,
+   "end": 38.22,
+   "scene": "release"
+  },
+  {
+   "word": "females",
+   "start": 38.3,
+   "end": 38.7,
+   "scene": "release"
+  },
+  {
+   "word": "by",
+   "start": 38.78,
+   "end": 38.86,
+   "scene": "release"
+  },
+  {
+   "word": "size,",
+   "start": 39.02,
+   "end": 39.58,
+   "scene": "release"
+  },
+  {
+   "word": "and",
+   "start": 39.66,
+   "end": 39.74,
+   "scene": "release"
+  },
+  {
+   "word": "vans",
+   "start": 39.82,
+   "end": 40.14,
+   "scene": "release"
+  },
+  {
+   "word": "released",
+   "start": 40.34,
+   "end": 40.54,
+   "scene": "release"
+  },
+  {
+   "word": "them",
+   "start": 40.62,
+   "end": 40.7,
+   "scene": "release"
+  },
+  {
+   "word": "street",
+   "start": 40.78,
+   "end": 41.1,
+   "scene": "release"
+  },
+  {
+   "word": "by",
+   "start": 41.18,
+   "end": 41.26,
+   "scene": "release"
+  },
+  {
+   "word": "street,",
+   "start": 41.34,
+   "end": 41.82,
+   "scene": "release"
+  },
+  {
+   "word": "for",
+   "start": 41.9,
+   "end": 41.98,
+   "scene": "release"
+  },
+  {
+   "word": "twenty",
+   "start": 42.06,
+   "end": 42.38,
+   "scene": "release"
+  },
+  {
+   "word": "weeks",
+   "start": 42.46,
+   "end": 42.7,
+   "scene": "release"
+  },
+  {
+   "word": "straight.",
+   "start": 42.78,
+   "end": 43.5,
+   "scene": "release"
+  },
+  {
+   "word": "The",
+   "start": 43.54,
+   "end": 43.58,
+   "scene": "result"
+  },
+  {
+   "word": "result?",
+   "start": 43.66,
+   "end": 44.26,
+   "scene": "result"
+  },
+  {
+   "word": "In",
+   "start": 44.46,
+   "end": 44.54,
+   "scene": "result"
+  },
+  {
+   "word": "the",
+   "start": 44.58,
+   "end": 44.62,
+   "scene": "result"
+  },
+  {
+   "word": "release",
+   "start": 44.78,
+   "end": 44.94,
+   "scene": "result"
+  },
+  {
+   "word": "zones,",
+   "start": 45.02,
+   "end": 45.5,
+   "scene": "result"
+  },
+  {
+   "word": "biting",
+   "start": 45.58,
+   "end": 45.9,
+   "scene": "result"
+  },
+  {
+   "word": "female",
+   "start": 45.98,
+   "end": 46.3,
+   "scene": "result"
+  },
+  {
+   "word": "mosquitoes",
+   "start": 46.38,
+   "end": 46.86,
+   "scene": "result"
+  },
+  {
+   "word": "dropped",
+   "start": 46.94,
+   "end": 47.26,
+   "scene": "result"
+  },
+  {
+   "word": "by",
+   "start": 47.34,
+   "end": 47.42,
+   "scene": "result"
+  },
+  {
+   "word": "more",
+   "start": 47.5,
+   "end": 47.58,
+   "scene": "result"
+  },
+  {
+   "word": "than",
+   "start": 47.66,
+   "end": 47.74,
+   "scene": "result"
+  },
+  {
+   "word": "ninety-five",
+   "start": 47.9,
+   "end": 48.46,
+   "scene": "result"
+  },
+  {
+   "word": "percent.",
+   "start": 48.62,
+   "end": 49.58,
+   "scene": "result"
+  },
+  {
+   "word": "Debug",
+   "start": 49.66,
+   "end": 49.98,
+   "scene": "world"
+  },
+  {
+   "word": "has",
+   "start": 50.06,
+   "end": 50.22,
+   "scene": "world"
+  },
+  {
+   "word": "since",
+   "start": 50.34,
+   "end": 50.46,
+   "scene": "world"
+  },
+  {
+   "word": "taken",
+   "start": 50.54,
+   "end": 50.78,
+   "scene": "world"
+  },
+  {
+   "word": "the",
+   "start": 50.86,
+   "end": 50.94,
+   "scene": "world"
+  },
+  {
+   "word": "same",
+   "start": 51.06,
+   "end": 51.18,
+   "scene": "world"
+  },
+  {
+   "word": "trick",
+   "start": 51.26,
+   "end": 51.5,
+   "scene": "world"
+  },
+  {
+   "word": "to",
+   "start": 51.54,
+   "end": 51.58,
+   "scene": "world"
+  },
+  {
+   "word": "Australia",
+   "start": 51.66,
+   "end": 52.22,
+   "scene": "world"
+  },
+  {
+   "word": "and",
+   "start": 52.3,
+   "end": 52.38,
+   "scene": "world"
+  },
+  {
+   "word": "Singapore.",
+   "start": 52.46,
+   "end": 53.14,
+   "scene": "world"
+  },
+  {
+   "word": "Fighting",
+   "start": 53.34,
+   "end": 53.58,
+   "scene": "world"
+  },
+  {
+   "word": "mosquitoes,",
+   "start": 53.66,
+   "end": 54.42,
+   "scene": "world"
+  },
+  {
+   "word": "with",
+   "start": 54.54,
+   "end": 54.7,
+   "scene": "world"
+  },
+  {
+   "word": "even",
+   "start": 54.78,
+   "end": 55.02,
+   "scene": "world"
+  },
+  {
+   "word": "more",
+   "start": 55.18,
+   "end": 55.34,
+   "scene": "world"
+  },
+  {
+   "word": "mosquitoes.",
+   "start": 55.42,
+   "end": 56.3,
+   "scene": "world"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 7.42,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 8.7,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 9.54,
+   "gain_db": -4.0,
+   "scene": "invader",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 14.14,
+   "gain_db": -6.0,
+   "scene": "invader",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 19.38,
+   "gain_db": -4.0,
+   "scene": "lab",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 22.06,
+   "gain_db": -6.0,
+   "scene": "lab",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 23.58,
+   "gain_db": -6.0,
+   "scene": "lab",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 25.58,
+   "gain_db": -6.0,
+   "scene": "lab",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 26.3,
+   "gain_db": -4.0,
+   "scene": "trick",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 36.82,
+   "gain_db": -4.0,
+   "scene": "release",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 39.82,
+   "gain_db": -6.0,
+   "scene": "release",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 43.42,
+   "gain_db": -4.0,
+   "scene": "result",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 49.54,
+   "gain_db": -4.0,
+   "scene": "world",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 51.66,
+   "gain_db": -6.0,
+   "scene": "world",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 52.46,
+   "gain_db": -6.0,
+   "scene": "world",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 52.46,
+   "gain_db": -6.0,
+   "scene": "world",
+   "source": "HotspotPin"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.2,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}
