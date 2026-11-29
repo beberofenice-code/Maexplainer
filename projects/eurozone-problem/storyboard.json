@@ -1,0 +1,1654 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "eurozone-problem",
+  "title": "Why Not All EU Countries Use the Euro",
+  "story_style": "modern-geography",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 9,
+  "voice": {
+   "provider": "auto",
+   "continuous": true,
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_voice_id": "wfC9TpCSCTGAwxF7hSNi",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%"
+  },
+  "music": {
+   "enabled": false,
+   "bpm": 112,
+   "bed_db": -25,
+   "duck_db": -9
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 78
+  },
+  "colors": {
+   "_doc": "Eurozone members share one EU blue so the 21-vs-6 split reads instantly; holdouts keep a non-blue real flag color.",
+   "overrides": {
+    "portugal": "#2050E0",
+    "spain": "#2050E0",
+    "france": "#2050E0",
+    "belgium": "#2050E0",
+    "netherlands": "#2050E0",
+    "luxembourg": "#2050E0",
+    "ireland": "#2050E0",
+    "germany": "#2050E0",
+    "austria": "#2050E0",
+    "italy": "#2050E0",
+    "malta": "#2050E0",
+    "slovenia": "#2050E0",
+    "croatia": "#2050E0",
+    "slovakia": "#2050E0",
+    "greece": "#2050E0",
+    "cyprus": "#2050E0",
+    "estonia": "#2050E0",
+    "latvia": "#2050E0",
+    "lithuania": "#2050E0",
+    "finland": "#2050E0",
+    "bulgaria": "#2050E0",
+    "sweden": "secondary",
+    "poland": "secondary",
+    "czechia": "secondary",
+    "hungary": "secondary",
+    "romania": "secondary",
+    "kosovo": "secondary"
+   }
+  }
+ },
+ "geo": {
+  "context": [
+   "ALB",
+   "AND",
+   "AUT",
+   "BEL",
+   "BGR",
+   "BIH",
+   "BLR",
+   "CHE",
+   "CYN",
+   "CYP",
+   "CZE",
+   "DEU",
+   "DNK",
+   "DZA",
+   "EGY",
+   "ESP",
+   "EST",
+   "FIN",
+   "FRA",
+   "FRO",
+   "GBR",
+   "GEO",
+   "GIB",
+   "GRC",
+   "HRV",
+   "HUN",
+   "IMN",
+   "IRL",
+   "IRQ",
+   "ISL",
+   "ITA",
+   "KOS",
+   "LBY",
+   "LIE",
+   "LTU",
+   "LUX",
+   "LVA",
+   "MAR",
+   "MCO",
+   "MDA",
+   "MKD",
+   "MLT",
+   "MNE",
+   "NLD",
+   "NOR",
+   "POL",
+   "PRT",
+   "ROU",
+   "RUS",
+   "SMR",
+   "SRB",
+   "SVK",
+   "SVN",
+   "SWE",
+   "SYR",
+   "TUN",
+   "TUR",
+   "UKR",
+   "VAT"
+  ],
+  "context_simplify_deg": 0.01,
+  "features": [
+   {
+    "id": "portugal",
+    "source": "natural_earth",
+    "adm0_a3": "PRT"
+   },
+   {
+    "id": "spain",
+    "source": "natural_earth",
+    "adm0_a3": "ESP"
+   },
+   {
+    "id": "france",
+    "source": "natural_earth",
+    "adm0_a3": "FRA"
+   },
+   {
+    "id": "belgium",
+    "source": "natural_earth",
+    "adm0_a3": "BEL"
+   },
+   {
+    "id": "netherlands",
+    "source": "natural_earth",
+    "adm0_a3": "NLD"
+   },
+   {
+    "id": "luxembourg",
+    "source": "natural_earth",
+    "adm0_a3": "LUX"
+   },
+   {
+    "id": "ireland",
+    "source": "natural_earth",
+    "adm0_a3": "IRL"
+   },
+   {
+    "id": "germany",
+    "source": "natural_earth",
+    "adm0_a3": "DEU"
+   },
+   {
+    "id": "austria",
+    "source": "natural_earth",
+    "adm0_a3": "AUT"
+   },
+   {
+    "id": "italy",
+    "source": "natural_earth",
+    "adm0_a3": "ITA"
+   },
+   {
+    "id": "malta",
+    "source": "natural_earth",
+    "adm0_a3": "MLT"
+   },
+   {
+    "id": "slovenia",
+    "source": "natural_earth",
+    "adm0_a3": "SVN"
+   },
+   {
+    "id": "croatia",
+    "source": "natural_earth",
+    "adm0_a3": "HRV"
+   },
+   {
+    "id": "slovakia",
+    "source": "natural_earth",
+    "adm0_a3": "SVK"
+   },
+   {
+    "id": "greece",
+    "source": "natural_earth",
+    "adm0_a3": "GRC"
+   },
+   {
+    "id": "cyprus",
+    "source": "natural_earth",
+    "adm0_a3": "CYP"
+   },
+   {
+    "id": "estonia",
+    "source": "natural_earth",
+    "adm0_a3": "EST"
+   },
+   {
+    "id": "latvia",
+    "source": "natural_earth",
+    "adm0_a3": "LVA"
+   },
+   {
+    "id": "lithuania",
+    "source": "natural_earth",
+    "adm0_a3": "LTU"
+   },
+   {
+    "id": "finland",
+    "source": "natural_earth",
+    "adm0_a3": "FIN"
+   },
+   {
+    "id": "bulgaria",
+    "source": "natural_earth",
+    "adm0_a3": "BGR"
+   },
+   {
+    "id": "denmark",
+    "source": "natural_earth",
+    "adm0_a3": "DNK"
+   },
+   {
+    "id": "sweden",
+    "source": "natural_earth",
+    "adm0_a3": "SWE"
+   },
+   {
+    "id": "poland",
+    "source": "natural_earth",
+    "adm0_a3": "POL"
+   },
+   {
+    "id": "czechia",
+    "source": "natural_earth",
+    "adm0_a3": "CZE"
+   },
+   {
+    "id": "hungary",
+    "source": "natural_earth",
+    "adm0_a3": "HUN"
+   },
+   {
+    "id": "romania",
+    "source": "natural_earth",
+    "adm0_a3": "ROU"
+   },
+   {
+    "id": "montenegro",
+    "source": "natural_earth",
+    "adm0_a3": "MNE"
+   },
+   {
+    "id": "kosovo",
+    "source": "natural_earth",
+    "adm0_a3": "KOS"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "narration": "There are twenty-seven countries in the European Union, but six of them still refuse to use the euro.",
+   "min_duration_s": 5.5,
+   "tail_s": 0.4,
+   "transition_sfx": null,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      14,
+      51
+     ],
+     "zoom": 3.2,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 2.2,
+     "center": [
+      16,
+      51.5
+     ],
+     "zoom": 3.75,
+     "pitch": 16,
+     "bearing": -3,
+     "easing": "easeOutQuart"
+    },
+    {
+     "at_word": "refuse",
+     "center": [
+      18,
+      53
+     ],
+     "zoom": 3.95,
+     "pitch": 20,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 8.0,
+     "center": [
+      18,
+      53
+     ],
+     "zoom": 4.0,
+     "pitch": 20,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "portugal",
+     "style": "tint",
+     "t": 0.15
+    },
+    {
+     "feature": "spain",
+     "style": "tint",
+     "t": 0.2
+    },
+    {
+     "feature": "ireland",
+     "style": "tint",
+     "t": 0.25
+    },
+    {
+     "feature": "france",
+     "style": "tint",
+     "t": 0.3
+    },
+    {
+     "feature": "belgium",
+     "style": "tint",
+     "t": 0.35
+    },
+    {
+     "feature": "netherlands",
+     "style": "tint",
+     "t": 0.4
+    },
+    {
+     "feature": "luxembourg",
+     "style": "tint",
+     "t": 0.45
+    },
+    {
+     "feature": "germany",
+     "style": "tint",
+     "t": 0.5
+    },
+    {
+     "feature": "italy",
+     "style": "tint",
+     "t": 0.55
+    },
+    {
+     "feature": "malta",
+     "style": "tint",
+     "t": 0.6
+    },
+    {
+     "feature": "austria",
+     "style": "tint",
+     "t": 0.65
+    },
+    {
+     "feature": "slovenia",
+     "style": "tint",
+     "t": 0.7
+    },
+    {
+     "feature": "croatia",
+     "style": "tint",
+     "t": 0.75
+    },
+    {
+     "feature": "slovakia",
+     "style": "tint",
+     "t": 0.8
+    },
+    {
+     "feature": "greece",
+     "style": "tint",
+     "t": 0.85
+    },
+    {
+     "feature": "cyprus",
+     "style": "tint",
+     "t": 0.9
+    },
+    {
+     "feature": "lithuania",
+     "style": "tint",
+     "t": 0.95
+    },
+    {
+     "feature": "latvia",
+     "style": "tint",
+     "t": 1.0
+    },
+    {
+     "feature": "estonia",
+     "style": "tint",
+     "t": 1.05
+    },
+    {
+     "feature": "finland",
+     "style": "tint",
+     "t": 1.1
+    },
+    {
+     "feature": "bulgaria",
+     "style": "tint",
+     "t": 1.15
+    },
+    {
+     "feature": "denmark",
+     "style": "highlight",
+     "at_word": "six",
+     "offset": 0.05,
+     "width": 4
+    },
+    {
+     "feature": "sweden",
+     "style": "highlight",
+     "at_word": "six",
+     "offset": 0.13,
+     "width": 4
+    },
+    {
+     "feature": "poland",
+     "style": "highlight",
+     "at_word": "six",
+     "offset": 0.21000000000000002,
+     "width": 4
+    },
+    {
+     "feature": "czechia",
+     "style": "highlight",
+     "at_word": "six",
+     "offset": 0.29,
+     "width": 4
+    },
+    {
+     "feature": "hungary",
+     "style": "highlight",
+     "at_word": "six",
+     "offset": 0.37,
+     "width": 4
+    },
+    {
+     "feature": "romania",
+     "style": "highlight",
+     "at_word": "six",
+     "offset": 0.45,
+     "width": 4
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.2,
+     "accent": "Why 6 EU Countries",
+     "text": "Don't Use the Euro",
+     "y_pct": 15,
+     "until_word": "European",
+     "until_offset": 0.5
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "European",
+     "offset": 0.4,
+     "at_pct": [
+      50,
+      16
+     ],
+     "value": 27,
+     "label": "EU members",
+     "size": 70,
+     "until_word": "six"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "six",
+     "at_pct": [
+      50,
+      16
+     ],
+     "value": 6,
+     "label": "say no to the euro",
+     "size": 80,
+     "color": "highlight"
+    },
+    {
+     "type": "QuestionMarks",
+     "at_word": "refuse",
+     "at": [
+      20,
+      56
+     ],
+     "count": 3,
+     "radius": 220,
+     "sfx": "pop_marimba"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "t": 0.0,
+     "gain_db": -2
+    }
+   ]
+  },
+  {
+   "id": "eurozone",
+   "mode": "dark_cutaway",
+   "narration": "Twenty-one of them share one currency, from Portugal all the way to Finland. Bulgaria became the newest member in January.",
+   "min_duration_s": 7.0,
+   "tail_s": 0.45,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      16,
+      53.5
+     ],
+     "zoom": 3.75,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Bulgaria",
+     "center": [
+      16.6,
+      52.6
+     ],
+     "zoom": 3.82,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 10.0,
+     "center": [
+      16.9,
+      52.3
+     ],
+     "zoom": 3.88,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "portugal",
+     "style": "hatch",
+     "at_word": "Portugal",
+     "lift": 10
+    },
+    {
+     "feature": "spain",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -1.23,
+     "lift": 8
+    },
+    {
+     "feature": "ireland",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -1.16,
+     "lift": 8
+    },
+    {
+     "feature": "france",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -1.09,
+     "lift": 8
+    },
+    {
+     "feature": "belgium",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -1.02,
+     "lift": 8
+    },
+    {
+     "feature": "netherlands",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.95,
+     "lift": 8
+    },
+    {
+     "feature": "luxembourg",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.88,
+     "lift": 8
+    },
+    {
+     "feature": "germany",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.81,
+     "lift": 8
+    },
+    {
+     "feature": "italy",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.74,
+     "lift": 8
+    },
+    {
+     "feature": "malta",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.67,
+     "lift": 8
+    },
+    {
+     "feature": "austria",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.6,
+     "lift": 8
+    },
+    {
+     "feature": "slovenia",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.53,
+     "lift": 8
+    },
+    {
+     "feature": "croatia",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.46,
+     "lift": 8
+    },
+    {
+     "feature": "slovakia",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.39,
+     "lift": 8
+    },
+    {
+     "feature": "greece",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.32,
+     "lift": 8
+    },
+    {
+     "feature": "cyprus",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.25,
+     "lift": 8
+    },
+    {
+     "feature": "lithuania",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.18,
+     "lift": 8
+    },
+    {
+     "feature": "latvia",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.11,
+     "lift": 8
+    },
+    {
+     "feature": "estonia",
+     "style": "hatch",
+     "at_word": "way",
+     "offset": -0.04,
+     "lift": 8
+    },
+    {
+     "feature": "finland",
+     "style": "hatch",
+     "at_word": "Finland",
+     "lift": 10
+    },
+    {
+     "feature": "bulgaria",
+     "style": "hatch",
+     "at_word": "Bulgaria",
+     "lift": 22
+    },
+    {
+     "feature": "denmark",
+     "style": "silhouette",
+     "t": 0.1
+    },
+    {
+     "feature": "sweden",
+     "style": "silhouette",
+     "t": 0.1
+    },
+    {
+     "feature": "poland",
+     "style": "silhouette",
+     "t": 0.1
+    },
+    {
+     "feature": "czechia",
+     "style": "silhouette",
+     "t": 0.1
+    },
+    {
+     "feature": "hungary",
+     "style": "silhouette",
+     "t": 0.1
+    },
+    {
+     "feature": "romania",
+     "style": "silhouette",
+     "t": 0.1
+    }
+   ],
+   "elements": [
+    {
+     "type": "Counter",
+     "label": "use the euro",
+     "y_pct": 12,
+     "t": 0,
+     "steps": [
+      {
+       "at_word": "Portugal",
+       "value": 1
+      },
+      {
+       "at_word": "way",
+       "value": 12
+      },
+      {
+       "at_word": "Finland",
+       "value": 20
+      },
+      {
+       "at_word": "Bulgaria",
+       "value": 21
+      }
+     ]
+    },
+    {
+     "type": "Label",
+     "at_word": "Portugal",
+     "at": [
+      -1.6,
+      39.0
+     ],
+     "text": "Portugal",
+     "size": 40,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Finland",
+     "at": [
+      26.5,
+      61.6
+     ],
+     "text": "Finland",
+     "size": 44,
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Bulgaria",
+     "at": [
+      25.3,
+      42.7
+     ],
+     "label": "Bulgaria · 2026",
+     "label_size": 40,
+     "size": 0.8,
+     "sfx": null
+    }
+   ]
+  },
+  {
+   "id": "denmark",
+   "mode": "satellite",
+   "narration": "Denmark? It voted no in nineteen ninety-two and won a legal opt-out, so the Danish krone is here to stay.",
+   "min_duration_s": 6.5,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      13,
+      55
+     ],
+     "zoom": 4.6,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "voted",
+     "center": [
+      10.6,
+      56.0
+     ],
+     "zoom": 6.1,
+     "pitch": 24,
+     "bearing": -6,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "krone",
+     "center": [
+      12.0,
+      55.8
+     ],
+     "zoom": 6.6,
+     "pitch": 28,
+     "bearing": -2,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 10.0,
+     "center": [
+      12.1,
+      55.8
+     ],
+     "zoom": 6.7,
+     "pitch": 28,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "germany",
+     "style": "tint",
+     "t": 0
+    },
+    {
+     "feature": "denmark",
+     "style": "highlight",
+     "at_word": "Denmark",
+     "width": 5
+    },
+    {
+     "feature": "sweden",
+     "style": "tint",
+     "at_word": "opt"
+    }
+   ],
+   "elements": [
+    {
+     "type": "StatBadge",
+     "at_word": "nineteen",
+     "at_pct": [
+      50,
+      18
+     ],
+     "text": "NO in 1992",
+     "label": "Danish referendum",
+     "size": 66,
+     "until_word": "legal"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "legal",
+     "at_pct": [
+      50,
+      18
+     ],
+     "text": "Legal opt-out",
+     "label": "Maastricht Treaty",
+     "size": 66,
+     "until_word": "krone"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "krone",
+     "at": [
+      12.57,
+      55.68
+     ],
+     "label": "Krone (DKK)",
+     "label_size": 46,
+     "size": 0.85
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "stay",
+     "offset": -0.2,
+     "at_pct": [
+      50,
+      18
+     ],
+     "text": "Pegged to the euro",
+     "label": "but never replaced",
+     "size": 58
+    }
+   ]
+  },
+  {
+   "id": "sweden",
+   "mode": "satellite",
+   "mode_at": [
+    {
+     "at_word": "Oops",
+     "offset": -0.35,
+     "mode": "cutaway"
+    }
+   ],
+   "narration": "Sweden is legally required to join, but it found a loophole: it simply never enters the euro's waiting room. Oops, forgot again!",
+   "dialogue": [
+    {
+     "text": "Oops, forgot again!",
+     "speaker": "sweden_pm",
+     "country": "sweden",
+     "pitch": 3
+    }
+   ],
+   "cutaway": {
+    "backdrop": "parliament",
+    "panels": 1,
+    "drift": 10
+   },
+   "min_duration_s": 8.0,
+   "tail_s": 0.6,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      16,
+      61
+     ],
+     "zoom": 4.3,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "required",
+     "center": [
+      16.5,
+      62.0
+     ],
+     "zoom": 4.9,
+     "pitch": 22,
+     "bearing": -4,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "waiting",
+     "center": [
+      17.5,
+      61.5
+     ],
+     "zoom": 5.0,
+     "pitch": 24,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "sweden",
+     "style": "highlight",
+     "t": 0.1,
+     "width": 5
+    },
+    {
+     "feature": "finland",
+     "style": "tint",
+     "t": 0.2
+    },
+    {
+     "feature": "denmark",
+     "style": "tint",
+     "t": 0.2
+    }
+   ],
+   "elements": [
+    {
+     "type": "StatBadge",
+     "at_word": "required",
+     "at_pct": [
+      50,
+      17
+     ],
+     "text": "Must join",
+     "label": "1995 accession treaty",
+     "size": 66,
+     "until_word": "loophole"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "loophole",
+     "at_pct": [
+      50,
+      17
+     ],
+     "text": "ERM II",
+     "label": "the euro's waiting room",
+     "size": 72,
+     "until_word": "Oops",
+     "until_offset": -0.35
+    },
+    {
+     "type": "CalloutArrow",
+     "at_word": "never",
+     "from_pct": [
+      78,
+      30
+     ],
+     "to": [
+      18.07,
+      59.33
+     ],
+     "curve": -0.3,
+     "label": "never signs up",
+     "until_word": "Oops",
+     "until_offset": -0.35
+    },
+    {
+     "type": "Label",
+     "at_word": "Oops",
+     "offset": -0.3,
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "ERM II  ·  WAITING ROOM",
+     "size": 54
+    },
+    {
+     "type": "CharacterPuppet",
+     "id": "sweden_pm",
+     "speaker": "sweden_pm",
+     "country": "sweden",
+     "at_pct": [
+      50,
+      72
+     ],
+     "scale": 1.7,
+     "headwear": "modern_suit",
+     "hair": "short",
+     "hair_color": "#E8C872",
+     "expression": "smug",
+     "pose": "shrug",
+     "emblem": "cross",
+     "at_word": "Oops",
+     "offset": -0.3,
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "id": "east",
+   "mode": "dark_cutaway",
+   "narration": "Poland, Czechia, Hungary and Romania keep the zloty, koruna, forint and leu. Partly they don't meet the rules, and partly they love controlling their own interest rates.",
+   "min_duration_s": 9.5,
+   "tail_s": 0.45,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      21.5,
+      48.8
+     ],
+     "zoom": 4.75,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 12.0,
+     "center": [
+      21.8,
+      48.5
+     ],
+     "zoom": 4.95,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "germany",
+     "style": "flat",
+     "t": 0,
+     "opacity": 0.55
+    },
+    {
+     "feature": "austria",
+     "style": "flat",
+     "t": 0,
+     "opacity": 0.55
+    },
+    {
+     "feature": "slovakia",
+     "style": "flat",
+     "t": 0,
+     "opacity": 0.55
+    },
+    {
+     "feature": "slovenia",
+     "style": "flat",
+     "t": 0,
+     "opacity": 0.55
+    },
+    {
+     "feature": "croatia",
+     "style": "flat",
+     "t": 0,
+     "opacity": 0.55
+    },
+    {
+     "feature": "bulgaria",
+     "style": "flat",
+     "t": 0,
+     "opacity": 0.55
+    },
+    {
+     "feature": "lithuania",
+     "style": "flat",
+     "t": 0,
+     "opacity": 0.55
+    },
+    {
+     "feature": "latvia",
+     "style": "flat",
+     "t": 0,
+     "opacity": 0.55
+    },
+    {
+     "feature": "estonia",
+     "style": "flat",
+     "t": 0,
+     "opacity": 0.55
+    },
+    {
+     "feature": "italy",
+     "style": "flat",
+     "t": 0,
+     "opacity": 0.55
+    },
+    {
+     "feature": "greece",
+     "style": "flat",
+     "t": 0,
+     "opacity": 0.55
+    },
+    {
+     "feature": "poland",
+     "style": "hatch",
+     "at_word": "Poland",
+     "lift": 12
+    },
+    {
+     "feature": "czechia",
+     "style": "hatch",
+     "at_word": "Czechia",
+     "lift": 12
+    },
+    {
+     "feature": "hungary",
+     "style": "hatch",
+     "at_word": "Hungary",
+     "lift": 12
+    },
+    {
+     "feature": "romania",
+     "style": "hatch",
+     "at_word": "Romania",
+     "lift": 12
+    }
+   ],
+   "elements": [
+    {
+     "type": "Counter",
+     "label": "still say no",
+     "y_pct": 12,
+     "t": 0,
+     "steps": [
+      {
+       "t": 0,
+       "value": 2
+      },
+      {
+       "at_word": "Poland",
+       "value": 3
+      },
+      {
+       "at_word": "Czechia",
+       "value": 4
+      },
+      {
+       "at_word": "Hungary",
+       "value": 5
+      },
+      {
+       "at_word": "Romania",
+       "value": 6
+      }
+     ],
+     "until_word": "Partly"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "zloty",
+     "at": [
+      21.01,
+      52.23
+     ],
+     "label": "Złoty",
+     "label_size": 40,
+     "size": 0.75
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "koruna",
+     "at": [
+      14.42,
+      50.08
+     ],
+     "label": "Koruna",
+     "label_size": 40,
+     "size": 0.75,
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "forint",
+     "at": [
+      19.04,
+      47.5
+     ],
+     "label": "Forint",
+     "label_size": 40,
+     "size": 0.75,
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "leu",
+     "at": [
+      26.1,
+      44.43
+     ],
+     "label": "Leu",
+     "label_size": 40,
+     "size": 0.75,
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "rules",
+     "offset": -0.3,
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "Debt & inflation tests",
+     "label": "not met",
+     "size": 56,
+     "until_word": "controlling"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "controlling",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "Own interest rates",
+     "label": "own central bank",
+     "size": 62
+    }
+   ]
+  },
+  {
+   "id": "problem",
+   "mode": "satellite",
+   "narration": "And that's the eurozone problem: one interest rate for twenty-one very different economies. When Greece crashed in twenty ten, it couldn't devalue its way out.",
+   "min_duration_s": 9.0,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      13,
+      49
+     ],
+     "zoom": 3.7,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "different",
+     "center": [
+      14,
+      48
+     ],
+     "zoom": 3.9,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "linear"
+    },
+    {
+     "at_word": "Greece",
+     "center": [
+      22.5,
+      38.8
+     ],
+     "zoom": 5.9,
+     "pitch": 26,
+     "bearing": -6,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 12.0,
+     "center": [
+      22.8,
+      38.6
+     ],
+     "zoom": 6.1,
+     "pitch": 28,
+     "bearing": -2,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "portugal",
+     "style": "tint",
+     "t": 0.1,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "spain",
+     "style": "tint",
+     "t": 0.13,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "ireland",
+     "style": "tint",
+     "t": 0.16,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "france",
+     "style": "tint",
+     "t": 0.19,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "belgium",
+     "style": "tint",
+     "t": 0.22,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "netherlands",
+     "style": "tint",
+     "t": 0.25,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "luxembourg",
+     "style": "tint",
+     "t": 0.28,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "germany",
+     "style": "tint",
+     "t": 0.31,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "italy",
+     "style": "tint",
+     "t": 0.34,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "malta",
+     "style": "tint",
+     "t": 0.37,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "austria",
+     "style": "tint",
+     "t": 0.4,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "slovenia",
+     "style": "tint",
+     "t": 0.43,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "croatia",
+     "style": "tint",
+     "t": 0.46,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "slovakia",
+     "style": "tint",
+     "t": 0.49,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "greece",
+     "style": "tint",
+     "t": 0.52,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "cyprus",
+     "style": "tint",
+     "t": 0.55,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "lithuania",
+     "style": "tint",
+     "t": 0.58,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "latvia",
+     "style": "tint",
+     "t": 0.61,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "estonia",
+     "style": "tint",
+     "t": 0.64,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "finland",
+     "style": "tint",
+     "t": 0.67,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "bulgaria",
+     "style": "tint",
+     "t": 0.7,
+     "until_word": "Greece"
+    },
+    {
+     "feature": "greece",
+     "style": "highlight",
+     "at_word": "Greece",
+     "width": 5
+    }
+   ],
+   "elements": [
+    {
+     "type": "StatBadge",
+     "at_word": "one",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "1 interest rate",
+     "label": "for 21 economies",
+     "size": 70,
+     "until_word": "Greece"
+    },
+    {
+     "type": "QuestionMarks",
+     "at_word": "different",
+     "at": [
+      14,
+      48
+     ],
+     "count": 3,
+     "radius": 260,
+     "until_word": "Greece"
+    },
+    {
+     "type": "AlertBanner",
+     "at_word": "crashed",
+     "tag": "2010",
+     "text": "GREEK DEBT CRISIS",
+     "y_pct": 15
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "devalue",
+     "at": [
+      23.73,
+      37.98
+     ],
+     "label": "No drachma to devalue",
+     "label_size": 40,
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "mode": "satellite",
+   "narration": "The plot twist? Montenegro and Kosovo use the euro anyway, without even being in the EU.",
+   "min_duration_s": 6.5,
+   "tail_s": 1.3,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      19.5,
+      43.5
+     ],
+     "zoom": 5.6,
+     "pitch": 12,
+     "bearing": 0
+    },
+    {
+     "at_word": "Montenegro",
+     "center": [
+      20.0,
+      42.6
+     ],
+     "zoom": 7.2,
+     "pitch": 26,
+     "bearing": -6,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 9.0,
+     "center": [
+      20.1,
+      42.6
+     ],
+     "zoom": 7.4,
+     "pitch": 28,
+     "bearing": -2,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "croatia",
+     "style": "tint",
+     "t": 0
+    },
+    {
+     "feature": "greece",
+     "style": "tint",
+     "t": 0
+    },
+    {
+     "feature": "bulgaria",
+     "style": "tint",
+     "t": 0
+    },
+    {
+     "feature": "montenegro",
+     "style": "highlight",
+     "at_word": "Montenegro",
+     "width": 5
+    },
+    {
+     "feature": "kosovo",
+     "style": "highlight",
+     "at_word": "Kosovo",
+     "width": 5
+    }
+   ],
+   "elements": [
+    {
+     "type": "QuestionMarks",
+     "at_word": "twist",
+     "at": [
+      20,
+      42.8
+     ],
+     "count": 3,
+     "radius": 200,
+     "until_word": "Montenegro"
+    },
+    {
+     "type": "Label",
+     "at_word": "Montenegro",
+     "offset": 0.1,
+     "at": [
+      19.25,
+      42.75
+     ],
+     "text": "Montenegro",
+     "size": 44,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Kosovo",
+     "offset": 0.1,
+     "at": [
+      20.9,
+      42.6
+     ],
+     "text": "Kosovo",
+     "size": 44,
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "anyway",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "€ without the EU",
+     "label": "no seat at the table",
+     "size": 66
+    }
+   ]
+  }
+ ]
+}

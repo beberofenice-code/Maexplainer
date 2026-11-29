@@ -1,0 +1,1229 @@
+{
+ "fps": 30,
+ "total_s": 56.149,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 6.3,
+   "vo_start": 0.3,
+   "vo_end": 6.3
+  },
+  {
+   "id": "eurozone",
+   "start": 6.3,
+   "end": 13.78,
+   "vo_start": 6.42,
+   "vo_end": 13.58
+  },
+  {
+   "id": "denmark",
+   "start": 13.78,
+   "end": 20.9,
+   "vo_start": 13.9,
+   "vo_end": 20.62
+  },
+  {
+   "id": "sweden",
+   "start": 20.9,
+   "end": 29.14,
+   "vo_start": 21.02,
+   "vo_end": 28.94
+  },
+  {
+   "id": "east",
+   "start": 29.14,
+   "end": 39.54,
+   "vo_start": 29.26,
+   "vo_end": 39.5
+  },
+  {
+   "id": "problem",
+   "start": 39.54,
+   "end": 49.06,
+   "vo_start": 39.66,
+   "vo_end": 48.94
+  },
+  {
+   "id": "twist",
+   "start": 49.06,
+   "end": 56.149,
+   "vo_start": 49.18,
+   "vo_end": 55.02
+  }
+ ],
+ "words": [
+  {
+   "word": "There",
+   "start": 0.3,
+   "end": 0.46,
+   "scene": "hook"
+  },
+  {
+   "word": "are",
+   "start": 0.54,
+   "end": 0.62,
+   "scene": "hook"
+  },
+  {
+   "word": "twenty-seven",
+   "start": 0.7,
+   "end": 1.26,
+   "scene": "hook"
+  },
+  {
+   "word": "countries",
+   "start": 1.34,
+   "end": 1.74,
+   "scene": "hook"
+  },
+  {
+   "word": "in",
+   "start": 1.78,
+   "end": 1.82,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 1.9,
+   "end": 1.94,
+   "scene": "hook"
+  },
+  {
+   "word": "European",
+   "start": 1.98,
+   "end": 2.46,
+   "scene": "hook"
+  },
+  {
+   "word": "Union,",
+   "start": 2.62,
+   "end": 3.18,
+   "scene": "hook"
+  },
+  {
+   "word": "but",
+   "start": 3.3,
+   "end": 3.42,
+   "scene": "hook"
+  },
+  {
+   "word": "six",
+   "start": 3.5,
+   "end": 3.74,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 3.78,
+   "end": 3.82,
+   "scene": "hook"
+  },
+  {
+   "word": "them",
+   "start": 3.9,
+   "end": 4.06,
+   "scene": "hook"
+  },
+  {
+   "word": "still",
+   "start": 4.14,
+   "end": 4.46,
+   "scene": "hook"
+  },
+  {
+   "word": "refuse",
+   "start": 4.54,
+   "end": 5.02,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 5.1,
+   "end": 5.18,
+   "scene": "hook"
+  },
+  {
+   "word": "use",
+   "start": 5.26,
+   "end": 5.42,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 5.46,
+   "end": 5.5,
+   "scene": "hook"
+  },
+  {
+   "word": "euro.",
+   "start": 5.58,
+   "end": 6.3,
+   "scene": "hook"
+  },
+  {
+   "word": "Twenty-one",
+   "start": 6.42,
+   "end": 6.78,
+   "scene": "eurozone"
+  },
+  {
+   "word": "of",
+   "start": 6.82,
+   "end": 6.86,
+   "scene": "eurozone"
+  },
+  {
+   "word": "them",
+   "start": 6.94,
+   "end": 7.1,
+   "scene": "eurozone"
+  },
+  {
+   "word": "share",
+   "start": 7.18,
+   "end": 7.42,
+   "scene": "eurozone"
+  },
+  {
+   "word": "one",
+   "start": 7.5,
+   "end": 7.66,
+   "scene": "eurozone"
+  },
+  {
+   "word": "currency,",
+   "start": 7.74,
+   "end": 8.46,
+   "scene": "eurozone"
+  },
+  {
+   "word": "from",
+   "start": 8.54,
+   "end": 8.62,
+   "scene": "eurozone"
+  },
+  {
+   "word": "Portugal",
+   "start": 8.7,
+   "end": 9.18,
+   "scene": "eurozone"
+  },
+  {
+   "word": "all",
+   "start": 9.42,
+   "end": 9.58,
+   "scene": "eurozone"
+  },
+  {
+   "word": "the",
+   "start": 9.66,
+   "end": 9.7,
+   "scene": "eurozone"
+  },
+  {
+   "word": "way",
+   "start": 9.74,
+   "end": 9.82,
+   "scene": "eurozone"
+  },
+  {
+   "word": "to",
+   "start": 9.9,
+   "end": 9.98,
+   "scene": "eurozone"
+  },
+  {
+   "word": "Finland.",
+   "start": 10.14,
+   "end": 10.78,
+   "scene": "eurozone"
+  },
+  {
+   "word": "Bulgaria",
+   "start": 10.94,
+   "end": 11.58,
+   "scene": "eurozone"
+  },
+  {
+   "word": "became",
+   "start": 11.66,
+   "end": 11.98,
+   "scene": "eurozone"
+  },
+  {
+   "word": "the",
+   "start": 12.02,
+   "end": 12.06,
+   "scene": "eurozone"
+  },
+  {
+   "word": "newest",
+   "start": 12.14,
+   "end": 12.46,
+   "scene": "eurozone"
+  },
+  {
+   "word": "member",
+   "start": 12.54,
+   "end": 12.78,
+   "scene": "eurozone"
+  },
+  {
+   "word": "in",
+   "start": 12.86,
+   "end": 12.94,
+   "scene": "eurozone"
+  },
+  {
+   "word": "January.",
+   "start": 13.02,
+   "end": 13.58,
+   "scene": "eurozone"
+  },
+  {
+   "word": "Denmark?",
+   "start": 13.9,
+   "end": 14.46,
+   "scene": "denmark"
+  },
+  {
+   "word": "It",
+   "start": 14.7,
+   "end": 14.78,
+   "scene": "denmark"
+  },
+  {
+   "word": "voted",
+   "start": 14.86,
+   "end": 15.18,
+   "scene": "denmark"
+  },
+  {
+   "word": "no",
+   "start": 15.34,
+   "end": 15.58,
+   "scene": "denmark"
+  },
+  {
+   "word": "in",
+   "start": 15.66,
+   "end": 15.74,
+   "scene": "denmark"
+  },
+  {
+   "word": "nineteen",
+   "start": 15.82,
+   "end": 16.06,
+   "scene": "denmark"
+  },
+  {
+   "word": "ninety-two",
+   "start": 16.14,
+   "end": 16.7,
+   "scene": "denmark"
+  },
+  {
+   "word": "and",
+   "start": 16.94,
+   "end": 17.02,
+   "scene": "denmark"
+  },
+  {
+   "word": "won",
+   "start": 17.1,
+   "end": 17.26,
+   "scene": "denmark"
+  },
+  {
+   "word": "a",
+   "start": 17.3,
+   "end": 17.34,
+   "scene": "denmark"
+  },
+  {
+   "word": "legal",
+   "start": 17.5,
+   "end": 17.66,
+   "scene": "denmark"
+  },
+  {
+   "word": "opt-out,",
+   "start": 17.74,
+   "end": 18.46,
+   "scene": "denmark"
+  },
+  {
+   "word": "so",
+   "start": 18.54,
+   "end": 18.62,
+   "scene": "denmark"
+  },
+  {
+   "word": "the",
+   "start": 18.66,
+   "end": 18.7,
+   "scene": "denmark"
+  },
+  {
+   "word": "Danish",
+   "start": 18.78,
+   "end": 19.1,
+   "scene": "denmark"
+  },
+  {
+   "word": "krone",
+   "start": 19.18,
+   "end": 19.58,
+   "scene": "denmark"
+  },
+  {
+   "word": "is",
+   "start": 19.66,
+   "end": 19.82,
+   "scene": "denmark"
+  },
+  {
+   "word": "here",
+   "start": 19.9,
+   "end": 20.06,
+   "scene": "denmark"
+  },
+  {
+   "word": "to",
+   "start": 20.14,
+   "end": 20.22,
+   "scene": "denmark"
+  },
+  {
+   "word": "stay.",
+   "start": 20.38,
+   "end": 20.62,
+   "scene": "denmark"
+  },
+  {
+   "word": "Sweden",
+   "start": 21.02,
+   "end": 21.42,
+   "scene": "sweden"
+  },
+  {
+   "word": "is",
+   "start": 21.5,
+   "end": 21.66,
+   "scene": "sweden"
+  },
+  {
+   "word": "legally",
+   "start": 21.74,
+   "end": 22.14,
+   "scene": "sweden"
+  },
+  {
+   "word": "required",
+   "start": 22.38,
+   "end": 22.62,
+   "scene": "sweden"
+  },
+  {
+   "word": "to",
+   "start": 22.66,
+   "end": 22.7,
+   "scene": "sweden"
+  },
+  {
+   "word": "join,",
+   "start": 22.86,
+   "end": 23.34,
+   "scene": "sweden"
+  },
+  {
+   "word": "but",
+   "start": 23.46,
+   "end": 23.58,
+   "scene": "sweden"
+  },
+  {
+   "word": "it",
+   "start": 23.66,
+   "end": 23.74,
+   "scene": "sweden"
+  },
+  {
+   "word": "found",
+   "start": 23.86,
+   "end": 23.98,
+   "scene": "sweden"
+  },
+  {
+   "word": "a",
+   "start": 24.02,
+   "end": 24.06,
+   "scene": "sweden"
+  },
+  {
+   "word": "loophole:",
+   "start": 24.1,
+   "end": 24.78,
+   "scene": "sweden"
+  },
+  {
+   "word": "it",
+   "start": 24.86,
+   "end": 24.94,
+   "scene": "sweden"
+  },
+  {
+   "word": "simply",
+   "start": 25.02,
+   "end": 25.34,
+   "scene": "sweden"
+  },
+  {
+   "word": "never",
+   "start": 25.42,
+   "end": 25.66,
+   "scene": "sweden"
+  },
+  {
+   "word": "enters",
+   "start": 25.74,
+   "end": 26.06,
+   "scene": "sweden"
+  },
+  {
+   "word": "the",
+   "start": 26.14,
+   "end": 26.22,
+   "scene": "sweden"
+  },
+  {
+   "word": "euro's",
+   "start": 26.3,
+   "end": 26.62,
+   "scene": "sweden"
+  },
+  {
+   "word": "waiting",
+   "start": 26.82,
+   "end": 27.02,
+   "scene": "sweden"
+  },
+  {
+   "word": "room.",
+   "start": 27.1,
+   "end": 27.42,
+   "scene": "sweden"
+  },
+  {
+   "word": "Oops,",
+   "start": 27.58,
+   "end": 28.06,
+   "scene": "sweden",
+   "style": "line",
+   "speaker": "sweden_pm",
+   "speaker_country": "sweden",
+   "pitch": 3
+  },
+  {
+   "word": "forgot",
+   "start": 28.14,
+   "end": 28.46,
+   "scene": "sweden",
+   "style": "line",
+   "speaker": "sweden_pm",
+   "speaker_country": "sweden",
+   "pitch": 3
+  },
+  {
+   "word": "again!",
+   "start": 28.66,
+   "end": 28.94,
+   "scene": "sweden",
+   "style": "line",
+   "speaker": "sweden_pm",
+   "speaker_country": "sweden",
+   "pitch": 3
+  },
+  {
+   "word": "Poland,",
+   "start": 29.26,
+   "end": 29.9,
+   "scene": "east"
+  },
+  {
+   "word": "Czechia,",
+   "start": 29.94,
+   "end": 30.54,
+   "scene": "east"
+  },
+  {
+   "word": "Hungary",
+   "start": 30.66,
+   "end": 31.02,
+   "scene": "east"
+  },
+  {
+   "word": "and",
+   "start": 31.06,
+   "end": 31.1,
+   "scene": "east"
+  },
+  {
+   "word": "Romania",
+   "start": 31.18,
+   "end": 31.74,
+   "scene": "east"
+  },
+  {
+   "word": "keep",
+   "start": 31.9,
+   "end": 32.06,
+   "scene": "east"
+  },
+  {
+   "word": "the",
+   "start": 32.14,
+   "end": 32.22,
+   "scene": "east"
+  },
+  {
+   "word": "zloty,",
+   "start": 32.26,
+   "end": 32.86,
+   "scene": "east"
+  },
+  {
+   "word": "koruna,",
+   "start": 32.98,
+   "end": 33.58,
+   "scene": "east"
+  },
+  {
+   "word": "forint",
+   "start": 33.7,
+   "end": 33.98,
+   "scene": "east"
+  },
+  {
+   "word": "and",
+   "start": 34.06,
+   "end": 34.22,
+   "scene": "east"
+  },
+  {
+   "word": "leu.",
+   "start": 34.3,
+   "end": 34.62,
+   "scene": "east"
+  },
+  {
+   "word": "Partly",
+   "start": 34.86,
+   "end": 35.26,
+   "scene": "east"
+  },
+  {
+   "word": "they",
+   "start": 35.34,
+   "end": 35.42,
+   "scene": "east"
+  },
+  {
+   "word": "don't",
+   "start": 35.46,
+   "end": 35.58,
+   "scene": "east"
+  },
+  {
+   "word": "meet",
+   "start": 35.66,
+   "end": 35.74,
+   "scene": "east"
+  },
+  {
+   "word": "the",
+   "start": 35.82,
+   "end": 35.86,
+   "scene": "east"
+  },
+  {
+   "word": "rules,",
+   "start": 35.9,
+   "end": 36.46,
+   "scene": "east"
+  },
+  {
+   "word": "and",
+   "start": 36.54,
+   "end": 36.62,
+   "scene": "east"
+  },
+  {
+   "word": "partly",
+   "start": 36.7,
+   "end": 37.1,
+   "scene": "east"
+  },
+  {
+   "word": "they",
+   "start": 37.26,
+   "end": 37.34,
+   "scene": "east"
+  },
+  {
+   "word": "love",
+   "start": 37.5,
+   "end": 37.74,
+   "scene": "east"
+  },
+  {
+   "word": "controlling",
+   "start": 37.86,
+   "end": 38.22,
+   "scene": "east"
+  },
+  {
+   "word": "their",
+   "start": 38.3,
+   "end": 38.38,
+   "scene": "east"
+  },
+  {
+   "word": "own",
+   "start": 38.46,
+   "end": 38.54,
+   "scene": "east"
+  },
+  {
+   "word": "interest",
+   "start": 38.74,
+   "end": 38.94,
+   "scene": "east"
+  },
+  {
+   "word": "rates.",
+   "start": 39.02,
+   "end": 39.5,
+   "scene": "east"
+  },
+  {
+   "word": "And",
+   "start": 39.66,
+   "end": 39.82,
+   "scene": "problem"
+  },
+  {
+   "word": "that's",
+   "start": 39.9,
+   "end": 40.14,
+   "scene": "problem"
+  },
+  {
+   "word": "the",
+   "start": 40.18,
+   "end": 40.22,
+   "scene": "problem"
+  },
+  {
+   "word": "eurozone",
+   "start": 40.3,
+   "end": 40.86,
+   "scene": "problem"
+  },
+  {
+   "word": "problem:",
+   "start": 40.94,
+   "end": 41.74,
+   "scene": "problem"
+  },
+  {
+   "word": "one",
+   "start": 41.82,
+   "end": 41.9,
+   "scene": "problem"
+  },
+  {
+   "word": "interest",
+   "start": 41.98,
+   "end": 42.3,
+   "scene": "problem"
+  },
+  {
+   "word": "rate",
+   "start": 42.38,
+   "end": 42.62,
+   "scene": "problem"
+  },
+  {
+   "word": "for",
+   "start": 42.7,
+   "end": 42.78,
+   "scene": "problem"
+  },
+  {
+   "word": "twenty-one",
+   "start": 42.86,
+   "end": 43.5,
+   "scene": "problem"
+  },
+  {
+   "word": "very",
+   "start": 43.74,
+   "end": 43.98,
+   "scene": "problem"
+  },
+  {
+   "word": "different",
+   "start": 44.06,
+   "end": 44.3,
+   "scene": "problem"
+  },
+  {
+   "word": "economies.",
+   "start": 44.38,
+   "end": 45.14,
+   "scene": "problem"
+  },
+  {
+   "word": "When",
+   "start": 45.26,
+   "end": 45.42,
+   "scene": "problem"
+  },
+  {
+   "word": "Greece",
+   "start": 45.5,
+   "end": 45.82,
+   "scene": "problem"
+  },
+  {
+   "word": "crashed",
+   "start": 45.9,
+   "end": 46.22,
+   "scene": "problem"
+  },
+  {
+   "word": "in",
+   "start": 46.3,
+   "end": 46.38,
+   "scene": "problem"
+  },
+  {
+   "word": "twenty",
+   "start": 46.5,
+   "end": 46.62,
+   "scene": "problem"
+  },
+  {
+   "word": "ten,",
+   "start": 46.78,
+   "end": 47.26,
+   "scene": "problem"
+  },
+  {
+   "word": "it",
+   "start": 47.34,
+   "end": 47.42,
+   "scene": "problem"
+  },
+  {
+   "word": "couldn't",
+   "start": 47.5,
+   "end": 47.66,
+   "scene": "problem"
+  },
+  {
+   "word": "devalue",
+   "start": 47.74,
+   "end": 48.14,
+   "scene": "problem"
+  },
+  {
+   "word": "its",
+   "start": 48.22,
+   "end": 48.38,
+   "scene": "problem"
+  },
+  {
+   "word": "way",
+   "start": 48.46,
+   "end": 48.54,
+   "scene": "problem"
+  },
+  {
+   "word": "out.",
+   "start": 48.62,
+   "end": 48.94,
+   "scene": "problem"
+  },
+  {
+   "word": "The",
+   "start": 49.18,
+   "end": 49.26,
+   "scene": "twist"
+  },
+  {
+   "word": "plot",
+   "start": 49.38,
+   "end": 49.5,
+   "scene": "twist"
+  },
+  {
+   "word": "twist?",
+   "start": 49.54,
+   "end": 50.02,
+   "scene": "twist"
+  },
+  {
+   "word": "Montenegro",
+   "start": 50.14,
+   "end": 50.78,
+   "scene": "twist"
+  },
+  {
+   "word": "and",
+   "start": 50.82,
+   "end": 50.86,
+   "scene": "twist"
+  },
+  {
+   "word": "Kosovo",
+   "start": 51.02,
+   "end": 51.5,
+   "scene": "twist"
+  },
+  {
+   "word": "use",
+   "start": 51.58,
+   "end": 51.74,
+   "scene": "twist"
+  },
+  {
+   "word": "the",
+   "start": 51.82,
+   "end": 51.9,
+   "scene": "twist"
+  },
+  {
+   "word": "euro",
+   "start": 51.94,
+   "end": 52.22,
+   "scene": "twist"
+  },
+  {
+   "word": "anyway,",
+   "start": 52.38,
+   "end": 53.02,
+   "scene": "twist"
+  },
+  {
+   "word": "without",
+   "start": 53.18,
+   "end": 53.34,
+   "scene": "twist"
+  },
+  {
+   "word": "even",
+   "start": 53.42,
+   "end": 53.66,
+   "scene": "twist"
+  },
+  {
+   "word": "being",
+   "start": 53.74,
+   "end": 53.98,
+   "scene": "twist"
+  },
+  {
+   "word": "in",
+   "start": 54.06,
+   "end": 54.14,
+   "scene": "twist"
+  },
+  {
+   "word": "the",
+   "start": 54.18,
+   "end": 54.22,
+   "scene": "twist"
+  },
+  {
+   "word": "EU.",
+   "start": 54.3,
+   "end": 55.02,
+   "scene": "twist"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 2.38,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 3.5,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 4.54,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 6.3,
+   "gain_db": -4.0,
+   "scene": "eurozone",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 8.7,
+   "gain_db": -6.0,
+   "scene": "eurozone",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 9.74,
+   "gain_db": -6.0,
+   "scene": "eurozone",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 10.14,
+   "gain_db": -6.0,
+   "scene": "eurozone",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 10.94,
+   "gain_db": -6.0,
+   "scene": "eurozone",
+   "source": "Counter.step"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 13.78,
+   "gain_db": -4.0,
+   "scene": "denmark",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 15.82,
+   "gain_db": -6.0,
+   "scene": "denmark",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 17.5,
+   "gain_db": -6.0,
+   "scene": "denmark",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 19.18,
+   "gain_db": -6.0,
+   "scene": "denmark",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 20.18,
+   "gain_db": -6.0,
+   "scene": "denmark",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 20.9,
+   "gain_db": -4.0,
+   "scene": "sweden",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 22.38,
+   "gain_db": -6.0,
+   "scene": "sweden",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 24.1,
+   "gain_db": -6.0,
+   "scene": "sweden",
+   "source": "StatBadge"
+  },
+  {
+   "name": "paper_slide",
+   "t": 25.42,
+   "gain_db": -6.0,
+   "scene": "sweden",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "whip_pan",
+   "t": 27.23,
+   "gain_db": -5.0,
+   "scene": "sweden",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 27.28,
+   "gain_db": -6.0,
+   "scene": "sweden",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 29.14,
+   "gain_db": -4.0,
+   "scene": "east",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 29.14,
+   "gain_db": -6.0,
+   "scene": "east",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 29.26,
+   "gain_db": -6.0,
+   "scene": "east",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 29.94,
+   "gain_db": -6.0,
+   "scene": "east",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 30.66,
+   "gain_db": -6.0,
+   "scene": "east",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 31.18,
+   "gain_db": -6.0,
+   "scene": "east",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 32.26,
+   "gain_db": -6.0,
+   "scene": "east",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 35.6,
+   "gain_db": -6.0,
+   "scene": "east",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 37.86,
+   "gain_db": -6.0,
+   "scene": "east",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 39.54,
+   "gain_db": -4.0,
+   "scene": "problem",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 41.82,
+   "gain_db": -6.0,
+   "scene": "problem",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 44.06,
+   "gain_db": -6.0,
+   "scene": "problem",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 45.9,
+   "gain_db": -6.0,
+   "scene": "problem",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 47.74,
+   "gain_db": -6.0,
+   "scene": "problem",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 49.06,
+   "gain_db": -4.0,
+   "scene": "twist",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 49.54,
+   "gain_db": -6.0,
+   "scene": "twist",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 52.38,
+   "gain_db": -6.0,
+   "scene": "twist",
+   "source": "StatBadge"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.1,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}
