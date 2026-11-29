@@ -1,0 +1,1228 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "why-is-france-in-south-america",
+    "title": "Why France is in South America 🇫🇷 French Guiana 🤯",
+    "story_style": "history-comedy",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 14,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.4,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": true,
+      "bed": "epic_playful_history",
+      "bpm": 104,
+      "bed_db": -24,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 80
+    },
+    "colors": {
+      "priority": [
+        "france",
+        "brazil",
+        "kingdom_of_france",
+        "dutch_empire",
+        "british_empire"
+      ],
+      "overrides": {
+        "portuguese_empire": "#DA291C"
+      }
+    }
+  },
+  "geo": {
+    "context": [
+      "FRA",
+      "BRA",
+      "SUR",
+      "GUY",
+      "VEN",
+      "COL",
+      "ESP",
+      "PRT",
+      "GBR",
+      "DEU",
+      "BEL",
+      "NLD",
+      "ITA",
+      "CHE",
+      "MAR",
+      "DZA",
+      "PER",
+      "BOL",
+      "ECU"
+    ],
+    "features": [
+      {
+        "id": "france",
+        "source": "natural_earth",
+        "adm0_a3": "FRA",
+        "label": [
+          2.3,
+          46.8
+        ]
+      },
+      {
+        "id": "brazil",
+        "source": "natural_earth",
+        "adm0_a3": "BRA",
+        "label": [
+          -51.5,
+          -6.0
+        ]
+      },
+      {
+        "id": "suriname",
+        "source": "natural_earth",
+        "adm0_a3": "SUR",
+        "label": [
+          -55.9,
+          4.1
+        ]
+      },
+      {
+        "id": "french_guiana",
+        "source": "inline",
+        "country": "france",
+        "clip_to": [
+          "FRA"
+        ],
+        "name": "French Guiana",
+        "label": [
+          -53.1,
+          4.0
+        ],
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -55.0,
+              1.8
+            ],
+            [
+              -51.0,
+              1.8
+            ],
+            [
+              -51.0,
+              6.2
+            ],
+            [
+              -55.0,
+              6.2
+            ],
+            [
+              -55.0,
+              1.8
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "fg_1600s",
+        "source": "inline",
+        "country": "kingdom_of_france",
+        "clip_to": [
+          "FRA"
+        ],
+        "name": "French Guiana",
+        "label": [
+          -53.1,
+          4.0
+        ],
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -55.0,
+              1.8
+            ],
+            [
+              -51.0,
+              1.8
+            ],
+            [
+              -51.0,
+              6.2
+            ],
+            [
+              -55.0,
+              6.2
+            ],
+            [
+              -55.0,
+              1.8
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "dutch_guiana",
+        "source": "inline",
+        "country": "dutch_empire",
+        "clip_to": [
+          "SUR"
+        ],
+        "name": "Dutch Guiana",
+        "label": [
+          -55.9,
+          4.1
+        ],
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.2,
+              1.5
+            ],
+            [
+              -53.8,
+              1.5
+            ],
+            [
+              -53.8,
+              6.2
+            ],
+            [
+              -58.2,
+              6.2
+            ],
+            [
+              -58.2,
+              1.5
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "british_guiana",
+        "source": "inline",
+        "country": "british_empire",
+        "clip_to": [
+          "GUY"
+        ],
+        "name": "British Guiana",
+        "label": [
+          -58.9,
+          5.0
+        ],
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.5,
+              1.0
+            ],
+            [
+              -56.4,
+              1.0
+            ],
+            [
+              -56.4,
+              8.7
+            ],
+            [
+              -61.5,
+              8.7
+            ],
+            [
+              -61.5,
+              1.0
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "portuguese_brazil",
+        "source": "inline",
+        "country": "portuguese_empire",
+        "clip_to": [
+          "BRA"
+        ],
+        "name": "Portuguese Brazil",
+        "label": [
+          -51.5,
+          -6.0
+        ],
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.5,
+              -34.0
+            ],
+            [
+              -34.5,
+              -34.0
+            ],
+            [
+              -34.5,
+              5.5
+            ],
+            [
+              -74.5,
+              5.5
+            ],
+            [
+              -74.5,
+              -34.0
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "fr_br_border",
+        "source": "ne_boundary",
+        "between": [
+          "FRA",
+          "BRA"
+        ],
+        "color": "highlight"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "tail_s": 0.3,
+      "narration": "Seven thousand kilometers from Paris, deep in the Amazon jungle, there's a slice of France. Not a colony. Actual France. So why is France in South America?",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            1.5,
+            46.5
+          ],
+          "zoom": 4.1,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "kilometers",
+          "offset": 0.3,
+          "center": [
+            -24,
+            26
+          ],
+          "zoom": 2.55,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "slice",
+          "center": [
+            -53.0,
+            4.2
+          ],
+          "zoom": 5.6,
+          "pitch": 18,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 11,
+          "center": [
+            -53.0,
+            4.0
+          ],
+          "zoom": 5.85,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "france",
+          "style": "tint",
+          "t": 0.1,
+          "until_word": "slice"
+        },
+        {
+          "feature": "brazil",
+          "style": "tint",
+          "at_word": "Amazon"
+        },
+        {
+          "feature": "french_guiana",
+          "style": "highlight",
+          "at_word": "slice",
+          "width": 5
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "Why Is France In",
+          "text": "South America?",
+          "y_pct": 14,
+          "size": 76,
+          "until_word": "kilometers",
+          "until_offset": 0.4
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            2.35,
+            48.86
+          ],
+          "label": "Paris",
+          "size": 0.8,
+          "label_size": 44,
+          "t": 0.2,
+          "until_word": "kilometers",
+          "until_offset": 0.5,
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            2.35,
+            48.86
+          ],
+          "to": [
+            -52.33,
+            4.93
+          ],
+          "label": "auto",
+          "height": 0.22,
+          "draw_s": 1.3,
+          "color": "highlight",
+          "at_word": "Seven",
+          "until_word": "Not"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -50.2,
+            0.6
+          ],
+          "text": "Brazil",
+          "size": 52,
+          "at_word": "Amazon",
+          "until_word": "So",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -52.33,
+            4.93
+          ],
+          "label": "French Guiana",
+          "size": 0.85,
+          "label_size": 46,
+          "label_dy": -30,
+          "at_word": "slice",
+          "until_word": "So"
+        },
+        {
+          "type": "StatBadge",
+          "text": "NOT A COLONY",
+          "label": "100% France",
+          "at_pct": [
+            50,
+            20
+          ],
+          "size": 60,
+          "at_word": "colony",
+          "until_word": "So"
+        },
+        {
+          "type": "FlagFight",
+          "left": "france",
+          "right": "brazil",
+          "at_pct": [
+            50,
+            67
+          ],
+          "scale": 1.3,
+          "gap": 150,
+          "clashes": 3,
+          "clash_period_s": 0.32,
+          "brawl": true,
+          "at_word": "So"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.0,
+          "gain_db": -2
+        }
+      ],
+      "transition_sfx": null
+    },
+    {
+      "id": "gold_1600s",
+      "mode": "parchment",
+      "mode_at": [
+        {
+          "at_word": "found",
+          "mode": "cutaway"
+        }
+      ],
+      "narration": "Rewind to the sixteen hundreds. Britain, the Dutch and France all raced to the Guiana coast hunting for gold. France grabbed this corner and found... mosquitoes. Where's the gold?!",
+      "dialogue": [
+        {
+          "text": "Where's the gold?!",
+          "speaker": "explorer",
+          "country": "kingdom_of_france",
+          "pitch": 3
+        }
+      ],
+      "cutaway": {
+        "backdrop": "village",
+        "panels": 2,
+        "start_panel": 0,
+        "time_of_day": "day",
+        "drift": 3,
+        "pans": [
+          {
+            "at_word": "Where's",
+            "panel": 1,
+            "duration_s": 0.32
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -56.5,
+            4.6
+          ],
+          "zoom": 5.55,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "grabbed",
+          "center": [
+            -54.0,
+            4.3
+          ],
+          "zoom": 5.9,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "british_guiana",
+          "at_word": "Britain"
+        },
+        {
+          "feature": "dutch_guiana",
+          "at_word": "Dutch"
+        },
+        {
+          "feature": "fg_1600s",
+          "at_word": "France",
+          "occurrence": 1
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1600s",
+          "t": 0.08,
+          "until_word": "Britain",
+          "y_pct": 13
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -58.2,
+            7.0
+          ],
+          "text": "British",
+          "date": "1600s",
+          "at_word": "Britain",
+          "until_word": "found",
+          "size": 46,
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -55.9,
+            5.2
+          ],
+          "text": "Dutch",
+          "date": "1667",
+          "at_word": "Dutch",
+          "until_word": "found",
+          "size": 46,
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -52.33,
+            4.93
+          ],
+          "text": "Cayenne",
+          "date": "1664",
+          "pin": true,
+          "at_word": "France",
+          "occurrence": 1,
+          "until_word": "found",
+          "size": 50
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "The Gold Rush",
+          "tone": "gold",
+          "at_word": "hunting",
+          "until_word": "found",
+          "size": 56,
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "kingdom_of_france",
+          "panel": 0,
+          "at_pct": [
+            38,
+            76
+          ],
+          "scale": 1.45,
+          "headwear": "hood",
+          "expression": "happy",
+          "pose": "raise",
+          "prop": "banner",
+          "at_word": "found"
+        },
+        {
+          "type": "Label",
+          "at_pct": [
+            68,
+            52
+          ],
+          "text": "🦟 🦟 🦟",
+          "size": 80,
+          "at_word": "mosquitoes",
+          "sfx": "pop_marimba"
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "explorer",
+          "speaker": "explorer",
+          "country": "kingdom_of_france",
+          "panel": 1,
+          "at_pct": [
+            50,
+            72
+          ],
+          "scale": 1.5,
+          "headwear": "hood",
+          "expression": "shocked",
+          "pose": "shrug",
+          "bubble": "Where's the gold?!",
+          "at_word": "Where's"
+        }
+      ]
+    },
+    {
+      "id": "portugal_1809",
+      "mode": "strategy_hud",
+      "narration": "Then in eighteen oh nine, Portugal and Britain invaded and kept it for eight years. Mine now! Give it back! After Napoleon fell, France finally got it back.",
+      "dialogue": [
+        {
+          "text": "Mine now!",
+          "speaker": "pt_player",
+          "country": "portuguese_empire",
+          "pitch": 2
+        },
+        {
+          "text": "Give it back!",
+          "speaker": "fr_player",
+          "country": "france",
+          "pitch": 3
+        }
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -52.6,
+            1.6
+          ],
+          "zoom": 5.2,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 11,
+          "center": [
+            -52.9,
+            2.4
+          ],
+          "zoom": 5.45,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "portuguese_brazil",
+          "t": 0
+        },
+        {
+          "feature": "french_guiana",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "StrategyHud",
+          "player": "france",
+          "date": [
+            1809,
+            1,
+            12
+          ],
+          "days_per_s": 260,
+          "resources": {
+            "gold": 120,
+            "men": 400,
+            "prestige": 5
+          },
+          "minimap": {
+            "center": [
+              -55,
+              -8
+            ],
+            "zoom": 2.2
+          },
+          "t": 0
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -48.5,
+            -1.45
+          ],
+          "to": [
+            -52.33,
+            4.93
+          ],
+          "color": "portuguese_empire",
+          "height": 0.3,
+          "draw_s": 0.9,
+          "at_word": "invaded",
+          "until_word": "Mine"
+        },
+        {
+          "type": "NotificationToast",
+          "country": "portuguese_empire",
+          "title": "INVASION (1809)",
+          "text": "Portugal + Britain seized Cayenne",
+          "tone": "bad",
+          "at_word": "Portugal",
+          "until_word": "Mine",
+          "y_pct": 14
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "french_guiana",
+          "from": "france",
+          "to": "portuguese_empire",
+          "at_word": "invaded",
+          "duration_s": 1.2,
+          "direction_deg": 300,
+          "until_word": "finally"
+        },
+        {
+          "type": "StrategyChat",
+          "at_word": "Mine",
+          "until_word": "After",
+          "zoom_at_word": "Give",
+          "zoom_offset": -0.05,
+          "messages": [
+            {
+              "from": "PORTUGAL",
+              "country": "portuguese_empire",
+              "text": "Mine now! 😎",
+              "at_word": "Mine"
+            },
+            {
+              "from": "FRANCE",
+              "country": "france",
+              "text": "Give it back!",
+              "at_word": "Give"
+            }
+          ]
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "french_guiana",
+          "from": "portuguese_empire",
+          "to": "france",
+          "at_word": "finally",
+          "duration_s": 1.0,
+          "direction_deg": 120
+        },
+        {
+          "type": "NotificationToast",
+          "country": "france",
+          "title": "TREATY (1817)",
+          "text": "French Guiana returned to France",
+          "at_word": "Napoleon",
+          "y_pct": 14
+        }
+      ]
+    },
+    {
+      "id": "prison",
+      "mode": "satellite",
+      "transition": "dip",
+      "narration": "So France turned it into a nightmare: a prison colony. About seventy thousand convicts were shipped here, and most never came home.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -52.7,
+            5.0
+          ],
+          "zoom": 8.3,
+          "pitch": 10,
+          "bearing": 0
+        },
+        {
+          "at_word": "prison",
+          "center": [
+            -52.64,
+            5.2
+          ],
+          "zoom": 10.4,
+          "pitch": 24,
+          "bearing": -6,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 9,
+          "center": [
+            -52.64,
+            5.2
+          ],
+          "zoom": 10.7,
+          "pitch": 26,
+          "bearing": -3,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "french_guiana",
+          "style": "tint",
+          "t": 0,
+          "until_word": "prison"
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1852",
+          "t": 0.1,
+          "until_word": "prison",
+          "y_pct": 13
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -52.585,
+            5.295
+          ],
+          "label": "Devil's Island",
+          "size": 0.9,
+          "label_size": 48,
+          "at_word": "prison"
+        },
+        {
+          "type": "StatBadge",
+          "value": 70000,
+          "suffix": "",
+          "label": "convicts shipped (1852–1953)",
+          "at_pct": [
+            50,
+            19
+          ],
+          "size": 72,
+          "color": "#FF3B30",
+          "at_word": "seventy"
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            -52.585,
+            5.295
+          ],
+          "at_word": "never",
+          "count": 3,
+          "radius": 120,
+          "size": 90,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "department_1946",
+      "mode": "satellite",
+      "narration": "In nineteen forty six, it stopped being a colony and became an official part of France. Today it uses the euro, votes in French elections and is inside the European Union.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -53.1,
+            3.6
+          ],
+          "zoom": 6.0,
+          "pitch": 12,
+          "bearing": 0
+        },
+        {
+          "at_word": "Today",
+          "center": [
+            -53.1,
+            3.3
+          ],
+          "zoom": 6.3,
+          "pitch": 20,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "french_guiana",
+          "style": "highlight",
+          "t": 0.1,
+          "width": 5
+        },
+        {
+          "feature": "brazil",
+          "style": "tint",
+          "t": 0.1
+        },
+        {
+          "feature": "suriname",
+          "style": "tint",
+          "t": 0.1
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1946",
+          "t": 0.08,
+          "until_word": "official",
+          "y_pct": 13
+        },
+        {
+          "type": "MoralePulse",
+          "country": "france",
+          "at": [
+            -53.1,
+            4.0
+          ],
+          "text": "+1 Région",
+          "at_word": "official",
+          "rings": 3,
+          "popups": 2
+        },
+        {
+          "type": "RpgStatCard",
+          "title": "FRENCH GUIANA",
+          "subtitle": "Overseas Department of France",
+          "country": "france",
+          "at_pct": [
+            50,
+            21
+          ],
+          "at_word": "Today",
+          "width": 880,
+          "stats": [
+            {
+              "icon": "coin",
+              "label": "Euro Zone",
+              "value": 100,
+              "suffix": "%"
+            },
+            {
+              "icon": "people",
+              "label": "Residents",
+              "value": 300,
+              "suffix": "k"
+            },
+            {
+              "icon": "crown",
+              "label": "French MPs",
+              "value": 2,
+              "suffix": ""
+            }
+          ],
+          "stat_step_s": 0.55
+        },
+        {
+          "type": "Label",
+          "at": [
+            -55.9,
+            3.6
+          ],
+          "text": "Suriname",
+          "size": 40,
+          "t": 0.4,
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            -52.0,
+            1.2
+          ],
+          "text": "Brazil",
+          "size": 44,
+          "t": 0.4,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "spaceport",
+      "mode": "dark_tactical",
+      "narration": "And Europe launches its rockets from here. Kourou sits near the equator, so rockets get a free speed boost from Earth's spin.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -52.6,
+            4.2
+          ],
+          "zoom": 6.2,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "equator",
+          "center": [
+            -50.5,
+            2.4
+          ],
+          "zoom": 5.3,
+          "pitch": 14,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "french_guiana",
+          "style": "tactical",
+          "t": 0
+        },
+        {
+          "feature": "brazil",
+          "style": "tactical",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "AlertBanner",
+          "tag": "🚀 LAUNCH SITE",
+          "text": "Guiana Space Centre",
+          "color": "#35D0FF",
+          "y_pct": 9,
+          "t": 0.1,
+          "until_word": "equator"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -52.77,
+            5.24
+          ],
+          "label": "Kourou",
+          "size": 0.85,
+          "label_size": 44,
+          "label_dx": -140,
+          "at_word": "Kourou"
+        },
+        {
+          "type": "GlowingBorderBar",
+          "coordinates": [
+            [
+              -58,
+              0
+            ],
+            [
+              -44,
+              0
+            ]
+          ],
+          "width": 6,
+          "color": "#35D0FF",
+          "draw_s": 0.8,
+          "at_word": "equator"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -46.5,
+            0.7
+          ],
+          "text": "Equator 0°",
+          "size": 40,
+          "text_color": "#35D0FF",
+          "at_word": "equator",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -52.77,
+            5.24
+          ],
+          "to": [
+            -44.5,
+            4.8
+          ],
+          "color": "highlight",
+          "height": 0.45,
+          "draw_s": 1.0,
+          "at_word": "rockets",
+          "occurrence": 2
+        },
+        {
+          "type": "StatBadge",
+          "text": "+460 m/s",
+          "label": "free boost from Earth's spin",
+          "at_pct": [
+            50,
+            20
+          ],
+          "size": 64,
+          "color": "#35D0FF",
+          "at_word": "boost"
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "mode": "satellite",
+      "transition": "dip",
+      "tail_s": 0.6,
+      "narration": "Which means France's longest land border isn't with Spain or Germany. It's with Brazil: seven hundred and thirty kilometers of jungle.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -53.0,
+            3.4
+          ],
+          "zoom": 6.1,
+          "pitch": 14,
+          "bearing": 0
+        },
+        {
+          "at_word": "Brazil",
+          "center": [
+            -52.9,
+            2.9
+          ],
+          "zoom": 6.55,
+          "pitch": 24,
+          "bearing": -4,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "french_guiana",
+          "style": "tint",
+          "t": 0
+        },
+        {
+          "feature": "brazil",
+          "style": "tint",
+          "at_word": "Brazil"
+        }
+      ],
+      "elements": [
+        {
+          "type": "QuestionMarks",
+          "at_pct": [
+            50,
+            45
+          ],
+          "at": [
+            -53.1,
+            4.0
+          ],
+          "at_word": "Spain",
+          "until_word": "Brazil",
+          "count": 3,
+          "radius": 130,
+          "size": 95,
+          "sfx": "pop_marimba"
+        },
+        {
+          "type": "GlowingBorderBar",
+          "feature": "fr_br_border",
+          "width": 9,
+          "color": "highlight",
+          "at_word": "Brazil",
+          "draw_s": 1.0
+        },
+        {
+          "type": "HookBigStat",
+          "value": 730,
+          "suffix": " km",
+          "text": "France's longest border",
+          "at_word": "seven",
+          "y_pct": 14,
+          "size": 190,
+          "count_s": 0.9
+        },
+        {
+          "type": "Label",
+          "at": [
+            -52.3,
+            1.0
+          ],
+          "text": "Brazil",
+          "size": 48,
+          "at_word": "Brazil",
+          "sfx": null
+        }
+      ]
+    }
+  ]
+}

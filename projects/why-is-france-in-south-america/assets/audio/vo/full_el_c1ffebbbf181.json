@@ -1,0 +1,902 @@
+[
+ {
+  "word": "Seven",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "thousand",
+  "start": 0.48,
+  "end": 0.8
+ },
+ {
+  "word": "kilometers",
+  "start": 0.88,
+  "end": 1.36
+ },
+ {
+  "word": "from",
+  "start": 1.44,
+  "end": 1.52
+ },
+ {
+  "word": "Paris,",
+  "start": 1.6,
+  "end": 2.4
+ },
+ {
+  "word": "deep",
+  "start": 2.48,
+  "end": 2.72
+ },
+ {
+  "word": "in",
+  "start": 2.76,
+  "end": 2.8
+ },
+ {
+  "word": "the",
+  "start": 2.84,
+  "end": 2.88
+ },
+ {
+  "word": "Amazon",
+  "start": 2.96,
+  "end": 3.36
+ },
+ {
+  "word": "jungle,",
+  "start": 3.52,
+  "end": 4.24
+ },
+ {
+  "word": "there's",
+  "start": 4.32,
+  "end": 4.44
+ },
+ {
+  "word": "a",
+  "start": 4.48,
+  "end": 4.56
+ },
+ {
+  "word": "slice",
+  "start": 4.64,
+  "end": 4.96
+ },
+ {
+  "word": "of",
+  "start": 5.04,
+  "end": 5.12
+ },
+ {
+  "word": "France.",
+  "start": 5.2,
+  "end": 5.92
+ },
+ {
+  "word": "Not",
+  "start": 6.16,
+  "end": 6.24
+ },
+ {
+  "word": "a",
+  "start": 6.32,
+  "end": 6.36
+ },
+ {
+  "word": "colony.",
+  "start": 6.4,
+  "end": 7.08
+ },
+ {
+  "word": "Actual",
+  "start": 7.28,
+  "end": 7.68
+ },
+ {
+  "word": "France.",
+  "start": 7.84,
+  "end": 8.64
+ },
+ {
+  "word": "So",
+  "start": 8.96,
+  "end": 9.04
+ },
+ {
+  "word": "why",
+  "start": 9.12,
+  "end": 9.28
+ },
+ {
+  "word": "is",
+  "start": 9.36,
+  "end": 9.44
+ },
+ {
+  "word": "France",
+  "start": 9.52,
+  "end": 9.84
+ },
+ {
+  "word": "in",
+  "start": 9.88,
+  "end": 9.92
+ },
+ {
+  "word": "South",
+  "start": 10.0,
+  "end": 10.16
+ },
+ {
+  "word": "America?",
+  "start": 10.24,
+  "end": 11.04
+ },
+ {
+  "word": "Rewind",
+  "start": 11.36,
+  "end": 11.84
+ },
+ {
+  "word": "to",
+  "start": 11.88,
+  "end": 11.92
+ },
+ {
+  "word": "the",
+  "start": 12.0,
+  "end": 12.04
+ },
+ {
+  "word": "sixteen",
+  "start": 12.08,
+  "end": 12.48
+ },
+ {
+  "word": "hundreds.",
+  "start": 12.52,
+  "end": 13.2
+ },
+ {
+  "word": "Britain,",
+  "start": 13.44,
+  "end": 14.0
+ },
+ {
+  "word": "the",
+  "start": 14.04,
+  "end": 14.08
+ },
+ {
+  "word": "Dutch",
+  "start": 14.16,
+  "end": 14.48
+ },
+ {
+  "word": "and",
+  "start": 14.56,
+  "end": 14.64
+ },
+ {
+  "word": "France",
+  "start": 14.8,
+  "end": 15.2
+ },
+ {
+  "word": "all",
+  "start": 15.28,
+  "end": 15.52
+ },
+ {
+  "word": "raced",
+  "start": 15.6,
+  "end": 15.84
+ },
+ {
+  "word": "to",
+  "start": 15.88,
+  "end": 15.92
+ },
+ {
+  "word": "the",
+  "start": 16.0,
+  "end": 16.04
+ },
+ {
+  "word": "Guiana",
+  "start": 16.08,
+  "end": 16.4
+ },
+ {
+  "word": "coast",
+  "start": 16.48,
+  "end": 16.8
+ },
+ {
+  "word": "hunting",
+  "start": 16.96,
+  "end": 17.2
+ },
+ {
+  "word": "for",
+  "start": 17.28,
+  "end": 17.36
+ },
+ {
+  "word": "gold.",
+  "start": 17.44,
+  "end": 17.84
+ },
+ {
+  "word": "France",
+  "start": 18.4,
+  "end": 18.72
+ },
+ {
+  "word": "grabbed",
+  "start": 18.8,
+  "end": 19.04
+ },
+ {
+  "word": "this",
+  "start": 19.12,
+  "end": 19.2
+ },
+ {
+  "word": "corner",
+  "start": 19.28,
+  "end": 19.52
+ },
+ {
+  "word": "and",
+  "start": 19.6,
+  "end": 19.68
+ },
+ {
+  "word": "found...",
+  "start": 19.88,
+  "end": 20.56
+ },
+ {
+  "word": "mosquitoes.",
+  "start": 20.68,
+  "end": 21.44
+ },
+ {
+  "word": "Where's",
+  "start": 21.76,
+  "end": 22.0
+ },
+ {
+  "word": "the",
+  "start": 22.04,
+  "end": 22.08
+ },
+ {
+  "word": "gold?!",
+  "start": 22.16,
+  "end": 23.12
+ },
+ {
+  "word": "Then",
+  "start": 23.2,
+  "end": 23.36
+ },
+ {
+  "word": "in",
+  "start": 23.44,
+  "end": 23.52
+ },
+ {
+  "word": "eighteen",
+  "start": 23.6,
+  "end": 23.84
+ },
+ {
+  "word": "oh",
+  "start": 24.0,
+  "end": 24.08
+ },
+ {
+  "word": "nine,",
+  "start": 24.16,
+  "end": 24.72
+ },
+ {
+  "word": "Portugal",
+  "start": 24.84,
+  "end": 25.2
+ },
+ {
+  "word": "and",
+  "start": 25.24,
+  "end": 25.28
+ },
+ {
+  "word": "Britain",
+  "start": 25.36,
+  "end": 25.68
+ },
+ {
+  "word": "invaded",
+  "start": 25.8,
+  "end": 26.24
+ },
+ {
+  "word": "and",
+  "start": 26.32,
+  "end": 26.48
+ },
+ {
+  "word": "kept",
+  "start": 26.56,
+  "end": 26.72
+ },
+ {
+  "word": "it",
+  "start": 26.76,
+  "end": 26.8
+ },
+ {
+  "word": "for",
+  "start": 26.88,
+  "end": 27.04
+ },
+ {
+  "word": "eight",
+  "start": 27.12,
+  "end": 27.28
+ },
+ {
+  "word": "years.",
+  "start": 27.36,
+  "end": 27.92
+ },
+ {
+  "word": "Mine",
+  "start": 28.16,
+  "end": 28.48
+ },
+ {
+  "word": "now!",
+  "start": 28.68,
+  "end": 28.96
+ },
+ {
+  "word": "Give",
+  "start": 29.2,
+  "end": 29.28
+ },
+ {
+  "word": "it",
+  "start": 29.36,
+  "end": 29.52
+ },
+ {
+  "word": "back!",
+  "start": 29.6,
+  "end": 30.08
+ },
+ {
+  "word": "After",
+  "start": 30.4,
+  "end": 30.64
+ },
+ {
+  "word": "Napoleon",
+  "start": 30.72,
+  "end": 31.2
+ },
+ {
+  "word": "fell,",
+  "start": 31.36,
+  "end": 31.84
+ },
+ {
+  "word": "France",
+  "start": 31.92,
+  "end": 32.24
+ },
+ {
+  "word": "finally",
+  "start": 32.4,
+  "end": 32.72
+ },
+ {
+  "word": "got",
+  "start": 32.8,
+  "end": 32.88
+ },
+ {
+  "word": "it",
+  "start": 32.92,
+  "end": 32.96
+ },
+ {
+  "word": "back.",
+  "start": 33.04,
+  "end": 33.36
+ },
+ {
+  "word": "So",
+  "start": 33.84,
+  "end": 34.0
+ },
+ {
+  "word": "France",
+  "start": 34.08,
+  "end": 34.4
+ },
+ {
+  "word": "turned",
+  "start": 34.48,
+  "end": 34.64
+ },
+ {
+  "word": "it",
+  "start": 34.72,
+  "end": 34.8
+ },
+ {
+  "word": "into",
+  "start": 34.92,
+  "end": 35.04
+ },
+ {
+  "word": "a",
+  "start": 35.08,
+  "end": 35.12
+ },
+ {
+  "word": "nightmare:",
+  "start": 35.28,
+  "end": 36.08
+ },
+ {
+  "word": "a",
+  "start": 36.16,
+  "end": 36.24
+ },
+ {
+  "word": "prison",
+  "start": 36.32,
+  "end": 36.64
+ },
+ {
+  "word": "colony.",
+  "start": 36.72,
+  "end": 37.2
+ },
+ {
+  "word": "About",
+  "start": 37.6,
+  "end": 38.0
+ },
+ {
+  "word": "seventy",
+  "start": 38.08,
+  "end": 38.4
+ },
+ {
+  "word": "thousand",
+  "start": 38.48,
+  "end": 38.8
+ },
+ {
+  "word": "convicts",
+  "start": 38.88,
+  "end": 39.28
+ },
+ {
+  "word": "were",
+  "start": 39.4,
+  "end": 39.52
+ },
+ {
+  "word": "shipped",
+  "start": 39.56,
+  "end": 39.76
+ },
+ {
+  "word": "here,",
+  "start": 39.88,
+  "end": 40.32
+ },
+ {
+  "word": "and",
+  "start": 40.4,
+  "end": 40.56
+ },
+ {
+  "word": "most",
+  "start": 40.72,
+  "end": 40.88
+ },
+ {
+  "word": "never",
+  "start": 41.04,
+  "end": 41.2
+ },
+ {
+  "word": "came",
+  "start": 41.28,
+  "end": 41.44
+ },
+ {
+  "word": "home.",
+  "start": 41.52,
+  "end": 42.0
+ },
+ {
+  "word": "In",
+  "start": 42.24,
+  "end": 42.32
+ },
+ {
+  "word": "nineteen",
+  "start": 42.4,
+  "end": 42.72
+ },
+ {
+  "word": "forty",
+  "start": 42.88,
+  "end": 43.12
+ },
+ {
+  "word": "six,",
+  "start": 43.2,
+  "end": 43.68
+ },
+ {
+  "word": "it",
+  "start": 43.76,
+  "end": 43.84
+ },
+ {
+  "word": "stopped",
+  "start": 44.0,
+  "end": 44.16
+ },
+ {
+  "word": "being",
+  "start": 44.24,
+  "end": 44.32
+ },
+ {
+  "word": "a",
+  "start": 44.4,
+  "end": 44.48
+ },
+ {
+  "word": "colony",
+  "start": 44.56,
+  "end": 44.96
+ },
+ {
+  "word": "and",
+  "start": 45.12,
+  "end": 45.2
+ },
+ {
+  "word": "became",
+  "start": 45.28,
+  "end": 45.52
+ },
+ {
+  "word": "an",
+  "start": 45.56,
+  "end": 45.6
+ },
+ {
+  "word": "official",
+  "start": 45.8,
+  "end": 46.0
+ },
+ {
+  "word": "part",
+  "start": 46.08,
+  "end": 46.24
+ },
+ {
+  "word": "of",
+  "start": 46.28,
+  "end": 46.32
+ },
+ {
+  "word": "France.",
+  "start": 46.4,
+  "end": 46.88
+ },
+ {
+  "word": "Today",
+  "start": 47.36,
+  "end": 47.68
+ },
+ {
+  "word": "it",
+  "start": 47.76,
+  "end": 47.84
+ },
+ {
+  "word": "uses",
+  "start": 48.0,
+  "end": 48.16
+ },
+ {
+  "word": "the",
+  "start": 48.2,
+  "end": 48.24
+ },
+ {
+  "word": "euro,",
+  "start": 48.32,
+  "end": 48.96
+ },
+ {
+  "word": "votes",
+  "start": 49.04,
+  "end": 49.28
+ },
+ {
+  "word": "in",
+  "start": 49.32,
+  "end": 49.36
+ },
+ {
+  "word": "French",
+  "start": 49.44,
+  "end": 49.68
+ },
+ {
+  "word": "elections",
+  "start": 49.92,
+  "end": 50.24
+ },
+ {
+  "word": "and",
+  "start": 50.64,
+  "end": 50.72
+ },
+ {
+  "word": "is",
+  "start": 50.8,
+  "end": 50.88
+ },
+ {
+  "word": "inside",
+  "start": 50.96,
+  "end": 51.44
+ },
+ {
+  "word": "the",
+  "start": 51.52,
+  "end": 51.6
+ },
+ {
+  "word": "European",
+  "start": 51.84,
+  "end": 52.08
+ },
+ {
+  "word": "Union.",
+  "start": 52.16,
+  "end": 52.72
+ },
+ {
+  "word": "And",
+  "start": 52.96,
+  "end": 53.12
+ },
+ {
+  "word": "Europe",
+  "start": 53.2,
+  "end": 53.52
+ },
+ {
+  "word": "launches",
+  "start": 53.6,
+  "end": 53.92
+ },
+ {
+  "word": "its",
+  "start": 54.0,
+  "end": 54.08
+ },
+ {
+  "word": "rockets",
+  "start": 54.16,
+  "end": 54.56
+ },
+ {
+  "word": "from",
+  "start": 54.64,
+  "end": 54.72
+ },
+ {
+  "word": "here.",
+  "start": 54.84,
+  "end": 55.24
+ },
+ {
+  "word": "Kourou",
+  "start": 55.52,
+  "end": 55.92
+ },
+ {
+  "word": "sits",
+  "start": 56.0,
+  "end": 56.24
+ },
+ {
+  "word": "near",
+  "start": 56.32,
+  "end": 56.4
+ },
+ {
+  "word": "the",
+  "start": 56.44,
+  "end": 56.48
+ },
+ {
+  "word": "equator,",
+  "start": 56.56,
+  "end": 57.28
+ },
+ {
+  "word": "so",
+  "start": 57.36,
+  "end": 57.52
+ },
+ {
+  "word": "rockets",
+  "start": 57.6,
+  "end": 57.92
+ },
+ {
+  "word": "get",
+  "start": 58.0,
+  "end": 58.08
+ },
+ {
+  "word": "a",
+  "start": 58.16,
+  "end": 58.24
+ },
+ {
+  "word": "free",
+  "start": 58.36,
+  "end": 58.48
+ },
+ {
+  "word": "speed",
+  "start": 58.56,
+  "end": 58.88
+ },
+ {
+  "word": "boost",
+  "start": 58.96,
+  "end": 59.2
+ },
+ {
+  "word": "from",
+  "start": 59.28,
+  "end": 59.36
+ },
+ {
+  "word": "Earth's",
+  "start": 59.44,
+  "end": 59.68
+ },
+ {
+  "word": "spin.",
+  "start": 59.88,
+  "end": 60.16
+ },
+ {
+  "word": "Which",
+  "start": 60.56,
+  "end": 60.72
+ },
+ {
+  "word": "means",
+  "start": 60.8,
+  "end": 61.04
+ },
+ {
+  "word": "France's",
+  "start": 61.12,
+  "end": 61.6
+ },
+ {
+  "word": "longest",
+  "start": 61.68,
+  "end": 62.0
+ },
+ {
+  "word": "land",
+  "start": 62.08,
+  "end": 62.32
+ },
+ {
+  "word": "border",
+  "start": 62.4,
+  "end": 62.72
+ },
+ {
+  "word": "isn't",
+  "start": 62.8,
+  "end": 63.04
+ },
+ {
+  "word": "with",
+  "start": 63.12,
+  "end": 63.2
+ },
+ {
+  "word": "Spain",
+  "start": 63.28,
+  "end": 63.52
+ },
+ {
+  "word": "or",
+  "start": 63.56,
+  "end": 63.6
+ },
+ {
+  "word": "Germany.",
+  "start": 63.68,
+  "end": 64.16
+ },
+ {
+  "word": "It's",
+  "start": 64.48,
+  "end": 64.64
+ },
+ {
+  "word": "with",
+  "start": 64.72,
+  "end": 64.8
+ },
+ {
+  "word": "Brazil:",
+  "start": 64.88,
+  "end": 66.0
+ },
+ {
+  "word": "seven",
+  "start": 66.08,
+  "end": 66.32
+ },
+ {
+  "word": "hundred",
+  "start": 66.4,
+  "end": 66.64
+ },
+ {
+  "word": "and",
+  "start": 66.72,
+  "end": 66.96
+ },
+ {
+  "word": "thirty",
+  "start": 67.013,
+  "end": 67.12
+ },
+ {
+  "word": "kilometers",
+  "start": 67.28,
+  "end": 67.76
+ },
+ {
+  "word": "of",
+  "start": 67.84,
+  "end": 67.92
+ },
+ {
+  "word": "jungle.",
+  "start": 68.0,
+  "end": 68.64
+ }
+]
