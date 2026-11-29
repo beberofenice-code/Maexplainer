@@ -49,6 +49,9 @@ AUTO_SFX = {
     "EraLabel": "paper_slide",
     "DateStamp": "paper_slide",
     "AlertBanner": "ui_alert_ping",
+    # geology toolkit (MantleSection also rumbles on its crack cue, see sound_engine.resolve_cues)
+    "DriftGlobe": "whoosh_deep",
+    "MantleSection": "earth_rumble",
 }
 
 

@@ -128,3 +128,11 @@ Every element accepts `color` (palette key), `sfx` (name or `null`), `sfx_gain_d
 | `StrategyChat` | `messages: [{from, country, text, at_word}]`, `zoom_at_word` / `zoom_t`, `zoom_offset` |
 | `AlertBanner` | `tag`, `text`, `color`, `y_pct` |
 | `TravelArc` | + `variant`: `travel` / `trade` (marching dashes) / `military` (arrowhead) |
+
+## Geology toolkit (v2)
+| type | key fields |
+|---|---|
+| `DriftGlobe` | orthographic globe with drifting plates. `plates: [{feature, color, pole:[lng,lat], angle, parent, f:[[ma, frac], ...]}]` — `pole`/`angle` = finite rotation present → Pangea pose (Africa-fixed); pose(ma) = parent(ma) · rel^f(ma) (f = 1 attached, 0 today, negative = extrapolate present motion). `ma_keys: [{t/at_word, ma, easing}]` (negative ma = future), `view_keys: [{t/at_word, rotate:[lng,lat], radius}]`, `center_pct`, `labels: [{text, plate?, at, dx, dy, size, color, at_word, until_word}]` (ride on their plate, hidden on the far side), `highlights: [{plate, at_word, until_word}]`, `rift_glow` (default on), `date_stamp` / `stamp_y_pct`. |
+| `MantleSection` | crust/mantle/core cross-section with two convection cells; phases `heat`, `bulge`, `crack` (TimeSpecs), `lid_label`, `crack_label`, `center_pct`. Auto SFX `earth_rumble` on bulge + crack. |
+
+Geometry source `"source": "file"` + `"path"` (project-relative GeoJSON) + optional `"file_id"` picks `properties.id`. Example: `projects/why-did-pangea-break-apart/tools/` (`build_plates.py` dissolves Natural Earth into plates, `fit_pangea.py` Kabsch-fits the Pangea rotations).

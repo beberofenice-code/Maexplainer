@@ -1,0 +1,2377 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "why-did-pangea-break-apart",
+  "title": "Why Did Pangea Break Apart?",
+  "story_style": "modern-geography",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 7,
+  "voice": {
+   "provider": "auto",
+   "continuous": true,
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%"
+  },
+  "music": {
+   "enabled": false,
+   "bpm": 112,
+   "bed_db": -25,
+   "duck_db": -9
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 77
+  }
+ },
+ "geo": {
+  "context": [],
+  "features": [
+   {
+    "id": "north_america",
+    "source": "file",
+    "path": "assets/geo/plates.geojson",
+    "name": "North America"
+   },
+   {
+    "id": "south_america",
+    "source": "file",
+    "path": "assets/geo/plates.geojson",
+    "name": "South America",
+    "label": [
+     -55,
+     -10
+    ]
+   },
+   {
+    "id": "africa",
+    "source": "file",
+    "path": "assets/geo/plates.geojson",
+    "name": "Africa",
+    "label": [
+     20,
+     8
+    ]
+   },
+   {
+    "id": "eurasia",
+    "source": "file",
+    "path": "assets/geo/plates.geojson",
+    "name": "Eurasia"
+   },
+   {
+    "id": "india",
+    "source": "file",
+    "path": "assets/geo/plates.geojson",
+    "name": "India"
+   },
+   {
+    "id": "madagascar",
+    "source": "file",
+    "path": "assets/geo/plates.geojson",
+    "name": "Madagascar"
+   },
+   {
+    "id": "antarctica",
+    "source": "file",
+    "path": "assets/geo/plates.geojson",
+    "name": "Antarctica"
+   },
+   {
+    "id": "australia",
+    "source": "file",
+    "path": "assets/geo/plates.geojson",
+    "name": "Australia"
+   },
+   {
+    "id": "mid_atlantic_ridge",
+    "source": "inline",
+    "type": "LineString",
+    "coordinates": [
+     [
+      -18,
+      64
+     ],
+     [
+      -28,
+      57
+     ],
+     [
+      -32,
+      52
+     ],
+     [
+      -29,
+      46
+     ],
+     [
+      -28,
+      40
+     ],
+     [
+      -33,
+      35
+     ],
+     [
+      -40,
+      28
+     ],
+     [
+      -45,
+      20
+     ],
+     [
+      -46,
+      12
+     ],
+     [
+      -40,
+      7
+     ],
+     [
+      -30,
+      1
+     ],
+     [
+      -16,
+      -1
+     ],
+     [
+      -13,
+      -10
+     ],
+     [
+      -14,
+      -20
+     ],
+     [
+      -13,
+      -30
+     ],
+     [
+      -15,
+      -40
+     ],
+     [
+      -12,
+      -48
+     ]
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "show_context_borders": false,
+   "narration": "South America and Africa fit together like puzzle pieces. That's no accident. So why did Pangea break apart?",
+   "tail_s": 0.3,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -18,
+      -8
+     ],
+     "zoom": 2.05,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "puzzle",
+     "center": [
+      -17,
+      -9
+     ],
+     "zoom": 2.2,
+     "pitch": 12,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "Pangea",
+     "center": [
+      -17,
+      -10
+     ],
+     "zoom": 2.28,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "south_america",
+     "style": "tint",
+     "color": "#5DBB63",
+     "at_word": "South"
+    },
+    {
+     "feature": "africa",
+     "style": "tint",
+     "color": "#F2B33D",
+     "at_word": "Africa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.1,
+     "accent": "Why did Pangea",
+     "text": "break apart?",
+     "y_pct": 13,
+     "size": 84
+    },
+    {
+     "type": "Label",
+     "at": [
+      -60,
+      -16
+     ],
+     "text": "South America",
+     "size": 46,
+     "at_word": "South",
+     "until_word": "So",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at": [
+      22,
+      5
+     ],
+     "text": "Africa",
+     "size": 56,
+     "at_word": "Africa",
+     "until_word": "So",
+     "sfx": null
+    },
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       -52,
+       5
+      ],
+      [
+       -50,
+       0
+      ],
+      [
+       -44,
+       -2.5
+      ],
+      [
+       -38.5,
+       -3.7
+      ],
+      [
+       -35.2,
+       -5.5
+      ],
+      [
+       -35,
+       -8
+      ],
+      [
+       -39,
+       -13
+      ],
+      [
+       -41,
+       -22
+      ],
+      [
+       -48.5,
+       -26
+      ],
+      [
+       -52,
+       -33
+      ]
+     ],
+     "width": 8,
+     "draw_s": 0.9,
+     "at_word": "fit",
+     "sfx": null
+    },
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       -13,
+       8.5
+      ],
+      [
+       -8,
+       4.5
+      ],
+      [
+       -3,
+       5
+      ],
+      [
+       2,
+       6.3
+      ],
+      [
+       6,
+       4.3
+      ],
+      [
+       9.6,
+       4
+      ],
+      [
+       9.5,
+       1
+      ],
+      [
+       11.8,
+       -4.8
+      ],
+      [
+       13,
+       -9
+      ],
+      [
+       12,
+       -15
+      ],
+      [
+       14.5,
+       -22
+      ],
+      [
+       16,
+       -28.5
+      ]
+     ],
+     "width": 8,
+     "draw_s": 0.9,
+     "at_word": "puzzle",
+     "sfx": "chime_reveal",
+     "sfx_gain_db": -10
+    },
+    {
+     "type": "CalloutArrow",
+     "from": [
+      -28,
+      -22
+     ],
+     "to": [
+      4,
+      0
+     ],
+     "curve": -0.3,
+     "label": "Perfect fit",
+     "at_word": "accident"
+    },
+    {
+     "type": "QuestionMarks",
+     "at": [
+      -20,
+      6
+     ],
+     "count": 3,
+     "radius": 120,
+     "size": 110,
+     "at_word": "why"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "t": 0.0,
+     "gain_db": -3
+    }
+   ],
+   "transition_sfx": null
+  },
+  {
+   "id": "pangea",
+   "mode": "dark_cutaway",
+   "show_context_borders": false,
+   "narration": "Rewind two hundred million years, and every continent was jammed into one supercontinent, Pangea, ringed by a single ocean, Panthalassa.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      0,
+      0
+     ],
+     "zoom": 2,
+     "pitch": 0,
+     "bearing": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "DriftGlobe",
+     "t": 0,
+     "plates": [
+      {
+       "feature": "antarctica",
+       "color": "#E8EEF2",
+       "pole": [
+        -30.58,
+        -15.732
+       ],
+       "angle": 54.952,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         180,
+         1
+        ],
+        [
+         150,
+         0.85
+        ],
+        [
+         120,
+         0.7
+        ],
+        [
+         84,
+         0.5
+        ],
+        [
+         50,
+         0.25
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "feature": "africa",
+       "color": "#F2B33D"
+      },
+      {
+       "feature": "madagascar",
+       "color": "#F6D365",
+       "pole": [
+        -27.014,
+        -20.69
+       ],
+       "angle": 13.525,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         170,
+         1
+        ],
+        [
+         150,
+         0.5
+        ],
+        [
+         120,
+         0
+        ],
+        [
+         -250,
+         0
+        ]
+       ]
+      },
+      {
+       "feature": "india",
+       "color": "#FF5DA2",
+       "pole": [
+        -145.697,
+        -32.056
+       ],
+       "angle": 58.639,
+       "parent": "madagascar",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         95,
+         1
+        ],
+        [
+         84,
+         0.85
+        ],
+        [
+         66,
+         0.6
+        ],
+        [
+         50,
+         0.32
+        ],
+        [
+         40,
+         0.2
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "feature": "australia",
+       "color": "#FF9F1C",
+       "pole": [
+        -56.175,
+        -48.418
+       ],
+       "angle": 51.982,
+       "parent": "antarctica",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         85,
+         1
+        ],
+        [
+         50,
+         0.85
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         -0.35
+        ]
+       ]
+      },
+      {
+       "feature": "south_america",
+       "color": "#5DBB63",
+       "pole": [
+        -26.388,
+        43.816
+       ],
+       "angle": 58.887,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         140,
+         1
+        ],
+        [
+         120,
+         0.85
+        ],
+        [
+         100,
+         0.7
+        ],
+        [
+         84,
+         0.58
+        ],
+        [
+         50,
+         0.3
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         0.95
+        ]
+       ]
+      },
+      {
+       "feature": "north_america",
+       "color": "#E76F51",
+       "pole": [
+        -8.086,
+        71.328
+       ],
+       "angle": 72.894,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         180,
+         0.93
+        ],
+        [
+         150,
+         0.8
+        ],
+        [
+         120,
+         0.66
+        ],
+        [
+         84,
+         0.45
+        ],
+        [
+         50,
+         0.22
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         0.92
+        ]
+       ]
+      },
+      {
+       "feature": "eurasia",
+       "color": "#B784D9",
+       "pole": [
+        -7.342,
+        44.661
+       ],
+       "angle": 20.54,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         180,
+         0.95
+        ],
+        [
+         150,
+         0.85
+        ],
+        [
+         120,
+         0.72
+        ],
+        [
+         84,
+         0.5
+        ],
+        [
+         50,
+         0.25
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         0.4
+        ]
+       ]
+      }
+     ],
+     "center_pct": [
+      50,
+      45
+     ],
+     "ma_keys": [
+      {
+       "t": 0,
+       "ma": 0
+      },
+      {
+       "at_word": "Rewind",
+       "offset": 0.3,
+       "ma": 0
+      },
+      {
+       "at_word": "jammed",
+       "offset": 0.2,
+       "ma": 200,
+       "easing": "easeInOutCubic"
+      }
+     ],
+     "view_keys": [
+      {
+       "t": 0,
+       "rotate": [
+        -25,
+        15
+       ],
+       "radius": 460
+      },
+      {
+       "at_word": "jammed",
+       "offset": 0.2,
+       "rotate": [
+        2,
+        4
+       ],
+       "radius": 490
+      }
+     ],
+     "labels": [
+      {
+       "text": "Pangea",
+       "plate": "africa",
+       "at": [
+        22,
+        2
+       ],
+       "size": 84,
+       "color": "#FFFFFF",
+       "at_word": "Pangea",
+       "until_word": "Panthalassa"
+      }
+     ],
+     "highlights": [
+      {
+       "plate": "north_america",
+       "at_word": "Pangea",
+       "until_word": "ringed"
+      },
+      {
+       "plate": "south_america",
+       "at_word": "Pangea",
+       "until_word": "ringed"
+      },
+      {
+       "plate": "africa",
+       "at_word": "Pangea",
+       "until_word": "ringed"
+      },
+      {
+       "plate": "eurasia",
+       "at_word": "Pangea",
+       "until_word": "ringed"
+      },
+      {
+       "plate": "india",
+       "at_word": "Pangea",
+       "until_word": "ringed"
+      },
+      {
+       "plate": "madagascar",
+       "at_word": "Pangea",
+       "until_word": "ringed"
+      },
+      {
+       "plate": "antarctica",
+       "at_word": "Pangea",
+       "until_word": "ringed"
+      },
+      {
+       "plate": "australia",
+       "at_word": "Pangea",
+       "until_word": "ringed"
+      }
+     ],
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_pct": [
+      27,
+      63
+     ],
+     "text": "Panthalassa",
+     "size": 50,
+     "text_color": "#BFE6FF",
+     "at_word": "Panthalassa",
+     "sfx": null
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "at_word": "Rewind",
+     "gain_db": -6
+    },
+    {
+     "name": "earth_rumble",
+     "at_word": "jammed",
+     "gain_db": -8
+    },
+    {
+     "name": "chime_reveal",
+     "at_word": "Pangea",
+     "gain_db": -10
+    }
+   ]
+  },
+  {
+   "id": "heat",
+   "mode": "dark_cutaway",
+   "show_context_borders": false,
+   "narration": "What tore it apart? Heat. Pangea sat on the mantle like a lid on boiling soup, trapping heat until the crust bulged and cracked, splitting the land in two.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      0,
+      0
+     ],
+     "zoom": 2,
+     "pitch": 0,
+     "bearing": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "MantleSection",
+     "t": 0,
+     "center_pct": [
+      50,
+      51
+     ],
+     "heat": {
+      "at_word": "trapping"
+     },
+     "bulge": {
+      "at_word": "bulged"
+     },
+     "crack": {
+      "at_word": "cracked"
+     },
+     "lid_label": "PANGEA"
+    },
+    {
+     "type": "Label",
+     "at_pct": [
+      50,
+      12
+     ],
+     "text": "What tore it apart?",
+     "size": 66,
+     "t": 0.05,
+     "until_word": "Heat",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_pct": [
+      50,
+      12
+     ],
+     "text": "HEAT",
+     "size": 120,
+     "text_color": "#FFB020",
+     "at_word": "Heat",
+     "until_word": "mantle",
+     "sfx": "pop_marimba"
+    },
+    {
+     "type": "Label",
+     "at_pct": [
+      50,
+      12
+     ],
+     "text": "Like a lid on soup",
+     "size": 62,
+     "at_word": "lid",
+     "until_word": "cracked",
+     "sfx": null,
+     "offset": 0.1
+    }
+   ]
+  },
+  {
+   "id": "atlantic",
+   "mode": "dark_cutaway",
+   "show_context_borders": false,
+   "narration": "The first rift ripped open between North America and Africa. Lava flooded out, and a new ocean was born: the Atlantic.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      0,
+      0
+     ],
+     "zoom": 2,
+     "pitch": 0,
+     "bearing": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "DriftGlobe",
+     "t": 0,
+     "plates": [
+      {
+       "feature": "antarctica",
+       "color": "#E8EEF2",
+       "pole": [
+        -30.58,
+        -15.732
+       ],
+       "angle": 54.952,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         180,
+         1
+        ],
+        [
+         150,
+         0.85
+        ],
+        [
+         120,
+         0.7
+        ],
+        [
+         84,
+         0.5
+        ],
+        [
+         50,
+         0.25
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "feature": "africa",
+       "color": "#F2B33D"
+      },
+      {
+       "feature": "madagascar",
+       "color": "#F6D365",
+       "pole": [
+        -27.014,
+        -20.69
+       ],
+       "angle": 13.525,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         170,
+         1
+        ],
+        [
+         150,
+         0.5
+        ],
+        [
+         120,
+         0
+        ],
+        [
+         -250,
+         0
+        ]
+       ]
+      },
+      {
+       "feature": "india",
+       "color": "#FF5DA2",
+       "pole": [
+        -145.697,
+        -32.056
+       ],
+       "angle": 58.639,
+       "parent": "madagascar",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         95,
+         1
+        ],
+        [
+         84,
+         0.85
+        ],
+        [
+         66,
+         0.6
+        ],
+        [
+         50,
+         0.32
+        ],
+        [
+         40,
+         0.2
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "feature": "australia",
+       "color": "#FF9F1C",
+       "pole": [
+        -56.175,
+        -48.418
+       ],
+       "angle": 51.982,
+       "parent": "antarctica",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         85,
+         1
+        ],
+        [
+         50,
+         0.85
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         -0.35
+        ]
+       ]
+      },
+      {
+       "feature": "south_america",
+       "color": "#5DBB63",
+       "pole": [
+        -26.388,
+        43.816
+       ],
+       "angle": 58.887,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         140,
+         1
+        ],
+        [
+         120,
+         0.85
+        ],
+        [
+         100,
+         0.7
+        ],
+        [
+         84,
+         0.58
+        ],
+        [
+         50,
+         0.3
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         0.95
+        ]
+       ]
+      },
+      {
+       "feature": "north_america",
+       "color": "#E76F51",
+       "pole": [
+        -8.086,
+        71.328
+       ],
+       "angle": 72.894,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         180,
+         0.93
+        ],
+        [
+         150,
+         0.8
+        ],
+        [
+         120,
+         0.66
+        ],
+        [
+         84,
+         0.45
+        ],
+        [
+         50,
+         0.22
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         0.92
+        ]
+       ]
+      },
+      {
+       "feature": "eurasia",
+       "color": "#B784D9",
+       "pole": [
+        -7.342,
+        44.661
+       ],
+       "angle": 20.54,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         180,
+         0.95
+        ],
+        [
+         150,
+         0.85
+        ],
+        [
+         120,
+         0.72
+        ],
+        [
+         84,
+         0.5
+        ],
+        [
+         50,
+         0.25
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         0.4
+        ]
+       ]
+      }
+     ],
+     "center_pct": [
+      50,
+      45
+     ],
+     "ma_keys": [
+      {
+       "t": 0,
+       "ma": 200
+      },
+      {
+       "at_word": "rift",
+       "ma": 200
+      },
+      {
+       "at_word": "born",
+       "ma": 160,
+       "easing": "easeInOutCubic"
+      },
+      {
+       "at_word": "Atlantic",
+       "offset": 1.2,
+       "ma": 145,
+       "easing": "linear"
+      }
+     ],
+     "view_keys": [
+      {
+       "t": 0,
+       "rotate": [
+        2,
+        4
+       ],
+       "radius": 490
+      },
+      {
+       "at_word": "rift",
+       "rotate": [
+        -22,
+        24
+       ],
+       "radius": 700
+      }
+     ],
+     "labels": [
+      {
+       "text": "North America",
+       "plate": "north_america",
+       "at": [
+        -98,
+        42
+       ],
+       "size": 50,
+       "at_word": "North",
+       "until_word": "Lava"
+      },
+      {
+       "text": "Africa",
+       "plate": "africa",
+       "at": [
+        14,
+        14
+       ],
+       "size": 54,
+       "at_word": "Africa",
+       "until_word": "Lava"
+      },
+      {
+       "text": "Atlantic",
+       "at": [
+        -24,
+        20
+       ],
+       "size": 64,
+       "color": "#BFE6FF",
+       "at_word": "Atlantic"
+      }
+     ],
+     "highlights": [
+      {
+       "plate": "north_america",
+       "at_word": "North",
+       "until_word": "Lava"
+      },
+      {
+       "plate": "africa",
+       "at_word": "Africa",
+       "until_word": "Lava"
+      }
+     ],
+     "sfx": null
+    }
+   ],
+   "sfx": [
+    {
+     "name": "earth_rumble",
+     "at_word": "ripped",
+     "gain_db": -5
+    },
+    {
+     "name": "chime_reveal",
+     "at_word": "Atlantic",
+     "gain_db": -10
+    }
+   ]
+  },
+  {
+   "id": "gondwana",
+   "mode": "dark_cutaway",
+   "show_context_borders": false,
+   "narration": "Then the south shattered. South America peeled off Africa, and India raced north, fifteen centimetres a year, until it slammed into Asia and pushed up the Himalayas.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      0,
+      0
+     ],
+     "zoom": 2,
+     "pitch": 0,
+     "bearing": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "DriftGlobe",
+     "t": 0,
+     "plates": [
+      {
+       "feature": "antarctica",
+       "color": "#E8EEF2",
+       "pole": [
+        -30.58,
+        -15.732
+       ],
+       "angle": 54.952,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         180,
+         1
+        ],
+        [
+         150,
+         0.85
+        ],
+        [
+         120,
+         0.7
+        ],
+        [
+         84,
+         0.5
+        ],
+        [
+         50,
+         0.25
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "feature": "africa",
+       "color": "#F2B33D"
+      },
+      {
+       "feature": "madagascar",
+       "color": "#F6D365",
+       "pole": [
+        -27.014,
+        -20.69
+       ],
+       "angle": 13.525,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         170,
+         1
+        ],
+        [
+         150,
+         0.5
+        ],
+        [
+         120,
+         0
+        ],
+        [
+         -250,
+         0
+        ]
+       ]
+      },
+      {
+       "feature": "india",
+       "color": "#FF5DA2",
+       "pole": [
+        -145.697,
+        -32.056
+       ],
+       "angle": 58.639,
+       "parent": "madagascar",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         95,
+         1
+        ],
+        [
+         84,
+         0.85
+        ],
+        [
+         66,
+         0.6
+        ],
+        [
+         50,
+         0.32
+        ],
+        [
+         40,
+         0.2
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "feature": "australia",
+       "color": "#FF9F1C",
+       "pole": [
+        -56.175,
+        -48.418
+       ],
+       "angle": 51.982,
+       "parent": "antarctica",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         85,
+         1
+        ],
+        [
+         50,
+         0.85
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         -0.35
+        ]
+       ]
+      },
+      {
+       "feature": "south_america",
+       "color": "#5DBB63",
+       "pole": [
+        -26.388,
+        43.816
+       ],
+       "angle": 58.887,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         140,
+         1
+        ],
+        [
+         120,
+         0.85
+        ],
+        [
+         100,
+         0.7
+        ],
+        [
+         84,
+         0.58
+        ],
+        [
+         50,
+         0.3
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         0.95
+        ]
+       ]
+      },
+      {
+       "feature": "north_america",
+       "color": "#E76F51",
+       "pole": [
+        -8.086,
+        71.328
+       ],
+       "angle": 72.894,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         180,
+         0.93
+        ],
+        [
+         150,
+         0.8
+        ],
+        [
+         120,
+         0.66
+        ],
+        [
+         84,
+         0.45
+        ],
+        [
+         50,
+         0.22
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         0.92
+        ]
+       ]
+      },
+      {
+       "feature": "eurasia",
+       "color": "#B784D9",
+       "pole": [
+        -7.342,
+        44.661
+       ],
+       "angle": 20.54,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         180,
+         0.95
+        ],
+        [
+         150,
+         0.85
+        ],
+        [
+         120,
+         0.72
+        ],
+        [
+         84,
+         0.5
+        ],
+        [
+         50,
+         0.25
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         0.4
+        ]
+       ]
+      }
+     ],
+     "center_pct": [
+      50,
+      45
+     ],
+     "ma_keys": [
+      {
+       "t": 0,
+       "ma": 145
+      },
+      {
+       "at_word": "peeled",
+       "ma": 140
+      },
+      {
+       "at_word": "India",
+       "ma": 100,
+       "easing": "easeInOutCubic"
+      },
+      {
+       "at_word": "slammed",
+       "ma": 50,
+       "easing": "easeInOutCubic"
+      },
+      {
+       "at_word": "Himalayas",
+       "offset": 0.6,
+       "ma": 35,
+       "easing": "easeOutQuart"
+      }
+     ],
+     "view_keys": [
+      {
+       "t": 0,
+       "rotate": [
+        -22,
+        24
+       ],
+       "radius": 700
+      },
+      {
+       "at_word": "shattered",
+       "rotate": [
+        -5,
+        -22
+       ],
+       "radius": 560
+      },
+      {
+       "at_word": "India",
+       "rotate": [
+        62,
+        -8
+       ],
+       "radius": 560
+      },
+      {
+       "at_word": "slammed",
+       "rotate": [
+        75,
+        12
+       ],
+       "radius": 620
+      }
+     ],
+     "labels": [
+      {
+       "text": "South America",
+       "plate": "south_america",
+       "at": [
+        -60,
+        -14
+       ],
+       "size": 50,
+       "at_word": "America",
+       "until_word": "India"
+      },
+      {
+       "text": "India",
+       "plate": "india",
+       "at": [
+        78,
+        22
+       ],
+       "size": 58,
+       "at_word": "India",
+       "until_word": "Himalayas"
+      },
+      {
+       "text": "15 cm / year",
+       "plate": "india",
+       "at": [
+        78,
+        14
+       ],
+       "dy": 70,
+       "size": 44,
+       "color": "#FFE600",
+       "at_word": "fifteen",
+       "until_word": "slammed"
+      },
+      {
+       "text": "Asia",
+       "plate": "eurasia",
+       "at": [
+        95,
+        48
+       ],
+       "size": 58,
+       "at_word": "Asia"
+      },
+      {
+       "text": "Himalayas",
+       "plate": "eurasia",
+       "at": [
+        86,
+        29
+       ],
+       "dy": -46,
+       "size": 52,
+       "color": "#FFE600",
+       "at_word": "Himalayas"
+      }
+     ],
+     "highlights": [
+      {
+       "plate": "south_america",
+       "at_word": "America",
+       "until_word": "India"
+      },
+      {
+       "plate": "india",
+       "at_word": "India"
+      }
+     ],
+     "sfx": null
+    }
+   ],
+   "sfx": [
+    {
+     "name": "earth_rumble",
+     "at_word": "shattered",
+     "gain_db": -7
+    },
+    {
+     "name": "whoosh_deep",
+     "at_word": "raced",
+     "gain_db": -6
+    },
+    {
+     "name": "earth_rumble",
+     "at_word": "slammed",
+     "gain_db": -3
+    }
+   ]
+  },
+  {
+   "id": "today",
+   "mode": "satellite",
+   "show_context_borders": false,
+   "narration": "It's still happening. The Atlantic widens two and a half centimetres a year, as fast as your fingernails grow, and East Africa is tearing in two.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -28,
+      18
+     ],
+     "zoom": 2.35,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "widens",
+     "center": [
+      -28,
+      14
+     ],
+     "zoom": 2.5,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "linear"
+    },
+    {
+     "at_word": "East",
+     "offset": -0.3,
+     "center": [
+      35.5,
+      -1
+     ],
+     "zoom": 4.6,
+     "pitch": 26,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "two",
+     "occurrence": 2,
+     "offset": 1.0,
+     "center": [
+      35.5,
+      -1.5
+     ],
+     "zoom": 4.8,
+     "pitch": 28,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "elements": [
+    {
+     "type": "GlowingBorderBar",
+     "feature": "mid_atlantic_ridge",
+     "width": 9,
+     "draw_s": 1.4,
+     "color": "#FF6A1A",
+     "t": 0.2,
+     "until_word": "East",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at": [
+      -40,
+      35
+     ],
+     "text": "Mid-Atlantic Ridge",
+     "size": 46,
+     "at_word": "still",
+     "until_word": "East",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_pct": [
+      50,
+      60
+     ],
+     "text": "2.5 cm / year",
+     "label": "≈ fingernail growth",
+     "at_word": "two",
+     "until_word": "East",
+     "size": 76
+    },
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       42.5,
+       12.5
+      ],
+      [
+       40.5,
+       10
+      ],
+      [
+       39.5,
+       8
+      ],
+      [
+       38.5,
+       6
+      ],
+      [
+       36.5,
+       4
+      ],
+      [
+       36,
+       1.5
+      ],
+      [
+       36,
+       -1
+      ],
+      [
+       35.8,
+       -4
+      ],
+      [
+       35.2,
+       -6.5
+      ]
+     ],
+     "width": 9,
+     "draw_s": 1.0,
+     "color": "#FF6A1A",
+     "at_word": "tearing",
+     "sfx": null
+    },
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       31,
+       2.5
+      ],
+      [
+       30,
+       0
+      ],
+      [
+       29.2,
+       -2.5
+      ],
+      [
+       29.3,
+       -5
+      ],
+      [
+       30.2,
+       -7.5
+      ],
+      [
+       32.5,
+       -9.5
+      ],
+      [
+       34.2,
+       -11
+      ],
+      [
+       34.6,
+       -14
+      ]
+     ],
+     "width": 9,
+     "draw_s": 1.0,
+     "color": "#FF6A1A",
+     "at_word": "tearing",
+     "offset": 0.2,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at": [
+      36,
+      9.5
+     ],
+     "text": "East African Rift",
+     "size": 50,
+     "at_word": "tearing",
+     "sfx": null
+    }
+   ],
+   "sfx": [
+    {
+     "name": "earth_rumble",
+     "at_word": "tearing",
+     "gain_db": -6
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "mode": "dark_cutaway",
+   "show_context_borders": false,
+   "narration": "In two hundred and fifty million years, the continents may crash back together into a new supercontinent: Pangea Ultima.",
+   "tail_s": 1.4,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      0,
+      0
+     ],
+     "zoom": 2,
+     "pitch": 0,
+     "bearing": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "DriftGlobe",
+     "t": 0,
+     "plates": [
+      {
+       "feature": "antarctica",
+       "color": "#E8EEF2",
+       "pole": [
+        -30.58,
+        -15.732
+       ],
+       "angle": 54.952,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         180,
+         1
+        ],
+        [
+         150,
+         0.85
+        ],
+        [
+         120,
+         0.7
+        ],
+        [
+         84,
+         0.5
+        ],
+        [
+         50,
+         0.25
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "feature": "africa",
+       "color": "#F2B33D"
+      },
+      {
+       "feature": "madagascar",
+       "color": "#F6D365",
+       "pole": [
+        -27.014,
+        -20.69
+       ],
+       "angle": 13.525,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         170,
+         1
+        ],
+        [
+         150,
+         0.5
+        ],
+        [
+         120,
+         0
+        ],
+        [
+         -250,
+         0
+        ]
+       ]
+      },
+      {
+       "feature": "india",
+       "color": "#FF5DA2",
+       "pole": [
+        -145.697,
+        -32.056
+       ],
+       "angle": 58.639,
+       "parent": "madagascar",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         95,
+         1
+        ],
+        [
+         84,
+         0.85
+        ],
+        [
+         66,
+         0.6
+        ],
+        [
+         50,
+         0.32
+        ],
+        [
+         40,
+         0.2
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "feature": "australia",
+       "color": "#FF9F1C",
+       "pole": [
+        -56.175,
+        -48.418
+       ],
+       "angle": 51.982,
+       "parent": "antarctica",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         85,
+         1
+        ],
+        [
+         50,
+         0.85
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         -0.35
+        ]
+       ]
+      },
+      {
+       "feature": "south_america",
+       "color": "#5DBB63",
+       "pole": [
+        -26.388,
+        43.816
+       ],
+       "angle": 58.887,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         140,
+         1
+        ],
+        [
+         120,
+         0.85
+        ],
+        [
+         100,
+         0.7
+        ],
+        [
+         84,
+         0.58
+        ],
+        [
+         50,
+         0.3
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         0.95
+        ]
+       ]
+      },
+      {
+       "feature": "north_america",
+       "color": "#E76F51",
+       "pole": [
+        -8.086,
+        71.328
+       ],
+       "angle": 72.894,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         180,
+         0.93
+        ],
+        [
+         150,
+         0.8
+        ],
+        [
+         120,
+         0.66
+        ],
+        [
+         84,
+         0.45
+        ],
+        [
+         50,
+         0.22
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         0.92
+        ]
+       ]
+      },
+      {
+       "feature": "eurasia",
+       "color": "#B784D9",
+       "pole": [
+        -7.342,
+        44.661
+       ],
+       "angle": 20.54,
+       "parent": "africa",
+       "f": [
+        [
+         200,
+         1
+        ],
+        [
+         180,
+         0.95
+        ],
+        [
+         150,
+         0.85
+        ],
+        [
+         120,
+         0.72
+        ],
+        [
+         84,
+         0.5
+        ],
+        [
+         50,
+         0.25
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -250,
+         0.4
+        ]
+       ]
+      }
+     ],
+     "center_pct": [
+      50,
+      45
+     ],
+     "ma_keys": [
+      {
+       "t": 0,
+       "ma": 0
+      },
+      {
+       "at_word": "two",
+       "ma": 0
+      },
+      {
+       "at_word": "together",
+       "offset": 0.3,
+       "ma": -250,
+       "easing": "easeInOutCubic"
+      }
+     ],
+     "view_keys": [
+      {
+       "t": 0,
+       "rotate": [
+        -15,
+        10
+       ],
+       "radius": 470
+      },
+      {
+       "at_word": "together",
+       "offset": 0.3,
+       "rotate": [
+        0,
+        8
+       ],
+       "radius": 500
+      }
+     ],
+     "labels": [
+      {
+       "text": "Pangea Ultima?",
+       "plate": "africa",
+       "at": [
+        2,
+        22
+       ],
+       "size": 70,
+       "color": "#FFE600",
+       "at_word": "Ultima"
+      }
+     ],
+     "highlights": [],
+     "sfx": null
+    }
+   ],
+   "sfx": [
+    {
+     "name": "earth_rumble",
+     "at_word": "crash",
+     "gain_db": -4
+    },
+    {
+     "name": "chime_reveal",
+     "at_word": "Ultima",
+     "gain_db": -8
+    }
+   ]
+  }
+ ]
+}

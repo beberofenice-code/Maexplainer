@@ -16,6 +16,7 @@ import { FlagFight, FlagFighter } from "./components/FlagFighter";
 import { SceneCutaway, stageAt } from "./components/SceneCutaway";
 import { AlertBanner, DateStamp, EraLabel, FIRE_DEFAULT_S, FireBurnTransition, HookBigStat, MoralePulse, RpgStatCard } from "./components/storyfx";
 import { NationHealthBar, NotificationToast, StrategyChat, StrategyHud } from "./components/StrategyHud";
+import { DriftGlobe, MantleSection } from "./components/geology";
 import { flagOf, type ElementProps } from "./components/ctx";
 import { palette } from "./lib/style";
 import type { MapMode, ProjectData, SceneSpec, SceneTiming } from "./types";
@@ -45,6 +46,9 @@ export const SCREEN_ELEMENTS: Record<string, React.FC<ElementProps>> = {
   NationHealthBar,
   NotificationToast,
   StrategyChat,
+  // geology toolkit
+  DriftGlobe,
+  MantleSection,
 };
 /** Drawn last, above subtitles-level UI (full-screen transitions). */
 export const TOP_ELEMENTS: Record<string, React.FC<ElementProps>> = { FireBurnTransition };

@@ -53,7 +53,7 @@ import mxp_common as mx  # noqa: E402
 SR = 48000
 SFX_NAMES = [
     "whoosh_deep", "whip_pan", "pop_marimba", "paper_slide", "sword_clash", "bow_release", "ui_alert_ping",
-    "chat_pop", "morale_chime", "fire_crackle", "tug_stretch", "border_flip", "chime_reveal",
+    "chat_pop", "morale_chime", "fire_crackle", "tug_stretch", "border_flip", "chime_reveal", "earth_rumble",
 ]
 RNG = np.random.default_rng(1729)  # deterministic synthesis
 
@@ -457,7 +457,26 @@ def sfx_fire_crackle():
     return fade(norm_peak(st, -1), 0.005, 0.3)
 
 
+def sfx_earth_rumble():
+    """Deep tectonic rumble with a rock crack on top (rifting / earthquakes)."""
+    n = int(2.0 * SR)
+    t = np.arange(n) / SR
+    env = np.clip(t / 0.08, 0, 1) * np.exp(-np.clip(t - 0.25, 0, None) / 0.7)
+    low = sosfilt(butter(2, [28, 140], "bandpass", fs=SR, output="sos"), RNG.standard_normal(n))
+    low *= 1 + 0.6 * np.sin(2 * np.pi * 7 * t)  # rolling tremor
+    sub = np.sin(2 * np.pi * np.cumsum(46 - 14 * np.clip(t / 1.6, 0, 1)) / SR)
+    crack = np.zeros(n)
+    for k in range(14):
+        i = int((0.02 + RNG.uniform(0, 0.35) * (k / 14)) * SR)
+        m = min(n - i, int(0.03 * SR))
+        crack[i : i + m] += RNG.standard_normal(m) * np.exp(-np.arange(m) / (0.006 * SR)) * RNG.uniform(0.4, 1.0)
+    crack = sosfilt(butter(2, [400, 4200], "bandpass", fs=SR, output="sos"), crack)
+    st = pan(norm_peak(low * env, -4), 0) + pan(norm_peak(sub * env, -7), 0) + pan(norm_peak(crack, -6), np.linspace(-0.3, 0.3, n))
+    return fade(norm_peak(st, -1), 0.004, 0.4)
+
+
 SFX_BUILDERS = {
+    "earth_rumble": sfx_earth_rumble,
     "whoosh_deep": sfx_whoosh_deep,
     "whip_pan": sfx_whip_pan,
     "sword_clash": sfx_sword_clash,
@@ -812,6 +831,10 @@ def resolve_cues(sb, ts):
                     add(name, start + APPROACH_S + k * period, g + (0 if k == 0 else -2), "FlagFight.clash")
                 if el.get("brawl"):
                     add("paper_slide", start + APPROACH_S + el.get("clashes", 4) * period, -6.0, "FlagFight.brawl")
+            elif ty == "MantleSection":
+                for k, gk in (("bulge", -10.0), ("crack", g)):
+                    if el.get(k):
+                        add(name, clock.at(el[k]), gk, f"MantleSection.{k}")
             elif ty == "FireBurnTransition":
                 d = el.get("duration_s", FIRE_DEFAULT_S)
                 add(name, start, g, "FireBurn.ignite")

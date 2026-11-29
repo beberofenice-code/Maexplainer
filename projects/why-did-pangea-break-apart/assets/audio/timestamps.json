@@ -1,0 +1,1205 @@
+{
+ "fps": 30,
+ "total_s": 67.216,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 7.94,
+   "vo_start": 0.3,
+   "vo_end": 7.5
+  },
+  {
+   "id": "pangea",
+   "start": 7.94,
+   "end": 17.78,
+   "vo_start": 8.06,
+   "vo_end": 17.82
+  },
+  {
+   "id": "heat",
+   "start": 17.78,
+   "end": 28.66,
+   "vo_start": 17.9,
+   "vo_end": 28.7
+  },
+  {
+   "id": "atlantic",
+   "start": 28.66,
+   "end": 36.98,
+   "vo_start": 28.78,
+   "vo_end": 36.54
+  },
+  {
+   "id": "gondwana",
+   "start": 36.98,
+   "end": 48.1,
+   "vo_start": 37.1,
+   "vo_end": 47.74
+  },
+  {
+   "id": "today",
+   "start": 48.1,
+   "end": 57.86,
+   "vo_start": 48.22,
+   "vo_end": 57.42
+  },
+  {
+   "id": "future",
+   "start": 57.86,
+   "end": 67.216,
+   "vo_start": 57.98,
+   "vo_end": 66.06
+  }
+ ],
+ "words": [
+  {
+   "word": "South",
+   "start": 0.3,
+   "end": 0.62,
+   "scene": "hook"
+  },
+  {
+   "word": "America",
+   "start": 0.7,
+   "end": 1.18,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 1.26,
+   "end": 1.34,
+   "scene": "hook"
+  },
+  {
+   "word": "Africa",
+   "start": 1.5,
+   "end": 1.98,
+   "scene": "hook"
+  },
+  {
+   "word": "fit",
+   "start": 2.14,
+   "end": 2.3,
+   "scene": "hook"
+  },
+  {
+   "word": "together",
+   "start": 2.38,
+   "end": 2.62,
+   "scene": "hook"
+  },
+  {
+   "word": "like",
+   "start": 2.7,
+   "end": 2.94,
+   "scene": "hook"
+  },
+  {
+   "word": "puzzle",
+   "start": 2.98,
+   "end": 3.26,
+   "scene": "hook"
+  },
+  {
+   "word": "pieces.",
+   "start": 3.34,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "That's",
+   "start": 4.22,
+   "end": 4.46,
+   "scene": "hook"
+  },
+  {
+   "word": "no",
+   "start": 4.54,
+   "end": 4.62,
+   "scene": "hook"
+  },
+  {
+   "word": "accident.",
+   "start": 4.7,
+   "end": 5.42,
+   "scene": "hook"
+  },
+  {
+   "word": "So",
+   "start": 5.66,
+   "end": 5.82,
+   "scene": "hook"
+  },
+  {
+   "word": "why",
+   "start": 5.9,
+   "end": 6.06,
+   "scene": "hook"
+  },
+  {
+   "word": "did",
+   "start": 6.14,
+   "end": 6.22,
+   "scene": "hook"
+  },
+  {
+   "word": "Pangea",
+   "start": 6.3,
+   "end": 6.78,
+   "scene": "hook"
+  },
+  {
+   "word": "break",
+   "start": 6.86,
+   "end": 6.94,
+   "scene": "hook"
+  },
+  {
+   "word": "apart?",
+   "start": 7.02,
+   "end": 7.5,
+   "scene": "hook"
+  },
+  {
+   "word": "Rewind",
+   "start": 8.06,
+   "end": 8.62,
+   "scene": "pangea"
+  },
+  {
+   "word": "two",
+   "start": 8.74,
+   "end": 8.86,
+   "scene": "pangea"
+  },
+  {
+   "word": "hundred",
+   "start": 8.94,
+   "end": 9.18,
+   "scene": "pangea"
+  },
+  {
+   "word": "million",
+   "start": 9.34,
+   "end": 9.66,
+   "scene": "pangea"
+  },
+  {
+   "word": "years,",
+   "start": 9.74,
+   "end": 10.3,
+   "scene": "pangea"
+  },
+  {
+   "word": "and",
+   "start": 10.42,
+   "end": 10.54,
+   "scene": "pangea"
+  },
+  {
+   "word": "every",
+   "start": 10.62,
+   "end": 10.86,
+   "scene": "pangea"
+  },
+  {
+   "word": "continent",
+   "start": 10.94,
+   "end": 11.34,
+   "scene": "pangea"
+  },
+  {
+   "word": "was",
+   "start": 11.46,
+   "end": 11.58,
+   "scene": "pangea"
+  },
+  {
+   "word": "jammed",
+   "start": 11.66,
+   "end": 11.9,
+   "scene": "pangea"
+  },
+  {
+   "word": "into",
+   "start": 12.06,
+   "end": 12.22,
+   "scene": "pangea"
+  },
+  {
+   "word": "one",
+   "start": 12.3,
+   "end": 12.46,
+   "scene": "pangea"
+  },
+  {
+   "word": "supercontinent,",
+   "start": 12.54,
+   "end": 13.58,
+   "scene": "pangea"
+  },
+  {
+   "word": "Pangea,",
+   "start": 13.66,
+   "end": 14.7,
+   "scene": "pangea"
+  },
+  {
+   "word": "ringed",
+   "start": 14.78,
+   "end": 15.02,
+   "scene": "pangea"
+  },
+  {
+   "word": "by",
+   "start": 15.1,
+   "end": 15.18,
+   "scene": "pangea"
+  },
+  {
+   "word": "a",
+   "start": 15.3,
+   "end": 15.42,
+   "scene": "pangea"
+  },
+  {
+   "word": "single",
+   "start": 15.58,
+   "end": 15.74,
+   "scene": "pangea"
+  },
+  {
+   "word": "ocean,",
+   "start": 15.82,
+   "end": 16.46,
+   "scene": "pangea"
+  },
+  {
+   "word": "Panthalassa.",
+   "start": 16.54,
+   "end": 17.82,
+   "scene": "pangea"
+  },
+  {
+   "word": "What",
+   "start": 17.9,
+   "end": 18.06,
+   "scene": "heat"
+  },
+  {
+   "word": "tore",
+   "start": 18.1,
+   "end": 18.22,
+   "scene": "heat"
+  },
+  {
+   "word": "it",
+   "start": 18.3,
+   "end": 18.34,
+   "scene": "heat"
+  },
+  {
+   "word": "apart?",
+   "start": 18.38,
+   "end": 18.86,
+   "scene": "heat"
+  },
+  {
+   "word": "Heat.",
+   "start": 19.34,
+   "end": 20.3,
+   "scene": "heat"
+  },
+  {
+   "word": "Pangea",
+   "start": 20.34,
+   "end": 20.86,
+   "scene": "heat"
+  },
+  {
+   "word": "sat",
+   "start": 20.94,
+   "end": 21.1,
+   "scene": "heat"
+  },
+  {
+   "word": "on",
+   "start": 21.18,
+   "end": 21.26,
+   "scene": "heat"
+  },
+  {
+   "word": "the",
+   "start": 21.34,
+   "end": 21.42,
+   "scene": "heat"
+  },
+  {
+   "word": "mantle",
+   "start": 21.54,
+   "end": 21.82,
+   "scene": "heat"
+  },
+  {
+   "word": "like",
+   "start": 21.9,
+   "end": 21.98,
+   "scene": "heat"
+  },
+  {
+   "word": "a",
+   "start": 22.06,
+   "end": 22.14,
+   "scene": "heat"
+  },
+  {
+   "word": "lid",
+   "start": 22.22,
+   "end": 22.38,
+   "scene": "heat"
+  },
+  {
+   "word": "on",
+   "start": 22.46,
+   "end": 22.54,
+   "scene": "heat"
+  },
+  {
+   "word": "boiling",
+   "start": 22.62,
+   "end": 23.02,
+   "scene": "heat"
+  },
+  {
+   "word": "soup,",
+   "start": 23.18,
+   "end": 23.74,
+   "scene": "heat"
+  },
+  {
+   "word": "trapping",
+   "start": 23.82,
+   "end": 24.22,
+   "scene": "heat"
+  },
+  {
+   "word": "heat",
+   "start": 24.3,
+   "end": 24.54,
+   "scene": "heat"
+  },
+  {
+   "word": "until",
+   "start": 24.66,
+   "end": 24.78,
+   "scene": "heat"
+  },
+  {
+   "word": "the",
+   "start": 24.86,
+   "end": 24.94,
+   "scene": "heat"
+  },
+  {
+   "word": "crust",
+   "start": 24.98,
+   "end": 25.26,
+   "scene": "heat"
+  },
+  {
+   "word": "bulged",
+   "start": 25.42,
+   "end": 25.82,
+   "scene": "heat"
+  },
+  {
+   "word": "and",
+   "start": 25.9,
+   "end": 25.98,
+   "scene": "heat"
+  },
+  {
+   "word": "cracked,",
+   "start": 26.06,
+   "end": 26.78,
+   "scene": "heat"
+  },
+  {
+   "word": "splitting",
+   "start": 26.86,
+   "end": 27.26,
+   "scene": "heat"
+  },
+  {
+   "word": "the",
+   "start": 27.34,
+   "end": 27.42,
+   "scene": "heat"
+  },
+  {
+   "word": "land",
+   "start": 27.54,
+   "end": 27.66,
+   "scene": "heat"
+  },
+  {
+   "word": "in",
+   "start": 27.74,
+   "end": 27.82,
+   "scene": "heat"
+  },
+  {
+   "word": "two.",
+   "start": 27.9,
+   "end": 28.7,
+   "scene": "heat"
+  },
+  {
+   "word": "The",
+   "start": 28.78,
+   "end": 28.86,
+   "scene": "atlantic"
+  },
+  {
+   "word": "first",
+   "start": 28.94,
+   "end": 29.18,
+   "scene": "atlantic"
+  },
+  {
+   "word": "rift",
+   "start": 29.26,
+   "end": 29.58,
+   "scene": "atlantic"
+  },
+  {
+   "word": "ripped",
+   "start": 29.74,
+   "end": 29.98,
+   "scene": "atlantic"
+  },
+  {
+   "word": "open",
+   "start": 30.06,
+   "end": 30.3,
+   "scene": "atlantic"
+  },
+  {
+   "word": "between",
+   "start": 30.5,
+   "end": 30.7,
+   "scene": "atlantic"
+  },
+  {
+   "word": "North",
+   "start": 30.82,
+   "end": 30.94,
+   "scene": "atlantic"
+  },
+  {
+   "word": "America",
+   "start": 31.18,
+   "end": 31.42,
+   "scene": "atlantic"
+  },
+  {
+   "word": "and",
+   "start": 31.58,
+   "end": 31.66,
+   "scene": "atlantic"
+  },
+  {
+   "word": "Africa.",
+   "start": 31.74,
+   "end": 32.46,
+   "scene": "atlantic"
+  },
+  {
+   "word": "Lava",
+   "start": 32.78,
+   "end": 33.18,
+   "scene": "atlantic"
+  },
+  {
+   "word": "flooded",
+   "start": 33.26,
+   "end": 33.58,
+   "scene": "atlantic"
+  },
+  {
+   "word": "out,",
+   "start": 33.66,
+   "end": 34.06,
+   "scene": "atlantic"
+  },
+  {
+   "word": "and",
+   "start": 34.1,
+   "end": 34.14,
+   "scene": "atlantic"
+  },
+  {
+   "word": "a",
+   "start": 34.22,
+   "end": 34.3,
+   "scene": "atlantic"
+  },
+  {
+   "word": "new",
+   "start": 34.38,
+   "end": 34.54,
+   "scene": "atlantic"
+  },
+  {
+   "word": "ocean",
+   "start": 34.62,
+   "end": 34.86,
+   "scene": "atlantic"
+  },
+  {
+   "word": "was",
+   "start": 34.94,
+   "end": 35.1,
+   "scene": "atlantic"
+  },
+  {
+   "word": "born:",
+   "start": 35.26,
+   "end": 35.82,
+   "scene": "atlantic"
+  },
+  {
+   "word": "the",
+   "start": 35.86,
+   "end": 35.9,
+   "scene": "atlantic"
+  },
+  {
+   "word": "Atlantic.",
+   "start": 36.18,
+   "end": 36.54,
+   "scene": "atlantic"
+  },
+  {
+   "word": "Then",
+   "start": 37.1,
+   "end": 37.26,
+   "scene": "gondwana"
+  },
+  {
+   "word": "the",
+   "start": 37.3,
+   "end": 37.34,
+   "scene": "gondwana"
+  },
+  {
+   "word": "south",
+   "start": 37.42,
+   "end": 37.74,
+   "scene": "gondwana"
+  },
+  {
+   "word": "shattered.",
+   "start": 37.82,
+   "end": 38.7,
+   "scene": "gondwana"
+  },
+  {
+   "word": "South",
+   "start": 38.78,
+   "end": 39.02,
+   "scene": "gondwana"
+  },
+  {
+   "word": "America",
+   "start": 39.1,
+   "end": 39.5,
+   "scene": "gondwana"
+  },
+  {
+   "word": "peeled",
+   "start": 39.66,
+   "end": 39.9,
+   "scene": "gondwana"
+  },
+  {
+   "word": "off",
+   "start": 39.98,
+   "end": 40.14,
+   "scene": "gondwana"
+  },
+  {
+   "word": "Africa,",
+   "start": 40.22,
+   "end": 40.86,
+   "scene": "gondwana"
+  },
+  {
+   "word": "and",
+   "start": 40.94,
+   "end": 41.02,
+   "scene": "gondwana"
+  },
+  {
+   "word": "India",
+   "start": 41.1,
+   "end": 41.5,
+   "scene": "gondwana"
+  },
+  {
+   "word": "raced",
+   "start": 41.58,
+   "end": 41.9,
+   "scene": "gondwana"
+  },
+  {
+   "word": "north,",
+   "start": 41.98,
+   "end": 42.62,
+   "scene": "gondwana"
+  },
+  {
+   "word": "fifteen",
+   "start": 42.7,
+   "end": 43.1,
+   "scene": "gondwana"
+  },
+  {
+   "word": "centimetres",
+   "start": 43.26,
+   "end": 43.74,
+   "scene": "gondwana"
+  },
+  {
+   "word": "a",
+   "start": 43.82,
+   "end": 43.9,
+   "scene": "gondwana"
+  },
+  {
+   "word": "year,",
+   "start": 43.98,
+   "end": 44.54,
+   "scene": "gondwana"
+  },
+  {
+   "word": "until",
+   "start": 44.62,
+   "end": 44.86,
+   "scene": "gondwana"
+  },
+  {
+   "word": "it",
+   "start": 44.94,
+   "end": 45.02,
+   "scene": "gondwana"
+  },
+  {
+   "word": "slammed",
+   "start": 45.18,
+   "end": 45.5,
+   "scene": "gondwana"
+  },
+  {
+   "word": "into",
+   "start": 45.58,
+   "end": 45.82,
+   "scene": "gondwana"
+  },
+  {
+   "word": "Asia",
+   "start": 45.9,
+   "end": 46.22,
+   "scene": "gondwana"
+  },
+  {
+   "word": "and",
+   "start": 46.38,
+   "end": 46.54,
+   "scene": "gondwana"
+  },
+  {
+   "word": "pushed",
+   "start": 46.62,
+   "end": 46.82,
+   "scene": "gondwana"
+  },
+  {
+   "word": "up",
+   "start": 46.86,
+   "end": 46.94,
+   "scene": "gondwana"
+  },
+  {
+   "word": "the",
+   "start": 47.02,
+   "end": 47.06,
+   "scene": "gondwana"
+  },
+  {
+   "word": "Himalayas.",
+   "start": 47.1,
+   "end": 47.74,
+   "scene": "gondwana"
+  },
+  {
+   "word": "It's",
+   "start": 48.22,
+   "end": 48.46,
+   "scene": "today"
+  },
+  {
+   "word": "still",
+   "start": 48.62,
+   "end": 48.78,
+   "scene": "today"
+  },
+  {
+   "word": "happening.",
+   "start": 48.86,
+   "end": 49.58,
+   "scene": "today"
+  },
+  {
+   "word": "The",
+   "start": 49.82,
+   "end": 49.9,
+   "scene": "today"
+  },
+  {
+   "word": "Atlantic",
+   "start": 50.14,
+   "end": 50.38,
+   "scene": "today"
+  },
+  {
+   "word": "widens",
+   "start": 50.46,
+   "end": 50.94,
+   "scene": "today"
+  },
+  {
+   "word": "two",
+   "start": 51.02,
+   "end": 51.18,
+   "scene": "today"
+  },
+  {
+   "word": "and",
+   "start": 51.26,
+   "end": 51.3,
+   "scene": "today"
+  },
+  {
+   "word": "a",
+   "start": 51.34,
+   "end": 51.38,
+   "scene": "today"
+  },
+  {
+   "word": "half",
+   "start": 51.42,
+   "end": 51.58,
+   "scene": "today"
+  },
+  {
+   "word": "centimetres",
+   "start": 51.74,
+   "end": 52.22,
+   "scene": "today"
+  },
+  {
+   "word": "a",
+   "start": 52.26,
+   "end": 52.3,
+   "scene": "today"
+  },
+  {
+   "word": "year,",
+   "start": 52.46,
+   "end": 53.02,
+   "scene": "today"
+  },
+  {
+   "word": "as",
+   "start": 53.1,
+   "end": 53.18,
+   "scene": "today"
+  },
+  {
+   "word": "fast",
+   "start": 53.34,
+   "end": 53.58,
+   "scene": "today"
+  },
+  {
+   "word": "as",
+   "start": 53.66,
+   "end": 53.74,
+   "scene": "today"
+  },
+  {
+   "word": "your",
+   "start": 53.82,
+   "end": 53.9,
+   "scene": "today"
+  },
+  {
+   "word": "fingernails",
+   "start": 53.98,
+   "end": 54.38,
+   "scene": "today"
+  },
+  {
+   "word": "grow,",
+   "start": 54.46,
+   "end": 55.18,
+   "scene": "today"
+  },
+  {
+   "word": "and",
+   "start": 55.26,
+   "end": 55.34,
+   "scene": "today"
+  },
+  {
+   "word": "East",
+   "start": 55.5,
+   "end": 55.66,
+   "scene": "today"
+  },
+  {
+   "word": "Africa",
+   "start": 55.82,
+   "end": 56.22,
+   "scene": "today"
+  },
+  {
+   "word": "is",
+   "start": 56.38,
+   "end": 56.46,
+   "scene": "today"
+  },
+  {
+   "word": "tearing",
+   "start": 56.54,
+   "end": 56.86,
+   "scene": "today"
+  },
+  {
+   "word": "in",
+   "start": 56.9,
+   "end": 56.94,
+   "scene": "today"
+  },
+  {
+   "word": "two.",
+   "start": 57.02,
+   "end": 57.42,
+   "scene": "today"
+  },
+  {
+   "word": "In",
+   "start": 57.98,
+   "end": 58.14,
+   "scene": "future"
+  },
+  {
+   "word": "two",
+   "start": 58.22,
+   "end": 58.3,
+   "scene": "future"
+  },
+  {
+   "word": "hundred",
+   "start": 58.46,
+   "end": 58.7,
+   "scene": "future"
+  },
+  {
+   "word": "and",
+   "start": 58.82,
+   "end": 58.94,
+   "scene": "future"
+  },
+  {
+   "word": "fifty",
+   "start": 58.98,
+   "end": 59.18,
+   "scene": "future"
+  },
+  {
+   "word": "million",
+   "start": 59.34,
+   "end": 59.66,
+   "scene": "future"
+  },
+  {
+   "word": "years,",
+   "start": 59.74,
+   "end": 60.46,
+   "scene": "future"
+  },
+  {
+   "word": "the",
+   "start": 60.5,
+   "end": 60.54,
+   "scene": "future"
+  },
+  {
+   "word": "continents",
+   "start": 60.62,
+   "end": 61.18,
+   "scene": "future"
+  },
+  {
+   "word": "may",
+   "start": 61.26,
+   "end": 61.34,
+   "scene": "future"
+  },
+  {
+   "word": "crash",
+   "start": 61.42,
+   "end": 61.74,
+   "scene": "future"
+  },
+  {
+   "word": "back",
+   "start": 61.82,
+   "end": 61.98,
+   "scene": "future"
+  },
+  {
+   "word": "together",
+   "start": 62.06,
+   "end": 62.46,
+   "scene": "future"
+  },
+  {
+   "word": "into",
+   "start": 62.54,
+   "end": 62.78,
+   "scene": "future"
+  },
+  {
+   "word": "a",
+   "start": 62.82,
+   "end": 62.86,
+   "scene": "future"
+  },
+  {
+   "word": "new",
+   "start": 63.02,
+   "end": 63.1,
+   "scene": "future"
+  },
+  {
+   "word": "supercontinent:",
+   "start": 63.26,
+   "end": 64.46,
+   "scene": "future"
+  },
+  {
+   "word": "Pangea",
+   "start": 64.5,
+   "end": 65.1,
+   "scene": "future"
+  },
+  {
+   "word": "Ultima.",
+   "start": 65.26,
+   "end": 66.06,
+   "scene": "future"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -3,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 2.98,
+   "gain_db": -10,
+   "scene": "hook",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "paper_slide",
+   "t": 4.7,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 5.9,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 7.94,
+   "gain_db": -4.0,
+   "scene": "pangea",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 8.06,
+   "gain_db": -6,
+   "scene": "pangea",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "earth_rumble",
+   "t": 11.66,
+   "gain_db": -8,
+   "scene": "pangea",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 13.66,
+   "gain_db": -10,
+   "scene": "pangea",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 17.78,
+   "gain_db": -4.0,
+   "scene": "heat",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 19.34,
+   "gain_db": -6.0,
+   "scene": "heat",
+   "source": "Label"
+  },
+  {
+   "name": "earth_rumble",
+   "t": 25.42,
+   "gain_db": -10.0,
+   "scene": "heat",
+   "source": "MantleSection.bulge"
+  },
+  {
+   "name": "earth_rumble",
+   "t": 26.06,
+   "gain_db": -6.0,
+   "scene": "heat",
+   "source": "MantleSection.crack"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 28.66,
+   "gain_db": -4.0,
+   "scene": "atlantic",
+   "source": "transition"
+  },
+  {
+   "name": "earth_rumble",
+   "t": 29.74,
+   "gain_db": -5,
+   "scene": "atlantic",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 36.18,
+   "gain_db": -10,
+   "scene": "atlantic",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 36.98,
+   "gain_db": -4.0,
+   "scene": "gondwana",
+   "source": "transition"
+  },
+  {
+   "name": "earth_rumble",
+   "t": 37.82,
+   "gain_db": -7,
+   "scene": "gondwana",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 41.58,
+   "gain_db": -6,
+   "scene": "gondwana",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "earth_rumble",
+   "t": 45.18,
+   "gain_db": -3,
+   "scene": "gondwana",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 48.1,
+   "gain_db": -4.0,
+   "scene": "today",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 51.02,
+   "gain_db": -6.0,
+   "scene": "today",
+   "source": "StatBadge"
+  },
+  {
+   "name": "earth_rumble",
+   "t": 56.54,
+   "gain_db": -6,
+   "scene": "today",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 57.86,
+   "gain_db": -4.0,
+   "scene": "future",
+   "source": "transition"
+  },
+  {
+   "name": "earth_rumble",
+   "t": 61.42,
+   "gain_db": -4,
+   "scene": "future",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 65.26,
+   "gain_db": -8,
+   "scene": "future",
+   "source": "scene.sfx"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.4,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

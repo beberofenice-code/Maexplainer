@@ -371,6 +371,13 @@ def build_geo(sb, paths):
         elif src == "nominatim":
             geom = nominatim_geometry(spec, raw_dir)
             used = "nominatim" if geom else None
+        elif src == "file":
+            # project-relative GeoJSON (e.g. pre-dissolved plates): pick properties.id == file_id (default: spec id)
+            fc = json.loads((paths["root"] / spec["path"]).read_text(encoding="utf-8"))
+            want = spec.get("file_id", spec["id"])
+            hit = next((x for x in fc.get("features", []) if (x.get("properties") or {}).get("id") == want), None)
+            if hit:
+                geom, used = hit["geometry"], f"file:{spec['path']}"
         elif src == "inline":
             geom, used = {"type": spec.get("type", "Polygon"), "coordinates": spec["coordinates"]}, "inline"
         if not geom and spec.get("fallback_coordinates"):
