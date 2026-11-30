@@ -1,0 +1,1000 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "no-capital-countries",
+    "title": "Countries With No Capital City 😱 They’re Not City-States 🤯",
+    "story_style": "modern-geography",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 16,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.5,
+      "similarity_boost": 0.8,
+      "style": 0.3,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%",
+      "elevenlabs_voice_id": "xjSY1jlib9TWNUuScrNW"
+    },
+    "music": {
+      "enabled": false,
+      "bpm": 112,
+      "bed_db": -25,
+      "duck_db": -9
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 78
+    },
+    "colors": {
+      "priority": [
+        "switzerland",
+        "japan",
+        "nauru",
+        "new_zealand"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "CHE",
+      "FRA",
+      "DEU",
+      "ITA",
+      "AUT",
+      "LIE",
+      "MCO",
+      "VAT",
+      "SMR",
+      "ESP",
+      "AND",
+      "SVN",
+      "HRV",
+      "BEL",
+      "LUX",
+      "NLD",
+      "CZE",
+      "JPN",
+      "KOR",
+      "PRK",
+      "CHN",
+      "RUS",
+      "NRU",
+      "KIR",
+      "MHL",
+      "FSM",
+      "SLB",
+      "PNG",
+      "TUV",
+      "TKL",
+      "WSM",
+      "NZL",
+      "AUS"
+    ],
+    "context_simplify_deg": 0.004,
+    "features": [
+      {
+        "id": "switzerland",
+        "source": "natural_earth",
+        "adm0_a3": "CHE"
+      },
+      {
+        "id": "japan",
+        "source": "natural_earth",
+        "adm0_a3": "JPN"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "Every country has a capital city, right? Nope! A few real countries have no official capital at all. And no, they're not tiny city-states like Monaco or the Vatican.",
+      "tail_s": 0.3,
+      "transition_sfx": null,
+      "show_context_borders": true,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            9.0,
+            46.2
+          ],
+          "zoom": 3.9,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Nope",
+          "center": [
+            9.5,
+            45.0
+          ],
+          "zoom": 4.7,
+          "pitch": 18,
+          "bearing": -3,
+          "easing": "easeOutQuart"
+        },
+        {
+          "at_word": "Monaco",
+          "center": [
+            10.0,
+            43.4
+          ],
+          "zoom": 5.6,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 14.0,
+          "center": [
+            10.1,
+            43.2
+          ],
+          "zoom": 5.75,
+          "pitch": 24,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "Countries With",
+          "text": "No Capital City",
+          "y_pct": 14,
+          "size": 76,
+          "until_word": "city-states"
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            8.2,
+            46.8
+          ],
+          "count": 5,
+          "radius": 120,
+          "size": 70,
+          "at_word": "Nope",
+          "until_word": "city-states"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Not City-States",
+          "label": "where country = city",
+          "size": 62,
+          "at_word": "city-states"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            7.4246,
+            43.7384
+          ],
+          "label": "Monaco",
+          "size": 0.85,
+          "label_size": 44,
+          "label_dx": -150,
+          "at_word": "Monaco"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            12.4534,
+            41.9029
+          ],
+          "label": "Vatican",
+          "size": 0.85,
+          "label_size": 44,
+          "at_word": "Vatican"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.0,
+          "gain_db": -2
+        }
+      ]
+    },
+    {
+      "id": "switzerland",
+      "mode": "dark_cutaway",
+      "narration": "Take Switzerland. Its constitution never names a capital. Bern isn't legally the capital, it's officially just the federal city, picked in eighteen forty-eight as a compromise.",
+      "tail_s": 0.3,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            8.2,
+            46.75
+          ],
+          "zoom": 6.7,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Bern",
+          "center": [
+            7.9,
+            46.85
+          ],
+          "zoom": 7.25,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 14.0,
+          "center": [
+            8.0,
+            46.85
+          ],
+          "zoom": 7.3,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "switzerland",
+          "style": "hatch",
+          "at_word": "Switzerland",
+          "lift": 14
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "SWITZERLAND",
+          "size": 66,
+          "at_word": "Switzerland",
+          "until_word": "constitution",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Capital: none",
+          "label": "Swiss Federal Constitution",
+          "size": 62,
+          "at_word": "constitution",
+          "until_word": "federal"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            7.444,
+            46.9466
+          ],
+          "label": "Bern",
+          "size": 0.9,
+          "label_size": 48,
+          "at_word": "Bern"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "\"Federal City\"",
+          "label": "Bundesstadt · not \"capital\"",
+          "size": 62,
+          "at_word": "federal",
+          "until_word": "eighteen"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "1848",
+          "label": "compromise pick",
+          "size": 70,
+          "at_word": "eighteen"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            8.5417,
+            47.3769
+          ],
+          "label": "Zürich",
+          "size": 0.7,
+          "label_size": 38,
+          "color": "#9AA6B2",
+          "at_word": "compromise",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            8.3093,
+            47.0502
+          ],
+          "label": "Lucerne",
+          "size": 0.7,
+          "label_size": 38,
+          "label_dy": 150,
+          "color": "#9AA6B2",
+          "at_word": "compromise",
+          "offset": 0.15
+        }
+      ]
+    },
+    {
+      "id": "courts",
+      "mode": "satellite",
+      "narration": "And power is spread out on purpose. The supreme court sits in Lausanne, the criminal court in Bellinzona, and the administrative court in Saint Gallen.",
+      "tail_s": 0.3,
+      "show_context_borders": true,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            8.1,
+            46.8
+          ],
+          "zoom": 7.0,
+          "pitch": 10,
+          "bearing": 0
+        },
+        {
+          "t": 12.0,
+          "center": [
+            8.15,
+            46.78
+          ],
+          "zoom": 7.2,
+          "pitch": 18,
+          "bearing": -3,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "switzerland",
+          "style": "tint",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at": [
+            7.444,
+            46.9466
+          ],
+          "label": "Bern",
+          "size": 0.8,
+          "label_size": 42,
+          "t": 0,
+          "sfx": null
+        },
+        {
+          "type": "Counter",
+          "label": "courts outside Bern",
+          "y_pct": 14,
+          "at_word": "supreme",
+          "steps": [
+            {
+              "at_word": "Lausanne",
+              "value": 1
+            },
+            {
+              "at_word": "Bellinzona",
+              "value": 2
+            },
+            {
+              "at_word": "Gallen",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            7.444,
+            46.9466
+          ],
+          "to": [
+            6.644,
+            46.518
+          ],
+          "height": 0.3,
+          "draw_s": 0.7,
+          "color": "highlight",
+          "at_word": "Lausanne",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            6.644,
+            46.518
+          ],
+          "label": "Lausanne",
+          "size": 0.8,
+          "label_size": 40,
+          "at_word": "Lausanne"
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            7.444,
+            46.9466
+          ],
+          "to": [
+            9.023,
+            46.195
+          ],
+          "height": 0.3,
+          "draw_s": 0.7,
+          "color": "highlight",
+          "at_word": "Bellinzona",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            9.023,
+            46.195
+          ],
+          "label": "Bellinzona",
+          "size": 0.8,
+          "label_size": 40,
+          "at_word": "Bellinzona"
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            7.444,
+            46.9466
+          ],
+          "to": [
+            9.3767,
+            47.4245
+          ],
+          "height": 0.3,
+          "side": -1,
+          "draw_s": 0.7,
+          "color": "highlight",
+          "at_word": "Saint",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            9.3767,
+            47.4245
+          ],
+          "label": "St. Gallen",
+          "size": 0.8,
+          "label_size": 40,
+          "at_word": "Gallen"
+        }
+      ]
+    },
+    {
+      "id": "nauru",
+      "mode": "satellite",
+      "narration": "Now fly to the Pacific. Nauru, an island of just twenty-one square kilometers and the world's smallest republic, has no official capital either.",
+      "tail_s": 0.3,
+      "show_context_borders": false,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            162.0,
+            -4.0
+          ],
+          "zoom": 3.6,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Nauru",
+          "center": [
+            166.93,
+            -0.53
+          ],
+          "zoom": 12.9,
+          "pitch": 16,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 14.0,
+          "center": [
+            166.93,
+            -0.53
+          ],
+          "zoom": 13.1,
+          "pitch": 22,
+          "bearing": -4,
+          "easing": "linear"
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at": [
+            166.931,
+            -0.522
+          ],
+          "label": "Nauru",
+          "size": 0.9,
+          "label_size": 50,
+          "at_word": "Pacific",
+          "until_word": "twenty"
+        },
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "NAURU",
+          "size": 70,
+          "at_word": "island",
+          "until_word": "twenty",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "value": 21,
+          "suffix": " km²",
+          "label": "whole country",
+          "size": 66,
+          "at_word": "twenty",
+          "until_word": "smallest"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Smallest Republic",
+          "label": "on Earth",
+          "size": 60,
+          "at_word": "smallest",
+          "until_word": "official"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Capital: none",
+          "label": "no official capital",
+          "size": 62,
+          "at_word": "official"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "at_word": "Nauru",
+          "gain_db": -4
+        }
+      ]
+    },
+    {
+      "id": "yaren",
+      "mode": "satellite",
+      "narration": "Its parliament and government offices simply sit in Yaren District, so most maps just call Yaren the capital. But no law ever made it official.",
+      "tail_s": 0.3,
+      "show_context_borders": false,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            166.925,
+            -0.535
+          ],
+          "zoom": 13.2,
+          "pitch": 18,
+          "bearing": 0
+        },
+        {
+          "at_word": "Yaren",
+          "center": [
+            166.921,
+            -0.546
+          ],
+          "zoom": 14.6,
+          "pitch": 26,
+          "bearing": -6,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "law",
+          "center": [
+            166.922,
+            -0.544
+          ],
+          "zoom": 14.2,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at": [
+            166.9185,
+            -0.5475
+          ],
+          "label": "Parliament",
+          "size": 0.85,
+          "label_size": 42,
+          "at_word": "parliament"
+        },
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "YAREN DISTRICT",
+          "size": 64,
+          "text_color": "#FFE600",
+          "at_word": "Yaren",
+          "until_word": "maps",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "\"Capital\" on maps",
+          "label": "de facto only",
+          "size": 58,
+          "at_word": "maps",
+          "until_word": "law"
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            166.923,
+            -0.543
+          ],
+          "count": 4,
+          "radius": 140,
+          "size": 66,
+          "at_word": "law"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Official? No law",
+          "label": "Nauru constitution names no capital",
+          "size": 58,
+          "at_word": "law"
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "mode": "dark_cutaway",
+      "narration": "Even Japan has a loophole. Tokyo runs everything, but no law actually names it the capital. Some in Kyoto joke the emperor is just away on a very long trip.",
+      "tail_s": 0.3,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            137.6,
+            37.0
+          ],
+          "zoom": 4.7,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Kyoto",
+          "center": [
+            137.4,
+            35.6
+          ],
+          "zoom": 5.9,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 14.0,
+          "center": [
+            137.4,
+            35.6
+          ],
+          "zoom": 6.0,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "japan",
+          "style": "hatch",
+          "at_word": "Japan",
+          "lift": 12
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "JAPAN",
+          "size": 70,
+          "at_word": "Japan",
+          "until_word": "law",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            139.7595,
+            35.6828
+          ],
+          "label": "Tokyo",
+          "size": 0.9,
+          "label_size": 46,
+          "at_word": "Tokyo"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "No Capital Law",
+          "label": "Tokyo is capital in practice",
+          "size": 62,
+          "at_word": "law",
+          "until_word": "Kyoto"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            135.768,
+            35.0116
+          ],
+          "label": "Kyoto",
+          "size": 0.85,
+          "label_size": 44,
+          "label_dx": -120,
+          "at_word": "Kyoto"
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            135.768,
+            35.0116
+          ],
+          "to": [
+            139.7595,
+            35.6828
+          ],
+          "height": 0.35,
+          "draw_s": 1.0,
+          "label": "since 1869",
+          "color": "highlight",
+          "at_word": "emperor"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "\"Just Visiting\"",
+          "label": "Kyoto's old-capital joke",
+          "size": 60,
+          "at_word": "trip"
+        }
+      ]
+    },
+    {
+      "id": "tokelau",
+      "mode": "satellite",
+      "narration": "And in Tokelau, a territory of New Zealand, the capital literally rotates between three atolls every single year. So, which one surprised you most?",
+      "tail_s": 1.2,
+      "show_context_borders": false,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -171.9,
+            -8.95
+          ],
+          "zoom": 7.3,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "rotates",
+          "center": [
+            -171.85,
+            -8.95
+          ],
+          "zoom": 7.9,
+          "pitch": 18,
+          "bearing": -3,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 14.0,
+          "center": [
+            -171.85,
+            -8.95
+          ],
+          "zoom": 8.0,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "TOKELAU (NZ)",
+          "size": 66,
+          "at_word": "Tokelau",
+          "until_word": "rotates",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -172.514,
+            -8.555
+          ],
+          "label": "Atafu",
+          "size": 0.8,
+          "label_size": 42,
+          "at_word": "three"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -171.82,
+            -9.17
+          ],
+          "label": "Nukunonu",
+          "size": 0.8,
+          "label_size": 42,
+          "label_dx": 150,
+          "at_word": "three",
+          "offset": 0.2,
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -171.23,
+            -9.38
+          ],
+          "label": "Fakaofo",
+          "size": 0.8,
+          "label_size": 42,
+          "at_word": "atolls",
+          "sfx": null,
+          "label_dy": 140
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            -172.514,
+            -8.555
+          ],
+          "to": [
+            -171.82,
+            -9.17
+          ],
+          "height": 0.3,
+          "draw_s": 0.6,
+          "color": "highlight",
+          "at_word": "every"
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            -171.82,
+            -9.17
+          ],
+          "to": [
+            -171.23,
+            -9.38
+          ],
+          "height": 0.3,
+          "draw_s": 0.6,
+          "color": "highlight",
+          "at_word": "single",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            -171.23,
+            -9.38
+          ],
+          "to": [
+            -172.514,
+            -8.555
+          ],
+          "height": 0.25,
+          "side": -1,
+          "draw_s": 0.7,
+          "color": "highlight",
+          "at_word": "year",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Rotating Capital",
+          "label": "moves every year",
+          "size": 62,
+          "at_word": "rotates",
+          "until_word": "surprised"
+        },
+        {
+          "type": "HookTitle",
+          "accent": "Capital City?",
+          "text": "Optional.",
+          "y_pct": 15,
+          "size": 76,
+          "at_word": "surprised"
+        }
+      ]
+    }
+  ]
+}

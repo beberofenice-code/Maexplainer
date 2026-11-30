@@ -1,0 +1,912 @@
+[
+ {
+  "word": "Every",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "country",
+  "start": 0.4,
+  "end": 0.72
+ },
+ {
+  "word": "has",
+  "start": 0.8,
+  "end": 0.88
+ },
+ {
+  "word": "a",
+  "start": 0.96,
+  "end": 1.04
+ },
+ {
+  "word": "capital",
+  "start": 1.24,
+  "end": 1.44
+ },
+ {
+  "word": "city,",
+  "start": 1.52,
+  "end": 2.0
+ },
+ {
+  "word": "right?",
+  "start": 2.08,
+  "end": 2.8
+ },
+ {
+  "word": "Nope!",
+  "start": 2.96,
+  "end": 3.6
+ },
+ {
+  "word": "A",
+  "start": 3.68,
+  "end": 3.76
+ },
+ {
+  "word": "few",
+  "start": 3.84,
+  "end": 4.0
+ },
+ {
+  "word": "real",
+  "start": 4.16,
+  "end": 4.4
+ },
+ {
+  "word": "countries",
+  "start": 4.48,
+  "end": 4.96
+ },
+ {
+  "word": "have",
+  "start": 5.04,
+  "end": 5.28
+ },
+ {
+  "word": "no",
+  "start": 5.36,
+  "end": 5.44
+ },
+ {
+  "word": "official",
+  "start": 5.64,
+  "end": 5.84
+ },
+ {
+  "word": "capital",
+  "start": 5.92,
+  "end": 6.32
+ },
+ {
+  "word": "at",
+  "start": 6.4,
+  "end": 6.48
+ },
+ {
+  "word": "all.",
+  "start": 6.56,
+  "end": 7.2
+ },
+ {
+  "word": "And",
+  "start": 7.28,
+  "end": 7.36
+ },
+ {
+  "word": "no,",
+  "start": 7.44,
+  "end": 7.76
+ },
+ {
+  "word": "they're",
+  "start": 7.8,
+  "end": 7.92
+ },
+ {
+  "word": "not",
+  "start": 8.0,
+  "end": 8.24
+ },
+ {
+  "word": "tiny",
+  "start": 8.4,
+  "end": 8.56
+ },
+ {
+  "word": "city-states",
+  "start": 8.72,
+  "end": 9.28
+ },
+ {
+  "word": "like",
+  "start": 9.36,
+  "end": 9.44
+ },
+ {
+  "word": "Monaco",
+  "start": 9.52,
+  "end": 10.0
+ },
+ {
+  "word": "or",
+  "start": 10.08,
+  "end": 10.16
+ },
+ {
+  "word": "the",
+  "start": 10.2,
+  "end": 10.24
+ },
+ {
+  "word": "Vatican.",
+  "start": 10.32,
+  "end": 11.28
+ },
+ {
+  "word": "Take",
+  "start": 11.4,
+  "end": 11.52
+ },
+ {
+  "word": "Switzerland.",
+  "start": 11.6,
+  "end": 12.48
+ },
+ {
+  "word": "Its",
+  "start": 12.6,
+  "end": 12.72
+ },
+ {
+  "word": "constitution",
+  "start": 13.12,
+  "end": 13.52
+ },
+ {
+  "word": "never",
+  "start": 13.68,
+  "end": 14.0
+ },
+ {
+  "word": "names",
+  "start": 14.12,
+  "end": 14.24
+ },
+ {
+  "word": "a",
+  "start": 14.32,
+  "end": 14.4
+ },
+ {
+  "word": "capital.",
+  "start": 14.64,
+  "end": 15.28
+ },
+ {
+  "word": "Bern",
+  "start": 15.36,
+  "end": 15.68
+ },
+ {
+  "word": "isn't",
+  "start": 15.76,
+  "end": 16.08
+ },
+ {
+  "word": "legally",
+  "start": 16.16,
+  "end": 16.48
+ },
+ {
+  "word": "the",
+  "start": 16.52,
+  "end": 16.56
+ },
+ {
+  "word": "capital,",
+  "start": 16.64,
+  "end": 17.28
+ },
+ {
+  "word": "it's",
+  "start": 17.36,
+  "end": 17.6
+ },
+ {
+  "word": "officially",
+  "start": 17.76,
+  "end": 18.08
+ },
+ {
+  "word": "just",
+  "start": 18.16,
+  "end": 18.32
+ },
+ {
+  "word": "the",
+  "start": 18.4,
+  "end": 18.48
+ },
+ {
+  "word": "federal",
+  "start": 18.56,
+  "end": 18.8
+ },
+ {
+  "word": "city,",
+  "start": 18.96,
+  "end": 19.52
+ },
+ {
+  "word": "picked",
+  "start": 19.64,
+  "end": 19.76
+ },
+ {
+  "word": "in",
+  "start": 19.84,
+  "end": 19.92
+ },
+ {
+  "word": "eighteen",
+  "start": 20.04,
+  "end": 20.24
+ },
+ {
+  "word": "forty-eight",
+  "start": 20.4,
+  "end": 20.88
+ },
+ {
+  "word": "as",
+  "start": 20.96,
+  "end": 21.04
+ },
+ {
+  "word": "a",
+  "start": 21.08,
+  "end": 21.12
+ },
+ {
+  "word": "compromise.",
+  "start": 21.2,
+  "end": 22.24
+ },
+ {
+  "word": "And",
+  "start": 22.32,
+  "end": 22.4
+ },
+ {
+  "word": "power",
+  "start": 22.6,
+  "end": 22.8
+ },
+ {
+  "word": "is",
+  "start": 22.88,
+  "end": 22.96
+ },
+ {
+  "word": "spread",
+  "start": 23.04,
+  "end": 23.28
+ },
+ {
+  "word": "out",
+  "start": 23.36,
+  "end": 23.52
+ },
+ {
+  "word": "on",
+  "start": 23.6,
+  "end": 23.76
+ },
+ {
+  "word": "purpose.",
+  "start": 24.2,
+  "end": 24.667
+ },
+ {
+  "word": "The",
+  "start": 24.693,
+  "end": 24.72
+ },
+ {
+  "word": "supreme",
+  "start": 24.8,
+  "end": 25.2
+ },
+ {
+  "word": "court",
+  "start": 25.36,
+  "end": 25.52
+ },
+ {
+  "word": "sits",
+  "start": 25.56,
+  "end": 25.76
+ },
+ {
+  "word": "in",
+  "start": 25.8,
+  "end": 25.84
+ },
+ {
+  "word": "Lausanne,",
+  "start": 25.92,
+  "end": 26.64
+ },
+ {
+  "word": "the",
+  "start": 26.72,
+  "end": 26.8
+ },
+ {
+  "word": "criminal",
+  "start": 27.0,
+  "end": 27.2
+ },
+ {
+  "word": "court",
+  "start": 27.32,
+  "end": 27.44
+ },
+ {
+  "word": "in",
+  "start": 27.52,
+  "end": 27.6
+ },
+ {
+  "word": "Bellinzona,",
+  "start": 27.68,
+  "end": 28.56
+ },
+ {
+  "word": "and",
+  "start": 28.6,
+  "end": 28.64
+ },
+ {
+  "word": "the",
+  "start": 28.72,
+  "end": 28.88
+ },
+ {
+  "word": "administrative",
+  "start": 29.04,
+  "end": 29.36
+ },
+ {
+  "word": "court",
+  "start": 29.44,
+  "end": 29.76
+ },
+ {
+  "word": "in",
+  "start": 29.8,
+  "end": 29.84
+ },
+ {
+  "word": "Saint",
+  "start": 29.92,
+  "end": 30.08
+ },
+ {
+  "word": "Gallen.",
+  "start": 30.16,
+  "end": 31.2
+ },
+ {
+  "word": "Now",
+  "start": 31.32,
+  "end": 31.44
+ },
+ {
+  "word": "fly",
+  "start": 31.52,
+  "end": 31.68
+ },
+ {
+  "word": "to",
+  "start": 31.76,
+  "end": 31.84
+ },
+ {
+  "word": "the",
+  "start": 31.92,
+  "end": 32.0
+ },
+ {
+  "word": "Pacific.",
+  "start": 32.28,
+  "end": 32.96
+ },
+ {
+  "word": "Nauru,",
+  "start": 33.0,
+  "end": 33.68
+ },
+ {
+  "word": "an",
+  "start": 33.72,
+  "end": 33.76
+ },
+ {
+  "word": "island",
+  "start": 33.84,
+  "end": 34.08
+ },
+ {
+  "word": "of",
+  "start": 34.16,
+  "end": 34.24
+ },
+ {
+  "word": "just",
+  "start": 34.32,
+  "end": 34.48
+ },
+ {
+  "word": "twenty-one",
+  "start": 34.56,
+  "end": 35.04
+ },
+ {
+  "word": "square",
+  "start": 35.12,
+  "end": 35.36
+ },
+ {
+  "word": "kilometers",
+  "start": 35.44,
+  "end": 36.08
+ },
+ {
+  "word": "and",
+  "start": 36.12,
+  "end": 36.16
+ },
+ {
+  "word": "the",
+  "start": 36.24,
+  "end": 36.28
+ },
+ {
+  "word": "world's",
+  "start": 36.32,
+  "end": 36.64
+ },
+ {
+  "word": "smallest",
+  "start": 36.72,
+  "end": 37.12
+ },
+ {
+  "word": "republic,",
+  "start": 37.2,
+  "end": 37.92
+ },
+ {
+  "word": "has",
+  "start": 38.04,
+  "end": 38.16
+ },
+ {
+  "word": "no",
+  "start": 38.24,
+  "end": 38.4
+ },
+ {
+  "word": "official",
+  "start": 38.6,
+  "end": 38.8
+ },
+ {
+  "word": "capital",
+  "start": 38.88,
+  "end": 39.28
+ },
+ {
+  "word": "either.",
+  "start": 39.48,
+  "end": 40.08
+ },
+ {
+  "word": "Its",
+  "start": 40.16,
+  "end": 40.24
+ },
+ {
+  "word": "parliament",
+  "start": 40.32,
+  "end": 40.72
+ },
+ {
+  "word": "and",
+  "start": 40.76,
+  "end": 40.8
+ },
+ {
+  "word": "government",
+  "start": 40.88,
+  "end": 41.2
+ },
+ {
+  "word": "offices",
+  "start": 41.36,
+  "end": 41.84
+ },
+ {
+  "word": "simply",
+  "start": 41.92,
+  "end": 42.24
+ },
+ {
+  "word": "sit",
+  "start": 42.36,
+  "end": 42.48
+ },
+ {
+  "word": "in",
+  "start": 42.56,
+  "end": 42.64
+ },
+ {
+  "word": "Yaren",
+  "start": 42.72,
+  "end": 43.04
+ },
+ {
+  "word": "District,",
+  "start": 43.12,
+  "end": 43.76
+ },
+ {
+  "word": "so",
+  "start": 43.84,
+  "end": 44.0
+ },
+ {
+  "word": "most",
+  "start": 44.12,
+  "end": 44.24
+ },
+ {
+  "word": "maps",
+  "start": 44.32,
+  "end": 44.56
+ },
+ {
+  "word": "just",
+  "start": 44.64,
+  "end": 44.8
+ },
+ {
+  "word": "call",
+  "start": 44.92,
+  "end": 45.04
+ },
+ {
+  "word": "Yaren",
+  "start": 45.12,
+  "end": 45.44
+ },
+ {
+  "word": "the",
+  "start": 45.52,
+  "end": 45.6
+ },
+ {
+  "word": "capital.",
+  "start": 46.0,
+  "end": 46.44
+ },
+ {
+  "word": "But",
+  "start": 46.48,
+  "end": 46.56
+ },
+ {
+  "word": "no",
+  "start": 46.64,
+  "end": 46.88
+ },
+ {
+  "word": "law",
+  "start": 47.08,
+  "end": 47.28
+ },
+ {
+  "word": "ever",
+  "start": 47.36,
+  "end": 47.6
+ },
+ {
+  "word": "made",
+  "start": 47.68,
+  "end": 47.76
+ },
+ {
+  "word": "it",
+  "start": 47.8,
+  "end": 47.84
+ },
+ {
+  "word": "official.",
+  "start": 48.36,
+  "end": 48.92
+ },
+ {
+  "word": "Even",
+  "start": 48.96,
+  "end": 49.2
+ },
+ {
+  "word": "Japan",
+  "start": 49.48,
+  "end": 49.76
+ },
+ {
+  "word": "has",
+  "start": 49.84,
+  "end": 49.92
+ },
+ {
+  "word": "a",
+  "start": 50.0,
+  "end": 50.027
+ },
+ {
+  "word": "loophole.",
+  "start": 50.053,
+  "end": 50.907
+ },
+ {
+  "word": "Tokyo",
+  "start": 51.013,
+  "end": 51.36
+ },
+ {
+  "word": "runs",
+  "start": 51.44,
+  "end": 51.76
+ },
+ {
+  "word": "everything,",
+  "start": 51.84,
+  "end": 52.613
+ },
+ {
+  "word": "but",
+  "start": 52.667,
+  "end": 52.72
+ },
+ {
+  "word": "no",
+  "start": 52.8,
+  "end": 52.96
+ },
+ {
+  "word": "law",
+  "start": 53.04,
+  "end": 53.28
+ },
+ {
+  "word": "actually",
+  "start": 53.36,
+  "end": 53.76
+ },
+ {
+  "word": "names",
+  "start": 53.84,
+  "end": 54.08
+ },
+ {
+  "word": "it",
+  "start": 54.16,
+  "end": 54.24
+ },
+ {
+  "word": "the",
+  "start": 54.28,
+  "end": 54.32
+ },
+ {
+  "word": "capital.",
+  "start": 54.4,
+  "end": 55.28
+ },
+ {
+  "word": "Some",
+  "start": 55.36,
+  "end": 55.44
+ },
+ {
+  "word": "in",
+  "start": 55.52,
+  "end": 55.6
+ },
+ {
+  "word": "Kyoto",
+  "start": 55.68,
+  "end": 56.08
+ },
+ {
+  "word": "joke",
+  "start": 56.16,
+  "end": 56.4
+ },
+ {
+  "word": "the",
+  "start": 56.48,
+  "end": 56.56
+ },
+ {
+  "word": "emperor",
+  "start": 56.64,
+  "end": 56.96
+ },
+ {
+  "word": "is",
+  "start": 57.04,
+  "end": 57.2
+ },
+ {
+  "word": "just",
+  "start": 57.28,
+  "end": 57.44
+ },
+ {
+  "word": "away",
+  "start": 57.52,
+  "end": 57.76
+ },
+ {
+  "word": "on",
+  "start": 57.84,
+  "end": 57.92
+ },
+ {
+  "word": "a",
+  "start": 58.16,
+  "end": 58.267
+ },
+ {
+  "word": "very",
+  "start": 58.373,
+  "end": 58.48
+ },
+ {
+  "word": "long",
+  "start": 58.56,
+  "end": 58.8
+ },
+ {
+  "word": "trip.",
+  "start": 59.24,
+  "end": 59.72
+ },
+ {
+  "word": "And",
+  "start": 59.76,
+  "end": 59.84
+ },
+ {
+  "word": "in",
+  "start": 59.92,
+  "end": 60.0
+ },
+ {
+  "word": "Tokelau,",
+  "start": 60.12,
+  "end": 60.72
+ },
+ {
+  "word": "a",
+  "start": 60.76,
+  "end": 60.8
+ },
+ {
+  "word": "territory",
+  "start": 60.88,
+  "end": 61.36
+ },
+ {
+  "word": "of",
+  "start": 61.44,
+  "end": 61.52
+ },
+ {
+  "word": "New",
+  "start": 61.6,
+  "end": 61.68
+ },
+ {
+  "word": "Zealand,",
+  "start": 61.72,
+  "end": 62.36
+ },
+ {
+  "word": "the",
+  "start": 62.4,
+  "end": 62.48
+ },
+ {
+  "word": "capital",
+  "start": 62.76,
+  "end": 63.04
+ },
+ {
+  "word": "literally",
+  "start": 63.16,
+  "end": 63.6
+ },
+ {
+  "word": "rotates",
+  "start": 63.68,
+  "end": 64.16
+ },
+ {
+  "word": "between",
+  "start": 64.24,
+  "end": 64.64
+ },
+ {
+  "word": "three",
+  "start": 64.76,
+  "end": 64.88
+ },
+ {
+  "word": "atolls",
+  "start": 64.96,
+  "end": 65.52
+ },
+ {
+  "word": "every",
+  "start": 65.6,
+  "end": 66.0
+ },
+ {
+  "word": "single",
+  "start": 66.16,
+  "end": 66.32
+ },
+ {
+  "word": "year.",
+  "start": 66.4,
+  "end": 67.24
+ },
+ {
+  "word": "So,",
+  "start": 67.28,
+  "end": 67.8
+ },
+ {
+  "word": "which",
+  "start": 67.84,
+  "end": 68.0
+ },
+ {
+  "word": "one",
+  "start": 68.08,
+  "end": 68.16
+ },
+ {
+  "word": "surprised",
+  "start": 68.24,
+  "end": 68.56
+ },
+ {
+  "word": "you",
+  "start": 68.64,
+  "end": 68.72
+ },
+ {
+  "word": "most?",
+  "start": 68.92,
+  "end": 69.44
+ }
+]

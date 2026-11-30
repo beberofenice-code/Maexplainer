@@ -1,0 +1,1414 @@
+{
+ "fps": 30,
+ "total_s": 70.709,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 11.58,
+   "vo_start": 0.3,
+   "vo_end": 11.58
+  },
+  {
+   "id": "switzerland",
+   "start": 11.58,
+   "end": 22.5,
+   "vo_start": 11.7,
+   "vo_end": 22.54
+  },
+  {
+   "id": "courts",
+   "start": 22.5,
+   "end": 31.5,
+   "vo_start": 22.62,
+   "vo_end": 31.5
+  },
+  {
+   "id": "nauru",
+   "start": 31.5,
+   "end": 40.34,
+   "vo_start": 31.62,
+   "vo_end": 40.38
+  },
+  {
+   "id": "yaren",
+   "start": 40.34,
+   "end": 49.14,
+   "vo_start": 40.46,
+   "vo_end": 49.22
+  },
+  {
+   "id": "japan",
+   "start": 49.14,
+   "end": 59.94,
+   "vo_start": 49.26,
+   "vo_end": 60.02
+  },
+  {
+   "id": "tokelau",
+   "start": 59.94,
+   "end": 70.709,
+   "vo_start": 60.06,
+   "vo_end": 69.74
+  }
+ ],
+ "words": [
+  {
+   "word": "Every",
+   "start": 0.3,
+   "end": 0.62,
+   "scene": "hook"
+  },
+  {
+   "word": "country",
+   "start": 0.7,
+   "end": 1.02,
+   "scene": "hook"
+  },
+  {
+   "word": "has",
+   "start": 1.1,
+   "end": 1.18,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 1.26,
+   "end": 1.34,
+   "scene": "hook"
+  },
+  {
+   "word": "capital",
+   "start": 1.54,
+   "end": 1.74,
+   "scene": "hook"
+  },
+  {
+   "word": "city,",
+   "start": 1.82,
+   "end": 2.3,
+   "scene": "hook"
+  },
+  {
+   "word": "right?",
+   "start": 2.38,
+   "end": 3.1,
+   "scene": "hook"
+  },
+  {
+   "word": "Nope!",
+   "start": 3.26,
+   "end": 3.9,
+   "scene": "hook"
+  },
+  {
+   "word": "A",
+   "start": 3.98,
+   "end": 4.06,
+   "scene": "hook"
+  },
+  {
+   "word": "few",
+   "start": 4.14,
+   "end": 4.3,
+   "scene": "hook"
+  },
+  {
+   "word": "real",
+   "start": 4.46,
+   "end": 4.7,
+   "scene": "hook"
+  },
+  {
+   "word": "countries",
+   "start": 4.78,
+   "end": 5.26,
+   "scene": "hook"
+  },
+  {
+   "word": "have",
+   "start": 5.34,
+   "end": 5.58,
+   "scene": "hook"
+  },
+  {
+   "word": "no",
+   "start": 5.66,
+   "end": 5.74,
+   "scene": "hook"
+  },
+  {
+   "word": "official",
+   "start": 5.94,
+   "end": 6.14,
+   "scene": "hook"
+  },
+  {
+   "word": "capital",
+   "start": 6.22,
+   "end": 6.62,
+   "scene": "hook"
+  },
+  {
+   "word": "at",
+   "start": 6.7,
+   "end": 6.78,
+   "scene": "hook"
+  },
+  {
+   "word": "all.",
+   "start": 6.86,
+   "end": 7.5,
+   "scene": "hook"
+  },
+  {
+   "word": "And",
+   "start": 7.58,
+   "end": 7.66,
+   "scene": "hook"
+  },
+  {
+   "word": "no,",
+   "start": 7.74,
+   "end": 8.06,
+   "scene": "hook"
+  },
+  {
+   "word": "they're",
+   "start": 8.1,
+   "end": 8.22,
+   "scene": "hook"
+  },
+  {
+   "word": "not",
+   "start": 8.3,
+   "end": 8.54,
+   "scene": "hook"
+  },
+  {
+   "word": "tiny",
+   "start": 8.7,
+   "end": 8.86,
+   "scene": "hook"
+  },
+  {
+   "word": "city-states",
+   "start": 9.02,
+   "end": 9.58,
+   "scene": "hook"
+  },
+  {
+   "word": "like",
+   "start": 9.66,
+   "end": 9.74,
+   "scene": "hook"
+  },
+  {
+   "word": "Monaco",
+   "start": 9.82,
+   "end": 10.3,
+   "scene": "hook"
+  },
+  {
+   "word": "or",
+   "start": 10.38,
+   "end": 10.46,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 10.5,
+   "end": 10.54,
+   "scene": "hook"
+  },
+  {
+   "word": "Vatican.",
+   "start": 10.62,
+   "end": 11.58,
+   "scene": "hook"
+  },
+  {
+   "word": "Take",
+   "start": 11.7,
+   "end": 11.82,
+   "scene": "switzerland"
+  },
+  {
+   "word": "Switzerland.",
+   "start": 11.9,
+   "end": 12.78,
+   "scene": "switzerland"
+  },
+  {
+   "word": "Its",
+   "start": 12.9,
+   "end": 13.02,
+   "scene": "switzerland"
+  },
+  {
+   "word": "constitution",
+   "start": 13.42,
+   "end": 13.82,
+   "scene": "switzerland"
+  },
+  {
+   "word": "never",
+   "start": 13.98,
+   "end": 14.3,
+   "scene": "switzerland"
+  },
+  {
+   "word": "names",
+   "start": 14.42,
+   "end": 14.54,
+   "scene": "switzerland"
+  },
+  {
+   "word": "a",
+   "start": 14.62,
+   "end": 14.7,
+   "scene": "switzerland"
+  },
+  {
+   "word": "capital.",
+   "start": 14.94,
+   "end": 15.58,
+   "scene": "switzerland"
+  },
+  {
+   "word": "Bern",
+   "start": 15.66,
+   "end": 15.98,
+   "scene": "switzerland"
+  },
+  {
+   "word": "isn't",
+   "start": 16.06,
+   "end": 16.38,
+   "scene": "switzerland"
+  },
+  {
+   "word": "legally",
+   "start": 16.46,
+   "end": 16.78,
+   "scene": "switzerland"
+  },
+  {
+   "word": "the",
+   "start": 16.82,
+   "end": 16.86,
+   "scene": "switzerland"
+  },
+  {
+   "word": "capital,",
+   "start": 16.94,
+   "end": 17.58,
+   "scene": "switzerland"
+  },
+  {
+   "word": "it's",
+   "start": 17.66,
+   "end": 17.9,
+   "scene": "switzerland"
+  },
+  {
+   "word": "officially",
+   "start": 18.06,
+   "end": 18.38,
+   "scene": "switzerland"
+  },
+  {
+   "word": "just",
+   "start": 18.46,
+   "end": 18.62,
+   "scene": "switzerland"
+  },
+  {
+   "word": "the",
+   "start": 18.7,
+   "end": 18.78,
+   "scene": "switzerland"
+  },
+  {
+   "word": "federal",
+   "start": 18.86,
+   "end": 19.1,
+   "scene": "switzerland"
+  },
+  {
+   "word": "city,",
+   "start": 19.26,
+   "end": 19.82,
+   "scene": "switzerland"
+  },
+  {
+   "word": "picked",
+   "start": 19.94,
+   "end": 20.06,
+   "scene": "switzerland"
+  },
+  {
+   "word": "in",
+   "start": 20.14,
+   "end": 20.22,
+   "scene": "switzerland"
+  },
+  {
+   "word": "eighteen",
+   "start": 20.34,
+   "end": 20.54,
+   "scene": "switzerland"
+  },
+  {
+   "word": "forty-eight",
+   "start": 20.7,
+   "end": 21.18,
+   "scene": "switzerland"
+  },
+  {
+   "word": "as",
+   "start": 21.26,
+   "end": 21.34,
+   "scene": "switzerland"
+  },
+  {
+   "word": "a",
+   "start": 21.38,
+   "end": 21.42,
+   "scene": "switzerland"
+  },
+  {
+   "word": "compromise.",
+   "start": 21.5,
+   "end": 22.54,
+   "scene": "switzerland"
+  },
+  {
+   "word": "And",
+   "start": 22.62,
+   "end": 22.7,
+   "scene": "courts"
+  },
+  {
+   "word": "power",
+   "start": 22.9,
+   "end": 23.1,
+   "scene": "courts"
+  },
+  {
+   "word": "is",
+   "start": 23.18,
+   "end": 23.26,
+   "scene": "courts"
+  },
+  {
+   "word": "spread",
+   "start": 23.34,
+   "end": 23.58,
+   "scene": "courts"
+  },
+  {
+   "word": "out",
+   "start": 23.66,
+   "end": 23.82,
+   "scene": "courts"
+  },
+  {
+   "word": "on",
+   "start": 23.9,
+   "end": 24.06,
+   "scene": "courts"
+  },
+  {
+   "word": "purpose.",
+   "start": 24.5,
+   "end": 24.967,
+   "scene": "courts"
+  },
+  {
+   "word": "The",
+   "start": 24.993,
+   "end": 25.02,
+   "scene": "courts"
+  },
+  {
+   "word": "supreme",
+   "start": 25.1,
+   "end": 25.5,
+   "scene": "courts"
+  },
+  {
+   "word": "court",
+   "start": 25.66,
+   "end": 25.82,
+   "scene": "courts"
+  },
+  {
+   "word": "sits",
+   "start": 25.86,
+   "end": 26.06,
+   "scene": "courts"
+  },
+  {
+   "word": "in",
+   "start": 26.1,
+   "end": 26.14,
+   "scene": "courts"
+  },
+  {
+   "word": "Lausanne,",
+   "start": 26.22,
+   "end": 26.94,
+   "scene": "courts"
+  },
+  {
+   "word": "the",
+   "start": 27.02,
+   "end": 27.1,
+   "scene": "courts"
+  },
+  {
+   "word": "criminal",
+   "start": 27.3,
+   "end": 27.5,
+   "scene": "courts"
+  },
+  {
+   "word": "court",
+   "start": 27.62,
+   "end": 27.74,
+   "scene": "courts"
+  },
+  {
+   "word": "in",
+   "start": 27.82,
+   "end": 27.9,
+   "scene": "courts"
+  },
+  {
+   "word": "Bellinzona,",
+   "start": 27.98,
+   "end": 28.86,
+   "scene": "courts"
+  },
+  {
+   "word": "and",
+   "start": 28.9,
+   "end": 28.94,
+   "scene": "courts"
+  },
+  {
+   "word": "the",
+   "start": 29.02,
+   "end": 29.18,
+   "scene": "courts"
+  },
+  {
+   "word": "administrative",
+   "start": 29.34,
+   "end": 29.66,
+   "scene": "courts"
+  },
+  {
+   "word": "court",
+   "start": 29.74,
+   "end": 30.06,
+   "scene": "courts"
+  },
+  {
+   "word": "in",
+   "start": 30.1,
+   "end": 30.14,
+   "scene": "courts"
+  },
+  {
+   "word": "Saint",
+   "start": 30.22,
+   "end": 30.38,
+   "scene": "courts"
+  },
+  {
+   "word": "Gallen.",
+   "start": 30.46,
+   "end": 31.5,
+   "scene": "courts"
+  },
+  {
+   "word": "Now",
+   "start": 31.62,
+   "end": 31.74,
+   "scene": "nauru"
+  },
+  {
+   "word": "fly",
+   "start": 31.82,
+   "end": 31.98,
+   "scene": "nauru"
+  },
+  {
+   "word": "to",
+   "start": 32.06,
+   "end": 32.14,
+   "scene": "nauru"
+  },
+  {
+   "word": "the",
+   "start": 32.22,
+   "end": 32.3,
+   "scene": "nauru"
+  },
+  {
+   "word": "Pacific.",
+   "start": 32.58,
+   "end": 33.26,
+   "scene": "nauru"
+  },
+  {
+   "word": "Nauru,",
+   "start": 33.3,
+   "end": 33.98,
+   "scene": "nauru"
+  },
+  {
+   "word": "an",
+   "start": 34.02,
+   "end": 34.06,
+   "scene": "nauru"
+  },
+  {
+   "word": "island",
+   "start": 34.14,
+   "end": 34.38,
+   "scene": "nauru"
+  },
+  {
+   "word": "of",
+   "start": 34.46,
+   "end": 34.54,
+   "scene": "nauru"
+  },
+  {
+   "word": "just",
+   "start": 34.62,
+   "end": 34.78,
+   "scene": "nauru"
+  },
+  {
+   "word": "twenty-one",
+   "start": 34.86,
+   "end": 35.34,
+   "scene": "nauru"
+  },
+  {
+   "word": "square",
+   "start": 35.42,
+   "end": 35.66,
+   "scene": "nauru"
+  },
+  {
+   "word": "kilometers",
+   "start": 35.74,
+   "end": 36.38,
+   "scene": "nauru"
+  },
+  {
+   "word": "and",
+   "start": 36.42,
+   "end": 36.46,
+   "scene": "nauru"
+  },
+  {
+   "word": "the",
+   "start": 36.54,
+   "end": 36.58,
+   "scene": "nauru"
+  },
+  {
+   "word": "world's",
+   "start": 36.62,
+   "end": 36.94,
+   "scene": "nauru"
+  },
+  {
+   "word": "smallest",
+   "start": 37.02,
+   "end": 37.42,
+   "scene": "nauru"
+  },
+  {
+   "word": "republic,",
+   "start": 37.5,
+   "end": 38.22,
+   "scene": "nauru"
+  },
+  {
+   "word": "has",
+   "start": 38.34,
+   "end": 38.46,
+   "scene": "nauru"
+  },
+  {
+   "word": "no",
+   "start": 38.54,
+   "end": 38.7,
+   "scene": "nauru"
+  },
+  {
+   "word": "official",
+   "start": 38.9,
+   "end": 39.1,
+   "scene": "nauru"
+  },
+  {
+   "word": "capital",
+   "start": 39.18,
+   "end": 39.58,
+   "scene": "nauru"
+  },
+  {
+   "word": "either.",
+   "start": 39.78,
+   "end": 40.38,
+   "scene": "nauru"
+  },
+  {
+   "word": "Its",
+   "start": 40.46,
+   "end": 40.54,
+   "scene": "yaren"
+  },
+  {
+   "word": "parliament",
+   "start": 40.62,
+   "end": 41.02,
+   "scene": "yaren"
+  },
+  {
+   "word": "and",
+   "start": 41.06,
+   "end": 41.1,
+   "scene": "yaren"
+  },
+  {
+   "word": "government",
+   "start": 41.18,
+   "end": 41.5,
+   "scene": "yaren"
+  },
+  {
+   "word": "offices",
+   "start": 41.66,
+   "end": 42.14,
+   "scene": "yaren"
+  },
+  {
+   "word": "simply",
+   "start": 42.22,
+   "end": 42.54,
+   "scene": "yaren"
+  },
+  {
+   "word": "sit",
+   "start": 42.66,
+   "end": 42.78,
+   "scene": "yaren"
+  },
+  {
+   "word": "in",
+   "start": 42.86,
+   "end": 42.94,
+   "scene": "yaren"
+  },
+  {
+   "word": "Yaren",
+   "start": 43.02,
+   "end": 43.34,
+   "scene": "yaren"
+  },
+  {
+   "word": "District,",
+   "start": 43.42,
+   "end": 44.06,
+   "scene": "yaren"
+  },
+  {
+   "word": "so",
+   "start": 44.14,
+   "end": 44.3,
+   "scene": "yaren"
+  },
+  {
+   "word": "most",
+   "start": 44.42,
+   "end": 44.54,
+   "scene": "yaren"
+  },
+  {
+   "word": "maps",
+   "start": 44.62,
+   "end": 44.86,
+   "scene": "yaren"
+  },
+  {
+   "word": "just",
+   "start": 44.94,
+   "end": 45.1,
+   "scene": "yaren"
+  },
+  {
+   "word": "call",
+   "start": 45.22,
+   "end": 45.34,
+   "scene": "yaren"
+  },
+  {
+   "word": "Yaren",
+   "start": 45.42,
+   "end": 45.74,
+   "scene": "yaren"
+  },
+  {
+   "word": "the",
+   "start": 45.82,
+   "end": 45.9,
+   "scene": "yaren"
+  },
+  {
+   "word": "capital.",
+   "start": 46.3,
+   "end": 46.74,
+   "scene": "yaren"
+  },
+  {
+   "word": "But",
+   "start": 46.78,
+   "end": 46.86,
+   "scene": "yaren"
+  },
+  {
+   "word": "no",
+   "start": 46.94,
+   "end": 47.18,
+   "scene": "yaren"
+  },
+  {
+   "word": "law",
+   "start": 47.38,
+   "end": 47.58,
+   "scene": "yaren"
+  },
+  {
+   "word": "ever",
+   "start": 47.66,
+   "end": 47.9,
+   "scene": "yaren"
+  },
+  {
+   "word": "made",
+   "start": 47.98,
+   "end": 48.06,
+   "scene": "yaren"
+  },
+  {
+   "word": "it",
+   "start": 48.1,
+   "end": 48.14,
+   "scene": "yaren"
+  },
+  {
+   "word": "official.",
+   "start": 48.66,
+   "end": 49.22,
+   "scene": "yaren"
+  },
+  {
+   "word": "Even",
+   "start": 49.26,
+   "end": 49.5,
+   "scene": "japan"
+  },
+  {
+   "word": "Japan",
+   "start": 49.78,
+   "end": 50.06,
+   "scene": "japan"
+  },
+  {
+   "word": "has",
+   "start": 50.14,
+   "end": 50.22,
+   "scene": "japan"
+  },
+  {
+   "word": "a",
+   "start": 50.3,
+   "end": 50.327,
+   "scene": "japan"
+  },
+  {
+   "word": "loophole.",
+   "start": 50.353,
+   "end": 51.207,
+   "scene": "japan"
+  },
+  {
+   "word": "Tokyo",
+   "start": 51.313,
+   "end": 51.66,
+   "scene": "japan"
+  },
+  {
+   "word": "runs",
+   "start": 51.74,
+   "end": 52.06,
+   "scene": "japan"
+  },
+  {
+   "word": "everything,",
+   "start": 52.14,
+   "end": 52.913,
+   "scene": "japan"
+  },
+  {
+   "word": "but",
+   "start": 52.967,
+   "end": 53.02,
+   "scene": "japan"
+  },
+  {
+   "word": "no",
+   "start": 53.1,
+   "end": 53.26,
+   "scene": "japan"
+  },
+  {
+   "word": "law",
+   "start": 53.34,
+   "end": 53.58,
+   "scene": "japan"
+  },
+  {
+   "word": "actually",
+   "start": 53.66,
+   "end": 54.06,
+   "scene": "japan"
+  },
+  {
+   "word": "names",
+   "start": 54.14,
+   "end": 54.38,
+   "scene": "japan"
+  },
+  {
+   "word": "it",
+   "start": 54.46,
+   "end": 54.54,
+   "scene": "japan"
+  },
+  {
+   "word": "the",
+   "start": 54.58,
+   "end": 54.62,
+   "scene": "japan"
+  },
+  {
+   "word": "capital.",
+   "start": 54.7,
+   "end": 55.58,
+   "scene": "japan"
+  },
+  {
+   "word": "Some",
+   "start": 55.66,
+   "end": 55.74,
+   "scene": "japan"
+  },
+  {
+   "word": "in",
+   "start": 55.82,
+   "end": 55.9,
+   "scene": "japan"
+  },
+  {
+   "word": "Kyoto",
+   "start": 55.98,
+   "end": 56.38,
+   "scene": "japan"
+  },
+  {
+   "word": "joke",
+   "start": 56.46,
+   "end": 56.7,
+   "scene": "japan"
+  },
+  {
+   "word": "the",
+   "start": 56.78,
+   "end": 56.86,
+   "scene": "japan"
+  },
+  {
+   "word": "emperor",
+   "start": 56.94,
+   "end": 57.26,
+   "scene": "japan"
+  },
+  {
+   "word": "is",
+   "start": 57.34,
+   "end": 57.5,
+   "scene": "japan"
+  },
+  {
+   "word": "just",
+   "start": 57.58,
+   "end": 57.74,
+   "scene": "japan"
+  },
+  {
+   "word": "away",
+   "start": 57.82,
+   "end": 58.06,
+   "scene": "japan"
+  },
+  {
+   "word": "on",
+   "start": 58.14,
+   "end": 58.22,
+   "scene": "japan"
+  },
+  {
+   "word": "a",
+   "start": 58.46,
+   "end": 58.567,
+   "scene": "japan"
+  },
+  {
+   "word": "very",
+   "start": 58.673,
+   "end": 58.78,
+   "scene": "japan"
+  },
+  {
+   "word": "long",
+   "start": 58.86,
+   "end": 59.1,
+   "scene": "japan"
+  },
+  {
+   "word": "trip.",
+   "start": 59.54,
+   "end": 60.02,
+   "scene": "japan"
+  },
+  {
+   "word": "And",
+   "start": 60.06,
+   "end": 60.14,
+   "scene": "tokelau"
+  },
+  {
+   "word": "in",
+   "start": 60.22,
+   "end": 60.3,
+   "scene": "tokelau"
+  },
+  {
+   "word": "Tokelau,",
+   "start": 60.42,
+   "end": 61.02,
+   "scene": "tokelau"
+  },
+  {
+   "word": "a",
+   "start": 61.06,
+   "end": 61.1,
+   "scene": "tokelau"
+  },
+  {
+   "word": "territory",
+   "start": 61.18,
+   "end": 61.66,
+   "scene": "tokelau"
+  },
+  {
+   "word": "of",
+   "start": 61.74,
+   "end": 61.82,
+   "scene": "tokelau"
+  },
+  {
+   "word": "New",
+   "start": 61.9,
+   "end": 61.98,
+   "scene": "tokelau"
+  },
+  {
+   "word": "Zealand,",
+   "start": 62.02,
+   "end": 62.66,
+   "scene": "tokelau"
+  },
+  {
+   "word": "the",
+   "start": 62.7,
+   "end": 62.78,
+   "scene": "tokelau"
+  },
+  {
+   "word": "capital",
+   "start": 63.06,
+   "end": 63.34,
+   "scene": "tokelau"
+  },
+  {
+   "word": "literally",
+   "start": 63.46,
+   "end": 63.9,
+   "scene": "tokelau"
+  },
+  {
+   "word": "rotates",
+   "start": 63.98,
+   "end": 64.46,
+   "scene": "tokelau"
+  },
+  {
+   "word": "between",
+   "start": 64.54,
+   "end": 64.94,
+   "scene": "tokelau"
+  },
+  {
+   "word": "three",
+   "start": 65.06,
+   "end": 65.18,
+   "scene": "tokelau"
+  },
+  {
+   "word": "atolls",
+   "start": 65.26,
+   "end": 65.82,
+   "scene": "tokelau"
+  },
+  {
+   "word": "every",
+   "start": 65.9,
+   "end": 66.3,
+   "scene": "tokelau"
+  },
+  {
+   "word": "single",
+   "start": 66.46,
+   "end": 66.62,
+   "scene": "tokelau"
+  },
+  {
+   "word": "year.",
+   "start": 66.7,
+   "end": 67.54,
+   "scene": "tokelau"
+  },
+  {
+   "word": "So,",
+   "start": 67.58,
+   "end": 68.1,
+   "scene": "tokelau"
+  },
+  {
+   "word": "which",
+   "start": 68.14,
+   "end": 68.3,
+   "scene": "tokelau"
+  },
+  {
+   "word": "one",
+   "start": 68.38,
+   "end": 68.46,
+   "scene": "tokelau"
+  },
+  {
+   "word": "surprised",
+   "start": 68.54,
+   "end": 68.86,
+   "scene": "tokelau"
+  },
+  {
+   "word": "you",
+   "start": 68.94,
+   "end": 69.02,
+   "scene": "tokelau"
+  },
+  {
+   "word": "most?",
+   "start": 69.22,
+   "end": 69.74,
+   "scene": "tokelau"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 3.26,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 9.02,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 9.82,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 10.62,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 11.58,
+   "gain_db": -4.0,
+   "scene": "switzerland",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 13.42,
+   "gain_db": -6.0,
+   "scene": "switzerland",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 15.66,
+   "gain_db": -6.0,
+   "scene": "switzerland",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 18.86,
+   "gain_db": -6.0,
+   "scene": "switzerland",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 20.34,
+   "gain_db": -6.0,
+   "scene": "switzerland",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 21.65,
+   "gain_db": -6.0,
+   "scene": "switzerland",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 22.5,
+   "gain_db": -4.0,
+   "scene": "courts",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 26.22,
+   "gain_db": -6.0,
+   "scene": "courts",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 27.98,
+   "gain_db": -6.0,
+   "scene": "courts",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 30.46,
+   "gain_db": -6.0,
+   "scene": "courts",
+   "source": "Counter.step"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 31.5,
+   "gain_db": -4.0,
+   "scene": "nauru",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 32.58,
+   "gain_db": -6.0,
+   "scene": "nauru",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 33.3,
+   "gain_db": -4,
+   "scene": "nauru",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 34.86,
+   "gain_db": -6.0,
+   "scene": "nauru",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 37.02,
+   "gain_db": -6.0,
+   "scene": "nauru",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 38.9,
+   "gain_db": -6.0,
+   "scene": "nauru",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 40.34,
+   "gain_db": -4.0,
+   "scene": "yaren",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 40.62,
+   "gain_db": -6.0,
+   "scene": "yaren",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 44.62,
+   "gain_db": -6.0,
+   "scene": "yaren",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 47.38,
+   "gain_db": -6.0,
+   "scene": "yaren",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 47.38,
+   "gain_db": -6.0,
+   "scene": "yaren",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 49.14,
+   "gain_db": -4.0,
+   "scene": "japan",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 51.313,
+   "gain_db": -6.0,
+   "scene": "japan",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 53.34,
+   "gain_db": -6.0,
+   "scene": "japan",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 55.98,
+   "gain_db": -6.0,
+   "scene": "japan",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 56.94,
+   "gain_db": -6.0,
+   "scene": "japan",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 59.54,
+   "gain_db": -6.0,
+   "scene": "japan",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 59.94,
+   "gain_db": -4.0,
+   "scene": "tokelau",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 63.98,
+   "gain_db": -6.0,
+   "scene": "tokelau",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 65.06,
+   "gain_db": -6.0,
+   "scene": "tokelau",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 65.9,
+   "gain_db": -6.0,
+   "scene": "tokelau",
+   "source": "TravelArc"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}
