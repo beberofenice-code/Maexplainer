@@ -1,0 +1,1444 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "why-there-are-2-irelands",
+  "title": "Why there are 2 Irelands 🇮🇪🇬🇧 Ireland vs Northern Ireland 🤯",
+  "story_style": "history-comedy",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 13,
+  "voice": {
+   "provider": "auto",
+   "continuous": true,
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.4,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%"
+  },
+  "music": {
+   "enabled": true,
+   "bed": "epic_playful_history",
+   "bpm": 104,
+   "bed_db": -24,
+   "duck_db": -6
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 80
+  },
+  "colors": {
+   "priority": [
+    "ireland",
+    "united_kingdom",
+    "england",
+    "scotland"
+   ],
+   "overrides": {
+    "scotland": "#0065BD"
+   }
+  }
+ },
+ "geo": {
+  "context": [
+   "IRL",
+   "GBR",
+   "FRA",
+   "BEL",
+   "NLD",
+   "IMN"
+  ],
+  "features": [
+   {
+    "id": "ireland",
+    "source": "natural_earth",
+    "adm0_a3": "IRL"
+   },
+   {
+    "id": "united_kingdom",
+    "source": "natural_earth",
+    "adm0_a3": "GBR"
+   },
+   {
+    "id": "northern_ireland",
+    "source": "inline",
+    "parent": "united_kingdom",
+    "name": "Northern Ireland",
+    "clip_to": [
+     "GBR"
+    ],
+    "label": [
+     -6.7,
+     54.65
+    ],
+    "_note": "Northern Ireland = GBR west of the North Channel (Kintyre / Galloway excluded)",
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -8.3,
+       54.0
+      ],
+      [
+       -5.6,
+       54.0
+      ],
+      [
+       -5.6,
+       54.1
+      ],
+      [
+       -5.3,
+       54.2
+      ],
+      [
+       -5.3,
+       55.0
+      ],
+      [
+       -5.9,
+       55.25
+      ],
+      [
+       -6.15,
+       55.45
+      ],
+      [
+       -8.3,
+       55.45
+      ],
+      [
+       -8.3,
+       54.0
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "irish_border",
+    "source": "ne_boundary",
+    "between": [
+     "IRL",
+     "GBR"
+    ],
+    "color": "highlight"
+   },
+   {
+    "id": "england_realm",
+    "source": "inline",
+    "country": "england",
+    "clip_to": [
+     "GBR"
+    ],
+    "label": [
+     -1.6,
+     52.6
+    ],
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.7,
+       49.7
+      ],
+      [
+       2.2,
+       50.6
+      ],
+      [
+       2.2,
+       53.6
+      ],
+      [
+       -1.3,
+       55.2
+      ],
+      [
+       -2.03,
+       55.82
+      ],
+      [
+       -2.5,
+       55.36
+      ],
+      [
+       -2.75,
+       55.12
+      ],
+      [
+       -3.06,
+       54.99
+      ],
+      [
+       -3.6,
+       54.86
+      ],
+      [
+       -5.2,
+       54.0
+      ],
+      [
+       -6.7,
+       52.0
+      ],
+      [
+       -6.7,
+       49.7
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "island_irish",
+    "source": "inline",
+    "country": "ireland",
+    "clip_to": [
+     "IRL",
+     "GBR"
+    ],
+    "label": [
+     -8.0,
+     53.3
+    ],
+    "_note": "whole island of Ireland",
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -11.0,
+       51.2
+      ],
+      [
+       -5.6,
+       51.2
+      ],
+      [
+       -5.6,
+       54.1
+      ],
+      [
+       -5.3,
+       54.2
+      ],
+      [
+       -5.3,
+       55.0
+      ],
+      [
+       -5.9,
+       55.25
+      ],
+      [
+       -6.15,
+       55.45
+      ],
+      [
+       -11.0,
+       55.6
+      ],
+      [
+       -11.0,
+       51.2
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "island_english",
+    "source": "inline",
+    "country": "england",
+    "clip_to": [
+     "IRL",
+     "GBR"
+    ],
+    "label": [
+     -8.0,
+     53.3
+    ],
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -11.0,
+       51.2
+      ],
+      [
+       -5.6,
+       51.2
+      ],
+      [
+       -5.6,
+       54.1
+      ],
+      [
+       -5.3,
+       54.2
+      ],
+      [
+       -5.3,
+       55.0
+      ],
+      [
+       -5.9,
+       55.25
+      ],
+      [
+       -6.15,
+       55.45
+      ],
+      [
+       -11.0,
+       55.6
+      ],
+      [
+       -11.0,
+       51.2
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "island_uk",
+    "source": "inline",
+    "country": "united_kingdom",
+    "clip_to": [
+     "IRL",
+     "GBR"
+    ],
+    "label": [
+     -8.0,
+     53.3
+    ],
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -11.0,
+       51.2
+      ],
+      [
+       -5.6,
+       51.2
+      ],
+      [
+       -5.6,
+       54.1
+      ],
+      [
+       -5.3,
+       54.2
+      ],
+      [
+       -5.3,
+       55.0
+      ],
+      [
+       -5.9,
+       55.25
+      ],
+      [
+       -6.15,
+       55.45
+      ],
+      [
+       -11.0,
+       55.6
+      ],
+      [
+       -11.0,
+       51.2
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "ulster_plantation",
+    "source": "inline",
+    "country": "scotland",
+    "clip_to": [
+     "IRL",
+     "GBR"
+    ],
+    "label": [
+     -7.0,
+     54.75
+    ],
+    "_note": "historic province of Ulster, simplified",
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -10.8,
+       54.45
+      ],
+      [
+       -8.2,
+       54.42
+      ],
+      [
+       -7.9,
+       53.85
+      ],
+      [
+       -7.2,
+       53.75
+      ],
+      [
+       -6.6,
+       53.95
+      ],
+      [
+       -6.0,
+       53.98
+      ],
+      [
+       -5.6,
+       54.0
+      ],
+      [
+       -5.6,
+       54.1
+      ],
+      [
+       -5.3,
+       54.2
+      ],
+      [
+       -5.3,
+       55.0
+      ],
+      [
+       -5.9,
+       55.25
+      ],
+      [
+       -6.15,
+       55.45
+      ],
+      [
+       -10.8,
+       55.6
+      ],
+      [
+       -10.8,
+       54.45
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "tail_s": 0.3,
+   "narration": "This is Ireland. But this corner belongs to Britain. So why are there two Irelands?",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -7.9,
+      53.4
+     ],
+     "zoom": 5.3,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "corner",
+     "center": [
+      -6.7,
+      54.55
+     ],
+     "zoom": 6.6,
+     "pitch": 20,
+     "bearing": -3,
+     "easing": "easeOutQuart"
+    },
+    {
+     "at_word": "two",
+     "center": [
+      -7.4,
+      53.8
+     ],
+     "zoom": 5.75,
+     "pitch": 18,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "ireland",
+     "style": "tint",
+     "at_word": "Ireland"
+    },
+    {
+     "feature": "northern_ireland",
+     "style": "tint",
+     "at_word": "corner"
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.1,
+     "accent": "Why are there",
+     "text": "2 Irelands?",
+     "y_pct": 14,
+     "size": 84,
+     "until_word": "So"
+    },
+    {
+     "type": "Label",
+     "at": [
+      -8.2,
+      53.0
+     ],
+     "text": "Ireland",
+     "size": 60,
+     "at_word": "Ireland",
+     "until_word": "two",
+     "sfx": null
+    },
+    {
+     "type": "GlowingBorderBar",
+     "feature": "irish_border",
+     "at_word": "corner",
+     "width": 8,
+     "color": "highlight"
+    },
+    {
+     "type": "Label",
+     "at": [
+      -6.65,
+      54.72
+     ],
+     "text": "UK",
+     "size": 56,
+     "at_word": "Britain",
+     "until_word": "two"
+    },
+    {
+     "type": "FlagFight",
+     "left": "ireland",
+     "right": "united_kingdom",
+     "at_pct": [
+      50,
+      62
+     ],
+     "scale": 1.5,
+     "gap": 160,
+     "clashes": 3,
+     "clash_period_s": 0.32,
+     "brawl": true,
+     "at_word": "two"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "t": 0.0,
+     "gain_db": -2
+    }
+   ]
+  },
+  {
+   "id": "invasion",
+   "mode": "parchment",
+   "narration": "In eleven sixty nine, English knights invaded Ireland. By sixteen oh three, England ruled the whole island.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -5.4,
+      53.4
+     ],
+     "zoom": 5.15,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "ruled",
+     "center": [
+      -7.4,
+      53.5
+     ],
+     "zoom": 5.6,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "island_irish",
+     "t": 0.05
+    },
+    {
+     "feature": "england_realm",
+     "at_word": "English"
+    }
+   ],
+   "elements": [
+    {
+     "type": "DateStamp",
+     "text": "1169",
+     "t": 0.1,
+     "until_word": "sixteen",
+     "y_pct": 13
+    },
+    {
+     "type": "TravelArc",
+     "variant": "military",
+     "from": [
+      -3.6,
+      51.8
+     ],
+     "to": [
+      -6.46,
+      52.34
+     ],
+     "color": "england",
+     "height": 0.3,
+     "draw_s": 0.9,
+     "at_word": "knights",
+     "until_word": "sixteen"
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      -6.26,
+      53.35
+     ],
+     "text": "Dublin",
+     "date": "1171",
+     "pin": true,
+     "at_word": "invaded",
+     "until_word": "ruled",
+     "size": 56
+    },
+    {
+     "type": "DateStamp",
+     "text": "1603",
+     "at_word": "sixteen",
+     "y_pct": 13
+    },
+    {
+     "type": "TerritoryConquestWipe",
+     "feature": "island_irish",
+     "from": "ireland",
+     "to": "england",
+     "at_word": "ruled",
+     "duration_s": 1.7,
+     "direction_deg": 200
+    }
+   ]
+  },
+  {
+   "id": "plantation",
+   "mode": "parchment",
+   "mode_at": [
+    {
+     "at_word": "Who",
+     "mode": "cutaway"
+    }
+   ],
+   "narration": "Then King James sent thousands of Protestant settlers from Scotland and England to Ulster, in the north. Who are you? Your new neighbours!",
+   "dialogue": [
+    {
+     "text": "Who are you?",
+     "speaker": "irish_farmer",
+     "country": "ireland",
+     "pitch": 3
+    },
+    {
+     "text": "Your new neighbours!",
+     "speaker": "settler",
+     "country": "scotland",
+     "pitch": -2
+    }
+   ],
+   "cutaway": {
+    "backdrop": "village",
+    "panels": 2,
+    "start_panel": 0,
+    "drift": 6,
+    "pans": [
+     {
+      "at_word": "Your",
+      "panel": 1,
+      "duration_s": 0.3
+     }
+    ]
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -5.6,
+      54.6
+     ],
+     "zoom": 5.55,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Ulster",
+     "center": [
+      -6.7,
+      54.7
+     ],
+     "zoom": 6.1,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "island_english",
+     "t": 0
+    },
+    {
+     "feature": "england_realm",
+     "t": 0
+    },
+    {
+     "feature": "ulster_plantation",
+     "at_word": "Ulster"
+    }
+   ],
+   "elements": [
+    {
+     "type": "DateStamp",
+     "text": "1609",
+     "t": 0.1,
+     "until_word": "Who",
+     "y_pct": 13
+    },
+    {
+     "type": "TravelArc",
+     "variant": "military",
+     "from": [
+      -4.25,
+      55.86
+     ],
+     "to": [
+      -6.4,
+      54.9
+     ],
+     "color": "scotland",
+     "height": 0.3,
+     "draw_s": 0.8,
+     "at_word": "Scotland",
+     "until_word": "Who"
+    },
+    {
+     "type": "TravelArc",
+     "variant": "military",
+     "from": [
+      -2.2,
+      53.0
+     ],
+     "to": [
+      -6.6,
+      54.5
+     ],
+     "color": "england",
+     "height": 0.3,
+     "draw_s": 0.8,
+     "at_word": "England",
+     "until_word": "Who",
+     "sfx": null
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      -7.1,
+      54.8
+     ],
+     "text": "Ulster",
+     "date": "1609",
+     "pin": true,
+     "at_word": "Ulster",
+     "until_word": "Who",
+     "size": 60
+    },
+    {
+     "type": "CharacterPuppet",
+     "id": "irish_farmer",
+     "speaker": "irish_farmer",
+     "country": "ireland",
+     "panel": 0,
+     "at_pct": [
+      50,
+      78
+     ],
+     "scale": 1.55,
+     "headwear": "peasant_scarf",
+     "hair": "short",
+     "hair_color": "#B5562B",
+     "expression": "worried",
+     "pose": "shrug",
+     "bubble": "Who are you?!",
+     "at_word": "Who"
+    },
+    {
+     "type": "CharacterPuppet",
+     "id": "settler",
+     "speaker": "settler",
+     "country": "scotland",
+     "panel": 1,
+     "at_pct": [
+      36,
+      77
+     ],
+     "scale": 1.45,
+     "headwear": "hood",
+     "beard": true,
+     "expression": "happy",
+     "pose": "wave",
+     "prop": "banner",
+     "bubble": "Your new neighbours!",
+     "enter": "slide",
+     "at_word": "Your"
+    },
+    {
+     "type": "CharacterPuppet",
+     "country": "england",
+     "panel": 1,
+     "at_pct": [
+      70,
+      78
+     ],
+     "scale": 1.35,
+     "facing": "left",
+     "headwear": "peasant_scarf",
+     "expression": "smug",
+     "pose": "hold",
+     "prop": "scroll",
+     "at_word": "Your",
+     "offset": 0.12,
+     "sfx": null
+    }
+   ]
+  },
+  {
+   "id": "independence",
+   "mode": "strategy_hud",
+   "narration": "Three centuries later, Irish rebels fought a war of independence. Britain finally offered a deal. Fine, but we keep the north.",
+   "dialogue": [
+    {
+     "text": "Fine, but we keep the north.",
+     "speaker": "uk_player",
+     "country": "united_kingdom",
+     "pitch": -3
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -5.4,
+      55.55
+     ],
+     "zoom": 5.7,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 9,
+     "center": [
+      -5.4,
+      55.75
+     ],
+     "zoom": 5.85,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "island_uk",
+     "t": 0
+    },
+    {
+     "feature": "united_kingdom",
+     "t": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "StrategyHud",
+     "player": "ireland",
+     "date": [
+      1919,
+      1,
+      21
+     ],
+     "days_per_s": 110,
+     "resources": {
+      "gold": 45,
+      "men": 15000,
+      "prestige": 72
+     },
+     "minimap": {
+      "center": [
+       -6.0,
+       53.8
+      ],
+      "zoom": 3.4
+     },
+     "t": 0
+    },
+    {
+     "type": "NotificationToast",
+     "country": "ireland",
+     "title": "WAR DECLARED",
+     "text": "Irish War of Independence (1919)",
+     "tone": "bad",
+     "at_word": "rebels",
+     "until_word": "Britain",
+     "y_pct": 14
+    },
+    {
+     "type": "NationHealthBar",
+     "y_pct": 14,
+     "width": 640,
+     "at_word": "Britain",
+     "bars": [
+      {
+       "country": "united_kingdom",
+       "label": "British Control",
+       "value": 100,
+       "to": 30,
+       "at_word": "Britain",
+       "duration_s": 1.4
+      }
+     ]
+    },
+    {
+     "type": "StrategyChat",
+     "at_word": "deal",
+     "zoom_at_word": "Fine",
+     "zoom_offset": -0.05,
+     "messages": [
+      {
+       "from": "IRELAND",
+       "country": "ireland",
+       "text": "we want out",
+       "at_word": "deal"
+      },
+      {
+       "from": "BRITAIN",
+       "country": "united_kingdom",
+       "text": "ok fine...",
+       "at_word": "Fine"
+      },
+      {
+       "from": "BRITAIN",
+       "country": "united_kingdom",
+       "text": "but we keep the north",
+       "at_word": "keep"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "partition",
+   "mode": "parchment",
+   "transition": "dip",
+   "narration": "In nineteen twenty one, the island was split. Twenty six counties became what is now the Republic of Ireland. Six counties with a Protestant majority stayed British, as Northern Ireland.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -7.7,
+      53.55
+     ],
+     "zoom": 5.85,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Six",
+     "center": [
+      -6.8,
+      54.55
+     ],
+     "zoom": 6.9,
+     "pitch": 10,
+     "bearing": 0,
+     "easing": "easeInOutCubic",
+     "occurrence": 2
+    }
+   ],
+   "layers": [
+    {
+     "feature": "island_uk",
+     "t": 0,
+     "until_word": "Six",
+     "until_occurrence": 2,
+     "until_offset": 0.6
+    },
+    {
+     "feature": "northern_ireland",
+     "at_word": "Six",
+     "occurrence": 2
+    }
+   ],
+   "elements": [
+    {
+     "type": "DateStamp",
+     "text": "1921",
+     "t": 0.1,
+     "until_word": "Twenty",
+     "y_pct": 13,
+     "until_occurrence": 2
+    },
+    {
+     "type": "GlowingBorderBar",
+     "feature": "irish_border",
+     "at_word": "split",
+     "width": 8,
+     "color": "highlight"
+    },
+    {
+     "type": "TerritoryConquestWipe",
+     "feature": "ireland",
+     "from": "united_kingdom",
+     "to": "ireland",
+     "at_word": "Twenty",
+     "duration_s": 1.8,
+     "direction_deg": 270,
+     "occurrence": 2
+    },
+    {
+     "type": "Label",
+     "at": [
+      -8.1,
+      53.0
+     ],
+     "text": "26 counties",
+     "size": 54,
+     "at_word": "counties",
+     "until_word": "Six",
+     "until_occurrence": 2
+    },
+    {
+     "type": "EraLabel",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "Irish Free State",
+     "date": "1922",
+     "tone": "gold",
+     "at_word": "Republic",
+     "until_word": "Six",
+     "size": 56,
+     "until_occurrence": 2
+    },
+    {
+     "type": "Label",
+     "at": [
+      -6.75,
+      54.62
+     ],
+     "text": "6 counties",
+     "size": 52,
+     "at_word": "Six",
+     "until_word": "Northern",
+     "occurrence": 2
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      -6.7,
+      54.72
+     ],
+     "text": "Northern Ireland",
+     "date": "UK",
+     "pin": true,
+     "at_word": "Northern",
+     "size": 54
+    }
+   ]
+  },
+  {
+   "id": "troubles",
+   "mode": "dark_tactical",
+   "transition": "dip",
+   "narration": "That border brought decades of pain. Thirty years of violence, called the Troubles, killed over three thousand five hundred people.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -6.75,
+      54.55
+     ],
+     "zoom": 7.2,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 9,
+     "center": [
+      -6.75,
+      54.6
+     ],
+     "zoom": 7.6,
+     "pitch": 12,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "ireland",
+     "style": "tactical",
+     "t": 0
+    },
+    {
+     "feature": "northern_ireland",
+     "style": "tactical",
+     "t": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "GlowingBorderBar",
+     "feature": "irish_border",
+     "t": 0.15,
+     "width": 7,
+     "color": "#FF4D4D"
+    },
+    {
+     "type": "AlertBanner",
+     "tag": "1968–1998",
+     "text": "The Troubles",
+     "color": "#FF4D4D",
+     "y_pct": 9,
+     "at_word": "Troubles"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -5.93,
+      54.6
+     ],
+     "label": "Belfast",
+     "size": 0.75,
+     "label_size": 40,
+     "at_word": "pain",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -7.31,
+      55.0
+     ],
+     "label": "Derry",
+     "size": 0.75,
+     "label_size": 40,
+     "at_word": "Thirty",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "value": 30,
+     "suffix": " years",
+     "label": "of conflict",
+     "at_pct": [
+      50,
+      22
+     ],
+     "size": 60,
+     "color": "#FF4D4D",
+     "at_word": "Thirty",
+     "until_word": "killed"
+    },
+    {
+     "type": "StatBadge",
+     "value": 3500,
+     "suffix": "+",
+     "label": "lives lost",
+     "at_pct": [
+      50,
+      22
+     ],
+     "size": 64,
+     "color": "#FF4D4D",
+     "at_word": "three"
+    }
+   ]
+  },
+  {
+   "id": "peace",
+   "mode": "cutaway",
+   "mode_at": [
+    {
+     "at_word": "Today",
+     "mode": "satellite"
+    }
+   ],
+   "narration": "Then in nineteen ninety eight, the Good Friday Agreement brought peace. Today you can drive across the border without even noticing.",
+   "cutaway": {
+    "backdrop": "parliament",
+    "panels": 1,
+    "drift": 8
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -6.365,
+      54.075
+     ],
+     "zoom": 11.3,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "Today",
+     "center": [
+      -6.365,
+      54.075
+     ],
+     "zoom": 11.4,
+     "pitch": 10,
+     "bearing": 0,
+     "easing": "linear"
+    },
+    {
+     "at_word": "noticing",
+     "center": [
+      -6.365,
+      54.075
+     ],
+     "zoom": 12.2,
+     "pitch": 26,
+     "bearing": -6,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "ireland",
+     "style": "tint",
+     "at_word": "Today"
+    },
+    {
+     "feature": "northern_ireland",
+     "style": "tint",
+     "at_word": "Today"
+    }
+   ],
+   "elements": [
+    {
+     "type": "EraLabel",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "Good Friday Agreement",
+     "date": "1998",
+     "tone": "gold",
+     "at_word": "Good",
+     "until_word": "Today",
+     "size": 54
+    },
+    {
+     "type": "CharacterPuppet",
+     "country": "ireland",
+     "at_pct": [
+      32,
+      80
+     ],
+     "scale": 1.4,
+     "headwear": "modern_suit",
+     "expression": "happy",
+     "pose": "hold",
+     "prop": "scroll",
+     "at_word": "Good",
+     "until_word": "Today"
+    },
+    {
+     "type": "CharacterPuppet",
+     "country": "united_kingdom",
+     "at_pct": [
+      68,
+      80
+     ],
+     "scale": 1.4,
+     "facing": "left",
+     "headwear": "modern_suit",
+     "expression": "happy",
+     "pose": "wave",
+     "at_word": "Good",
+     "until_word": "Today",
+     "sfx": null
+    },
+    {
+     "type": "MoralePulse",
+     "country": "ireland",
+     "at_pct": [
+      50,
+      55
+     ],
+     "text": "PEACE",
+     "at_word": "peace",
+     "until_word": "Today"
+    },
+    {
+     "type": "GlowingBorderBar",
+     "feature": "irish_border",
+     "at_word": "Today",
+     "width": 8,
+     "color": "highlight"
+    },
+    {
+     "type": "Label",
+     "at": [
+      -6.4,
+      54.035
+     ],
+     "text": "Ireland",
+     "size": 50,
+     "at_word": "drive",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at": [
+      -6.33,
+      54.115
+     ],
+     "text": "UK",
+     "size": 50,
+     "at_word": "drive",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "value": 499,
+     "suffix": " km",
+     "label": "border · 0 checkpoints",
+     "at_pct": [
+      50,
+      20
+     ],
+     "size": 60,
+     "at_word": "border"
+    }
+   ]
+  },
+  {
+   "id": "finale",
+   "mode": "satellite",
+   "transition": "dip",
+   "tail_s": 0.6,
+   "narration": "One island, two countries: Ireland uses the euro, Northern Ireland the pound. Same island, different flags.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -6.9,
+      54.2
+     ],
+     "zoom": 7.0,
+     "pitch": 20,
+     "bearing": 0
+    },
+    {
+     "at_word": "two",
+     "center": [
+      -7.6,
+      53.6
+     ],
+     "zoom": 5.6,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "ireland",
+     "style": "tint",
+     "t": 0
+    },
+    {
+     "feature": "northern_ireland",
+     "style": "tint",
+     "t": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "GlowingBorderBar",
+     "feature": "irish_border",
+     "t": 0.1,
+     "width": 7,
+     "color": "highlight",
+     "sfx": null
+    },
+    {
+     "type": "HookBigStat",
+     "value": 2,
+     "text": "countries. 1 island.",
+     "at_word": "two",
+     "y_pct": 15,
+     "size": 220,
+     "count": false,
+     "until_word": "Same"
+    },
+    {
+     "type": "Label",
+     "at": [
+      -8.2,
+      52.9
+     ],
+     "text": "Ireland · €",
+     "size": 56,
+     "at_word": "euro",
+     "until_word": "Same"
+    },
+    {
+     "type": "Label",
+     "at": [
+      -6.7,
+      54.75
+     ],
+     "text": "N. Ireland · £",
+     "size": 52,
+     "at_word": "pound",
+     "until_word": "Same"
+    },
+    {
+     "type": "FlagFight",
+     "left": "ireland",
+     "right": "united_kingdom",
+     "at_pct": [
+      50,
+      63
+     ],
+     "scale": 1.35,
+     "gap": 150,
+     "clashes": 2,
+     "brawl": false,
+     "at_word": "Same"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "video": "/home/user/Maexplainer/projects/why-there-are-2-irelands/out/why-there-are-2-irelands.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "66.70s (timeline 0.00->66.70s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.1 LUFS (target -15), true peak -1.2 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.2 dBFS"
+  },
+  {
+   "check": "color hook/ireland (tint over imagery)",
+   "ok": true,
+   "detail": "#297B46 hue Δ13° vs locked #169B62 (probe 2)"
+  },
+  {
+   "check": "color hook/northern_ireland (tint over imagery)",
+   "ok": true,
+   "detail": "#2F3958 hue Δ5° vs locked #24327D (probe 1)"
+  },
+  {
+   "check": "color invasion/island_irish",
+   "ok": true,
+   "detail": "skipped: intentionally covered by TerritoryConquestWipe"
+  },
+  {
+   "check": "color invasion/england_realm (fill over parchment)",
+   "ok": true,
+   "detail": "#C42C36 hue Δ2° vs locked #CE1124 (probe 2)"
+  },
+  {
+   "check": "scene plantation",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "color independence/island_uk (game)",
+   "ok": true,
+   "detail": "got #253279 vs locked #24327D (ΔRGB 4, probe 0)"
+  },
+  {
+   "check": "color independence/united_kingdom (game)",
+   "ok": true,
+   "detail": "got #253279 vs locked #24327D (ΔRGB 4, probe 3)"
+  },
+  {
+   "check": "color partition/northern_ireland (fill over parchment)",
+   "ok": true,
+   "detail": "#41487E hue Δ3° vs locked #24327D (probe 3)"
+  },
+  {
+   "check": "color troubles/ireland (tactical fill)",
+   "ok": true,
+   "detail": "#0F493D hue Δ13° vs locked #169B62 (probe 1)"
+  },
+  {
+   "check": "color troubles/northern_ireland (tactical fill)",
+   "ok": true,
+   "detail": "#17224B hue Δ3° vs locked #24327D (probe 4)"
+  },
+  {
+   "check": "color finale/ireland (tint over imagery)",
+   "ok": true,
+   "detail": "#2F7C49 hue Δ14° vs locked #169B62 (probe 4)"
+  },
+  {
+   "check": "color finale/northern_ireland (tint over imagery)",
+   "ok": true,
+   "detail": "#323D5B hue Δ7° vs locked #24327D (probe 1)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [67, 130, 156, 49, 122, 37, 77, 79]"
+  }
+ ]
+}

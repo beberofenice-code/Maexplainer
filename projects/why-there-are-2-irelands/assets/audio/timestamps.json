@@ -1,0 +1,1474 @@
+{
+ "fps": 30,
+ "total_s": 66.701,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 6.34,
+   "vo_start": 0.3,
+   "vo_end": 6.14
+  },
+  {
+   "id": "invasion",
+   "start": 6.34,
+   "end": 13.7,
+   "vo_start": 6.46,
+   "vo_end": 13.66
+  },
+  {
+   "id": "plantation",
+   "start": 13.7,
+   "end": 22.74,
+   "vo_start": 13.82,
+   "vo_end": 22.58
+  },
+  {
+   "id": "independence",
+   "start": 22.74,
+   "end": 31.3,
+   "vo_start": 22.86,
+   "vo_end": 31.1
+  },
+  {
+   "id": "partition",
+   "start": 31.3,
+   "end": 42.66,
+   "vo_start": 31.42,
+   "vo_end": 42.5
+  },
+  {
+   "id": "troubles",
+   "start": 42.66,
+   "end": 50.58,
+   "vo_start": 42.78,
+   "vo_end": 50.62
+  },
+  {
+   "id": "peace",
+   "start": 50.58,
+   "end": 58.1,
+   "vo_start": 50.7,
+   "vo_end": 58.14
+  },
+  {
+   "id": "finale",
+   "start": 58.1,
+   "end": 66.701,
+   "vo_start": 58.22,
+   "vo_end": 66.3
+  }
+ ],
+ "words": [
+  {
+   "word": "This",
+   "start": 0.3,
+   "end": 0.51,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 0.54,
+   "end": 0.66,
+   "scene": "hook"
+  },
+  {
+   "word": "Ireland.",
+   "start": 0.7,
+   "end": 1.34,
+   "scene": "hook"
+  },
+  {
+   "word": "But",
+   "start": 1.42,
+   "end": 1.927,
+   "scene": "hook"
+  },
+  {
+   "word": "this",
+   "start": 1.98,
+   "end": 2.18,
+   "scene": "hook"
+  },
+  {
+   "word": "corner",
+   "start": 2.22,
+   "end": 2.62,
+   "scene": "hook"
+  },
+  {
+   "word": "belongs",
+   "start": 2.7,
+   "end": 3.02,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 3.1,
+   "end": 3.14,
+   "scene": "hook"
+  },
+  {
+   "word": "Britain.",
+   "start": 3.18,
+   "end": 3.86,
+   "scene": "hook"
+  },
+  {
+   "word": "So",
+   "start": 4.14,
+   "end": 4.3,
+   "scene": "hook"
+  },
+  {
+   "word": "why",
+   "start": 4.38,
+   "end": 4.54,
+   "scene": "hook"
+  },
+  {
+   "word": "are",
+   "start": 4.58,
+   "end": 4.62,
+   "scene": "hook"
+  },
+  {
+   "word": "there",
+   "start": 4.7,
+   "end": 4.94,
+   "scene": "hook"
+  },
+  {
+   "word": "two",
+   "start": 5.06,
+   "end": 5.18,
+   "scene": "hook"
+  },
+  {
+   "word": "Irelands?",
+   "start": 5.26,
+   "end": 6.14,
+   "scene": "hook"
+  },
+  {
+   "word": "In",
+   "start": 6.46,
+   "end": 6.54,
+   "scene": "invasion"
+  },
+  {
+   "word": "eleven",
+   "start": 6.62,
+   "end": 6.86,
+   "scene": "invasion"
+  },
+  {
+   "word": "sixty",
+   "start": 7.02,
+   "end": 7.26,
+   "scene": "invasion"
+  },
+  {
+   "word": "nine,",
+   "start": 7.34,
+   "end": 7.98,
+   "scene": "invasion"
+  },
+  {
+   "word": "English",
+   "start": 8.18,
+   "end": 8.38,
+   "scene": "invasion"
+  },
+  {
+   "word": "knights",
+   "start": 8.46,
+   "end": 8.7,
+   "scene": "invasion"
+  },
+  {
+   "word": "invaded",
+   "start": 8.78,
+   "end": 9.18,
+   "scene": "invasion"
+  },
+  {
+   "word": "Ireland.",
+   "start": 9.22,
+   "end": 10.06,
+   "scene": "invasion"
+  },
+  {
+   "word": "By",
+   "start": 10.18,
+   "end": 10.3,
+   "scene": "invasion"
+  },
+  {
+   "word": "sixteen",
+   "start": 10.42,
+   "end": 10.62,
+   "scene": "invasion"
+  },
+  {
+   "word": "oh",
+   "start": 10.7,
+   "end": 10.86,
+   "scene": "invasion"
+  },
+  {
+   "word": "three,",
+   "start": 10.94,
+   "end": 11.5,
+   "scene": "invasion"
+  },
+  {
+   "word": "England",
+   "start": 11.58,
+   "end": 11.9,
+   "scene": "invasion"
+  },
+  {
+   "word": "ruled",
+   "start": 11.98,
+   "end": 12.22,
+   "scene": "invasion"
+  },
+  {
+   "word": "the",
+   "start": 12.26,
+   "end": 12.3,
+   "scene": "invasion"
+  },
+  {
+   "word": "whole",
+   "start": 12.46,
+   "end": 12.62,
+   "scene": "invasion"
+  },
+  {
+   "word": "island.",
+   "start": 12.7,
+   "end": 13.66,
+   "scene": "invasion"
+  },
+  {
+   "word": "Then",
+   "start": 13.82,
+   "end": 13.98,
+   "scene": "plantation"
+  },
+  {
+   "word": "King",
+   "start": 14.14,
+   "end": 14.38,
+   "scene": "plantation"
+  },
+  {
+   "word": "James",
+   "start": 14.46,
+   "end": 14.78,
+   "scene": "plantation"
+  },
+  {
+   "word": "sent",
+   "start": 14.86,
+   "end": 15.1,
+   "scene": "plantation"
+  },
+  {
+   "word": "thousands",
+   "start": 15.18,
+   "end": 15.66,
+   "scene": "plantation"
+  },
+  {
+   "word": "of",
+   "start": 15.74,
+   "end": 15.82,
+   "scene": "plantation"
+  },
+  {
+   "word": "Protestant",
+   "start": 15.9,
+   "end": 16.3,
+   "scene": "plantation"
+  },
+  {
+   "word": "settlers",
+   "start": 16.38,
+   "end": 16.78,
+   "scene": "plantation"
+  },
+  {
+   "word": "from",
+   "start": 16.86,
+   "end": 16.94,
+   "scene": "plantation"
+  },
+  {
+   "word": "Scotland",
+   "start": 17.02,
+   "end": 17.5,
+   "scene": "plantation"
+  },
+  {
+   "word": "and",
+   "start": 17.58,
+   "end": 17.74,
+   "scene": "plantation"
+  },
+  {
+   "word": "England",
+   "start": 17.82,
+   "end": 18.22,
+   "scene": "plantation"
+  },
+  {
+   "word": "to",
+   "start": 18.38,
+   "end": 18.46,
+   "scene": "plantation"
+  },
+  {
+   "word": "Ulster,",
+   "start": 18.54,
+   "end": 19.18,
+   "scene": "plantation"
+  },
+  {
+   "word": "in",
+   "start": 19.26,
+   "end": 19.34,
+   "scene": "plantation"
+  },
+  {
+   "word": "the",
+   "start": 19.38,
+   "end": 19.42,
+   "scene": "plantation"
+  },
+  {
+   "word": "north.",
+   "start": 19.5,
+   "end": 20.06,
+   "scene": "plantation"
+  },
+  {
+   "word": "Who",
+   "start": 20.3,
+   "end": 20.38,
+   "scene": "plantation",
+   "style": "line",
+   "speaker": "irish_farmer",
+   "speaker_country": "ireland",
+   "pitch": 3
+  },
+  {
+   "word": "are",
+   "start": 20.46,
+   "end": 20.62,
+   "scene": "plantation",
+   "style": "line",
+   "speaker": "irish_farmer",
+   "speaker_country": "ireland",
+   "pitch": 3
+  },
+  {
+   "word": "you?",
+   "start": 20.74,
+   "end": 21.34,
+   "scene": "plantation",
+   "style": "line",
+   "speaker": "irish_farmer",
+   "speaker_country": "ireland",
+   "pitch": 3
+  },
+  {
+   "word": "Your",
+   "start": 21.42,
+   "end": 21.5,
+   "scene": "plantation",
+   "style": "line",
+   "speaker": "settler",
+   "speaker_country": "scotland",
+   "pitch": -2
+  },
+  {
+   "word": "new",
+   "start": 21.58,
+   "end": 21.66,
+   "scene": "plantation",
+   "style": "line",
+   "speaker": "settler",
+   "speaker_country": "scotland",
+   "pitch": -2
+  },
+  {
+   "word": "neighbours!",
+   "start": 21.74,
+   "end": 22.58,
+   "scene": "plantation",
+   "style": "line",
+   "speaker": "settler",
+   "speaker_country": "scotland",
+   "pitch": -2
+  },
+  {
+   "word": "Three",
+   "start": 22.86,
+   "end": 23.1,
+   "scene": "independence"
+  },
+  {
+   "word": "centuries",
+   "start": 23.18,
+   "end": 23.58,
+   "scene": "independence"
+  },
+  {
+   "word": "later,",
+   "start": 23.66,
+   "end": 24.22,
+   "scene": "independence"
+  },
+  {
+   "word": "Irish",
+   "start": 24.3,
+   "end": 24.62,
+   "scene": "independence"
+  },
+  {
+   "word": "rebels",
+   "start": 24.74,
+   "end": 25.02,
+   "scene": "independence"
+  },
+  {
+   "word": "fought",
+   "start": 25.1,
+   "end": 25.18,
+   "scene": "independence"
+  },
+  {
+   "word": "a",
+   "start": 25.26,
+   "end": 25.34,
+   "scene": "independence"
+  },
+  {
+   "word": "war",
+   "start": 25.42,
+   "end": 25.5,
+   "scene": "independence"
+  },
+  {
+   "word": "of",
+   "start": 25.58,
+   "end": 25.66,
+   "scene": "independence"
+  },
+  {
+   "word": "independence.",
+   "start": 25.7,
+   "end": 26.62,
+   "scene": "independence"
+  },
+  {
+   "word": "Britain",
+   "start": 26.86,
+   "end": 27.26,
+   "scene": "independence"
+  },
+  {
+   "word": "finally",
+   "start": 27.42,
+   "end": 27.74,
+   "scene": "independence"
+  },
+  {
+   "word": "offered",
+   "start": 27.82,
+   "end": 28.06,
+   "scene": "independence"
+  },
+  {
+   "word": "a",
+   "start": 28.1,
+   "end": 28.14,
+   "scene": "independence"
+  },
+  {
+   "word": "deal.",
+   "start": 28.3,
+   "end": 28.74,
+   "scene": "independence"
+  },
+  {
+   "word": "Fine,",
+   "start": 29.02,
+   "end": 29.66,
+   "scene": "independence",
+   "style": "line",
+   "speaker": "uk_player",
+   "speaker_country": "united_kingdom",
+   "pitch": -3
+  },
+  {
+   "word": "but",
+   "start": 29.74,
+   "end": 29.82,
+   "scene": "independence",
+   "style": "line",
+   "speaker": "uk_player",
+   "speaker_country": "united_kingdom",
+   "pitch": -3
+  },
+  {
+   "word": "we",
+   "start": 29.9,
+   "end": 30.06,
+   "scene": "independence",
+   "style": "line",
+   "speaker": "uk_player",
+   "speaker_country": "united_kingdom",
+   "pitch": -3
+  },
+  {
+   "word": "keep",
+   "start": 30.14,
+   "end": 30.3,
+   "scene": "independence",
+   "style": "line",
+   "speaker": "uk_player",
+   "speaker_country": "united_kingdom",
+   "pitch": -3
+  },
+  {
+   "word": "the",
+   "start": 30.34,
+   "end": 30.38,
+   "scene": "independence",
+   "style": "line",
+   "speaker": "uk_player",
+   "speaker_country": "united_kingdom",
+   "pitch": -3
+  },
+  {
+   "word": "north.",
+   "start": 30.46,
+   "end": 31.1,
+   "scene": "independence",
+   "style": "line",
+   "speaker": "uk_player",
+   "speaker_country": "united_kingdom",
+   "pitch": -3
+  },
+  {
+   "word": "In",
+   "start": 31.42,
+   "end": 31.58,
+   "scene": "partition"
+  },
+  {
+   "word": "nineteen",
+   "start": 31.66,
+   "end": 31.98,
+   "scene": "partition"
+  },
+  {
+   "word": "twenty",
+   "start": 32.06,
+   "end": 32.3,
+   "scene": "partition"
+  },
+  {
+   "word": "one,",
+   "start": 32.38,
+   "end": 32.86,
+   "scene": "partition"
+  },
+  {
+   "word": "the",
+   "start": 32.94,
+   "end": 33.02,
+   "scene": "partition"
+  },
+  {
+   "word": "island",
+   "start": 33.1,
+   "end": 33.34,
+   "scene": "partition"
+  },
+  {
+   "word": "was",
+   "start": 33.42,
+   "end": 33.5,
+   "scene": "partition"
+  },
+  {
+   "word": "split.",
+   "start": 33.7,
+   "end": 34.46,
+   "scene": "partition"
+  },
+  {
+   "word": "Twenty",
+   "start": 34.54,
+   "end": 34.78,
+   "scene": "partition"
+  },
+  {
+   "word": "six",
+   "start": 34.86,
+   "end": 35.1,
+   "scene": "partition"
+  },
+  {
+   "word": "counties",
+   "start": 35.22,
+   "end": 35.5,
+   "scene": "partition"
+  },
+  {
+   "word": "became",
+   "start": 35.58,
+   "end": 35.9,
+   "scene": "partition"
+  },
+  {
+   "word": "what",
+   "start": 35.98,
+   "end": 36.06,
+   "scene": "partition"
+  },
+  {
+   "word": "is",
+   "start": 36.14,
+   "end": 36.22,
+   "scene": "partition"
+  },
+  {
+   "word": "now",
+   "start": 36.3,
+   "end": 36.46,
+   "scene": "partition"
+  },
+  {
+   "word": "the",
+   "start": 36.5,
+   "end": 36.54,
+   "scene": "partition"
+  },
+  {
+   "word": "Republic",
+   "start": 36.62,
+   "end": 37.02,
+   "scene": "partition"
+  },
+  {
+   "word": "of",
+   "start": 37.06,
+   "end": 37.1,
+   "scene": "partition"
+  },
+  {
+   "word": "Ireland.",
+   "start": 37.18,
+   "end": 37.9,
+   "scene": "partition"
+  },
+  {
+   "word": "Six",
+   "start": 38.22,
+   "end": 38.46,
+   "scene": "partition"
+  },
+  {
+   "word": "counties",
+   "start": 38.54,
+   "end": 38.94,
+   "scene": "partition"
+  },
+  {
+   "word": "with",
+   "start": 39.1,
+   "end": 39.18,
+   "scene": "partition"
+  },
+  {
+   "word": "a",
+   "start": 39.26,
+   "end": 39.34,
+   "scene": "partition"
+  },
+  {
+   "word": "Protestant",
+   "start": 39.42,
+   "end": 39.82,
+   "scene": "partition"
+  },
+  {
+   "word": "majority",
+   "start": 39.98,
+   "end": 40.3,
+   "scene": "partition"
+  },
+  {
+   "word": "stayed",
+   "start": 40.38,
+   "end": 40.62,
+   "scene": "partition"
+  },
+  {
+   "word": "British,",
+   "start": 40.7,
+   "end": 41.26,
+   "scene": "partition"
+  },
+  {
+   "word": "as",
+   "start": 41.34,
+   "end": 41.42,
+   "scene": "partition"
+  },
+  {
+   "word": "Northern",
+   "start": 41.5,
+   "end": 41.82,
+   "scene": "partition"
+  },
+  {
+   "word": "Ireland.",
+   "start": 41.86,
+   "end": 42.5,
+   "scene": "partition"
+  },
+  {
+   "word": "That",
+   "start": 42.78,
+   "end": 43.02,
+   "scene": "troubles"
+  },
+  {
+   "word": "border",
+   "start": 43.1,
+   "end": 43.42,
+   "scene": "troubles"
+  },
+  {
+   "word": "brought",
+   "start": 43.46,
+   "end": 43.74,
+   "scene": "troubles"
+  },
+  {
+   "word": "decades",
+   "start": 43.82,
+   "end": 44.22,
+   "scene": "troubles"
+  },
+  {
+   "word": "of",
+   "start": 44.26,
+   "end": 44.3,
+   "scene": "troubles"
+  },
+  {
+   "word": "pain.",
+   "start": 44.38,
+   "end": 45.26,
+   "scene": "troubles"
+  },
+  {
+   "word": "Thirty",
+   "start": 45.34,
+   "end": 45.58,
+   "scene": "troubles"
+  },
+  {
+   "word": "years",
+   "start": 45.66,
+   "end": 45.82,
+   "scene": "troubles"
+  },
+  {
+   "word": "of",
+   "start": 45.9,
+   "end": 45.98,
+   "scene": "troubles"
+  },
+  {
+   "word": "violence,",
+   "start": 46.1,
+   "end": 46.62,
+   "scene": "troubles"
+  },
+  {
+   "word": "called",
+   "start": 46.7,
+   "end": 46.78,
+   "scene": "troubles"
+  },
+  {
+   "word": "the",
+   "start": 46.86,
+   "end": 46.9,
+   "scene": "troubles"
+  },
+  {
+   "word": "Troubles,",
+   "start": 46.94,
+   "end": 47.74,
+   "scene": "troubles"
+  },
+  {
+   "word": "killed",
+   "start": 47.82,
+   "end": 48.06,
+   "scene": "troubles"
+  },
+  {
+   "word": "over",
+   "start": 48.22,
+   "end": 48.38,
+   "scene": "troubles"
+  },
+  {
+   "word": "three",
+   "start": 48.46,
+   "end": 48.54,
+   "scene": "troubles"
+  },
+  {
+   "word": "thousand",
+   "start": 48.7,
+   "end": 49.1,
+   "scene": "troubles"
+  },
+  {
+   "word": "five",
+   "start": 49.26,
+   "end": 49.42,
+   "scene": "troubles"
+  },
+  {
+   "word": "hundred",
+   "start": 49.5,
+   "end": 49.66,
+   "scene": "troubles"
+  },
+  {
+   "word": "people.",
+   "start": 49.74,
+   "end": 50.62,
+   "scene": "troubles"
+  },
+  {
+   "word": "Then",
+   "start": 50.7,
+   "end": 50.78,
+   "scene": "peace"
+  },
+  {
+   "word": "in",
+   "start": 50.86,
+   "end": 50.94,
+   "scene": "peace"
+  },
+  {
+   "word": "nineteen",
+   "start": 51.02,
+   "end": 51.42,
+   "scene": "peace"
+  },
+  {
+   "word": "ninety",
+   "start": 51.46,
+   "end": 51.74,
+   "scene": "peace"
+  },
+  {
+   "word": "eight,",
+   "start": 51.82,
+   "end": 52.22,
+   "scene": "peace"
+  },
+  {
+   "word": "the",
+   "start": 52.3,
+   "end": 52.38,
+   "scene": "peace"
+  },
+  {
+   "word": "Good",
+   "start": 52.46,
+   "end": 52.62,
+   "scene": "peace"
+  },
+  {
+   "word": "Friday",
+   "start": 52.7,
+   "end": 53.02,
+   "scene": "peace"
+  },
+  {
+   "word": "Agreement",
+   "start": 53.1,
+   "end": 53.42,
+   "scene": "peace"
+  },
+  {
+   "word": "brought",
+   "start": 53.5,
+   "end": 53.74,
+   "scene": "peace"
+  },
+  {
+   "word": "peace.",
+   "start": 53.82,
+   "end": 54.7,
+   "scene": "peace"
+  },
+  {
+   "word": "Today",
+   "start": 54.78,
+   "end": 55.1,
+   "scene": "peace"
+  },
+  {
+   "word": "you",
+   "start": 55.14,
+   "end": 55.18,
+   "scene": "peace"
+  },
+  {
+   "word": "can",
+   "start": 55.26,
+   "end": 55.42,
+   "scene": "peace"
+  },
+  {
+   "word": "drive",
+   "start": 55.54,
+   "end": 55.66,
+   "scene": "peace"
+  },
+  {
+   "word": "across",
+   "start": 55.74,
+   "end": 56.06,
+   "scene": "peace"
+  },
+  {
+   "word": "the",
+   "start": 56.1,
+   "end": 56.14,
+   "scene": "peace"
+  },
+  {
+   "word": "border",
+   "start": 56.22,
+   "end": 56.46,
+   "scene": "peace"
+  },
+  {
+   "word": "without",
+   "start": 56.66,
+   "end": 56.86,
+   "scene": "peace"
+  },
+  {
+   "word": "even",
+   "start": 56.98,
+   "end": 57.1,
+   "scene": "peace"
+  },
+  {
+   "word": "noticing.",
+   "start": 57.18,
+   "end": 58.14,
+   "scene": "peace"
+  },
+  {
+   "word": "One",
+   "start": 58.22,
+   "end": 58.38,
+   "scene": "finale"
+  },
+  {
+   "word": "island,",
+   "start": 58.46,
+   "end": 59.1,
+   "scene": "finale"
+  },
+  {
+   "word": "two",
+   "start": 59.18,
+   "end": 59.26,
+   "scene": "finale"
+  },
+  {
+   "word": "countries:",
+   "start": 59.34,
+   "end": 60.3,
+   "scene": "finale"
+  },
+  {
+   "word": "Ireland",
+   "start": 60.38,
+   "end": 60.78,
+   "scene": "finale"
+  },
+  {
+   "word": "uses",
+   "start": 60.86,
+   "end": 61.1,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 61.18,
+   "end": 61.26,
+   "scene": "finale"
+  },
+  {
+   "word": "euro,",
+   "start": 61.34,
+   "end": 62.06,
+   "scene": "finale"
+  },
+  {
+   "word": "Northern",
+   "start": 62.14,
+   "end": 62.46,
+   "scene": "finale"
+  },
+  {
+   "word": "Ireland",
+   "start": 62.54,
+   "end": 62.86,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 63.02,
+   "end": 63.1,
+   "scene": "finale"
+  },
+  {
+   "word": "pound.",
+   "start": 63.18,
+   "end": 64.06,
+   "scene": "finale"
+  },
+  {
+   "word": "Same",
+   "start": 64.14,
+   "end": 64.38,
+   "scene": "finale"
+  },
+  {
+   "word": "island,",
+   "start": 64.46,
+   "end": 65.1,
+   "scene": "finale"
+  },
+  {
+   "word": "different",
+   "start": 65.26,
+   "end": 65.42,
+   "scene": "finale"
+  },
+  {
+   "word": "flags.",
+   "start": 65.5,
+   "end": 66.3,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 2.22,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 5.06,
+   "gain_db": -10.0,
+   "scene": "hook",
+   "source": "FlagFight.charge"
+  },
+  {
+   "name": "sword_clash",
+   "t": 5.46,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 5.78,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 6.1,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "whip_pan",
+   "t": 6.34,
+   "gain_db": -4.0,
+   "scene": "invasion",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 6.44,
+   "gain_db": -6.0,
+   "scene": "invasion",
+   "source": "DateStamp"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 8.46,
+   "gain_db": -6.0,
+   "scene": "invasion",
+   "source": "TravelArc"
+  },
+  {
+   "name": "paper_slide",
+   "t": 8.78,
+   "gain_db": -6.0,
+   "scene": "invasion",
+   "source": "EraLabel"
+  },
+  {
+   "name": "paper_slide",
+   "t": 10.42,
+   "gain_db": -6.0,
+   "scene": "invasion",
+   "source": "DateStamp"
+  },
+  {
+   "name": "border_flip",
+   "t": 12.23,
+   "gain_db": -6.0,
+   "scene": "invasion",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 13.08,
+   "gain_db": -10.0,
+   "scene": "invasion",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "whip_pan",
+   "t": 13.7,
+   "gain_db": -4.0,
+   "scene": "plantation",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 13.8,
+   "gain_db": -6.0,
+   "scene": "plantation",
+   "source": "DateStamp"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 17.02,
+   "gain_db": -6.0,
+   "scene": "plantation",
+   "source": "TravelArc"
+  },
+  {
+   "name": "paper_slide",
+   "t": 18.54,
+   "gain_db": -6.0,
+   "scene": "plantation",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 20.3,
+   "gain_db": -5.0,
+   "scene": "plantation",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 20.3,
+   "gain_db": -6.0,
+   "scene": "plantation",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 21.42,
+   "gain_db": -4.0,
+   "scene": "plantation",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 21.42,
+   "gain_db": -6.0,
+   "scene": "plantation",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 22.74,
+   "gain_db": -4.0,
+   "scene": "independence",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 22.74,
+   "gain_db": -6.0,
+   "scene": "independence",
+   "source": "StrategyHud"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 24.74,
+   "gain_db": -6.0,
+   "scene": "independence",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 26.86,
+   "gain_db": -6.0,
+   "scene": "independence",
+   "source": "HealthBar.change"
+  },
+  {
+   "name": "chat_pop",
+   "t": 28.3,
+   "gain_db": -6.0,
+   "scene": "independence",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 28.97,
+   "gain_db": -6.0,
+   "scene": "independence",
+   "source": "StrategyChat.zoom"
+  },
+  {
+   "name": "chat_pop",
+   "t": 29.02,
+   "gain_db": -6.0,
+   "scene": "independence",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "chat_pop",
+   "t": 30.14,
+   "gain_db": -6.0,
+   "scene": "independence",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 31.3,
+   "gain_db": -4.0,
+   "scene": "partition",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 31.4,
+   "gain_db": -6.0,
+   "scene": "partition",
+   "source": "DateStamp"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 33.7,
+   "gain_db": -6.0,
+   "scene": "partition",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "border_flip",
+   "t": 34.79,
+   "gain_db": -6.0,
+   "scene": "partition",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 35.69,
+   "gain_db": -10.0,
+   "scene": "partition",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "paper_slide",
+   "t": 36.62,
+   "gain_db": -6.0,
+   "scene": "partition",
+   "source": "EraLabel"
+  },
+  {
+   "name": "paper_slide",
+   "t": 41.5,
+   "gain_db": -6.0,
+   "scene": "partition",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 42.66,
+   "gain_db": -4.0,
+   "scene": "troubles",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 42.81,
+   "gain_db": -6.0,
+   "scene": "troubles",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 45.34,
+   "gain_db": -6.0,
+   "scene": "troubles",
+   "source": "StatBadge"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 46.94,
+   "gain_db": -6.0,
+   "scene": "troubles",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 48.46,
+   "gain_db": -6.0,
+   "scene": "troubles",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whip_pan",
+   "t": 50.58,
+   "gain_db": -4.0,
+   "scene": "peace",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 52.46,
+   "gain_db": -6.0,
+   "scene": "peace",
+   "source": "EraLabel"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 52.46,
+   "gain_db": -6.0,
+   "scene": "peace",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "morale_chime",
+   "t": 53.82,
+   "gain_db": -6.0,
+   "scene": "peace",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "whip_pan",
+   "t": 54.78,
+   "gain_db": -5.0,
+   "scene": "peace",
+   "source": "mode_cut"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 54.78,
+   "gain_db": -6.0,
+   "scene": "peace",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 56.22,
+   "gain_db": -6.0,
+   "scene": "peace",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whip_pan",
+   "t": 58.1,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 59.18,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 64.14,
+   "gain_db": -10.0,
+   "scene": "finale",
+   "source": "FlagFight.charge"
+  },
+  {
+   "name": "sword_clash",
+   "t": 64.54,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 64.9,
+   "gain_db": -8.0,
+   "scene": "finale",
+   "source": "FlagFight.clash"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.4,
+  "target_lufs": -15,
+  "story_style": "history-comedy",
+  "music_bed": "epic_playful_history"
+ }
+}
