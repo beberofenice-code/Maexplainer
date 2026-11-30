@@ -1,0 +1,106 @@
+{
+ "video": "/home/user/Maexplainer/projects/ny-upstate-population/out/ny-upstate-population.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "75.77s (timeline 0.00->75.77s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.1 LUFS (target -15), true peak -1.4 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.4 dBFS"
+  },
+  {
+   "check": "color hook/new_york_state (tint over imagery)",
+   "ok": true,
+   "detail": "#3D6086 hue Δ10° vs locked #3F72E0 (probe 4)"
+  },
+  {
+   "check": "color hook/downstate (tint over imagery)",
+   "ok": true,
+   "detail": "#C39646 hue Δ10° vs locked #FF8A1E (probe 1)"
+  },
+  {
+   "check": "color nyc/nyc (tint over imagery)",
+   "ok": true,
+   "detail": "#C0554A hue Δ2° vs locked #FF3B30 (probe 3)"
+  },
+  {
+   "check": "color downstate/new_york_state (hatch)",
+   "ok": true,
+   "detail": "got #3F71DF vs locked #3F72E0 (ΔRGB 1, probe 0)"
+  },
+  {
+   "check": "color downstate/downstate (hatch)",
+   "ok": true,
+   "detail": "got #FE891C vs locked #FF8A1E (ΔRGB 2, probe 0)"
+  },
+  {
+   "check": "color downstate/nyc (flat)",
+   "ok": true,
+   "detail": "skipped: only 68px on screen"
+  },
+  {
+   "check": "color adirondacks/adirondack_park (tint over imagery)",
+   "ok": true,
+   "detail": "#216B28 hue Δ6° vs locked #2FBF4A (probe 1)"
+  },
+  {
+   "check": "color hamilton/hamilton_county (tint over imagery)",
+   "ok": true,
+   "detail": "#979100 hue Δ3° vs locked #FFE600 (probe 4)"
+  },
+  {
+   "check": "color erie_canal/new_york_state (hatch)",
+   "ok": true,
+   "detail": "got #3F71DF vs locked #3F72E0 (ΔRGB 1, probe 0)"
+  },
+  {
+   "check": "color erie_canal/downstate (hatch)",
+   "ok": true,
+   "detail": "got #FE891C vs locked #FF8A1E (ΔRGB 2, probe 0)"
+  },
+  {
+   "check": "color decline/nyc (highlight)",
+   "ok": true,
+   "detail": "skipped: only 68px on screen"
+  },
+  {
+   "check": "color decline/adirondack_park (tint over imagery)",
+   "ok": true,
+   "detail": "#237D29 hue Δ7° vs locked #2FBF4A (probe 4)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [57, 60, 45, 56, 54, 44, 54]"
+  }
+ ]
+}
