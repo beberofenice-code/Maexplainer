@@ -10510,12 +10510,14 @@
     {
      "feature": "brooklyn",
      "style": "tint",
-     "t": 0.1
+     "t": 0.1,
+     "until_word": "Long"
     },
     {
      "feature": "queens",
      "style": "tint",
-     "t": 0.1
+     "t": 0.1,
+     "until_word": "Long"
     },
     {
      "feature": "long_island",

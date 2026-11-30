@@ -1,0 +1,136 @@
+{
+ "video": "/home/user/Maexplainer/projects/new-york-vs-nyc/out/new-york-vs-nyc.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "61.96s (timeline 0.00->61.96s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.0 LUFS (target -15), true peak -1.4 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.4 dBFS"
+  },
+  {
+   "check": "color hook/ny_state (tint over imagery)",
+   "ok": true,
+   "detail": "#356185 hue Δ10° vs locked #3E7BE0 (probe 4)"
+  },
+  {
+   "check": "color hook/nyc (highlight)",
+   "ok": true,
+   "detail": "skipped: only 48px on screen"
+  },
+  {
+   "check": "color hook/manhattan (tint)",
+   "ok": true,
+   "detail": "skipped: only 12px on screen"
+  },
+  {
+   "check": "color state/ny_state (tint over imagery)",
+   "ok": true,
+   "detail": "#376287 hue Δ10° vs locked #3E7BE0 (probe 4)"
+  },
+  {
+   "check": "color state/nyc (tint over imagery)",
+   "ok": true,
+   "detail": "#B69746 hue Δ2° vs locked #FFB000 (probe 0)"
+  },
+  {
+   "check": "color share/nyc (hatch)",
+   "ok": true,
+   "detail": "skipped: only 68px on screen"
+  },
+  {
+   "check": "color boroughs/manhattan (tint over imagery)",
+   "ok": true,
+   "detail": "#AF5E59 hue Δ0° vs locked #E8443A (probe 1)"
+  },
+  {
+   "check": "color boroughs/brooklyn (tint over imagery)",
+   "ok": true,
+   "detail": "#528C60 hue Δ10° vs locked #2E9E5B (probe 4)"
+  },
+  {
+   "check": "color boroughs/queens (tint over imagery)",
+   "ok": true,
+   "detail": "#6E4883 hue Δ5° vs locked #8E44C9 (probe 4)"
+  },
+  {
+   "check": "color boroughs/bronx (tint over imagery)",
+   "ok": true,
+   "detail": "#936430 hue Δ0° vs locked #F28C1E (probe 1)"
+  },
+  {
+   "check": "color boroughs/staten_island (tint over imagery)",
+   "ok": true,
+   "detail": "#318685 hue Δ8° vs locked #19B5C9 (probe 3)"
+  },
+  {
+   "check": "color manhattan/manhattan (tint over imagery)",
+   "ok": true,
+   "detail": "#A64E44 hue Δ3° vs locked #E8443A (probe 3)"
+  },
+  {
+   "check": "color long_island/long_island (tint over imagery)",
+   "ok": true,
+   "detail": "#905062 hue Δ10° vs locked #F06CA8 (probe 0)"
+  },
+  {
+   "check": "color finale/brooklyn (tint over imagery)",
+   "ok": true,
+   "detail": "#6D876E hue Δ22° vs locked #2E9E5B (probe 0)"
+  },
+  {
+   "check": "color finale/queens (tint over imagery)",
+   "ok": true,
+   "detail": "#934A9D hue Δ19° vs locked #8E44C9 (probe 2)"
+  },
+  {
+   "check": "color finale/manhattan (tint over imagery)",
+   "ok": true,
+   "detail": "#B5685B hue Δ5° vs locked #E8443A (probe 2)"
+  },
+  {
+   "check": "color finale/bronx (tint over imagery)",
+   "ok": true,
+   "detail": "#B67A35 hue Δ1° vs locked #F28C1E (probe 4)"
+  },
+  {
+   "check": "color finale/staten_island (tint over imagery)",
+   "ok": true,
+   "detail": "#328382 hue Δ8° vs locked #19B5C9 (probe 4)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [54, 60, 28, 60, 96, 48, 64]"
+  }
+ ]
+}
