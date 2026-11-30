@@ -9,7 +9,7 @@ import { flagOf, fonts, point, shade, type ElementCtx, type ElementProps } from 
  * expressive eyebrows/eyes, black stick arms with poses, headwear and props.
  *
  *   { "type": "CharacterPuppet", "country": "england", "at_pct": [30, 64], "panel": 0,
- *     "headwear": "crown" | "knight_helmet" | "peasant_scarf" | "hood" | "modern_suit" | "none",
+ *     "headwear": "crown" | "knight_helmet" | "peasant_scarf" | "hood" | "modern_suit" | "army_helmet" | "officer_cap" | "none",
  *     "hair": "short" | "bob" | "long" | "bald", "hair_color": "#5A3A1E", "beard": true,
  *     "expression": "neutral" | "happy" | "angry" | "smug" | "worried" | "shocked" | "determined",
  *     "pose": "idle" | "wave" | "point" | "raise" | "hold" | "swing" | "shrug" | "cross" | "draw_bow",
@@ -130,6 +130,28 @@ const Headwear: React.FC<{ kind: string; colors: string[]; t: number }> = ({ kin
           <path d="M58,-6 L84,18 L66,26 Z" fill={colors[1] === "#FFFFFF" ? "#B5651D" : colors[1]} stroke="#111" strokeWidth={4} strokeLinejoin="round" />
         </g>
       );
+    case "army_helmet": {
+      // WWII-style steel helmet in a muted version of the nation colour
+      const steel = shade(colors[0], -0.35);
+      return (
+        <g>
+          <path d="M-78,-14 Q-80,-84 0,-86 Q80,-84 78,-14 Q84,-6 92,-2 L-92,-2 Q-84,-6 -78,-14 Z" fill={steel} stroke="#111" strokeWidth={5} strokeLinejoin="round" />
+          <path d="M-56,-50 Q-46,-72 -16,-76" stroke="#FFFFFF" strokeWidth={5} opacity={0.35} fill="none" strokeLinecap="round" />
+          <path d="M-60,-2 Q-58,30 -40,44" stroke="#3A2A1A" strokeWidth={4} fill="none" />
+        </g>
+      );
+    }
+    case "officer_cap": {
+      const cap = shade(colors[0], -0.3);
+      return (
+        <g>
+          <path d="M-64,-40 Q-70,-96 10,-92 Q84,-90 72,-46 Z" fill={cap} stroke="#111" strokeWidth={5} strokeLinejoin="round" />
+          <rect x={-60} y={-50} width={124} height={16} rx={4} fill={shade(colors[0], -0.55)} stroke="#111" strokeWidth={4} />
+          <path d="M-62,-36 Q0,-14 70,-36 L74,-28 Q0,-2 -66,-28 Z" fill="#1A1A1A" stroke="#111" strokeWidth={3} />
+          <circle cx={4} cy={-60} r={7} fill="#E0B030" stroke="#111" strokeWidth={2} />
+        </g>
+      );
+    }
     case "hood":
       return (
         <path
@@ -150,6 +172,8 @@ const Emblem: React.FC<{ kind: string; colors: string[] }> = ({ kind, colors }) 
   switch (kind) {
     case "cross":
       return <path d="M-8,-136 L8,-136 L8,-112 L30,-112 L30,-96 L8,-96 L8,-48 L-8,-48 L-8,-96 L-30,-96 L-30,-112 L-8,-112 Z" fill={c} stroke="#111" strokeWidth={2.5} />;
+    case "greek_cross":
+      return <path d="M-9,-122 L9,-122 L9,-103 L28,-103 L28,-85 L9,-85 L9,-66 L-9,-66 L-9,-85 L-28,-85 L-28,-103 L-9,-103 Z" fill={c} stroke="#111" strokeWidth={2.5} />;
     case "fleur":
       return <path d={FleurPath} transform="translate(0,-96) scale(58)" fill="#F7D117" stroke="#111" strokeWidth={0.04} />;
     case "saltire":

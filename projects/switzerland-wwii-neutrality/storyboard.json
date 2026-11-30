@@ -1,0 +1,1540 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "switzerland-wwii-neutrality",
+    "title": "How Switzerland Avoided Invasion in WWII",
+    "story_style": "history-comedy",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 13,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.4,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": true,
+      "bed": "epic_playful_history",
+      "bpm": 104,
+      "bed_db": -24,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 80
+    },
+    "colors": {
+      "priority": [
+        "switzerland",
+        "nazi_germany",
+        "kingdom_of_italy",
+        "france"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "CHE",
+      "DEU",
+      "AUT",
+      "ITA",
+      "FRA",
+      "LIE",
+      "BEL",
+      "NLD",
+      "LUX",
+      "CZE",
+      "SVN",
+      "HRV",
+      "HUN",
+      "POL",
+      "DNK",
+      "GBR",
+      "ESP",
+      "AND",
+      "MCO",
+      "SMR",
+      "VAT",
+      "SVK"
+    ],
+    "features": [
+      {
+        "id": "switzerland",
+        "source": "natural_earth",
+        "adm0_a3": "CHE",
+        "label": [
+          8.0,
+          46.85
+        ]
+      },
+      {
+        "id": "reich_germany",
+        "source": "natural_earth",
+        "adm0_a3": "DEU",
+        "country": "nazi_germany",
+        "label": [
+          10.4,
+          50.9
+        ]
+      },
+      {
+        "id": "austria",
+        "source": "natural_earth",
+        "adm0_a3": "AUT",
+        "country": "austria",
+        "label": [
+          14.3,
+          47.6
+        ]
+      },
+      {
+        "id": "axis_italy",
+        "source": "natural_earth",
+        "adm0_a3": "ITA",
+        "country": "kingdom_of_italy",
+        "label": [
+          11.8,
+          44.6
+        ]
+      },
+      {
+        "id": "france",
+        "source": "natural_earth",
+        "adm0_a3": "FRA",
+        "country": "france",
+        "label": [
+          2.4,
+          46.6
+        ]
+      },
+      {
+        "id": "occupied_france",
+        "source": "inline",
+        "country": "nazi_germany",
+        "clip_to": [
+          "FRA"
+        ],
+        "label": [
+          1.5,
+          48.6
+        ],
+        "_note": "Rough 1940 German occupation zone (demarcation line) incl. annexed Alsace-Lorraine.",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5.5,
+              43.2
+            ],
+            [
+              -1.75,
+              43.3
+            ],
+            [
+              -0.6,
+              43.6
+            ],
+            [
+              -0.2,
+              44.6
+            ],
+            [
+              0.25,
+              45.9
+            ],
+            [
+              0.6,
+              46.8
+            ],
+            [
+              1.5,
+              47.3
+            ],
+            [
+              2.6,
+              46.85
+            ],
+            [
+              4.1,
+              46.6
+            ],
+            [
+              5.4,
+              46.45
+            ],
+            [
+              5.95,
+              46.15
+            ],
+            [
+              6.1,
+              46.4
+            ],
+            [
+              7.0,
+              47.0
+            ],
+            [
+              8.5,
+              49.0
+            ],
+            [
+              8.5,
+              51.5
+            ],
+            [
+              -5.5,
+              51.5
+            ],
+            [
+              -5.5,
+              43.2
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "vichy_zone",
+        "source": "inline",
+        "country": "france",
+        "clip_to": [
+          "FRA"
+        ],
+        "label": [
+          3.0,
+          44.6
+        ],
+        "_note": "Rough unoccupied (Vichy) zone, occupied by Germany and Italy in November 1942.",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.75,
+              43.3
+            ],
+            [
+              -0.6,
+              43.6
+            ],
+            [
+              -0.2,
+              44.6
+            ],
+            [
+              0.25,
+              45.9
+            ],
+            [
+              0.6,
+              46.8
+            ],
+            [
+              1.5,
+              47.3
+            ],
+            [
+              2.6,
+              46.85
+            ],
+            [
+              4.1,
+              46.6
+            ],
+            [
+              5.4,
+              46.45
+            ],
+            [
+              5.95,
+              46.15
+            ],
+            [
+              6.1,
+              46.4
+            ],
+            [
+              7.2,
+              46.3
+            ],
+            [
+              8.0,
+              43.5
+            ],
+            [
+              3.0,
+              41.8
+            ],
+            [
+              -1.75,
+              42.5
+            ],
+            [
+              -1.75,
+              43.3
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "redoubt",
+        "source": "inline",
+        "color": "highlight",
+        "clip_to": [
+          "CHE"
+        ],
+        "label": [
+          8.3,
+          46.7
+        ],
+        "name": "National Redoubt",
+        "_note": "Approximate Swiss Alpine Reduit (St-Maurice - Gotthard - Sargans).",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.85,
+              46.15
+            ],
+            [
+              6.95,
+              46.55
+            ],
+            [
+              7.45,
+              46.75
+            ],
+            [
+              8.0,
+              46.85
+            ],
+            [
+              8.6,
+              46.95
+            ],
+            [
+              9.1,
+              46.95
+            ],
+            [
+              9.5,
+              47.05
+            ],
+            [
+              9.6,
+              46.75
+            ],
+            [
+              9.2,
+              46.45
+            ],
+            [
+              8.5,
+              46.4
+            ],
+            [
+              7.9,
+              46.2
+            ],
+            [
+              7.2,
+              46.05
+            ],
+            [
+              6.85,
+              46.15
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "tail_s": 0.3,
+      "narration": "In nineteen forty-two, tiny Switzerland was completely surrounded by Hitler's Germany and Mussolini's Italy. So why did nobody ever invade?",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            9.6,
+            48.2
+          ],
+          "zoom": 4.7,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "surrounded",
+          "center": [
+            8.6,
+            47.0
+          ],
+          "zoom": 5.95,
+          "pitch": 18,
+          "bearing": -3,
+          "easing": "easeOutQuart"
+        },
+        {
+          "t": 10,
+          "center": [
+            8.4,
+            46.9
+          ],
+          "zoom": 6.25,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "switzerland",
+          "style": "highlight",
+          "at_word": "Switzerland",
+          "width": 5
+        },
+        {
+          "feature": "reich_germany",
+          "style": "tint",
+          "at_word": "Hitler"
+        },
+        {
+          "feature": "austria",
+          "color": "nazi_germany",
+          "style": "tint",
+          "at_word": "Hitler"
+        },
+        {
+          "feature": "france",
+          "color": "nazi_germany",
+          "style": "tint",
+          "at_word": "surrounded"
+        },
+        {
+          "feature": "axis_italy",
+          "style": "tint",
+          "at_word": "Mussolini"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "How Switzerland",
+          "text": "Dodged WWII",
+          "y_pct": 14,
+          "size": 80,
+          "until_word": "Hitler"
+        },
+        {
+          "type": "Label",
+          "at": [
+            8.2,
+            46.8
+          ],
+          "text": "Switzerland",
+          "size": 50,
+          "at_word": "Switzerland",
+          "until_word": "why",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            10.4,
+            50.6
+          ],
+          "text": "Germany",
+          "size": 54,
+          "at_word": "Hitler",
+          "until_word": "why",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            11.6,
+            44.2
+          ],
+          "text": "Italy",
+          "size": 54,
+          "at_word": "Mussolini",
+          "until_word": "why",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            4.9,
+            47.3
+          ],
+          "text": "France",
+          "size": 44,
+          "at_word": "surrounded",
+          "until_word": "why",
+          "sfx": null
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            8.2,
+            46.8
+          ],
+          "at_word": "why",
+          "count": 3,
+          "radius": 130,
+          "size": 105,
+          "sfx": "pop_marimba"
+        },
+        {
+          "type": "HookBigStat",
+          "big": "0",
+          "text": "invasions",
+          "at_word": "nobody",
+          "y_pct": 14,
+          "size": 200
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.0,
+          "gain_db": -2
+        }
+      ],
+      "transition_sfx": null
+    },
+    {
+      "id": "encircled",
+      "mode": "parchment",
+      "narration": "It happened fast. In nineteen thirty-eight, Germany swallowed Austria. In nineteen forty, France collapsed in just six weeks. By forty-two, the last gap had closed.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            6.6,
+            47.4
+          ],
+          "zoom": 5.15,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 11,
+          "center": [
+            6.8,
+            47.1
+          ],
+          "zoom": 5.35,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "switzerland",
+          "t": 0
+        },
+        {
+          "feature": "reich_germany",
+          "t": 0
+        },
+        {
+          "feature": "austria",
+          "t": 0
+        },
+        {
+          "feature": "axis_italy",
+          "t": 0
+        },
+        {
+          "feature": "france",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1938",
+          "t": 0.08,
+          "until_word": "Germany",
+          "y_pct": 13
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "Anschluss",
+          "date": "1938",
+          "tone": "ink",
+          "at_word": "Germany",
+          "until_word": "France",
+          "size": 56
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "austria",
+          "from": "austria",
+          "to": "nazi_germany",
+          "at_word": "swallowed",
+          "duration_s": 1.0,
+          "direction_deg": 0,
+          "opacity": 1.0
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "Fall of France",
+          "date": "1940",
+          "tone": "ink",
+          "at_word": "France",
+          "until_word": "gap",
+          "size": 56,
+          "sfx": null
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "occupied_france",
+          "from": "france",
+          "to": "nazi_germany",
+          "at_word": "collapsed",
+          "duration_s": 1.2,
+          "direction_deg": 90,
+          "opacity": 1.0
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "Encircled",
+          "date": "1942",
+          "tone": "ink",
+          "at_word": "gap",
+          "size": 56,
+          "sfx": null
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "vichy_zone",
+          "from": "france",
+          "to": "nazi_germany",
+          "at_word": "gap",
+          "duration_s": 1.0,
+          "direction_deg": 90,
+          "opacity": 1.0
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            8.2,
+            46.8
+          ],
+          "text": "Switzerland",
+          "pin": true,
+          "at_word": "closed",
+          "size": 50,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "tannenbaum",
+      "mode": "strategy_hud",
+      "narration": "Hitler reportedly called Switzerland a pimple on the face of Europe, and his generals drew up an invasion plan: Operation Tannenbaum. Easy target? Not quite.",
+      "dialogue": [
+        {
+          "text": "Easy target?",
+          "speaker": "germany_player",
+          "country": "nazi_germany",
+          "pitch": -3
+        },
+        {
+          "text": "Not quite.",
+          "speaker": "swiss_player",
+          "country": "switzerland",
+          "pitch": 3
+        }
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            8.4,
+            46.6
+          ],
+          "zoom": 6.2,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 11,
+          "center": [
+            8.3,
+            46.4
+          ],
+          "zoom": 6.4,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "switzerland",
+          "t": 0
+        },
+        {
+          "feature": "reich_germany",
+          "t": 0
+        },
+        {
+          "feature": "austria",
+          "color": "nazi_germany",
+          "t": 0
+        },
+        {
+          "feature": "france",
+          "color": "nazi_germany",
+          "t": 0
+        },
+        {
+          "feature": "axis_italy",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "StrategyHud",
+          "player": "nazi_germany",
+          "date": [
+            1940,
+            6,
+            25
+          ],
+          "days_per_s": 18,
+          "resources": {
+            "gold": 900,
+            "men": 2400000,
+            "prestige": 80
+          },
+          "minimap": {
+            "center": [
+              10.5,
+              48.5
+            ],
+            "zoom": 3.1
+          },
+          "t": 0
+        },
+        {
+          "type": "Label",
+          "at": [
+            8.2,
+            46.8
+          ],
+          "text": "“A pimple on Europe”",
+          "size": 46,
+          "at_word": "pimple",
+          "until_word": "Operation",
+          "sfx": "pop_marimba"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            9.4,
+            48.7
+          ],
+          "to": [
+            8.55,
+            47.4
+          ],
+          "color": "#F2F2F2",
+          "height": 0.25,
+          "draw_s": 0.8,
+          "at_word": "invasion",
+          "until_word": "Easy"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            11.0,
+            47.4
+          ],
+          "to": [
+            9.5,
+            46.9
+          ],
+          "color": "#F2F2F2",
+          "height": 0.25,
+          "draw_s": 0.8,
+          "at_word": "plan",
+          "until_word": "Easy",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            9.3,
+            45.3
+          ],
+          "to": [
+            8.95,
+            46.2
+          ],
+          "color": "kingdom_of_italy",
+          "height": 0.25,
+          "draw_s": 0.8,
+          "at_word": "Operation",
+          "until_word": "Easy",
+          "sfx": null
+        },
+        {
+          "type": "NotificationToast",
+          "country": "nazi_germany",
+          "title": "OPERATION TANNENBAUM",
+          "text": "Invasion plan: Switzerland",
+          "tone": "bad",
+          "at_word": "Operation",
+          "until_word": "Easy",
+          "y_pct": 14
+        },
+        {
+          "type": "StrategyChat",
+          "at_word": "Easy",
+          "zoom_at_word": "Not",
+          "zoom_offset": -0.05,
+          "messages": [
+            {
+              "from": "GERMANY",
+              "country": "nazi_germany",
+              "text": "easy target?",
+              "at_word": "Easy"
+            },
+            {
+              "from": "ITALY",
+              "country": "kingdom_of_italy",
+              "text": "dibs on the south",
+              "at_word": "target"
+            },
+            {
+              "from": "SWITZERLAND",
+              "country": "switzerland",
+              "text": "Not quite.",
+              "at_word": "Not"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "redoubt",
+      "mode": "dark_tactical",
+      "narration": "Switzerland mobilised four hundred thirty thousand soldiers from barely four million people. Then General Henri Guisan pulled the army back into the Alps, a mountain fortress called the Redoubt.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            8.2,
+            46.55
+          ],
+          "zoom": 6.9,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Alps",
+          "center": [
+            8.2,
+            46.5
+          ],
+          "zoom": 7.2,
+          "pitch": 14,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "switzerland",
+          "style": "tactical",
+          "t": 0
+        },
+        {
+          "feature": "reich_germany",
+          "style": "tactical",
+          "t": 0
+        },
+        {
+          "feature": "austria",
+          "color": "nazi_germany",
+          "style": "tactical",
+          "t": 0
+        },
+        {
+          "feature": "france",
+          "color": "nazi_germany",
+          "style": "tactical",
+          "t": 0
+        },
+        {
+          "feature": "axis_italy",
+          "style": "tactical",
+          "t": 0
+        },
+        {
+          "feature": "redoubt",
+          "style": "flat",
+          "at_word": "Alps",
+          "opacity": 0.85
+        }
+      ],
+      "elements": [
+        {
+          "type": "AlertBanner",
+          "tag": "⚠ MOBILISATION",
+          "text": "Swiss Army, 1939",
+          "color": "#FF3B3B",
+          "y_pct": 9,
+          "t": 0.1,
+          "until_word": "General"
+        },
+        {
+          "type": "StatBadge",
+          "value": 430000,
+          "label": "soldiers called up",
+          "at_pct": [
+            50,
+            21
+          ],
+          "size": 64,
+          "color": "#35D0FF",
+          "at_word": "four",
+          "until_word": "General"
+        },
+        {
+          "type": "RpgStatCard",
+          "title": "GEN. HENRI GUISAN",
+          "subtitle": "Swiss Commander-in-Chief",
+          "country": "switzerland",
+          "at_pct": [
+            50,
+            20
+          ],
+          "at_word": "General",
+          "until_word": "fortress",
+          "width": 860,
+          "stats": [
+            {
+              "icon": "people",
+              "label": "Soldiers",
+              "value": 430,
+              "suffix": "k"
+            },
+            {
+              "icon": "shield",
+              "label": "Mountains",
+              "value": 100,
+              "suffix": "%"
+            },
+            {
+              "icon": "sword",
+              "label": "Surrender",
+              "value": 0,
+              "suffix": "%"
+            }
+          ],
+          "stat_step_s": 0.3
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            7.4,
+            47.35
+          ],
+          "to": [
+            7.6,
+            46.75
+          ],
+          "color": "switzerland",
+          "height": 0.15,
+          "draw_s": 0.8,
+          "at_word": "pulled"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            8.5,
+            47.45
+          ],
+          "to": [
+            8.5,
+            46.9
+          ],
+          "color": "switzerland",
+          "height": 0.15,
+          "draw_s": 0.8,
+          "at_word": "army",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            9.3,
+            47.45
+          ],
+          "to": [
+            9.25,
+            47.0
+          ],
+          "color": "switzerland",
+          "height": 0.15,
+          "draw_s": 0.8,
+          "at_word": "back",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            8.25,
+            46.62
+          ],
+          "text": "RÉDUIT",
+          "size": 66,
+          "at_word": "Redoubt"
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "National Redoubt",
+          "date": "1940",
+          "tone": "white",
+          "at_word": "fortress",
+          "size": 54,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "tunnels",
+      "mode": "satellite",
+      "mode_at": [
+        {
+          "at_word": "Invade",
+          "mode": "cutaway"
+        }
+      ],
+      "tail_s": 1.0,
+      "narration": "His trump card? The Gotthard and Simplon tunnels, the Axis rail link to Italy, were wired with explosives. Invade us, and the tunnels go boom!",
+      "dialogue": [
+        {
+          "text": "Invade us, and the tunnels go boom!",
+          "speaker": "guisan",
+          "country": "switzerland",
+          "pitch": -2
+        }
+      ],
+      "cutaway": {
+        "backdrop": "battlefield",
+        "panels": 2,
+        "start_panel": 0,
+        "time_of_day": "day",
+        "drift": 3,
+        "pans": [
+          {
+            "at_word": "boom",
+            "panel": 1,
+            "duration_s": 0.3
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            8.45,
+            46.75
+          ],
+          "zoom": 7.6,
+          "pitch": 10,
+          "bearing": 0
+        },
+        {
+          "at_word": "Simplon",
+          "center": [
+            8.4,
+            46.5
+          ],
+          "zoom": 8.3,
+          "pitch": 26,
+          "bearing": -4,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "Invade",
+          "center": [
+            8.4,
+            46.45
+          ],
+          "zoom": 8.45,
+          "pitch": 28,
+          "bearing": -2,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "switzerland",
+          "style": "outline",
+          "t": 0,
+          "width": 4
+        }
+      ],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at": [
+            8.6,
+            46.6
+          ],
+          "label": "Gotthard Tunnel",
+          "size": 0.8,
+          "label_size": 42,
+          "at_word": "Gotthard",
+          "until_word": "Invade"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            8.1,
+            46.27
+          ],
+          "label": "Simplon Tunnel",
+          "size": 0.8,
+          "label_size": 42,
+          "label_dy": 150,
+          "at_word": "Simplon",
+          "sfx": null,
+          "until_word": "Invade"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            8.45,
+            47.6
+          ],
+          "to": [
+            8.85,
+            45.7
+          ],
+          "color": "highlight",
+          "height": 0.05,
+          "draw_s": 1.0,
+          "at_word": "rail",
+          "until_word": "Invade"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            7.6,
+            47.2
+          ],
+          "to": [
+            8.5,
+            45.7
+          ],
+          "color": "highlight",
+          "height": 0.05,
+          "draw_s": 1.0,
+          "at_word": "link",
+          "sfx": null,
+          "until_word": "Invade"
+        },
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            20
+          ],
+          "text": "Germany ⇄ Italy",
+          "size": 60,
+          "at_word": "Axis",
+          "until_word": "Invade"
+        },
+        {
+          "type": "MoralePulse",
+          "at": [
+            8.6,
+            46.6
+          ],
+          "color": "#FF5A1F",
+          "text": "TNT",
+          "at_word": "explosives",
+          "rings": 3,
+          "popups": 3,
+          "until_word": "Invade"
+        },
+        {
+          "type": "MoralePulse",
+          "at": [
+            8.1,
+            46.27
+          ],
+          "color": "#FF5A1F",
+          "text": "TNT",
+          "at_word": "explosives",
+          "offset": 0.25,
+          "rings": 3,
+          "popups": 3,
+          "sfx": null,
+          "until_word": "Invade"
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "guisan",
+          "speaker": "guisan",
+          "country": "switzerland",
+          "panel": 0,
+          "at_pct": [
+            42,
+            74
+          ],
+          "scale": 1.5,
+          "headwear": "officer_cap",
+          "hair": "short",
+          "expression": "determined",
+          "pose": "point",
+          "emblem": "greek_cross",
+          "bubble": "Tunnels go BOOM!",
+          "at_word": "Invade"
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "nazi_germany",
+          "panel": 1,
+          "at_pct": [
+            60,
+            74
+          ],
+          "scale": 1.45,
+          "facing": "left",
+          "headwear": "officer_cap",
+          "hair": "short",
+          "expression": "shocked",
+          "pose": "shrug",
+          "bubble": "...never mind.",
+          "at_word": "boom"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "mode": "strategy_hud",
+      "narration": "Switzerland also made itself useful. Its banks bought Nazi gold, and its factories kept selling to Germany. Neutral? Yes. Innocent? Not exactly.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            9.6,
+            48.6
+          ],
+          "zoom": 5.55,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 11,
+          "center": [
+            9.4,
+            48.3
+          ],
+          "zoom": 5.7,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "switzerland",
+          "t": 0
+        },
+        {
+          "feature": "reich_germany",
+          "t": 0
+        },
+        {
+          "feature": "austria",
+          "color": "nazi_germany",
+          "t": 0
+        },
+        {
+          "feature": "france",
+          "color": "nazi_germany",
+          "t": 0
+        },
+        {
+          "feature": "axis_italy",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "StrategyHud",
+          "player": "switzerland",
+          "date": [
+            1943,
+            3,
+            1
+          ],
+          "days_per_s": 20,
+          "resources": {
+            "gold": 1200,
+            "men": 430000,
+            "prestige": 50
+          },
+          "minimap": {
+            "center": [
+              8.2,
+              46.8
+            ],
+            "zoom": 4.2
+          },
+          "t": 0
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            13.4,
+            52.5
+          ],
+          "to": [
+            7.45,
+            46.95
+          ],
+          "color": "#E0B030",
+          "height": 0.2,
+          "draw_s": 1.0,
+          "at_word": "gold",
+          "until_word": "Neutral"
+        },
+        {
+          "type": "NotificationToast",
+          "country": "switzerland",
+          "title": "GOLD PURCHASED",
+          "text": "Swiss banks buy Reichsbank gold",
+          "at_word": "banks",
+          "until_word": "Neutral",
+          "y_pct": 14
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            8.55,
+            47.4
+          ],
+          "to": [
+            11.5,
+            50.5
+          ],
+          "color": "switzerland",
+          "height": 0.2,
+          "draw_s": 1.0,
+          "at_word": "factories",
+          "until_word": "Neutral",
+          "side": -1
+        },
+        {
+          "type": "RpgStatCard",
+          "title": "SWITZERLAND",
+          "subtitle": "Neutrality Report, 1943",
+          "country": "switzerland",
+          "at_pct": [
+            50,
+            22
+          ],
+          "at_word": "Neutral",
+          "width": 860,
+          "stats": [
+            {
+              "icon": "shield",
+              "label": "Neutral",
+              "value": 100,
+              "suffix": "%"
+            },
+            {
+              "icon": "coin",
+              "label": "Reich Gold",
+              "value": 1200,
+              "suffix": "M"
+            },
+            {
+              "icon": "heart",
+              "label": "Innocent",
+              "value": 50,
+              "suffix": "%"
+            }
+          ],
+          "stat_step_s": 0.45
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "mode": "satellite",
+      "transition": "dip",
+      "tail_s": 0.6,
+      "narration": "Mountains, explosives and money. For six years, Switzerland sat in the middle of a world war, and nobody marched in.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            8.2,
+            46.75
+          ],
+          "zoom": 7.1,
+          "pitch": 24,
+          "bearing": 0
+        },
+        {
+          "at_word": "middle",
+          "center": [
+            9.6,
+            47.6
+          ],
+          "zoom": 5.0,
+          "pitch": 10,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "switzerland",
+          "style": "highlight",
+          "t": 0,
+          "width": 5
+        },
+        {
+          "feature": "reich_germany",
+          "style": "tint",
+          "at_word": "middle"
+        },
+        {
+          "feature": "austria",
+          "color": "nazi_germany",
+          "style": "tint",
+          "at_word": "middle"
+        },
+        {
+          "feature": "france",
+          "color": "nazi_germany",
+          "style": "tint",
+          "at_word": "middle"
+        },
+        {
+          "feature": "axis_italy",
+          "style": "tint",
+          "at_word": "middle"
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Mountains",
+          "size": 64,
+          "at_word": "Mountains",
+          "until_word": "For"
+        },
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            22
+          ],
+          "text": "Explosives",
+          "size": 64,
+          "at_word": "explosives",
+          "until_word": "For",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            29
+          ],
+          "text": "Money",
+          "size": 64,
+          "at_word": "money",
+          "until_word": "For",
+          "sfx": null
+        },
+        {
+          "type": "HookBigStat",
+          "value": 6,
+          "text": "years of war",
+          "at_word": "six",
+          "until_word": "nobody",
+          "y_pct": 14,
+          "size": 200,
+          "count_s": 0.6
+        },
+        {
+          "type": "HookBigStat",
+          "big": "0",
+          "text": "invasions",
+          "at_word": "nobody",
+          "y_pct": 14,
+          "size": 200
+        },
+        {
+          "type": "MoralePulse",
+          "country": "switzerland",
+          "at": [
+            8.2,
+            46.8
+          ],
+          "text": "SAFE",
+          "at_word": "nobody",
+          "rings": 3,
+          "popups": 1
+        }
+      ]
+    }
+  ]
+}

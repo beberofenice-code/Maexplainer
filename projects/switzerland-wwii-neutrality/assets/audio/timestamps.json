@@ -1,0 +1,1460 @@
+{
+ "fps": 30,
+ "total_s": 73.972,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 9.54,
+   "vo_start": 0.3,
+   "vo_end": 9.58
+  },
+  {
+   "id": "encircled",
+   "start": 9.54,
+   "end": 21.42,
+   "vo_start": 9.66,
+   "vo_end": 21.42
+  },
+  {
+   "id": "tannenbaum",
+   "start": 21.42,
+   "end": 32.42,
+   "vo_start": 21.54,
+   "vo_end": 32.46
+  },
+  {
+   "id": "redoubt",
+   "start": 32.42,
+   "end": 44.18,
+   "vo_start": 32.54,
+   "vo_end": 44.06
+  },
+  {
+   "id": "tunnels",
+   "start": 44.18,
+   "end": 54.5,
+   "vo_start": 44.3,
+   "vo_end": 53.98
+  },
+  {
+   "id": "money",
+   "start": 54.5,
+   "end": 65.54,
+   "vo_start": 54.62,
+   "vo_end": 65.1
+  },
+  {
+   "id": "finale",
+   "start": 65.54,
+   "end": 73.972,
+   "vo_start": 65.66,
+   "vo_end": 73.58
+  }
+ ],
+ "words": [
+  {
+   "word": "In",
+   "start": 0.3,
+   "end": 0.46,
+   "scene": "hook"
+  },
+  {
+   "word": "nineteen",
+   "start": 0.54,
+   "end": 0.86,
+   "scene": "hook"
+  },
+  {
+   "word": "forty-two,",
+   "start": 0.94,
+   "end": 1.98,
+   "scene": "hook"
+  },
+  {
+   "word": "tiny",
+   "start": 2.06,
+   "end": 2.38,
+   "scene": "hook"
+  },
+  {
+   "word": "Switzerland",
+   "start": 2.46,
+   "end": 3.02,
+   "scene": "hook"
+  },
+  {
+   "word": "was",
+   "start": 3.14,
+   "end": 3.26,
+   "scene": "hook"
+  },
+  {
+   "word": "completely",
+   "start": 3.38,
+   "end": 3.9,
+   "scene": "hook"
+  },
+  {
+   "word": "surrounded",
+   "start": 3.98,
+   "end": 4.38,
+   "scene": "hook"
+  },
+  {
+   "word": "by",
+   "start": 4.46,
+   "end": 4.54,
+   "scene": "hook"
+  },
+  {
+   "word": "Hitler's",
+   "start": 4.62,
+   "end": 4.94,
+   "scene": "hook"
+  },
+  {
+   "word": "Germany",
+   "start": 5.02,
+   "end": 5.58,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 5.62,
+   "end": 5.66,
+   "scene": "hook"
+  },
+  {
+   "word": "Mussolini's",
+   "start": 5.74,
+   "end": 6.38,
+   "scene": "hook"
+  },
+  {
+   "word": "Italy.",
+   "start": 6.58,
+   "end": 7.34,
+   "scene": "hook"
+  },
+  {
+   "word": "So",
+   "start": 7.42,
+   "end": 7.5,
+   "scene": "hook"
+  },
+  {
+   "word": "why",
+   "start": 7.58,
+   "end": 7.66,
+   "scene": "hook"
+  },
+  {
+   "word": "did",
+   "start": 7.74,
+   "end": 7.9,
+   "scene": "hook"
+  },
+  {
+   "word": "nobody",
+   "start": 7.98,
+   "end": 8.3,
+   "scene": "hook"
+  },
+  {
+   "word": "ever",
+   "start": 8.38,
+   "end": 8.46,
+   "scene": "hook"
+  },
+  {
+   "word": "invade?",
+   "start": 8.54,
+   "end": 9.58,
+   "scene": "hook"
+  },
+  {
+   "word": "It",
+   "start": 9.66,
+   "end": 9.82,
+   "scene": "encircled"
+  },
+  {
+   "word": "happened",
+   "start": 9.86,
+   "end": 10.22,
+   "scene": "encircled"
+  },
+  {
+   "word": "fast.",
+   "start": 10.46,
+   "end": 11.1,
+   "scene": "encircled"
+  },
+  {
+   "word": "In",
+   "start": 11.18,
+   "end": 11.34,
+   "scene": "encircled"
+  },
+  {
+   "word": "nineteen",
+   "start": 11.38,
+   "end": 11.74,
+   "scene": "encircled"
+  },
+  {
+   "word": "thirty-eight,",
+   "start": 11.82,
+   "end": 12.62,
+   "scene": "encircled"
+  },
+  {
+   "word": "Germany",
+   "start": 12.7,
+   "end": 13.1,
+   "scene": "encircled"
+  },
+  {
+   "word": "swallowed",
+   "start": 13.18,
+   "end": 13.5,
+   "scene": "encircled"
+  },
+  {
+   "word": "Austria.",
+   "start": 13.54,
+   "end": 14.46,
+   "scene": "encircled"
+  },
+  {
+   "word": "In",
+   "start": 14.54,
+   "end": 14.62,
+   "scene": "encircled"
+  },
+  {
+   "word": "nineteen",
+   "start": 14.66,
+   "end": 15.06,
+   "scene": "encircled"
+  },
+  {
+   "word": "forty,",
+   "start": 15.18,
+   "end": 15.82,
+   "scene": "encircled"
+  },
+  {
+   "word": "France",
+   "start": 15.9,
+   "end": 16.22,
+   "scene": "encircled"
+  },
+  {
+   "word": "collapsed",
+   "start": 16.3,
+   "end": 16.7,
+   "scene": "encircled"
+  },
+  {
+   "word": "in",
+   "start": 16.78,
+   "end": 16.86,
+   "scene": "encircled"
+  },
+  {
+   "word": "just",
+   "start": 16.94,
+   "end": 17.18,
+   "scene": "encircled"
+  },
+  {
+   "word": "six",
+   "start": 17.3,
+   "end": 17.42,
+   "scene": "encircled"
+  },
+  {
+   "word": "weeks.",
+   "start": 17.5,
+   "end": 18.3,
+   "scene": "encircled"
+  },
+  {
+   "word": "By",
+   "start": 18.38,
+   "end": 18.54,
+   "scene": "encircled"
+  },
+  {
+   "word": "forty-two,",
+   "start": 18.66,
+   "end": 19.42,
+   "scene": "encircled"
+  },
+  {
+   "word": "the",
+   "start": 19.5,
+   "end": 19.58,
+   "scene": "encircled"
+  },
+  {
+   "word": "last",
+   "start": 19.66,
+   "end": 19.9,
+   "scene": "encircled"
+  },
+  {
+   "word": "gap",
+   "start": 19.98,
+   "end": 20.14,
+   "scene": "encircled"
+  },
+  {
+   "word": "had",
+   "start": 20.22,
+   "end": 20.38,
+   "scene": "encircled"
+  },
+  {
+   "word": "closed.",
+   "start": 20.62,
+   "end": 21.42,
+   "scene": "encircled"
+  },
+  {
+   "word": "Hitler",
+   "start": 21.54,
+   "end": 21.74,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "reportedly",
+   "start": 21.82,
+   "end": 22.38,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "called",
+   "start": 22.46,
+   "end": 22.62,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "Switzerland",
+   "start": 22.7,
+   "end": 23.34,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "a",
+   "start": 23.42,
+   "end": 23.58,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "pimple",
+   "start": 23.66,
+   "end": 23.98,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "on",
+   "start": 24.06,
+   "end": 24.14,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "the",
+   "start": 24.193,
+   "end": 24.247,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "face",
+   "start": 24.3,
+   "end": 24.46,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "of",
+   "start": 24.54,
+   "end": 24.62,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "Europe,",
+   "start": 24.78,
+   "end": 25.34,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "and",
+   "start": 25.42,
+   "end": 25.5,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "his",
+   "start": 25.62,
+   "end": 25.74,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "generals",
+   "start": 25.82,
+   "end": 26.3,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "drew",
+   "start": 26.353,
+   "end": 26.46,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "up",
+   "start": 26.54,
+   "end": 26.62,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "an",
+   "start": 26.66,
+   "end": 26.7,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "invasion",
+   "start": 26.78,
+   "end": 27.18,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "plan:",
+   "start": 27.26,
+   "end": 28.06,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "Operation",
+   "start": 28.38,
+   "end": 28.7,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "Tannenbaum.",
+   "start": 28.86,
+   "end": 29.78,
+   "scene": "tannenbaum"
+  },
+  {
+   "word": "Easy",
+   "start": 30.06,
+   "end": 30.3,
+   "scene": "tannenbaum",
+   "style": "line",
+   "speaker": "germany_player",
+   "speaker_country": "nazi_germany",
+   "pitch": -3
+  },
+  {
+   "word": "target?",
+   "start": 30.38,
+   "end": 30.86,
+   "scene": "tannenbaum",
+   "style": "line",
+   "speaker": "germany_player",
+   "speaker_country": "nazi_germany",
+   "pitch": -3
+  },
+  {
+   "word": "Not",
+   "start": 31.34,
+   "end": 31.5,
+   "scene": "tannenbaum",
+   "style": "line",
+   "speaker": "swiss_player",
+   "speaker_country": "switzerland",
+   "pitch": 3
+  },
+  {
+   "word": "quite.",
+   "start": 31.66,
+   "end": 32.46,
+   "scene": "tannenbaum",
+   "style": "line",
+   "speaker": "swiss_player",
+   "speaker_country": "switzerland",
+   "pitch": 3
+  },
+  {
+   "word": "Switzerland",
+   "start": 32.54,
+   "end": 33.02,
+   "scene": "redoubt"
+  },
+  {
+   "word": "mobilised",
+   "start": 33.1,
+   "end": 33.66,
+   "scene": "redoubt"
+  },
+  {
+   "word": "four",
+   "start": 33.74,
+   "end": 33.9,
+   "scene": "redoubt"
+  },
+  {
+   "word": "hundred",
+   "start": 33.98,
+   "end": 34.22,
+   "scene": "redoubt"
+  },
+  {
+   "word": "thirty",
+   "start": 34.38,
+   "end": 34.54,
+   "scene": "redoubt"
+  },
+  {
+   "word": "thousand",
+   "start": 34.7,
+   "end": 34.94,
+   "scene": "redoubt"
+  },
+  {
+   "word": "soldiers",
+   "start": 35.1,
+   "end": 35.58,
+   "scene": "redoubt"
+  },
+  {
+   "word": "from",
+   "start": 35.74,
+   "end": 35.9,
+   "scene": "redoubt"
+  },
+  {
+   "word": "barely",
+   "start": 35.98,
+   "end": 36.3,
+   "scene": "redoubt"
+  },
+  {
+   "word": "four",
+   "start": 36.38,
+   "end": 36.54,
+   "scene": "redoubt"
+  },
+  {
+   "word": "million",
+   "start": 36.62,
+   "end": 36.86,
+   "scene": "redoubt"
+  },
+  {
+   "word": "people.",
+   "start": 36.94,
+   "end": 37.58,
+   "scene": "redoubt"
+  },
+  {
+   "word": "Then",
+   "start": 37.9,
+   "end": 38.22,
+   "scene": "redoubt"
+  },
+  {
+   "word": "General",
+   "start": 38.46,
+   "end": 38.7,
+   "scene": "redoubt"
+  },
+  {
+   "word": "Henri",
+   "start": 38.86,
+   "end": 39.18,
+   "scene": "redoubt"
+  },
+  {
+   "word": "Guisan",
+   "start": 39.26,
+   "end": 39.82,
+   "scene": "redoubt"
+  },
+  {
+   "word": "pulled",
+   "start": 39.9,
+   "end": 40.06,
+   "scene": "redoubt"
+  },
+  {
+   "word": "the",
+   "start": 40.14,
+   "end": 40.18,
+   "scene": "redoubt"
+  },
+  {
+   "word": "army",
+   "start": 40.22,
+   "end": 40.54,
+   "scene": "redoubt"
+  },
+  {
+   "word": "back",
+   "start": 40.62,
+   "end": 40.7,
+   "scene": "redoubt"
+  },
+  {
+   "word": "into",
+   "start": 40.78,
+   "end": 40.94,
+   "scene": "redoubt"
+  },
+  {
+   "word": "the",
+   "start": 40.98,
+   "end": 41.02,
+   "scene": "redoubt"
+  },
+  {
+   "word": "Alps,",
+   "start": 41.1,
+   "end": 41.82,
+   "scene": "redoubt"
+  },
+  {
+   "word": "a",
+   "start": 41.9,
+   "end": 42.06,
+   "scene": "redoubt"
+  },
+  {
+   "word": "mountain",
+   "start": 42.18,
+   "end": 42.38,
+   "scene": "redoubt"
+  },
+  {
+   "word": "fortress",
+   "start": 42.46,
+   "end": 42.94,
+   "scene": "redoubt"
+  },
+  {
+   "word": "called",
+   "start": 43.02,
+   "end": 43.18,
+   "scene": "redoubt"
+  },
+  {
+   "word": "the",
+   "start": 43.22,
+   "end": 43.26,
+   "scene": "redoubt"
+  },
+  {
+   "word": "Redoubt.",
+   "start": 43.34,
+   "end": 44.06,
+   "scene": "redoubt"
+  },
+  {
+   "word": "His",
+   "start": 44.3,
+   "end": 44.46,
+   "scene": "tunnels"
+  },
+  {
+   "word": "trump",
+   "start": 44.54,
+   "end": 44.7,
+   "scene": "tunnels"
+  },
+  {
+   "word": "card?",
+   "start": 44.78,
+   "end": 45.38,
+   "scene": "tunnels"
+  },
+  {
+   "word": "The",
+   "start": 45.66,
+   "end": 45.74,
+   "scene": "tunnels"
+  },
+  {
+   "word": "Gotthard",
+   "start": 45.82,
+   "end": 46.38,
+   "scene": "tunnels"
+  },
+  {
+   "word": "and",
+   "start": 46.42,
+   "end": 46.46,
+   "scene": "tunnels"
+  },
+  {
+   "word": "Simplon",
+   "start": 46.62,
+   "end": 47.02,
+   "scene": "tunnels"
+  },
+  {
+   "word": "tunnels,",
+   "start": 47.1,
+   "end": 47.82,
+   "scene": "tunnels"
+  },
+  {
+   "word": "the",
+   "start": 47.9,
+   "end": 47.98,
+   "scene": "tunnels"
+  },
+  {
+   "word": "Axis",
+   "start": 48.06,
+   "end": 48.46,
+   "scene": "tunnels"
+  },
+  {
+   "word": "rail",
+   "start": 48.54,
+   "end": 48.78,
+   "scene": "tunnels"
+  },
+  {
+   "word": "link",
+   "start": 48.86,
+   "end": 49.02,
+   "scene": "tunnels"
+  },
+  {
+   "word": "to",
+   "start": 49.06,
+   "end": 49.1,
+   "scene": "tunnels"
+  },
+  {
+   "word": "Italy,",
+   "start": 49.18,
+   "end": 49.82,
+   "scene": "tunnels"
+  },
+  {
+   "word": "were",
+   "start": 49.94,
+   "end": 50.06,
+   "scene": "tunnels"
+  },
+  {
+   "word": "wired",
+   "start": 50.1,
+   "end": 50.38,
+   "scene": "tunnels"
+  },
+  {
+   "word": "with",
+   "start": 50.46,
+   "end": 50.54,
+   "scene": "tunnels"
+  },
+  {
+   "word": "explosives.",
+   "start": 50.66,
+   "end": 51.5,
+   "scene": "tunnels"
+  },
+  {
+   "word": "Invade",
+   "start": 51.74,
+   "end": 52.14,
+   "scene": "tunnels",
+   "style": "line",
+   "speaker": "guisan",
+   "speaker_country": "switzerland",
+   "pitch": -2
+  },
+  {
+   "word": "us,",
+   "start": 52.22,
+   "end": 52.54,
+   "scene": "tunnels",
+   "style": "line",
+   "speaker": "guisan",
+   "speaker_country": "switzerland",
+   "pitch": -2
+  },
+  {
+   "word": "and",
+   "start": 52.62,
+   "end": 52.7,
+   "scene": "tunnels",
+   "style": "line",
+   "speaker": "guisan",
+   "speaker_country": "switzerland",
+   "pitch": -2
+  },
+  {
+   "word": "the",
+   "start": 52.74,
+   "end": 52.78,
+   "scene": "tunnels",
+   "style": "line",
+   "speaker": "guisan",
+   "speaker_country": "switzerland",
+   "pitch": -2
+  },
+  {
+   "word": "tunnels",
+   "start": 52.86,
+   "end": 53.18,
+   "scene": "tunnels",
+   "style": "line",
+   "speaker": "guisan",
+   "speaker_country": "switzerland",
+   "pitch": -2
+  },
+  {
+   "word": "go",
+   "start": 53.26,
+   "end": 53.34,
+   "scene": "tunnels",
+   "style": "line",
+   "speaker": "guisan",
+   "speaker_country": "switzerland",
+   "pitch": -2
+  },
+  {
+   "word": "boom!",
+   "start": 53.5,
+   "end": 53.98,
+   "scene": "tunnels",
+   "style": "line",
+   "speaker": "guisan",
+   "speaker_country": "switzerland",
+   "pitch": -2
+  },
+  {
+   "word": "Switzerland",
+   "start": 54.62,
+   "end": 55.18,
+   "scene": "money"
+  },
+  {
+   "word": "also",
+   "start": 55.34,
+   "end": 55.58,
+   "scene": "money"
+  },
+  {
+   "word": "made",
+   "start": 55.66,
+   "end": 55.74,
+   "scene": "money"
+  },
+  {
+   "word": "itself",
+   "start": 55.82,
+   "end": 56.14,
+   "scene": "money"
+  },
+  {
+   "word": "useful.",
+   "start": 56.22,
+   "end": 56.62,
+   "scene": "money"
+  },
+  {
+   "word": "Its",
+   "start": 57.02,
+   "end": 57.18,
+   "scene": "money"
+  },
+  {
+   "word": "banks",
+   "start": 57.34,
+   "end": 57.58,
+   "scene": "money"
+  },
+  {
+   "word": "bought",
+   "start": 57.66,
+   "end": 57.9,
+   "scene": "money"
+  },
+  {
+   "word": "Nazi",
+   "start": 57.98,
+   "end": 58.3,
+   "scene": "money"
+  },
+  {
+   "word": "gold,",
+   "start": 58.38,
+   "end": 58.94,
+   "scene": "money"
+  },
+  {
+   "word": "and",
+   "start": 59.02,
+   "end": 59.06,
+   "scene": "money"
+  },
+  {
+   "word": "its",
+   "start": 59.1,
+   "end": 59.26,
+   "scene": "money"
+  },
+  {
+   "word": "factories",
+   "start": 59.34,
+   "end": 59.74,
+   "scene": "money"
+  },
+  {
+   "word": "kept",
+   "start": 59.82,
+   "end": 59.98,
+   "scene": "money"
+  },
+  {
+   "word": "selling",
+   "start": 60.06,
+   "end": 60.3,
+   "scene": "money"
+  },
+  {
+   "word": "to",
+   "start": 60.34,
+   "end": 60.38,
+   "scene": "money"
+  },
+  {
+   "word": "Germany.",
+   "start": 60.46,
+   "end": 61.14,
+   "scene": "money"
+  },
+  {
+   "word": "Neutral?",
+   "start": 61.42,
+   "end": 61.9,
+   "scene": "money"
+  },
+  {
+   "word": "Yes.",
+   "start": 62.38,
+   "end": 63.02,
+   "scene": "money"
+  },
+  {
+   "word": "Innocent?",
+   "start": 63.26,
+   "end": 63.82,
+   "scene": "money"
+  },
+  {
+   "word": "Not",
+   "start": 64.3,
+   "end": 64.46,
+   "scene": "money"
+  },
+  {
+   "word": "exactly.",
+   "start": 64.54,
+   "end": 65.1,
+   "scene": "money"
+  },
+  {
+   "word": "Mountains,",
+   "start": 65.66,
+   "end": 66.3,
+   "scene": "finale"
+  },
+  {
+   "word": "explosives",
+   "start": 66.46,
+   "end": 67.1,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 67.26,
+   "end": 67.42,
+   "scene": "finale"
+  },
+  {
+   "word": "money.",
+   "start": 67.5,
+   "end": 68.1,
+   "scene": "finale"
+  },
+  {
+   "word": "For",
+   "start": 68.38,
+   "end": 68.62,
+   "scene": "finale"
+  },
+  {
+   "word": "six",
+   "start": 68.7,
+   "end": 68.94,
+   "scene": "finale"
+  },
+  {
+   "word": "years,",
+   "start": 69.02,
+   "end": 69.58,
+   "scene": "finale"
+  },
+  {
+   "word": "Switzerland",
+   "start": 69.66,
+   "end": 70.14,
+   "scene": "finale"
+  },
+  {
+   "word": "sat",
+   "start": 70.3,
+   "end": 70.46,
+   "scene": "finale"
+  },
+  {
+   "word": "in",
+   "start": 70.5,
+   "end": 70.54,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 70.58,
+   "end": 70.62,
+   "scene": "finale"
+  },
+  {
+   "word": "middle",
+   "start": 70.7,
+   "end": 70.86,
+   "scene": "finale"
+  },
+  {
+   "word": "of",
+   "start": 70.9,
+   "end": 70.94,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 71.02,
+   "end": 71.06,
+   "scene": "finale"
+  },
+  {
+   "word": "world",
+   "start": 71.1,
+   "end": 71.34,
+   "scene": "finale"
+  },
+  {
+   "word": "war,",
+   "start": 71.42,
+   "end": 71.98,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 72.06,
+   "end": 72.14,
+   "scene": "finale"
+  },
+  {
+   "word": "nobody",
+   "start": 72.3,
+   "end": 72.62,
+   "scene": "finale"
+  },
+  {
+   "word": "marched",
+   "start": 72.7,
+   "end": 73.02,
+   "scene": "finale"
+  },
+  {
+   "word": "in.",
+   "start": 73.14,
+   "end": 73.58,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 7.58,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 7.98,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 9.54,
+   "gain_db": -4.0,
+   "scene": "encircled",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 9.62,
+   "gain_db": -6.0,
+   "scene": "encircled",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 12.7,
+   "gain_db": -6.0,
+   "scene": "encircled",
+   "source": "EraLabel"
+  },
+  {
+   "name": "border_flip",
+   "t": 13.43,
+   "gain_db": -6.0,
+   "scene": "encircled",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 13.93,
+   "gain_db": -10.0,
+   "scene": "encircled",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "border_flip",
+   "t": 16.55,
+   "gain_db": -6.0,
+   "scene": "encircled",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 17.15,
+   "gain_db": -10.0,
+   "scene": "encircled",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "border_flip",
+   "t": 20.23,
+   "gain_db": -6.0,
+   "scene": "encircled",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 20.73,
+   "gain_db": -10.0,
+   "scene": "encircled",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "whip_pan",
+   "t": 21.42,
+   "gain_db": -4.0,
+   "scene": "tannenbaum",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 21.42,
+   "gain_db": -6.0,
+   "scene": "tannenbaum",
+   "source": "StrategyHud"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 23.66,
+   "gain_db": -6.0,
+   "scene": "tannenbaum",
+   "source": "Label"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 26.78,
+   "gain_db": -6.0,
+   "scene": "tannenbaum",
+   "source": "TravelArc"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 28.38,
+   "gain_db": -6.0,
+   "scene": "tannenbaum",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "chat_pop",
+   "t": 30.06,
+   "gain_db": -6.0,
+   "scene": "tannenbaum",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "chat_pop",
+   "t": 30.38,
+   "gain_db": -6.0,
+   "scene": "tannenbaum",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 31.29,
+   "gain_db": -6.0,
+   "scene": "tannenbaum",
+   "source": "StrategyChat.zoom"
+  },
+  {
+   "name": "chat_pop",
+   "t": 31.34,
+   "gain_db": -6.0,
+   "scene": "tannenbaum",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 32.42,
+   "gain_db": -4.0,
+   "scene": "redoubt",
+   "source": "transition"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 32.52,
+   "gain_db": -6.0,
+   "scene": "redoubt",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 33.74,
+   "gain_db": -6.0,
+   "scene": "redoubt",
+   "source": "StatBadge"
+  },
+  {
+   "name": "paper_slide",
+   "t": 38.46,
+   "gain_db": -6.0,
+   "scene": "redoubt",
+   "source": "RpgStatCard"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 38.81,
+   "gain_db": -8.0,
+   "scene": "redoubt",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 39.11,
+   "gain_db": -8.0,
+   "scene": "redoubt",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 39.41,
+   "gain_db": -8.0,
+   "scene": "redoubt",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 39.9,
+   "gain_db": -6.0,
+   "scene": "redoubt",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whip_pan",
+   "t": 44.18,
+   "gain_db": -4.0,
+   "scene": "tunnels",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 45.82,
+   "gain_db": -6.0,
+   "scene": "tunnels",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 48.54,
+   "gain_db": -6.0,
+   "scene": "tunnels",
+   "source": "TravelArc"
+  },
+  {
+   "name": "morale_chime",
+   "t": 50.66,
+   "gain_db": -6.0,
+   "scene": "tunnels",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "whip_pan",
+   "t": 51.74,
+   "gain_db": -5.0,
+   "scene": "tunnels",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 51.74,
+   "gain_db": -6.0,
+   "scene": "tunnels",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 53.5,
+   "gain_db": -4.0,
+   "scene": "tunnels",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 53.5,
+   "gain_db": -6.0,
+   "scene": "tunnels",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 54.5,
+   "gain_db": -4.0,
+   "scene": "money",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 54.5,
+   "gain_db": -6.0,
+   "scene": "money",
+   "source": "StrategyHud"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 57.34,
+   "gain_db": -6.0,
+   "scene": "money",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 58.38,
+   "gain_db": -6.0,
+   "scene": "money",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 59.34,
+   "gain_db": -6.0,
+   "scene": "money",
+   "source": "TravelArc"
+  },
+  {
+   "name": "paper_slide",
+   "t": 61.42,
+   "gain_db": -6.0,
+   "scene": "money",
+   "source": "RpgStatCard"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 61.77,
+   "gain_db": -8.0,
+   "scene": "money",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 62.22,
+   "gain_db": -8.0,
+   "scene": "money",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 62.67,
+   "gain_db": -8.0,
+   "scene": "money",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 65.54,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 68.7,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 72.3,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "morale_chime",
+   "t": 72.3,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "MoralePulse"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.4,
+  "target_lufs": -15,
+  "story_style": "history-comedy",
+  "music_bed": "epic_playful_history"
+ }
+}

@@ -2699,6 +2699,51 @@
     "second_reich"
    ]
   },
+  "nazi_germany": {
+   "name": "Nazi Germany (German Reich)",
+   "era": "1933-1945",
+   "colors": [
+    "#2E2E2E",
+    "#FFFFFF",
+    "#C8102E",
+    "#111111"
+   ],
+   "modern": "germany",
+   "aliases": [
+    "third_reich",
+    "german_reich",
+    "ww2_germany"
+   ]
+  },
+  "kingdom_of_italy": {
+   "name": "Kingdom of Italy",
+   "era": "1861-1946",
+   "colors": [
+    "#009246",
+    "#FFFFFF",
+    "#CE2B37",
+    "#005529"
+   ],
+   "modern": "italy",
+   "aliases": [
+    "fascist_italy",
+    "ww2_italy"
+   ]
+  },
+  "vichy_france": {
+   "name": "Vichy France",
+   "era": "1940-1944",
+   "colors": [
+    "#0055A4",
+    "#FFFFFF",
+    "#EF4135",
+    "#00315F"
+   ],
+   "modern": "france",
+   "aliases": [
+    "french_state"
+   ]
+  },
   "austria_hungary": {
    "name": "Austria-Hungary",
    "era": "1867-1918",

@@ -159,6 +159,36 @@ export const NationFlagArt: React.FC<{ nation: string; colors: string[] }> = ({ 
     case "united_states":
     case "usa":
       return <FlagArt code="US" />;
+    case "switzerland":
+      return (
+        <g>
+          <rect width="60" height="40" fill="#DA291C" />
+          <rect x="26" y="8" width="8" height="24" fill="#FFFFFF" />
+          <rect x="18" y="16" width="24" height="8" fill="#FFFFFF" />
+        </g>
+      );
+    case "italy":
+    case "kingdom_of_italy":
+    case "fascist_italy":
+      return (
+        <g>
+          <rect width="20" height="40" fill="#009246" />
+          <rect x="20" width="20" height="40" fill="#FFFFFF" />
+          <rect x="40" width="20" height="40" fill="#CE2B37" />
+        </g>
+      );
+    case "nazi_germany":
+    case "third_reich":
+    case "german_reich":
+      // plain Reich colours (black-white-red bands), deliberately no party symbols
+      return (
+        <g>
+          <rect width="60" height="14" fill="#1A1A1A" />
+          <rect y="13" width="60" height="14" fill="#FFFFFF" />
+          <rect y="26" width="60" height="14" fill="#C8102E" />
+          <rect x="1" y="1" width="58" height="38" fill="none" stroke="#9A9A9A" strokeWidth="2" />
+        </g>
+      );
     case "japan":
       return (
         <g>
