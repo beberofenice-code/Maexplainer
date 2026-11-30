@@ -1,0 +1,732 @@
+[
+ {
+  "word": "Halfway",
+  "start": 0.0,
+  "end": 0.48
+ },
+ {
+  "word": "between",
+  "start": 0.64,
+  "end": 0.8
+ },
+ {
+  "word": "Sweden",
+  "start": 0.96,
+  "end": 1.36
+ },
+ {
+  "word": "and",
+  "start": 1.4,
+  "end": 1.44
+ },
+ {
+  "word": "Finland",
+  "start": 1.6,
+  "end": 2.08
+ },
+ {
+  "word": "sits",
+  "start": 2.32,
+  "end": 2.48
+ },
+ {
+  "word": "a",
+  "start": 2.56,
+  "end": 2.64
+ },
+ {
+  "word": "tiny",
+  "start": 2.84,
+  "end": 3.04
+ },
+ {
+  "word": "rock",
+  "start": 3.12,
+  "end": 3.44
+ },
+ {
+  "word": "with",
+  "start": 3.52,
+  "end": 3.6
+ },
+ {
+  "word": "one",
+  "start": 3.68,
+  "end": 3.76
+ },
+ {
+  "word": "of",
+  "start": 3.8,
+  "end": 3.84
+ },
+ {
+  "word": "the",
+  "start": 3.92,
+  "end": 4.0
+ },
+ {
+  "word": "strangest",
+  "start": 4.12,
+  "end": 4.56
+ },
+ {
+  "word": "borders",
+  "start": 4.64,
+  "end": 4.96
+ },
+ {
+  "word": "on",
+  "start": 5.04,
+  "end": 5.12
+ },
+ {
+  "word": "Earth.",
+  "start": 5.28,
+  "end": 5.92
+ },
+ {
+  "word": "This",
+  "start": 6.0,
+  "end": 6.32
+ },
+ {
+  "word": "is",
+  "start": 6.48,
+  "end": 6.56
+ },
+ {
+  "word": "Märket.",
+  "start": 6.72,
+  "end": 7.44
+ },
+ {
+  "word": "It's",
+  "start": 7.68,
+  "end": 7.92
+ },
+ {
+  "word": "just",
+  "start": 8.04,
+  "end": 8.16
+ },
+ {
+  "word": "three",
+  "start": 8.24,
+  "end": 8.4
+ },
+ {
+  "word": "hundred",
+  "start": 8.48,
+  "end": 8.72
+ },
+ {
+  "word": "and",
+  "start": 8.84,
+  "end": 8.96
+ },
+ {
+  "word": "fifty",
+  "start": 9.04,
+  "end": 9.2
+ },
+ {
+  "word": "metres",
+  "start": 9.28,
+  "end": 9.52
+ },
+ {
+  "word": "long,",
+  "start": 9.6,
+  "end": 10.16
+ },
+ {
+  "word": "with",
+  "start": 10.24,
+  "end": 10.32
+ },
+ {
+  "word": "no",
+  "start": 10.4,
+  "end": 10.56
+ },
+ {
+  "word": "trees,",
+  "start": 10.64,
+  "end": 11.44
+ },
+ {
+  "word": "no",
+  "start": 11.52,
+  "end": 11.6
+ },
+ {
+  "word": "residents,",
+  "start": 11.68,
+  "end": 12.56
+ },
+ {
+  "word": "and",
+  "start": 12.64,
+  "end": 12.72
+ },
+ {
+  "word": "one",
+  "start": 12.88,
+  "end": 13.12
+ },
+ {
+  "word": "single",
+  "start": 13.28,
+  "end": 13.6
+ },
+ {
+  "word": "red-roofed",
+  "start": 13.76,
+  "end": 14.24
+ },
+ {
+  "word": "lighthouse.",
+  "start": 14.32,
+  "end": 15.12
+ },
+ {
+  "word": "In",
+  "start": 15.44,
+  "end": 15.6
+ },
+ {
+  "word": "eighteen",
+  "start": 15.68,
+  "end": 15.92
+ },
+ {
+  "word": "oh",
+  "start": 16.0,
+  "end": 16.16
+ },
+ {
+  "word": "nine,",
+  "start": 16.24,
+  "end": 16.8
+ },
+ {
+  "word": "Sweden",
+  "start": 16.88,
+  "end": 17.2
+ },
+ {
+  "word": "lost",
+  "start": 17.28,
+  "end": 17.52
+ },
+ {
+  "word": "Finland",
+  "start": 17.6,
+  "end": 17.92
+ },
+ {
+  "word": "to",
+  "start": 18.0,
+  "end": 18.08
+ },
+ {
+  "word": "the",
+  "start": 18.12,
+  "end": 18.16
+ },
+ {
+  "word": "Russian",
+  "start": 18.32,
+  "end": 18.48
+ },
+ {
+  "word": "Empire,",
+  "start": 18.6,
+  "end": 19.36
+ },
+ {
+  "word": "and",
+  "start": 19.44,
+  "end": 19.52
+ },
+ {
+  "word": "the",
+  "start": 19.56,
+  "end": 19.6
+ },
+ {
+  "word": "new",
+  "start": 19.68,
+  "end": 19.76
+ },
+ {
+  "word": "border",
+  "start": 19.84,
+  "end": 20.16
+ },
+ {
+  "word": "was",
+  "start": 20.24,
+  "end": 20.32
+ },
+ {
+  "word": "drawn",
+  "start": 20.4,
+  "end": 20.64
+ },
+ {
+  "word": "as",
+  "start": 20.68,
+  "end": 20.72
+ },
+ {
+  "word": "a",
+  "start": 20.8,
+  "end": 20.88
+ },
+ {
+  "word": "straight",
+  "start": 20.96,
+  "end": 21.28
+ },
+ {
+  "word": "line,",
+  "start": 21.48,
+  "end": 21.92
+ },
+ {
+  "word": "right",
+  "start": 22.0,
+  "end": 22.16
+ },
+ {
+  "word": "across",
+  "start": 22.24,
+  "end": 22.56
+ },
+ {
+  "word": "Märket.",
+  "start": 22.64,
+  "end": 23.6
+ },
+ {
+  "word": "Then,",
+  "start": 23.68,
+  "end": 24.16
+ },
+ {
+  "word": "in",
+  "start": 24.24,
+  "end": 24.32
+ },
+ {
+  "word": "eighteen",
+  "start": 24.4,
+  "end": 24.64
+ },
+ {
+  "word": "eighty-five,",
+  "start": 24.72,
+  "end": 25.68
+ },
+ {
+  "word": "Finland",
+  "start": 25.76,
+  "end": 26.08
+ },
+ {
+  "word": "built",
+  "start": 26.16,
+  "end": 26.32
+ },
+ {
+  "word": "a",
+  "start": 26.36,
+  "end": 26.4
+ },
+ {
+  "word": "lighthouse",
+  "start": 26.48,
+  "end": 26.88
+ },
+ {
+  "word": "here.",
+  "start": 27.0,
+  "end": 27.36
+ },
+ {
+  "word": "The",
+  "start": 27.6,
+  "end": 27.68
+ },
+ {
+  "word": "problem?",
+  "start": 27.76,
+  "end": 28.24
+ },
+ {
+  "word": "They",
+  "start": 28.72,
+  "end": 28.8
+ },
+ {
+  "word": "built",
+  "start": 28.88,
+  "end": 29.04
+ },
+ {
+  "word": "it",
+  "start": 29.12,
+  "end": 29.2
+ },
+ {
+  "word": "on",
+  "start": 29.24,
+  "end": 29.28
+ },
+ {
+  "word": "the",
+  "start": 29.36,
+  "end": 29.44
+ },
+ {
+  "word": "Swedish",
+  "start": 29.52,
+  "end": 29.84
+ },
+ {
+  "word": "side.",
+  "start": 29.92,
+  "end": 30.32
+ },
+ {
+  "word": "For",
+  "start": 30.8,
+  "end": 30.96
+ },
+ {
+  "word": "almost",
+  "start": 31.04,
+  "end": 31.36
+ },
+ {
+  "word": "a",
+  "start": 31.44,
+  "end": 31.52
+ },
+ {
+  "word": "century,",
+  "start": 31.6,
+  "end": 32.32
+ },
+ {
+  "word": "it",
+  "start": 32.4,
+  "end": 32.48
+ },
+ {
+  "word": "stood",
+  "start": 32.6,
+  "end": 32.72
+ },
+ {
+  "word": "in",
+  "start": 32.76,
+  "end": 32.8
+ },
+ {
+  "word": "the",
+  "start": 32.84,
+  "end": 32.88
+ },
+ {
+  "word": "wrong",
+  "start": 32.96,
+  "end": 33.12
+ },
+ {
+  "word": "country.",
+  "start": 33.2,
+  "end": 33.68
+ },
+ {
+  "word": "So",
+  "start": 34.24,
+  "end": 34.32
+ },
+ {
+  "word": "in",
+  "start": 34.4,
+  "end": 34.48
+ },
+ {
+  "word": "nineteen",
+  "start": 34.56,
+  "end": 34.88
+ },
+ {
+  "word": "eighty-five,",
+  "start": 34.96,
+  "end": 35.76
+ },
+ {
+  "word": "they",
+  "start": 35.84,
+  "end": 35.92
+ },
+ {
+  "word": "redrew",
+  "start": 36.08,
+  "end": 36.4
+ },
+ {
+  "word": "the",
+  "start": 36.48,
+  "end": 36.56
+ },
+ {
+  "word": "border",
+  "start": 36.72,
+  "end": 36.88
+ },
+ {
+  "word": "into",
+  "start": 36.96,
+  "end": 37.2
+ },
+ {
+  "word": "this",
+  "start": 37.28,
+  "end": 37.36
+ },
+ {
+  "word": "bizarre",
+  "start": 37.44,
+  "end": 37.92
+ },
+ {
+  "word": "zigzag.",
+  "start": 38.08,
+  "end": 38.72
+ },
+ {
+  "word": "The",
+  "start": 39.2,
+  "end": 39.28
+ },
+ {
+  "word": "lighthouse",
+  "start": 39.36,
+  "end": 39.84
+ },
+ {
+  "word": "became",
+  "start": 39.92,
+  "end": 40.16
+ },
+ {
+  "word": "Finnish,",
+  "start": 40.32,
+  "end": 41.04
+ },
+ {
+  "word": "but",
+  "start": 41.12,
+  "end": 41.28
+ },
+ {
+  "word": "every",
+  "start": 41.36,
+  "end": 41.6
+ },
+ {
+  "word": "square",
+  "start": 41.68,
+  "end": 42.0
+ },
+ {
+  "word": "metre",
+  "start": 42.08,
+  "end": 42.32
+ },
+ {
+  "word": "was",
+  "start": 42.4,
+  "end": 42.56
+ },
+ {
+  "word": "traded",
+  "start": 42.6,
+  "end": 42.88
+ },
+ {
+  "word": "back,",
+  "start": 42.96,
+  "end": 43.6
+ },
+ {
+  "word": "so",
+  "start": 43.68,
+  "end": 43.84
+ },
+ {
+  "word": "both",
+  "start": 43.92,
+  "end": 44.16
+ },
+ {
+  "word": "countries",
+  "start": 44.24,
+  "end": 44.64
+ },
+ {
+  "word": "still",
+  "start": 44.8,
+  "end": 44.96
+ },
+ {
+  "word": "own",
+  "start": 45.04,
+  "end": 45.2
+ },
+ {
+  "word": "exactly",
+  "start": 45.36,
+  "end": 45.76
+ },
+ {
+  "word": "the",
+  "start": 45.84,
+  "end": 45.92
+ },
+ {
+  "word": "same",
+  "start": 46.0,
+  "end": 46.08
+ },
+ {
+  "word": "amount",
+  "start": 46.16,
+  "end": 46.32
+ },
+ {
+  "word": "of",
+  "start": 46.4,
+  "end": 46.48
+ },
+ {
+  "word": "land.",
+  "start": 46.64,
+  "end": 47.36
+ },
+ {
+  "word": "Today,",
+  "start": 47.44,
+  "end": 48.16
+ },
+ {
+  "word": "Märket",
+  "start": 48.24,
+  "end": 48.56
+ },
+ {
+  "word": "is",
+  "start": 48.64,
+  "end": 48.72
+ },
+ {
+  "word": "one",
+  "start": 48.76,
+  "end": 48.8
+ },
+ {
+  "word": "of",
+  "start": 48.88,
+  "end": 48.92
+ },
+ {
+  "word": "the",
+  "start": 48.96,
+  "end": 49.12
+ },
+ {
+  "word": "smallest",
+  "start": 49.24,
+  "end": 49.6
+ },
+ {
+  "word": "islands",
+  "start": 49.68,
+  "end": 50.0
+ },
+ {
+  "word": "on",
+  "start": 50.08,
+  "end": 50.24
+ },
+ {
+  "word": "Earth",
+  "start": 50.32,
+  "end": 50.56
+ },
+ {
+  "word": "split",
+  "start": 50.72,
+  "end": 50.96
+ },
+ {
+  "word": "between",
+  "start": 51.04,
+  "end": 51.44
+ },
+ {
+  "word": "two",
+  "start": 51.52,
+  "end": 51.6
+ },
+ {
+  "word": "countries.",
+  "start": 51.68,
+  "end": 52.64
+ },
+ {
+  "word": "Sweden",
+  "start": 52.72,
+  "end": 53.12
+ },
+ {
+  "word": "on",
+  "start": 53.2,
+  "end": 53.28
+ },
+ {
+  "word": "one",
+  "start": 53.36,
+  "end": 53.44
+ },
+ {
+  "word": "step,",
+  "start": 53.52,
+  "end": 54.24
+ },
+ {
+  "word": "Finland",
+  "start": 54.32,
+  "end": 54.64
+ },
+ {
+  "word": "on",
+  "start": 54.72,
+  "end": 54.8
+ },
+ {
+  "word": "the",
+  "start": 54.853,
+  "end": 54.907
+ },
+ {
+  "word": "next.",
+  "start": 54.96,
+  "end": 55.52
+ }
+]
