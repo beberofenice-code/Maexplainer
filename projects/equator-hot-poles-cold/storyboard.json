@@ -1,0 +1,856 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "equator-hot-poles-cold",
+  "title": "Why Is the Equator So Hot 🔥😱 and the Poles So Cold? ❄️",
+  "story_style": "modern-geography",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 6,
+  "voice": {
+   "provider": "auto",
+   "continuous": true,
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.4,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%"
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 79
+  }
+ },
+ "geo": {
+  "context": [],
+  "features": [
+   {
+    "id": "equator_line",
+    "source": "inline",
+    "name": "Equator",
+    "type": "LineString",
+    "coordinates": [
+     [
+      -240,
+      0
+     ],
+     [
+      240,
+      0
+     ]
+    ]
+   },
+   {
+    "id": "tropics_band",
+    "source": "inline",
+    "name": "Tropics",
+    "label": [
+     20,
+     10
+    ],
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -240,
+       -23.44
+      ],
+      [
+       240,
+       -23.44
+      ],
+      [
+       240,
+       23.44
+      ],
+      [
+       -240,
+       23.44
+      ],
+      [
+       -240,
+       -23.44
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "arctic_cap",
+    "source": "inline",
+    "name": "Arctic",
+    "label": [
+     20,
+     75
+    ],
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -240,
+       66.56
+      ],
+      [
+       240,
+       66.56
+      ],
+      [
+       240,
+       85
+      ],
+      [
+       -240,
+       85
+      ],
+      [
+       -240,
+       66.56
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "antarctic_cap",
+    "source": "inline",
+    "name": "Antarctic",
+    "label": [
+     20,
+     -75
+    ],
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -240,
+       -85
+      ],
+      [
+       240,
+       -85
+      ],
+      [
+       240,
+       -66.56
+      ],
+      [
+       -240,
+       -66.56
+      ],
+      [
+       -240,
+       -85
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "antarctica",
+    "source": "natural_earth",
+    "adm0_a3": "ATA",
+    "label": [
+     120,
+     -75
+    ]
+   },
+   {
+    "id": "greenland",
+    "source": "natural_earth",
+    "adm0_a3": "GRL",
+    "label": [
+     -41,
+     74
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "show_context_borders": false,
+   "narration": "Stand on the equator and it's a steamy twenty seven degrees all year. Now go to the heart of Antarctica: minus fifty five. Same Sun, same planet. So why?",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      60,
+      0
+     ],
+     "zoom": 2.1,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "steamy",
+     "center": [
+      104,
+      3
+     ],
+     "zoom": 3.3,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "heart",
+     "center": [
+      118,
+      -66
+     ],
+     "zoom": 3.0,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "Same",
+     "center": [
+      60,
+      0
+     ],
+     "zoom": 2.1,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "equator_line",
+     "style": "line",
+     "color": "highlight",
+     "t": 0.3,
+     "width": 5
+    },
+    {
+     "feature": "tropics_band",
+     "style": "tint",
+     "color": "#FF6A00",
+     "at_word": "Same",
+     "width": 2
+    },
+    {
+     "feature": "arctic_cap",
+     "style": "tint",
+     "color": "#6EC8FF",
+     "at_word": "planet",
+     "width": 2
+    },
+    {
+     "feature": "antarctic_cap",
+     "style": "tint",
+     "color": "#6EC8FF",
+     "at_word": "planet",
+     "width": 2
+    },
+    {
+     "feature": "antarctica",
+     "style": "tint",
+     "color": "#6EC8FF",
+     "at_word": "heart",
+     "until_word": "Same",
+     "width": 3
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.1,
+     "accent": "Equator 🔥",
+     "text": "vs the poles ❄️",
+     "y_pct": 14,
+     "size": 82,
+     "until_word": "steamy"
+    },
+    {
+     "type": "Label",
+     "at": [
+      78,
+      4.5
+     ],
+     "text": "Equator",
+     "size": 52,
+     "text_color": "#FFE600",
+     "t": 0.6,
+     "until_word": "steamy",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      103.82,
+      1.35
+     ],
+     "label": "Singapore",
+     "size": 0.85,
+     "label_size": 44,
+     "at_word": "steamy",
+     "until_word": "heart"
+    },
+    {
+     "type": "StatBadge",
+     "at_pct": [
+      50,
+      20
+     ],
+     "value": 27,
+     "suffix": "°C",
+     "label": "all year (81°F)",
+     "size": 64,
+     "color": "#FF6A00",
+     "at_word": "twenty",
+     "until_word": "heart"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      123.33,
+      -75.1
+     ],
+     "label": "Dome C, Antarctica",
+     "size": 0.85,
+     "label_size": 42,
+     "label_dy": -110,
+     "at_word": "heart",
+     "until_word": "Same"
+    },
+    {
+     "type": "StatBadge",
+     "at_pct": [
+      50,
+      20
+     ],
+     "value": -55,
+     "suffix": "°C",
+     "label": "yearly average (−67°F)",
+     "size": 64,
+     "color": "#6EC8FF",
+     "at_word": "minus",
+     "until_word": "Same"
+    },
+    {
+     "type": "HookTitle",
+     "at_word": "Same",
+     "accent": "Same Sun.",
+     "text": "Same planet.",
+     "y_pct": 14,
+     "size": 80,
+     "until_word": "why"
+    },
+    {
+     "type": "Label",
+     "at": [
+      60,
+      12
+     ],
+     "text": "Hot",
+     "size": 64,
+     "text_color": "#FFB070",
+     "at_word": "Same",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at": [
+      60,
+      74
+     ],
+     "text": "Cold",
+     "size": 64,
+     "text_color": "#BDE6FF",
+     "at_word": "planet",
+     "sfx": null
+    },
+    {
+     "type": "QuestionMarks",
+     "at": [
+      60,
+      40
+     ],
+     "count": 3,
+     "radius": 220,
+     "size": 110,
+     "at_word": "why"
+    }
+   ]
+  },
+  {
+   "id": "angle",
+   "mode": "dark_cutaway",
+   "show_context_borders": false,
+   "narration": "It's all about angle. At the equator, sunlight hits almost straight down, packing its energy into a small spot. Near the poles, the same beam hits at a slant and spreads over twice the ground.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      0,
+      0
+     ],
+     "zoom": 2,
+     "pitch": 0,
+     "bearing": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "SunlightDiagram",
+     "t": 0,
+     "at_pct": [
+      55,
+      42
+     ],
+     "radius": 330,
+     "phases": {
+      "rays": {
+       "t": 0.1
+      },
+      "equator": {
+       "at_word": "equator"
+      },
+      "pole": {
+       "at_word": "same"
+      }
+     }
+    },
+    {
+     "type": "HookTitle",
+     "t": 0.15,
+     "accent": "① The angle",
+     "text": "",
+     "y_pct": 9,
+     "size": 66,
+     "sfx": null
+    }
+   ],
+   "sfx": [
+    {
+     "name": "chime_reveal",
+     "at_word": "small",
+     "gain_db": -6
+    },
+    {
+     "name": "pop_marimba",
+     "at_word": "slant",
+     "gain_db": -4
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "mode": "dark_cutaway",
+   "show_context_borders": false,
+   "transition": "cut",
+   "transition_sfx": null,
+   "narration": "Slanted light also travels through way more air, which scatters and soaks up its heat before it lands.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      0,
+      0
+     ],
+     "zoom": 2,
+     "pitch": 0,
+     "bearing": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "SunlightDiagram",
+     "t": 0,
+     "instant": true,
+     "sfx": null,
+     "at_pct": [
+      55,
+      42
+     ],
+     "radius": 330,
+     "phases": {
+      "rays": {
+       "t": 0
+      },
+      "equator": {
+       "t": 0
+      },
+      "pole": {
+       "t": 0
+      },
+      "air": {
+       "at_word": "more"
+      }
+     }
+    },
+    {
+     "type": "HookTitle",
+     "t": 0,
+     "accent": "② More air",
+     "text": "",
+     "y_pct": 9,
+     "size": 66,
+     "sfx": null
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "at_word": "more",
+     "gain_db": -6
+    }
+   ]
+  },
+  {
+   "id": "tilt",
+   "mode": "dark_cutaway",
+   "show_context_borders": false,
+   "transition": "cut",
+   "transition_sfx": null,
+   "narration": "Then there's the tilt. Earth leans twenty three and a half degrees, so each pole spends months facing away from the Sun. Deep in the Arctic, winter brings weeks without a single sunrise.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      0,
+      0
+     ],
+     "zoom": 2,
+     "pitch": 0,
+     "bearing": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "SunlightDiagram",
+     "t": 0,
+     "instant": true,
+     "sfx": null,
+     "at_pct": [
+      55,
+      42
+     ],
+     "radius": 330,
+     "phases": {
+      "rays": {
+       "t": 0
+      },
+      "equator": {
+       "t": 0
+      },
+      "pole": {
+       "t": 0
+      },
+      "air": {
+       "t": 0
+      },
+      "tilt": {
+       "at_word": "leans"
+      },
+      "night": {
+       "at_word": "Arctic"
+      }
+     }
+    },
+    {
+     "type": "HookTitle",
+     "t": 0,
+     "accent": "③ The tilt",
+     "text": "",
+     "y_pct": 9,
+     "size": 66,
+     "sfx": null
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "at_word": "leans",
+     "gain_db": -4
+    },
+    {
+     "name": "chime_reveal",
+     "at_word": "Arctic",
+     "gain_db": -6
+    }
+   ]
+  },
+  {
+   "id": "ice",
+   "mode": "satellite",
+   "show_context_borders": false,
+   "narration": "And the cold feeds itself. Bright snow and ice bounce up to ninety percent of sunlight back into space, while dark ocean swallows over ninety percent.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -42,
+      70
+     ],
+     "zoom": 3.3,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "bounce",
+     "center": [
+      -40,
+      71
+     ],
+     "zoom": 3.55,
+     "pitch": 18,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "dark",
+     "center": [
+      -36,
+      32
+     ],
+     "zoom": 3.3,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "greenland",
+     "style": "highlight",
+     "color": "#EAF6FF",
+     "at_word": "snow",
+     "width": 4
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.1,
+     "accent": "④ Ice",
+     "text": "feeds the cold",
+     "y_pct": 10,
+     "size": 66,
+     "until_word": "dark",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at": [
+      -41,
+      75.5
+     ],
+     "text": "Greenland",
+     "size": 50,
+     "at_word": "cold",
+     "until_word": "dark",
+     "sfx": null
+    },
+    {
+     "type": "TravelArc",
+     "from": [
+      -75,
+      80.5
+     ],
+     "to": [
+      -43,
+      72
+     ],
+     "height": 0.12,
+     "draw_s": 0.5,
+     "color": "#FFD23F",
+     "at_word": "bounce",
+     "until_word": "dark"
+    },
+    {
+     "type": "TravelArc",
+     "from": [
+      -40,
+      72
+     ],
+     "to": [
+      -8,
+      80.5
+     ],
+     "height": 0.12,
+     "draw_s": 0.5,
+     "color": "#FFFFFF",
+     "at_word": "back",
+     "offset": -0.2,
+     "until_word": "dark",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_pct": [
+      50,
+      24
+     ],
+     "value": 90,
+     "suffix": "%",
+     "label": "reflected by snow & ice",
+     "size": 64,
+     "color": "#6EC8FF",
+     "at_word": "ninety",
+     "until_word": "dark"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -38,
+      28
+     ],
+     "label": "Atlantic Ocean",
+     "size": 0.8,
+     "label_size": 42,
+     "at_word": "ocean",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_pct": [
+      50,
+      24
+     ],
+     "value": 90,
+     "suffix": "%+",
+     "label": "absorbed by dark ocean",
+     "size": 64,
+     "color": "#FF6A00",
+     "at_word": "swallows"
+    }
+   ]
+  },
+  {
+   "id": "finale",
+   "mode": "satellite",
+   "show_context_borders": false,
+   "narration": "Winds and currents haul tropical heat toward the poles, but they never catch up. So the equator bakes, the poles freeze, and that tug of war drives Earth's weather.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -30,
+      10
+     ],
+     "zoom": 2.15,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 11,
+     "center": [
+      -15,
+      8
+     ],
+     "zoom": 2.1,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "equator_line",
+     "style": "line",
+     "color": "highlight",
+     "t": 0,
+     "width": 4
+    },
+    {
+     "feature": "tropics_band",
+     "style": "tint",
+     "color": "#FF6A00",
+     "at_word": "tropical",
+     "width": 2
+    },
+    {
+     "feature": "arctic_cap",
+     "style": "tint",
+     "color": "#6EC8FF",
+     "at_word": "poles",
+     "width": 2
+    },
+    {
+     "feature": "antarctic_cap",
+     "style": "tint",
+     "color": "#6EC8FF",
+     "at_word": "poles",
+     "width": 2
+    }
+   ],
+   "elements": [
+    {
+     "type": "TravelArc",
+     "variant": "trade",
+     "from": [
+      -80,
+      25
+     ],
+     "to": [
+      -5,
+      62
+     ],
+     "height": 0.2,
+     "draw_s": 0.9,
+     "color": "#FF6A00",
+     "at_word": "currents"
+    },
+    {
+     "type": "TravelArc",
+     "variant": "trade",
+     "from": [
+      -35,
+      -8
+     ],
+     "to": [
+      -55,
+      -55
+     ],
+     "height": 0.2,
+     "side": -1,
+     "draw_s": 0.9,
+     "color": "#FF6A00",
+     "at_word": "heat",
+     "sfx": null
+    },
+    {
+     "type": "TravelArc",
+     "variant": "trade",
+     "from": [
+      45,
+      -5
+     ],
+     "to": [
+      30,
+      -50
+     ],
+     "height": 0.2,
+     "draw_s": 0.9,
+     "color": "#FF6A00",
+     "at_word": "toward",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_pct": [
+      50,
+      13
+     ],
+     "text": "Heat → poles",
+     "size": 60,
+     "at_word": "heat",
+     "until_word": "So"
+    },
+    {
+     "type": "HookTitle",
+     "at_word": "So",
+     "accent": "Angle + Tilt + Ice",
+     "text": "= hot equator, icy poles",
+     "y_pct": 13,
+     "size": 66
+    }
+   ]
+  }
+ ]
+}
