@@ -1,0 +1,997 @@
+[
+ {
+  "word": "Chile",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "word": "is",
+  "start": 0.48,
+  "end": 0.56
+ },
+ {
+  "word": "the",
+  "start": 0.64,
+  "end": 0.8
+ },
+ {
+  "word": "longest",
+  "start": 0.88,
+  "end": 1.2
+ },
+ {
+  "word": "country",
+  "start": 1.28,
+  "end": 1.6
+ },
+ {
+  "word": "on",
+  "start": 1.68,
+  "end": 1.76
+ },
+ {
+  "word": "Earth",
+  "start": 1.92,
+  "end": 2.16
+ },
+ {
+  "word": "from",
+  "start": 2.24,
+  "end": 2.32
+ },
+ {
+  "word": "north",
+  "start": 2.4,
+  "end": 2.64
+ },
+ {
+  "word": "to",
+  "start": 2.68,
+  "end": 2.72
+ },
+ {
+  "word": "south,",
+  "start": 2.8,
+  "end": 3.52
+ },
+ {
+  "word": "over",
+  "start": 3.64,
+  "end": 3.76
+ },
+ {
+  "word": "four",
+  "start": 4.0,
+  "end": 4.16
+ },
+ {
+  "word": "thousand",
+  "start": 4.32,
+  "end": 4.64
+ },
+ {
+  "word": "kilometers.",
+  "start": 4.72,
+  "end": 5.6
+ },
+ {
+  "word": "But",
+  "start": 5.84,
+  "end": 5.92
+ },
+ {
+  "word": "on",
+  "start": 6.0,
+  "end": 6.08
+ },
+ {
+  "word": "average,",
+  "start": 6.32,
+  "end": 6.72
+ },
+ {
+  "word": "it's",
+  "start": 6.8,
+  "end": 6.96
+ },
+ {
+  "word": "just",
+  "start": 7.04,
+  "end": 7.12
+ },
+ {
+  "word": "a",
+  "start": 7.2,
+  "end": 7.28
+ },
+ {
+  "word": "hundred",
+  "start": 7.36,
+  "end": 7.6
+ },
+ {
+  "word": "and",
+  "start": 7.68,
+  "end": 7.76
+ },
+ {
+  "word": "seventy",
+  "start": 7.8,
+  "end": 8.08
+ },
+ {
+  "word": "seven",
+  "start": 8.16,
+  "end": 8.32
+ },
+ {
+  "word": "kilometers",
+  "start": 8.4,
+  "end": 8.88
+ },
+ {
+  "word": "wide.",
+  "start": 8.96,
+  "end": 9.76
+ },
+ {
+  "word": "Why?",
+  "start": 9.84,
+  "end": 10.44
+ },
+ {
+  "word": "Blame",
+  "start": 10.72,
+  "end": 10.96
+ },
+ {
+  "word": "geography.",
+  "start": 11.04,
+  "end": 11.92
+ },
+ {
+  "word": "To",
+  "start": 12.16,
+  "end": 12.32
+ },
+ {
+  "word": "the",
+  "start": 12.36,
+  "end": 12.4
+ },
+ {
+  "word": "east,",
+  "start": 12.56,
+  "end": 13.04
+ },
+ {
+  "word": "the",
+  "start": 13.08,
+  "end": 13.12
+ },
+ {
+  "word": "Andes,",
+  "start": 13.28,
+  "end": 14.0
+ },
+ {
+  "word": "a",
+  "start": 14.04,
+  "end": 14.08
+ },
+ {
+  "word": "wall",
+  "start": 14.16,
+  "end": 14.4
+ },
+ {
+  "word": "of",
+  "start": 14.48,
+  "end": 14.56
+ },
+ {
+  "word": "peaks",
+  "start": 14.64,
+  "end": 14.88
+ },
+ {
+  "word": "nearly",
+  "start": 14.96,
+  "end": 15.36
+ },
+ {
+  "word": "seven",
+  "start": 15.48,
+  "end": 15.6
+ },
+ {
+  "word": "kilometers",
+  "start": 15.76,
+  "end": 16.24
+ },
+ {
+  "word": "high.",
+  "start": 16.32,
+  "end": 17.12
+ },
+ {
+  "word": "To",
+  "start": 17.2,
+  "end": 17.28
+ },
+ {
+  "word": "the",
+  "start": 17.32,
+  "end": 17.36
+ },
+ {
+  "word": "west,",
+  "start": 17.44,
+  "end": 18.0
+ },
+ {
+  "word": "the",
+  "start": 18.04,
+  "end": 18.08
+ },
+ {
+  "word": "Pacific.",
+  "start": 18.16,
+  "end": 19.2
+ },
+ {
+  "word": "And",
+  "start": 19.28,
+  "end": 19.36
+ },
+ {
+  "word": "up",
+  "start": 19.44,
+  "end": 19.52
+ },
+ {
+  "word": "north,",
+  "start": 19.6,
+  "end": 20.08
+ },
+ {
+  "word": "the",
+  "start": 20.16,
+  "end": 20.32
+ },
+ {
+  "word": "driest",
+  "start": 20.36,
+  "end": 20.8
+ },
+ {
+  "word": "desert",
+  "start": 20.88,
+  "end": 21.12
+ },
+ {
+  "word": "on",
+  "start": 21.2,
+  "end": 21.28
+ },
+ {
+  "word": "Earth.",
+  "start": 21.36,
+  "end": 22.24
+ },
+ {
+  "word": "In",
+  "start": 22.36,
+  "end": 22.48
+ },
+ {
+  "word": "fifteen",
+  "start": 22.52,
+  "end": 22.8
+ },
+ {
+  "word": "forty",
+  "start": 22.96,
+  "end": 23.28
+ },
+ {
+  "word": "one,",
+  "start": 23.36,
+  "end": 23.76
+ },
+ {
+  "word": "Spain",
+  "start": 23.84,
+  "end": 24.16
+ },
+ {
+  "word": "founded",
+  "start": 24.24,
+  "end": 24.56
+ },
+ {
+  "word": "Santiago",
+  "start": 24.64,
+  "end": 25.36
+ },
+ {
+  "word": "and",
+  "start": 25.52,
+  "end": 25.68
+ },
+ {
+  "word": "grabbed",
+  "start": 25.76,
+  "end": 25.92
+ },
+ {
+  "word": "the",
+  "start": 26.0,
+  "end": 26.08
+ },
+ {
+  "word": "central",
+  "start": 26.24,
+  "end": 26.4
+ },
+ {
+  "word": "valley.",
+  "start": 26.52,
+  "end": 27.28
+ },
+ {
+  "word": "But",
+  "start": 27.36,
+  "end": 27.44
+ },
+ {
+  "word": "down",
+  "start": 27.6,
+  "end": 27.76
+ },
+ {
+  "word": "south,",
+  "start": 27.84,
+  "end": 28.4
+ },
+ {
+  "word": "the",
+  "start": 28.44,
+  "end": 28.48
+ },
+ {
+  "word": "Mapuche",
+  "start": 28.6,
+  "end": 29.04
+ },
+ {
+  "word": "fought",
+  "start": 29.12,
+  "end": 29.36
+ },
+ {
+  "word": "back.",
+  "start": 29.52,
+  "end": 30.08
+ },
+ {
+  "word": "Not",
+  "start": 30.24,
+  "end": 30.4
+ },
+ {
+  "word": "one",
+  "start": 30.48,
+  "end": 30.64
+ },
+ {
+  "word": "step",
+  "start": 30.72,
+  "end": 31.04
+ },
+ {
+  "word": "further!",
+  "start": 31.12,
+  "end": 32.0
+ },
+ {
+  "word": "Spain",
+  "start": 32.08,
+  "end": 32.4
+ },
+ {
+  "word": "got",
+  "start": 32.52,
+  "end": 32.64
+ },
+ {
+  "word": "stuck",
+  "start": 32.72,
+  "end": 32.96
+ },
+ {
+  "word": "at",
+  "start": 33.0,
+  "end": 33.04
+ },
+ {
+  "word": "the",
+  "start": 33.12,
+  "end": 33.2
+ },
+ {
+  "word": "Biobío",
+  "start": 33.28,
+  "end": 33.76
+ },
+ {
+  "word": "River",
+  "start": 33.84,
+  "end": 34.08
+ },
+ {
+  "word": "for",
+  "start": 34.2,
+  "end": 34.32
+ },
+ {
+  "word": "centuries.",
+  "start": 34.4,
+  "end": 35.52
+ },
+ {
+  "word": "After",
+  "start": 35.68,
+  "end": 35.84
+ },
+ {
+  "word": "independence,",
+  "start": 35.92,
+  "end": 36.8
+ },
+ {
+  "word": "Chile",
+  "start": 36.88,
+  "end": 37.2
+ },
+ {
+  "word": "found",
+  "start": 37.32,
+  "end": 37.44
+ },
+ {
+  "word": "white",
+  "start": 37.6,
+  "end": 37.76
+ },
+ {
+  "word": "gold",
+  "start": 37.84,
+  "end": 38.0
+ },
+ {
+  "word": "in",
+  "start": 38.08,
+  "end": 38.16
+ },
+ {
+  "word": "the",
+  "start": 38.2,
+  "end": 38.24
+ },
+ {
+  "word": "desert:",
+  "start": 38.36,
+  "end": 39.04
+ },
+ {
+  "word": "nitrate,",
+  "start": 39.2,
+  "end": 39.92
+ },
+ {
+  "word": "for",
+  "start": 40.0,
+  "end": 40.08
+ },
+ {
+  "word": "fertilizer",
+  "start": 40.16,
+  "end": 40.72
+ },
+ {
+  "word": "and",
+  "start": 40.88,
+  "end": 40.96
+ },
+ {
+  "word": "gunpowder.",
+  "start": 41.04,
+  "end": 42.16
+ },
+ {
+  "word": "So",
+  "start": 42.24,
+  "end": 42.32
+ },
+ {
+  "word": "in",
+  "start": 42.4,
+  "end": 42.48
+ },
+ {
+  "word": "eighteen",
+  "start": 42.6,
+  "end": 42.88
+ },
+ {
+  "word": "seventy",
+  "start": 43.04,
+  "end": 43.32
+ },
+ {
+  "word": "nine,",
+  "start": 43.36,
+  "end": 43.84
+ },
+ {
+  "word": "it",
+  "start": 43.92,
+  "end": 44.0
+ },
+ {
+  "word": "fought",
+  "start": 44.08,
+  "end": 44.24
+ },
+ {
+  "word": "Peru",
+  "start": 44.32,
+  "end": 44.72
+ },
+ {
+  "word": "and",
+  "start": 44.8,
+  "end": 44.88
+ },
+ {
+  "word": "Bolivia,",
+  "start": 44.96,
+  "end": 45.6
+ },
+ {
+  "word": "and",
+  "start": 45.64,
+  "end": 45.68
+ },
+ {
+  "word": "won",
+  "start": 45.84,
+  "end": 46.0
+ },
+ {
+  "word": "the",
+  "start": 46.04,
+  "end": 46.08
+ },
+ {
+  "word": "entire",
+  "start": 46.24,
+  "end": 46.56
+ },
+ {
+  "word": "coast.",
+  "start": 46.64,
+  "end": 47.6
+ },
+ {
+  "word": "Bolivia",
+  "start": 47.64,
+  "end": 48.08
+ },
+ {
+  "word": "lost",
+  "start": 48.2,
+  "end": 48.32
+ },
+ {
+  "word": "its",
+  "start": 48.4,
+  "end": 48.64
+ },
+ {
+  "word": "only",
+  "start": 48.72,
+  "end": 48.88
+ },
+ {
+  "word": "coastline,",
+  "start": 48.96,
+  "end": 49.76
+ },
+ {
+  "word": "and",
+  "start": 49.84,
+  "end": 49.92
+ },
+ {
+  "word": "it's",
+  "start": 49.96,
+  "end": 50.08
+ },
+ {
+  "word": "been",
+  "start": 50.16,
+  "end": 50.24
+ },
+ {
+  "word": "landlocked",
+  "start": 50.32,
+  "end": 50.8
+ },
+ {
+  "word": "ever",
+  "start": 50.88,
+  "end": 50.96
+ },
+ {
+  "word": "since.",
+  "start": 51.04,
+  "end": 51.68
+ },
+ {
+  "word": "It",
+  "start": 51.92,
+  "end": 52.08
+ },
+ {
+  "word": "still",
+  "start": 52.2,
+  "end": 52.32
+ },
+ {
+  "word": "has",
+  "start": 52.4,
+  "end": 52.56
+ },
+ {
+  "word": "a",
+  "start": 52.6,
+  "end": 52.64
+ },
+ {
+  "word": "navy,",
+  "start": 52.72,
+  "end": 53.36
+ },
+ {
+  "word": "on",
+  "start": 53.44,
+  "end": 53.52
+ },
+ {
+  "word": "a",
+  "start": 53.56,
+  "end": 53.6
+ },
+ {
+  "word": "lake.",
+  "start": 53.68,
+  "end": 54.24
+ },
+ {
+  "word": "Can",
+  "start": 54.48,
+  "end": 54.64
+ },
+ {
+  "word": "we",
+  "start": 54.72,
+  "end": 54.8
+ },
+ {
+  "word": "have",
+  "start": 54.88,
+  "end": 54.96
+ },
+ {
+  "word": "our",
+  "start": 55.04,
+  "end": 55.12
+ },
+ {
+  "word": "sea",
+  "start": 55.2,
+  "end": 55.36
+ },
+ {
+  "word": "back?",
+  "start": 55.44,
+  "end": 56.16
+ },
+ {
+  "word": "Nope.",
+  "start": 56.32,
+  "end": 56.96
+ },
+ {
+  "word": "Then",
+  "start": 57.28,
+  "end": 57.52
+ },
+ {
+  "word": "Chile",
+  "start": 57.6,
+  "end": 57.92
+ },
+ {
+  "word": "and",
+  "start": 57.96,
+  "end": 58.0
+ },
+ {
+  "word": "Argentina",
+  "start": 58.08,
+  "end": 58.64
+ },
+ {
+  "word": "both",
+  "start": 58.8,
+  "end": 59.04
+ },
+ {
+  "word": "wanted",
+  "start": 59.16,
+  "end": 59.28
+ },
+ {
+  "word": "Patagonia.",
+  "start": 59.36,
+  "end": 60.2
+ },
+ {
+  "word": "In",
+  "start": 60.48,
+  "end": 60.56
+ },
+ {
+  "word": "eighteen",
+  "start": 60.64,
+  "end": 61.04
+ },
+ {
+  "word": "eighty",
+  "start": 61.12,
+  "end": 61.28
+ },
+ {
+  "word": "one,",
+  "start": 61.36,
+  "end": 61.76
+ },
+ {
+  "word": "they",
+  "start": 61.8,
+  "end": 61.84
+ },
+ {
+  "word": "agreed:",
+  "start": 61.92,
+  "end": 62.8
+ },
+ {
+  "word": "the",
+  "start": 62.88,
+  "end": 62.92
+ },
+ {
+  "word": "border",
+  "start": 62.96,
+  "end": 63.28
+ },
+ {
+  "word": "follows",
+  "start": 63.36,
+  "end": 63.72
+ },
+ {
+  "word": "the",
+  "start": 63.76,
+  "end": 63.84
+ },
+ {
+  "word": "highest",
+  "start": 63.92,
+  "end": 64.32
+ },
+ {
+  "word": "Andes",
+  "start": 64.4,
+  "end": 64.72
+ },
+ {
+  "word": "peaks.",
+  "start": 64.8,
+  "end": 65.44
+ },
+ {
+  "word": "Argentina",
+  "start": 65.68,
+  "end": 66.32
+ },
+ {
+  "word": "got",
+  "start": 66.4,
+  "end": 66.48
+ },
+ {
+  "word": "the",
+  "start": 66.52,
+  "end": 66.56
+ },
+ {
+  "word": "plains,",
+  "start": 66.64,
+  "end": 67.52
+ },
+ {
+  "word": "Chile",
+  "start": 67.6,
+  "end": 67.92
+ },
+ {
+  "word": "kept",
+  "start": 68.0,
+  "end": 68.16
+ },
+ {
+  "word": "the",
+  "start": 68.2,
+  "end": 68.24
+ },
+ {
+  "word": "Strait",
+  "start": 68.32,
+  "end": 68.48
+ },
+ {
+  "word": "of",
+  "start": 68.56,
+  "end": 68.6
+ },
+ {
+  "word": "Magellan.",
+  "start": 68.64,
+  "end": 69.2
+ },
+ {
+  "word": "Squeeze",
+  "start": 69.76,
+  "end": 70.08
+ },
+ {
+  "word": "a",
+  "start": 70.12,
+  "end": 70.16
+ },
+ {
+  "word": "country",
+  "start": 70.24,
+  "end": 70.56
+ },
+ {
+  "word": "between",
+  "start": 70.64,
+  "end": 70.88
+ },
+ {
+  "word": "the",
+  "start": 70.92,
+  "end": 70.96
+ },
+ {
+  "word": "mountains",
+  "start": 71.04,
+  "end": 71.44
+ },
+ {
+  "word": "and",
+  "start": 71.48,
+  "end": 71.52
+ },
+ {
+  "word": "the",
+  "start": 71.6,
+  "end": 71.68
+ },
+ {
+  "word": "sea,",
+  "start": 71.76,
+  "end": 72.4
+ },
+ {
+  "word": "add",
+  "start": 72.48,
+  "end": 72.64
+ },
+ {
+  "word": "a",
+  "start": 72.693,
+  "end": 72.747
+ },
+ {
+  "word": "few",
+  "start": 72.8,
+  "end": 72.88
+ },
+ {
+  "word": "wars,",
+  "start": 72.96,
+  "end": 73.6
+ },
+ {
+  "word": "and",
+  "start": 73.68,
+  "end": 73.76
+ },
+ {
+  "word": "you",
+  "start": 73.84,
+  "end": 73.92
+ },
+ {
+  "word": "get",
+  "start": 74.0,
+  "end": 74.08
+ },
+ {
+  "word": "Chile:",
+  "start": 74.16,
+  "end": 75.12
+ },
+ {
+  "word": "four",
+  "start": 75.2,
+  "end": 75.36
+ },
+ {
+  "word": "thousand",
+  "start": 75.52,
+  "end": 75.84
+ },
+ {
+  "word": "three",
+  "start": 76.0,
+  "end": 76.24
+ },
+ {
+  "word": "hundred",
+  "start": 76.32,
+  "end": 76.48
+ },
+ {
+  "word": "kilometers",
+  "start": 76.64,
+  "end": 77.2
+ },
+ {
+  "word": "of",
+  "start": 77.36,
+  "end": 77.44
+ },
+ {
+  "word": "pure",
+  "start": 77.6,
+  "end": 77.84
+ },
+ {
+  "word": "chili",
+  "start": 78.0,
+  "end": 78.16
+ },
+ {
+  "word": "pepper.",
+  "start": 78.32,
+  "end": 78.88
+ }
+]

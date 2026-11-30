@@ -953,11 +953,22 @@ def main():
         else:
             log(f"TTS cache hit: {wj.name}")
         used_provider = "elevenlabs" if key.startswith("el_") else "edge"
+        words_full = mx.load_json(wj)
+        tempo = float(voice_cfg.get("tempo", 1.0) or 1.0)
+        if abs(tempo - 1.0) > 1e-3:
+            # pitch-preserving speed-up/slow-down of the cached read; word timestamps scale with it
+            wav_t = adir / "vo" / f"full_{key}_x{tempo:.3f}.wav"
+            if not wav_t.exists():
+                subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-af", f"atempo={tempo:.4f}",
+                                "-ac", "1", "-ar", str(SR), "-c:a", "pcm_s16le", str(wav_t)], check=True)
+            wav = wav_t
+            words_full = [dict(w, start=w["start"] / tempo, end=w["end"] / tempo) for w in words_full]
+            log(f"VO tempo x{tempo:.3f} (pitch preserved)")
         audio = read_wav(wav)
         nz = np.nonzero(np.abs(audio) > 0.01)[0]
         if len(nz):
             audio = audio[: min(len(audio), nz[-1] + int(0.08 * SR))]
-        by_scene = split_words_by_scene(mx.load_json(wj), sb["scenes"])
+        by_scene = split_words_by_scene(words_full, sb["scenes"])
         ts = build_continuous_timeline(sb, len(audio) / SR, by_scene)
         vo_full = audio
     # ---- 1. voiceover per scene (cached)

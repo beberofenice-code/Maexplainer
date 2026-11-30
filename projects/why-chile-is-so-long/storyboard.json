@@ -1,0 +1,1457 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "why-chile-is-so-long",
+    "title": "Why Chile Is So Long & So Thin",
+    "story_style": "history-comedy",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 12,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.4,
+      "tempo": 1.1,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": true,
+      "bed": "epic_playful_history",
+      "bpm": 104,
+      "bed_db": -24,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 80
+    },
+    "colors": {
+      "priority": [
+        "chile",
+        "argentina",
+        "bolivia",
+        "spanish_empire",
+        "mapuche",
+        "peru"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "CHL",
+      "ARG",
+      "BOL",
+      "PER",
+      "BRA",
+      "PRY",
+      "URY",
+      "ECU",
+      "COL",
+      "VEN",
+      "GUY",
+      "SUR",
+      "FLK"
+    ],
+    "features": [
+      {
+        "id": "chile",
+        "source": "natural_earth",
+        "adm0_a3": "CHL",
+        "label": [
+          -70.4,
+          -27.5
+        ]
+      },
+      {
+        "id": "argentina",
+        "source": "natural_earth",
+        "adm0_a3": "ARG",
+        "label": [
+          -65.0,
+          -35.0
+        ]
+      },
+      {
+        "id": "bolivia",
+        "source": "natural_earth",
+        "adm0_a3": "BOL",
+        "label": [
+          -64.5,
+          -17.0
+        ]
+      },
+      {
+        "id": "peru",
+        "source": "natural_earth",
+        "adm0_a3": "PER",
+        "label": [
+          -75.0,
+          -10.0
+        ]
+      },
+      {
+        "id": "andes_border",
+        "source": "ne_boundary",
+        "between": [
+          "CHL",
+          "ARG"
+        ],
+        "color": "highlight"
+      },
+      {
+        "id": "colonial_chile",
+        "source": "inline",
+        "country": "spanish_empire",
+        "clip_to": [
+          "CHL"
+        ],
+        "label": [
+          -70.9,
+          -31.5
+        ],
+        "_note": "Effective Spanish Captaincy General of Chile (Copiapó to the Biobío), rough.",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75,
+              -37.0
+            ],
+            [
+              -68,
+              -37.0
+            ],
+            [
+              -68,
+              -27.3
+            ],
+            [
+              -75,
+              -27.3
+            ],
+            [
+              -75,
+              -37.0
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "wallmapu",
+        "source": "inline",
+        "country": "mapuche",
+        "clip_to": [
+          "CHL"
+        ],
+        "label": [
+          -72.7,
+          -39.0
+        ],
+        "_note": "Mapuche-held Araucanía south of the Biobío, rough.",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75,
+              -41.6
+            ],
+            [
+              -70.5,
+              -41.6
+            ],
+            [
+              -70.5,
+              -37.0
+            ],
+            [
+              -75,
+              -37.0
+            ],
+            [
+              -75,
+              -41.6
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "biobio_line",
+        "source": "inline",
+        "color": "highlight",
+        "name": "Biobío River",
+        "type": "LineString",
+        "coordinates": [
+          [
+            -73.15,
+            -36.82
+          ],
+          [
+            -72.75,
+            -37.0
+          ],
+          [
+            -72.35,
+            -37.28
+          ],
+          [
+            -71.9,
+            -37.5
+          ],
+          [
+            -71.35,
+            -37.72
+          ]
+        ]
+      },
+      {
+        "id": "bolivian_litoral",
+        "source": "inline",
+        "country": "bolivia",
+        "clip_to": [
+          "CHL"
+        ],
+        "label": [
+          -69.6,
+          -22.9
+        ],
+        "_note": "Bolivian Litoral province before 1879 (Loa river to 24°S), rough.",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -71.5,
+              -24.0
+            ],
+            [
+              -66.8,
+              -24.0
+            ],
+            [
+              -66.8,
+              -21.45
+            ],
+            [
+              -71.5,
+              -21.45
+            ],
+            [
+              -71.5,
+              -24.0
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "peru_tarapaca",
+        "source": "inline",
+        "country": "peru",
+        "clip_to": [
+          "CHL"
+        ],
+        "label": [
+          -69.9,
+          -19.9
+        ],
+        "_note": "Peruvian Tarapacá and Arica before 1879-1883, rough.",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -71.5,
+              -21.45
+            ],
+            [
+              -68.0,
+              -21.45
+            ],
+            [
+              -68.0,
+              -17.3
+            ],
+            [
+              -71.5,
+              -17.3
+            ],
+            [
+              -71.5,
+              -21.45
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "patagonia_claim",
+        "source": "inline",
+        "country": "chile",
+        "clip_to": [
+          "ARG"
+        ],
+        "label": [
+          -68.5,
+          -46.0
+        ],
+        "_note": "Eastern Patagonia contested by Chile before the 1881 Boundary Treaty, rough.",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.5,
+              -55.5
+            ],
+            [
+              -62.0,
+              -55.5
+            ],
+            [
+              -62.0,
+              -40.0
+            ],
+            [
+              -74.5,
+              -40.0
+            ],
+            [
+              -74.5,
+              -55.5
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "tail_s": 0.25,
+      "narration": "Chile is the longest country on Earth from north to south, over four thousand kilometers. But on average, it's just a hundred and seventy seven kilometers wide. Why?",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -61.0,
+            -24.0
+          ],
+          "zoom": 2.85,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "longest",
+          "center": [
+            -69.0,
+            -38.6
+          ],
+          "zoom": 3.85,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeOutQuart"
+        },
+        {
+          "at_word": "average",
+          "center": [
+            -69.0,
+            -38.6
+          ],
+          "zoom": 3.9,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        },
+        {
+          "at_word": "hundred",
+          "center": [
+            -70.6,
+            -33.4
+          ],
+          "zoom": 6.3,
+          "pitch": 16,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "Why",
+          "center": [
+            -70.0,
+            -36.5
+          ],
+          "zoom": 4.4,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "chile",
+          "style": "highlight",
+          "at_word": "Chile",
+          "width": 4
+        },
+        {
+          "feature": "argentina",
+          "style": "tint",
+          "at_word": "wide",
+          "opacity": 0.5
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "Why Is Chile",
+          "text": "So Thin?",
+          "y_pct": 13,
+          "size": 82,
+          "until_word": "longest"
+        },
+        {
+          "type": "DistanceRuler",
+          "from": [
+            -69.6,
+            -17.6
+          ],
+          "to": [
+            -67.4,
+            -55.8
+          ],
+          "label": "4,300 km (2,670 mi)",
+          "label_offset": 150,
+          "at_word": "four",
+          "until_word": "hundred"
+        },
+        {
+          "type": "StatBadge",
+          "value": 4300,
+          "suffix": " km",
+          "label": "north → south",
+          "at_pct": [
+            50,
+            15
+          ],
+          "size": 62,
+          "at_word": "four",
+          "until_word": "hundred",
+          "sfx": null
+        },
+        {
+          "type": "DistanceRuler",
+          "from": [
+            -71.65,
+            -33.45
+          ],
+          "to": [
+            -69.95,
+            -33.45
+          ],
+          "label": "110 mi",
+          "label_offset": 110,
+          "at_word": "hundred",
+          "until_word": "Why"
+        },
+        {
+          "type": "StatBadge",
+          "value": 177,
+          "suffix": " km",
+          "label": "average width",
+          "at_pct": [
+            50,
+            15
+          ],
+          "size": 62,
+          "at_word": "hundred",
+          "until_word": "Why",
+          "sfx": null
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            -70.5,
+            -33.0
+          ],
+          "at_word": "Why",
+          "count": 3,
+          "radius": 140,
+          "size": 105
+        },
+        {
+          "type": "HookBigStat",
+          "big": "🌶️",
+          "text": "shaped like a chili?",
+          "at_word": "Why",
+          "y_pct": 15,
+          "size": 150
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.0,
+          "gain_db": -2
+        }
+      ],
+      "transition_sfx": null
+    },
+    {
+      "id": "walls",
+      "mode": "satellite",
+      "narration": "Blame geography. To the east, the Andes, a wall of peaks nearly seven kilometers high. To the west, the Pacific. And up north, the driest desert on Earth.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -70.3,
+            -33.2
+          ],
+          "zoom": 6.1,
+          "pitch": 10,
+          "bearing": 0
+        },
+        {
+          "at_word": "Andes",
+          "center": [
+            -70.1,
+            -32.9
+          ],
+          "zoom": 6.9,
+          "pitch": 30,
+          "bearing": -8,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "Pacific",
+          "center": [
+            -71.8,
+            -33.2
+          ],
+          "zoom": 6.4,
+          "pitch": 24,
+          "bearing": 4,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "north",
+          "center": [
+            -69.4,
+            -23.6
+          ],
+          "zoom": 6.0,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "chile",
+          "style": "tint",
+          "t": 0
+        },
+        {
+          "feature": "argentina",
+          "style": "tint",
+          "at_word": "east",
+          "opacity": 0.5
+        }
+      ],
+      "elements": [
+        {
+          "type": "GlowingBorderBar",
+          "feature": "andes_border",
+          "at_word": "Andes",
+          "width": 8,
+          "color": "highlight",
+          "until_word": "north"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -69.0,
+            -31.6
+          ],
+          "text": "ANDES",
+          "size": 64,
+          "at_word": "Andes",
+          "until_word": "Pacific",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -70.011,
+            -32.653
+          ],
+          "label": "Aconcagua 6,961 m",
+          "size": 0.8,
+          "label_size": 40,
+          "label_dx": 0,
+          "label_dy": 150,
+          "at_word": "seven",
+          "until_word": "Pacific"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -73.6,
+            -33.6
+          ],
+          "text": "PACIFIC",
+          "size": 60,
+          "at_word": "Pacific",
+          "until_word": "north",
+          "sfx": null
+        },
+        {
+          "type": "CalloutArrow",
+          "from": [
+            -74.0,
+            -32.6
+          ],
+          "to": [
+            -71.9,
+            -33.1
+          ],
+          "curve": 0.25,
+          "at_word": "Pacific",
+          "until_word": "north"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -69.4,
+            -24.3
+          ],
+          "text": "ATACAMA",
+          "size": 62,
+          "at_word": "driest",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "text": "Driest desert on Earth",
+          "label": "some spots: no rain recorded",
+          "at_pct": [
+            50,
+            16
+          ],
+          "size": 50,
+          "at_word": "driest"
+        }
+      ]
+    },
+    {
+      "id": "spain_1541",
+      "mode": "parchment",
+      "mode_at": [
+        {
+          "at_word": "Mapuche",
+          "mode": "cutaway"
+        },
+        {
+          "at_word": "stuck",
+          "mode": "parchment"
+        }
+      ],
+      "narration": "In fifteen forty one, Spain founded Santiago and grabbed the central valley. But down south, the Mapuche fought back. Not one step further! Spain got stuck at the Biobío River for centuries.",
+      "dialogue": [
+        {
+          "text": "Not one step further!",
+          "speaker": "toqui",
+          "country": "mapuche",
+          "pitch": 2
+        }
+      ],
+      "cutaway": {
+        "backdrop": "battlefield",
+        "panels": 2,
+        "start_panel": 0,
+        "time_of_day": "day",
+        "drift": 3,
+        "pans": [
+          {
+            "at_word": "Not",
+            "panel": 1,
+            "duration_s": 0.3
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -70.6,
+            -33.0
+          ],
+          "zoom": 5.2,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "valley",
+          "center": [
+            -71.0,
+            -34.5
+          ],
+          "zoom": 5.35,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "stuck",
+          "center": [
+            -72.0,
+            -37.4
+          ],
+          "zoom": 6.1,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "colonial_chile",
+          "at_word": "grabbed"
+        },
+        {
+          "feature": "wallmapu",
+          "at_word": "south"
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1541",
+          "t": 0.08,
+          "until_word": "grabbed",
+          "y_pct": 13
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -70.65,
+            -33.45
+          ],
+          "text": "Santiago",
+          "date": "1541",
+          "pin": true,
+          "at_word": "Santiago",
+          "until_word": "Mapuche",
+          "size": 56
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Spanish Chile",
+          "date": "Colony",
+          "tone": "gold",
+          "at_word": "valley",
+          "until_word": "Mapuche",
+          "size": 52,
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "spanish_empire",
+          "panel": 0,
+          "at_pct": [
+            32,
+            75
+          ],
+          "scale": 1.45,
+          "headwear": "knight_helmet",
+          "beard": true,
+          "expression": "smug",
+          "pose": "point",
+          "prop": "sword",
+          "at_word": "Mapuche",
+          "until_word": "stuck"
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "mapuche",
+          "panel": 0,
+          "at_pct": [
+            70,
+            76
+          ],
+          "scale": 1.4,
+          "facing": "left",
+          "headwear": "none",
+          "hair": "long",
+          "hair_color": "#1B1410",
+          "expression": "determined",
+          "pose": "draw_bow",
+          "prop": "bow",
+          "at_word": "fought",
+          "until_word": "stuck",
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "toqui",
+          "speaker": "toqui",
+          "country": "mapuche",
+          "panel": 1,
+          "at_pct": [
+            36,
+            74
+          ],
+          "scale": 1.5,
+          "headwear": "none",
+          "hair": "long",
+          "hair_color": "#1B1410",
+          "expression": "angry",
+          "pose": "raise",
+          "prop": "banner",
+          "bubble": "Not one step further!",
+          "at_word": "Not",
+          "until_word": "stuck",
+          "enter": "drop"
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "spanish_empire",
+          "panel": 1,
+          "at_pct": [
+            73,
+            76
+          ],
+          "scale": 1.35,
+          "facing": "left",
+          "headwear": "knight_helmet",
+          "beard": true,
+          "expression": "shocked",
+          "pose": "shrug",
+          "at_word": "Not",
+          "offset": 0.25,
+          "until_word": "stuck",
+          "sfx": null
+        },
+        {
+          "type": "GlowingBorderBar",
+          "feature": "biobio_line",
+          "at_word": "Biobío",
+          "width": 9,
+          "color": "highlight"
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -71.6,
+            -36.3
+          ],
+          "text": "Biobío Frontier",
+          "date": "1550-1880s",
+          "pin": false,
+          "at_word": "Biobío",
+          "size": 48,
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -72.4,
+            -39.6
+          ],
+          "text": "Mapuche Lands",
+          "tone": "ink",
+          "at_word": "centuries",
+          "size": 46,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "war_pacific",
+      "mode": "strategy_hud",
+      "narration": "After independence, Chile found white gold in the desert: nitrate, for fertilizer and gunpowder. So in eighteen seventy nine, it fought Peru and Bolivia, and won the entire coast.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -68.8,
+            -21.6
+          ],
+          "zoom": 5.15,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 11.5,
+          "center": [
+            -68.9,
+            -21.9
+          ],
+          "zoom": 5.35,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "chile",
+          "t": 0
+        },
+        {
+          "feature": "bolivia",
+          "t": 0
+        },
+        {
+          "feature": "peru",
+          "t": 0
+        },
+        {
+          "feature": "bolivian_litoral",
+          "t": 0
+        },
+        {
+          "feature": "peru_tarapaca",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "StrategyHud",
+          "player": "chile",
+          "date": [
+            1879,
+            2,
+            14
+          ],
+          "days_per_s": 60,
+          "resources": {
+            "gold": 310,
+            "men": 12000,
+            "prestige": 20
+          },
+          "minimap": {
+            "center": [
+              -65,
+              -25
+            ],
+            "zoom": 2.2
+          },
+          "t": 0
+        },
+        {
+          "type": "NotificationToast",
+          "country": "chile",
+          "title": "RESOURCE FOUND",
+          "text": "Nitrate: \"white gold\" in the Atacama",
+          "tone": "good",
+          "at_word": "white",
+          "until_word": "eighteen",
+          "y_pct": 14
+        },
+        {
+          "type": "RpgStatCard",
+          "title": "NITRATE",
+          "subtitle": "Atacama Desert",
+          "country": "chile",
+          "at_pct": [
+            50,
+            62
+          ],
+          "at_word": "nitrate",
+          "until_word": "eighteen",
+          "width": 840,
+          "stats": [
+            {
+              "icon": "coin",
+              "label": "Value",
+              "value": 999,
+              "suffix": ""
+            },
+            {
+              "icon": "heart",
+              "label": "Crops",
+              "value": 50,
+              "suffix": "%"
+            },
+            {
+              "icon": "sword",
+              "label": "Boom",
+              "value": 100,
+              "suffix": "%"
+            }
+          ],
+          "stat_step_s": 0.3
+        },
+        {
+          "type": "NotificationToast",
+          "country": "peru",
+          "title": "WAR OF THE PACIFIC (1879)",
+          "text": "Chile vs Peru & Bolivia",
+          "tone": "bad",
+          "at_word": "eighteen",
+          "y_pct": 14
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -70.6,
+            -26.5
+          ],
+          "to": [
+            -70.3,
+            -23.0
+          ],
+          "color": "chile",
+          "height": 0.25,
+          "draw_s": 0.8,
+          "at_word": "fought",
+          "until_word": "entire"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -70.4,
+            -23.2
+          ],
+          "to": [
+            -70.2,
+            -19.6
+          ],
+          "color": "chile",
+          "height": 0.25,
+          "draw_s": 0.8,
+          "at_word": "Bolivia",
+          "until_word": "entire",
+          "sfx": null
+        },
+        {
+          "type": "NationHealthBar",
+          "y_pct": 60,
+          "width": 680,
+          "at_word": "Peru",
+          "bars": [
+            {
+              "country": "peru",
+              "label": "Peru",
+              "value": 100,
+              "to": 35,
+              "at_word": "won",
+              "duration_s": 1.0
+            },
+            {
+              "country": "bolivia",
+              "label": "Bolivia",
+              "value": 100,
+              "to": 15,
+              "at_word": "won",
+              "duration_s": 1.0
+            }
+          ]
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "bolivian_litoral",
+          "from": "bolivia",
+          "to": "chile",
+          "at_word": "won",
+          "duration_s": 1.2,
+          "direction_deg": 270
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "peru_tarapaca",
+          "from": "peru",
+          "to": "chile",
+          "at_word": "entire",
+          "duration_s": 1.2,
+          "direction_deg": 270
+        },
+        {
+          "type": "MoralePulse",
+          "country": "chile",
+          "at": [
+            -70.0,
+            -21.5
+          ],
+          "text": "+1 coast",
+          "at_word": "coast",
+          "rings": 3,
+          "popups": 2
+        }
+      ]
+    },
+    {
+      "id": "bolivia",
+      "mode": "satellite",
+      "mode_at": [
+        {
+          "at_word": "Can",
+          "mode": "cutaway"
+        }
+      ],
+      "narration": "Bolivia lost its only coastline, and it's been landlocked ever since. It still has a navy, on a lake. Can we have our sea back? Nope.",
+      "dialogue": [
+        {
+          "text": "Can we have our sea back?",
+          "speaker": "bolivia_p",
+          "country": "bolivia",
+          "pitch": 4
+        },
+        {
+          "text": "Nope.",
+          "speaker": "chile_p",
+          "country": "chile",
+          "pitch": -3
+        }
+      ],
+      "cutaway": {
+        "backdrop": "court",
+        "panels": 1,
+        "start_panel": 0,
+        "drift": 2
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -67.5,
+            -19.5
+          ],
+          "zoom": 5.0,
+          "pitch": 12,
+          "bearing": 0
+        },
+        {
+          "at_word": "navy",
+          "center": [
+            -69.2,
+            -16.1
+          ],
+          "zoom": 7.6,
+          "pitch": 26,
+          "bearing": -6,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "bolivia",
+          "style": "highlight",
+          "t": 0.1,
+          "width": 4
+        },
+        {
+          "feature": "chile",
+          "style": "tint",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "AlertBanner",
+          "tag": "⚠ LANDLOCKED",
+          "text": "Bolivia since 1884",
+          "color": "#FFE600",
+          "y_pct": 10,
+          "at_word": "landlocked",
+          "until_word": "navy"
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            -70.4,
+            -22.5
+          ],
+          "at_word": "coastline",
+          "count": 2,
+          "radius": 110,
+          "size": 95,
+          "until_word": "navy"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -69.35,
+            -15.85
+          ],
+          "label": "Lake Titicaca ⚓",
+          "size": 0.85,
+          "label_size": 44,
+          "at_word": "navy",
+          "until_word": "Can"
+        },
+        {
+          "type": "StatBadge",
+          "text": "Bolivian Navy",
+          "label": "~5,000 sailors, zero sea",
+          "at_pct": [
+            50,
+            17
+          ],
+          "size": 56,
+          "at_word": "lake",
+          "until_word": "Can"
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "bolivia_p",
+          "speaker": "bolivia_p",
+          "country": "bolivia",
+          "at_pct": [
+            38,
+            74
+          ],
+          "scale": 1.4,
+          "headwear": "modern_suit",
+          "expression": "worried",
+          "pose": "hold",
+          "bubble": "Our sea back? 🥺",
+          "at_word": "Can"
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "chile_p",
+          "speaker": "chile_p",
+          "country": "chile",
+          "at_pct": [
+            72,
+            74
+          ],
+          "scale": 1.4,
+          "facing": "left",
+          "headwear": "modern_suit",
+          "expression": "smug",
+          "pose": "cross",
+          "bubble": "Nope.",
+          "at_word": "Nope",
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "patagonia_1881",
+      "mode": "parchment",
+      "narration": "Then Chile and Argentina both wanted Patagonia. In eighteen eighty one, they agreed: the border follows the highest Andes peaks. Argentina got the plains, Chile kept the Strait of Magellan.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -68.0,
+            -44.5
+          ],
+          "zoom": 4.35,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Magellan",
+          "center": [
+            -70.0,
+            -52.0
+          ],
+          "zoom": 5.6,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "chile",
+          "t": 0
+        },
+        {
+          "feature": "argentina",
+          "at_word": "Argentina"
+        },
+        {
+          "feature": "patagonia_claim",
+          "at_word": "both"
+        }
+      ],
+      "elements": [
+        {
+          "type": "FlagFight",
+          "left": "chile",
+          "right": "argentina",
+          "at_pct": [
+            50,
+            58
+          ],
+          "scale": 1.35,
+          "gap": 150,
+          "clashes": 3,
+          "clash_period_s": 0.32,
+          "brawl": true,
+          "at_word": "both",
+          "until_word": "eighteen"
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -68.0,
+            -45.5
+          ],
+          "text": "Patagonia",
+          "date": "contested",
+          "pin": false,
+          "at_word": "Patagonia",
+          "until_word": "eighteen",
+          "size": 56,
+          "sfx": null
+        },
+        {
+          "type": "DateStamp",
+          "text": "1881",
+          "at_word": "eighteen",
+          "until_word": "highest",
+          "y_pct": 13
+        },
+        {
+          "type": "GlowingBorderBar",
+          "feature": "andes_border",
+          "at_word": "highest",
+          "width": 8,
+          "color": "highlight"
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Boundary Treaty",
+          "date": "1881",
+          "tone": "gold",
+          "at_word": "highest",
+          "until_word": "Magellan",
+          "size": 52,
+          "sfx": null
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "patagonia_claim",
+          "from": "chile",
+          "to": "argentina",
+          "at_word": "plains",
+          "duration_s": 1.2,
+          "direction_deg": 0,
+          "delay_s": 0
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -70.9,
+            -53.1
+          ],
+          "text": "Strait of Magellan",
+          "pin": true,
+          "at_word": "Magellan",
+          "size": 50
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "mode": "satellite",
+      "transition": "dip",
+      "tail_s": 0.6,
+      "narration": "Squeeze a country between the mountains and the sea, add a few wars, and you get Chile: four thousand three hundred kilometers of pure chili pepper.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -70.4,
+            -52.5
+          ],
+          "zoom": 5.6,
+          "pitch": 20,
+          "bearing": 0
+        },
+        {
+          "at_word": "wars",
+          "center": [
+            -69.0,
+            -38.6
+          ],
+          "zoom": 3.85,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "chile",
+          "style": "highlight",
+          "t": 0,
+          "width": 4
+        },
+        {
+          "feature": "argentina",
+          "style": "tint",
+          "t": 0,
+          "opacity": 0.45
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at": [
+            -64.5,
+            -30.0
+          ],
+          "text": "MOUNTAINS",
+          "size": 48,
+          "at_word": "mountains",
+          "until_word": "Chile",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            -77.5,
+            -40.0
+          ],
+          "text": "SEA",
+          "size": 52,
+          "at_word": "sea",
+          "until_word": "Chile",
+          "sfx": null
+        },
+        {
+          "type": "HookBigStat",
+          "value": 4300,
+          "suffix": " km",
+          "text": "of pure chili 🌶️",
+          "at_word": "four",
+          "y_pct": 14,
+          "size": 170,
+          "count_s": 0.9
+        },
+        {
+          "type": "MoralePulse",
+          "country": "chile",
+          "at": [
+            -70.6,
+            -33.4
+          ],
+          "text": "🇨🇱",
+          "at_word": "Chile",
+          "rings": 3,
+          "popups": 1
+        }
+      ]
+    }
+  ]
+}

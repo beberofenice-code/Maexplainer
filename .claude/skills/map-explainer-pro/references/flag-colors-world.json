@@ -2567,6 +2567,22 @@
     "tawantinsuyu"
    ]
   },
+  "mapuche": {
+   "name": "Mapuche (Wallmapu)",
+   "era": "pre-1541-1883",
+   "colors": [
+    "#1F5FB4",
+    "#2E8B3E",
+    "#C8102E",
+    "#123A73"
+   ],
+   "modern": "chile",
+   "aliases": [
+    "araucania",
+    "wallmapu",
+    "wenufoye"
+   ]
+  },
   "spanish_empire": {
    "name": "Spanish Empire",
    "era": "1492-1976",

@@ -1,0 +1,1693 @@
+{
+ "fps": 30,
+ "total_s": 72.439,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 9.925,
+   "vo_start": 0.3,
+   "vo_end": 9.791
+  },
+  {
+   "id": "walls",
+   "start": 9.925,
+   "end": 20.507,
+   "vo_start": 10.045,
+   "vo_end": 20.518
+  },
+  {
+   "id": "spain_1541",
+   "start": 20.507,
+   "end": 32.616,
+   "vo_start": 20.627,
+   "vo_end": 32.591
+  },
+  {
+   "id": "war_pacific",
+   "start": 32.616,
+   "end": 43.489,
+   "vo_start": 32.736,
+   "vo_end": 43.573
+  },
+  {
+   "id": "bolivia",
+   "start": 43.489,
+   "end": 52.253,
+   "vo_start": 43.609,
+   "vo_end": 52.082
+  },
+  {
+   "id": "patagonia_1881",
+   "start": 52.253,
+   "end": 63.598,
+   "vo_start": 52.373,
+   "vo_end": 63.209
+  },
+  {
+   "id": "finale",
+   "start": 63.598,
+   "end": 72.439,
+   "vo_start": 63.718,
+   "vo_end": 72.009
+  }
+ ],
+ "words": [
+  {
+   "word": "Chile",
+   "start": 0.3,
+   "end": 0.664,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 0.736,
+   "end": 0.809,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 0.882,
+   "end": 1.027,
+   "scene": "hook"
+  },
+  {
+   "word": "longest",
+   "start": 1.1,
+   "end": 1.391,
+   "scene": "hook"
+  },
+  {
+   "word": "country",
+   "start": 1.464,
+   "end": 1.755,
+   "scene": "hook"
+  },
+  {
+   "word": "on",
+   "start": 1.827,
+   "end": 1.9,
+   "scene": "hook"
+  },
+  {
+   "word": "Earth",
+   "start": 2.045,
+   "end": 2.264,
+   "scene": "hook"
+  },
+  {
+   "word": "from",
+   "start": 2.336,
+   "end": 2.409,
+   "scene": "hook"
+  },
+  {
+   "word": "north",
+   "start": 2.482,
+   "end": 2.7,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 2.736,
+   "end": 2.773,
+   "scene": "hook"
+  },
+  {
+   "word": "south,",
+   "start": 2.845,
+   "end": 3.5,
+   "scene": "hook"
+  },
+  {
+   "word": "over",
+   "start": 3.609,
+   "end": 3.718,
+   "scene": "hook"
+  },
+  {
+   "word": "four",
+   "start": 3.936,
+   "end": 4.082,
+   "scene": "hook"
+  },
+  {
+   "word": "thousand",
+   "start": 4.227,
+   "end": 4.518,
+   "scene": "hook"
+  },
+  {
+   "word": "kilometers.",
+   "start": 4.591,
+   "end": 5.391,
+   "scene": "hook"
+  },
+  {
+   "word": "But",
+   "start": 5.609,
+   "end": 5.682,
+   "scene": "hook"
+  },
+  {
+   "word": "on",
+   "start": 5.755,
+   "end": 5.827,
+   "scene": "hook"
+  },
+  {
+   "word": "average,",
+   "start": 6.045,
+   "end": 6.409,
+   "scene": "hook"
+  },
+  {
+   "word": "it's",
+   "start": 6.482,
+   "end": 6.627,
+   "scene": "hook"
+  },
+  {
+   "word": "just",
+   "start": 6.7,
+   "end": 6.773,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 6.845,
+   "end": 6.918,
+   "scene": "hook"
+  },
+  {
+   "word": "hundred",
+   "start": 6.991,
+   "end": 7.209,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 7.282,
+   "end": 7.355,
+   "scene": "hook"
+  },
+  {
+   "word": "seventy",
+   "start": 7.391,
+   "end": 7.645,
+   "scene": "hook"
+  },
+  {
+   "word": "seven",
+   "start": 7.718,
+   "end": 7.864,
+   "scene": "hook"
+  },
+  {
+   "word": "kilometers",
+   "start": 7.936,
+   "end": 8.373,
+   "scene": "hook"
+  },
+  {
+   "word": "wide.",
+   "start": 8.445,
+   "end": 9.173,
+   "scene": "hook"
+  },
+  {
+   "word": "Why?",
+   "start": 9.245,
+   "end": 9.791,
+   "scene": "hook"
+  },
+  {
+   "word": "Blame",
+   "start": 10.045,
+   "end": 10.264,
+   "scene": "walls"
+  },
+  {
+   "word": "geography.",
+   "start": 10.336,
+   "end": 11.136,
+   "scene": "walls"
+  },
+  {
+   "word": "To",
+   "start": 11.355,
+   "end": 11.5,
+   "scene": "walls"
+  },
+  {
+   "word": "the",
+   "start": 11.536,
+   "end": 11.573,
+   "scene": "walls"
+  },
+  {
+   "word": "east,",
+   "start": 11.718,
+   "end": 12.155,
+   "scene": "walls"
+  },
+  {
+   "word": "the",
+   "start": 12.191,
+   "end": 12.227,
+   "scene": "walls"
+  },
+  {
+   "word": "Andes,",
+   "start": 12.373,
+   "end": 13.027,
+   "scene": "walls"
+  },
+  {
+   "word": "a",
+   "start": 13.064,
+   "end": 13.1,
+   "scene": "walls"
+  },
+  {
+   "word": "wall",
+   "start": 13.173,
+   "end": 13.391,
+   "scene": "walls"
+  },
+  {
+   "word": "of",
+   "start": 13.464,
+   "end": 13.536,
+   "scene": "walls"
+  },
+  {
+   "word": "peaks",
+   "start": 13.609,
+   "end": 13.827,
+   "scene": "walls"
+  },
+  {
+   "word": "nearly",
+   "start": 13.9,
+   "end": 14.264,
+   "scene": "walls"
+  },
+  {
+   "word": "seven",
+   "start": 14.373,
+   "end": 14.482,
+   "scene": "walls"
+  },
+  {
+   "word": "kilometers",
+   "start": 14.627,
+   "end": 15.064,
+   "scene": "walls"
+  },
+  {
+   "word": "high.",
+   "start": 15.136,
+   "end": 15.864,
+   "scene": "walls"
+  },
+  {
+   "word": "To",
+   "start": 15.936,
+   "end": 16.009,
+   "scene": "walls"
+  },
+  {
+   "word": "the",
+   "start": 16.045,
+   "end": 16.082,
+   "scene": "walls"
+  },
+  {
+   "word": "west,",
+   "start": 16.155,
+   "end": 16.664,
+   "scene": "walls"
+  },
+  {
+   "word": "the",
+   "start": 16.7,
+   "end": 16.736,
+   "scene": "walls"
+  },
+  {
+   "word": "Pacific.",
+   "start": 16.809,
+   "end": 17.755,
+   "scene": "walls"
+  },
+  {
+   "word": "And",
+   "start": 17.827,
+   "end": 17.9,
+   "scene": "walls"
+  },
+  {
+   "word": "up",
+   "start": 17.973,
+   "end": 18.045,
+   "scene": "walls"
+  },
+  {
+   "word": "north,",
+   "start": 18.118,
+   "end": 18.555,
+   "scene": "walls"
+  },
+  {
+   "word": "the",
+   "start": 18.627,
+   "end": 18.773,
+   "scene": "walls"
+  },
+  {
+   "word": "driest",
+   "start": 18.809,
+   "end": 19.209,
+   "scene": "walls"
+  },
+  {
+   "word": "desert",
+   "start": 19.282,
+   "end": 19.5,
+   "scene": "walls"
+  },
+  {
+   "word": "on",
+   "start": 19.573,
+   "end": 19.645,
+   "scene": "walls"
+  },
+  {
+   "word": "Earth.",
+   "start": 19.718,
+   "end": 20.518,
+   "scene": "walls"
+  },
+  {
+   "word": "In",
+   "start": 20.627,
+   "end": 20.736,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "fifteen",
+   "start": 20.773,
+   "end": 21.027,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "forty",
+   "start": 21.173,
+   "end": 21.464,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "one,",
+   "start": 21.536,
+   "end": 21.9,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "Spain",
+   "start": 21.973,
+   "end": 22.264,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "founded",
+   "start": 22.336,
+   "end": 22.627,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "Santiago",
+   "start": 22.7,
+   "end": 23.355,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "and",
+   "start": 23.5,
+   "end": 23.645,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "grabbed",
+   "start": 23.718,
+   "end": 23.864,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "the",
+   "start": 23.936,
+   "end": 24.009,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "central",
+   "start": 24.155,
+   "end": 24.3,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "valley.",
+   "start": 24.409,
+   "end": 25.1,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "But",
+   "start": 25.173,
+   "end": 25.245,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "down",
+   "start": 25.391,
+   "end": 25.536,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "south,",
+   "start": 25.609,
+   "end": 26.118,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "the",
+   "start": 26.155,
+   "end": 26.191,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "Mapuche",
+   "start": 26.3,
+   "end": 26.7,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "fought",
+   "start": 26.773,
+   "end": 26.991,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "back.",
+   "start": 27.136,
+   "end": 27.645,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "Not",
+   "start": 27.791,
+   "end": 27.936,
+   "scene": "spain_1541",
+   "style": "line",
+   "speaker": "toqui",
+   "speaker_country": "mapuche",
+   "pitch": 2
+  },
+  {
+   "word": "one",
+   "start": 28.009,
+   "end": 28.155,
+   "scene": "spain_1541",
+   "style": "line",
+   "speaker": "toqui",
+   "speaker_country": "mapuche",
+   "pitch": 2
+  },
+  {
+   "word": "step",
+   "start": 28.227,
+   "end": 28.518,
+   "scene": "spain_1541",
+   "style": "line",
+   "speaker": "toqui",
+   "speaker_country": "mapuche",
+   "pitch": 2
+  },
+  {
+   "word": "further!",
+   "start": 28.591,
+   "end": 29.391,
+   "scene": "spain_1541",
+   "style": "line",
+   "speaker": "toqui",
+   "speaker_country": "mapuche",
+   "pitch": 2
+  },
+  {
+   "word": "Spain",
+   "start": 29.464,
+   "end": 29.755,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "got",
+   "start": 29.864,
+   "end": 29.973,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "stuck",
+   "start": 30.045,
+   "end": 30.264,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "at",
+   "start": 30.3,
+   "end": 30.336,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "the",
+   "start": 30.409,
+   "end": 30.482,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "Biobío",
+   "start": 30.555,
+   "end": 30.991,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "River",
+   "start": 31.064,
+   "end": 31.282,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "for",
+   "start": 31.391,
+   "end": 31.5,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "centuries.",
+   "start": 31.573,
+   "end": 32.591,
+   "scene": "spain_1541"
+  },
+  {
+   "word": "After",
+   "start": 32.736,
+   "end": 32.882,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "independence,",
+   "start": 32.955,
+   "end": 33.755,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "Chile",
+   "start": 33.827,
+   "end": 34.118,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "found",
+   "start": 34.227,
+   "end": 34.336,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "white",
+   "start": 34.482,
+   "end": 34.627,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "gold",
+   "start": 34.7,
+   "end": 34.845,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "in",
+   "start": 34.918,
+   "end": 34.991,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "the",
+   "start": 35.027,
+   "end": 35.064,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "desert:",
+   "start": 35.173,
+   "end": 35.791,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "nitrate,",
+   "start": 35.936,
+   "end": 36.591,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "for",
+   "start": 36.664,
+   "end": 36.736,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "fertilizer",
+   "start": 36.809,
+   "end": 37.318,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "and",
+   "start": 37.464,
+   "end": 37.536,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "gunpowder.",
+   "start": 37.609,
+   "end": 38.627,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "So",
+   "start": 38.7,
+   "end": 38.773,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "in",
+   "start": 38.845,
+   "end": 38.918,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "eighteen",
+   "start": 39.027,
+   "end": 39.282,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "seventy",
+   "start": 39.427,
+   "end": 39.682,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "nine,",
+   "start": 39.718,
+   "end": 40.155,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "it",
+   "start": 40.227,
+   "end": 40.3,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "fought",
+   "start": 40.373,
+   "end": 40.518,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "Peru",
+   "start": 40.591,
+   "end": 40.955,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "and",
+   "start": 41.027,
+   "end": 41.1,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "Bolivia,",
+   "start": 41.173,
+   "end": 41.755,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "and",
+   "start": 41.791,
+   "end": 41.827,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "won",
+   "start": 41.973,
+   "end": 42.118,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "the",
+   "start": 42.155,
+   "end": 42.191,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "entire",
+   "start": 42.336,
+   "end": 42.627,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "coast.",
+   "start": 42.7,
+   "end": 43.573,
+   "scene": "war_pacific"
+  },
+  {
+   "word": "Bolivia",
+   "start": 43.609,
+   "end": 44.009,
+   "scene": "bolivia"
+  },
+  {
+   "word": "lost",
+   "start": 44.118,
+   "end": 44.227,
+   "scene": "bolivia"
+  },
+  {
+   "word": "its",
+   "start": 44.3,
+   "end": 44.518,
+   "scene": "bolivia"
+  },
+  {
+   "word": "only",
+   "start": 44.591,
+   "end": 44.736,
+   "scene": "bolivia"
+  },
+  {
+   "word": "coastline,",
+   "start": 44.809,
+   "end": 45.536,
+   "scene": "bolivia"
+  },
+  {
+   "word": "and",
+   "start": 45.609,
+   "end": 45.682,
+   "scene": "bolivia"
+  },
+  {
+   "word": "it's",
+   "start": 45.718,
+   "end": 45.827,
+   "scene": "bolivia"
+  },
+  {
+   "word": "been",
+   "start": 45.9,
+   "end": 45.973,
+   "scene": "bolivia"
+  },
+  {
+   "word": "landlocked",
+   "start": 46.045,
+   "end": 46.482,
+   "scene": "bolivia"
+  },
+  {
+   "word": "ever",
+   "start": 46.555,
+   "end": 46.627,
+   "scene": "bolivia"
+  },
+  {
+   "word": "since.",
+   "start": 46.7,
+   "end": 47.282,
+   "scene": "bolivia"
+  },
+  {
+   "word": "It",
+   "start": 47.5,
+   "end": 47.645,
+   "scene": "bolivia"
+  },
+  {
+   "word": "still",
+   "start": 47.755,
+   "end": 47.864,
+   "scene": "bolivia"
+  },
+  {
+   "word": "has",
+   "start": 47.936,
+   "end": 48.082,
+   "scene": "bolivia"
+  },
+  {
+   "word": "a",
+   "start": 48.118,
+   "end": 48.155,
+   "scene": "bolivia"
+  },
+  {
+   "word": "navy,",
+   "start": 48.227,
+   "end": 48.809,
+   "scene": "bolivia"
+  },
+  {
+   "word": "on",
+   "start": 48.882,
+   "end": 48.955,
+   "scene": "bolivia"
+  },
+  {
+   "word": "a",
+   "start": 48.991,
+   "end": 49.027,
+   "scene": "bolivia"
+  },
+  {
+   "word": "lake.",
+   "start": 49.1,
+   "end": 49.609,
+   "scene": "bolivia"
+  },
+  {
+   "word": "Can",
+   "start": 49.827,
+   "end": 49.973,
+   "scene": "bolivia",
+   "style": "line",
+   "speaker": "bolivia_p",
+   "speaker_country": "bolivia",
+   "pitch": 4
+  },
+  {
+   "word": "we",
+   "start": 50.045,
+   "end": 50.118,
+   "scene": "bolivia",
+   "style": "line",
+   "speaker": "bolivia_p",
+   "speaker_country": "bolivia",
+   "pitch": 4
+  },
+  {
+   "word": "have",
+   "start": 50.191,
+   "end": 50.264,
+   "scene": "bolivia",
+   "style": "line",
+   "speaker": "bolivia_p",
+   "speaker_country": "bolivia",
+   "pitch": 4
+  },
+  {
+   "word": "our",
+   "start": 50.336,
+   "end": 50.409,
+   "scene": "bolivia",
+   "style": "line",
+   "speaker": "bolivia_p",
+   "speaker_country": "bolivia",
+   "pitch": 4
+  },
+  {
+   "word": "sea",
+   "start": 50.482,
+   "end": 50.627,
+   "scene": "bolivia",
+   "style": "line",
+   "speaker": "bolivia_p",
+   "speaker_country": "bolivia",
+   "pitch": 4
+  },
+  {
+   "word": "back?",
+   "start": 50.7,
+   "end": 51.355,
+   "scene": "bolivia",
+   "style": "line",
+   "speaker": "bolivia_p",
+   "speaker_country": "bolivia",
+   "pitch": 4
+  },
+  {
+   "word": "Nope.",
+   "start": 51.5,
+   "end": 52.082,
+   "scene": "bolivia",
+   "style": "line",
+   "speaker": "chile_p",
+   "speaker_country": "chile",
+   "pitch": -3
+  },
+  {
+   "word": "Then",
+   "start": 52.373,
+   "end": 52.591,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "Chile",
+   "start": 52.664,
+   "end": 52.955,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "and",
+   "start": 52.991,
+   "end": 53.027,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "Argentina",
+   "start": 53.1,
+   "end": 53.609,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "both",
+   "start": 53.755,
+   "end": 53.973,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "wanted",
+   "start": 54.082,
+   "end": 54.191,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "Patagonia.",
+   "start": 54.264,
+   "end": 55.027,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "In",
+   "start": 55.282,
+   "end": 55.355,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "eighteen",
+   "start": 55.427,
+   "end": 55.791,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "eighty",
+   "start": 55.864,
+   "end": 56.009,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "one,",
+   "start": 56.082,
+   "end": 56.445,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "they",
+   "start": 56.482,
+   "end": 56.518,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "agreed:",
+   "start": 56.591,
+   "end": 57.391,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "the",
+   "start": 57.464,
+   "end": 57.5,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "border",
+   "start": 57.536,
+   "end": 57.827,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "follows",
+   "start": 57.9,
+   "end": 58.227,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "the",
+   "start": 58.264,
+   "end": 58.336,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "highest",
+   "start": 58.409,
+   "end": 58.773,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "Andes",
+   "start": 58.845,
+   "end": 59.136,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "peaks.",
+   "start": 59.209,
+   "end": 59.791,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "Argentina",
+   "start": 60.009,
+   "end": 60.591,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "got",
+   "start": 60.664,
+   "end": 60.736,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "the",
+   "start": 60.773,
+   "end": 60.809,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "plains,",
+   "start": 60.882,
+   "end": 61.682,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "Chile",
+   "start": 61.755,
+   "end": 62.045,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "kept",
+   "start": 62.118,
+   "end": 62.264,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "the",
+   "start": 62.3,
+   "end": 62.336,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "Strait",
+   "start": 62.409,
+   "end": 62.555,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "of",
+   "start": 62.627,
+   "end": 62.664,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "Magellan.",
+   "start": 62.7,
+   "end": 63.209,
+   "scene": "patagonia_1881"
+  },
+  {
+   "word": "Squeeze",
+   "start": 63.718,
+   "end": 64.009,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 64.045,
+   "end": 64.082,
+   "scene": "finale"
+  },
+  {
+   "word": "country",
+   "start": 64.155,
+   "end": 64.445,
+   "scene": "finale"
+  },
+  {
+   "word": "between",
+   "start": 64.518,
+   "end": 64.736,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 64.773,
+   "end": 64.809,
+   "scene": "finale"
+  },
+  {
+   "word": "mountains",
+   "start": 64.882,
+   "end": 65.245,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 65.282,
+   "end": 65.318,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 65.391,
+   "end": 65.464,
+   "scene": "finale"
+  },
+  {
+   "word": "sea,",
+   "start": 65.536,
+   "end": 66.118,
+   "scene": "finale"
+  },
+  {
+   "word": "add",
+   "start": 66.191,
+   "end": 66.336,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 66.385,
+   "end": 66.434,
+   "scene": "finale"
+  },
+  {
+   "word": "few",
+   "start": 66.482,
+   "end": 66.555,
+   "scene": "finale"
+  },
+  {
+   "word": "wars,",
+   "start": 66.627,
+   "end": 67.209,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 67.282,
+   "end": 67.355,
+   "scene": "finale"
+  },
+  {
+   "word": "you",
+   "start": 67.427,
+   "end": 67.5,
+   "scene": "finale"
+  },
+  {
+   "word": "get",
+   "start": 67.573,
+   "end": 67.645,
+   "scene": "finale"
+  },
+  {
+   "word": "Chile:",
+   "start": 67.718,
+   "end": 68.591,
+   "scene": "finale"
+  },
+  {
+   "word": "four",
+   "start": 68.664,
+   "end": 68.809,
+   "scene": "finale"
+  },
+  {
+   "word": "thousand",
+   "start": 68.955,
+   "end": 69.245,
+   "scene": "finale"
+  },
+  {
+   "word": "three",
+   "start": 69.391,
+   "end": 69.609,
+   "scene": "finale"
+  },
+  {
+   "word": "hundred",
+   "start": 69.682,
+   "end": 69.827,
+   "scene": "finale"
+  },
+  {
+   "word": "kilometers",
+   "start": 69.973,
+   "end": 70.482,
+   "scene": "finale"
+  },
+  {
+   "word": "of",
+   "start": 70.627,
+   "end": 70.7,
+   "scene": "finale"
+  },
+  {
+   "word": "pure",
+   "start": 70.845,
+   "end": 71.064,
+   "scene": "finale"
+  },
+  {
+   "word": "chili",
+   "start": 71.209,
+   "end": 71.355,
+   "scene": "finale"
+  },
+  {
+   "word": "pepper.",
+   "start": 71.5,
+   "end": 72.009,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "paper_slide",
+   "t": 3.936,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "paper_slide",
+   "t": 6.991,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 9.245,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 9.245,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 9.925,
+   "gain_db": -4.0,
+   "scene": "walls",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 12.373,
+   "gain_db": -6.0,
+   "scene": "walls",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 14.373,
+   "gain_db": -6.0,
+   "scene": "walls",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "paper_slide",
+   "t": 16.809,
+   "gain_db": -6.0,
+   "scene": "walls",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 18.809,
+   "gain_db": -6.0,
+   "scene": "walls",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whip_pan",
+   "t": 20.507,
+   "gain_db": -4.0,
+   "scene": "spain_1541",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 20.587,
+   "gain_db": -6.0,
+   "scene": "spain_1541",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 22.7,
+   "gain_db": -6.0,
+   "scene": "spain_1541",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 26.3,
+   "gain_db": -5.0,
+   "scene": "spain_1541",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 26.3,
+   "gain_db": -6.0,
+   "scene": "spain_1541",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 27.791,
+   "gain_db": -4.0,
+   "scene": "spain_1541",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 27.791,
+   "gain_db": -6.0,
+   "scene": "spain_1541",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 30.045,
+   "gain_db": -5.0,
+   "scene": "spain_1541",
+   "source": "mode_cut"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 30.555,
+   "gain_db": -6.0,
+   "scene": "spain_1541",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "whip_pan",
+   "t": 32.616,
+   "gain_db": -4.0,
+   "scene": "war_pacific",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 32.616,
+   "gain_db": -6.0,
+   "scene": "war_pacific",
+   "source": "StrategyHud"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 34.482,
+   "gain_db": -6.0,
+   "scene": "war_pacific",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "paper_slide",
+   "t": 35.936,
+   "gain_db": -6.0,
+   "scene": "war_pacific",
+   "source": "RpgStatCard"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 36.286,
+   "gain_db": -8.0,
+   "scene": "war_pacific",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 36.586,
+   "gain_db": -8.0,
+   "scene": "war_pacific",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 36.886,
+   "gain_db": -8.0,
+   "scene": "war_pacific",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 39.027,
+   "gain_db": -6.0,
+   "scene": "war_pacific",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 40.373,
+   "gain_db": -6.0,
+   "scene": "war_pacific",
+   "source": "TravelArc"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 41.973,
+   "gain_db": -6.0,
+   "scene": "war_pacific",
+   "source": "HealthBar.change"
+  },
+  {
+   "name": "border_flip",
+   "t": 42.223,
+   "gain_db": -6.0,
+   "scene": "war_pacific",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "border_flip",
+   "t": 42.586,
+   "gain_db": -6.0,
+   "scene": "war_pacific",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "morale_chime",
+   "t": 42.7,
+   "gain_db": -6.0,
+   "scene": "war_pacific",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "paper_slide",
+   "t": 42.823,
+   "gain_db": -10.0,
+   "scene": "war_pacific",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "paper_slide",
+   "t": 43.186,
+   "gain_db": -10.0,
+   "scene": "war_pacific",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "whip_pan",
+   "t": 43.489,
+   "gain_db": -4.0,
+   "scene": "bolivia",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 44.809,
+   "gain_db": -6.0,
+   "scene": "bolivia",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 46.045,
+   "gain_db": -6.0,
+   "scene": "bolivia",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 48.227,
+   "gain_db": -6.0,
+   "scene": "bolivia",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 49.1,
+   "gain_db": -6.0,
+   "scene": "bolivia",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whip_pan",
+   "t": 49.827,
+   "gain_db": -5.0,
+   "scene": "bolivia",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 49.827,
+   "gain_db": -6.0,
+   "scene": "bolivia",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 52.253,
+   "gain_db": -4.0,
+   "scene": "patagonia_1881",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 53.755,
+   "gain_db": -10.0,
+   "scene": "patagonia_1881",
+   "source": "FlagFight.charge"
+  },
+  {
+   "name": "sword_clash",
+   "t": 54.155,
+   "gain_db": -6.0,
+   "scene": "patagonia_1881",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 54.475,
+   "gain_db": -8.0,
+   "scene": "patagonia_1881",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 54.795,
+   "gain_db": -8.0,
+   "scene": "patagonia_1881",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "paper_slide",
+   "t": 55.115,
+   "gain_db": -6.0,
+   "scene": "patagonia_1881",
+   "source": "FlagFight.brawl"
+  },
+  {
+   "name": "paper_slide",
+   "t": 55.427,
+   "gain_db": -6.0,
+   "scene": "patagonia_1881",
+   "source": "DateStamp"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 58.409,
+   "gain_db": -6.0,
+   "scene": "patagonia_1881",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "border_flip",
+   "t": 60.882,
+   "gain_db": -6.0,
+   "scene": "patagonia_1881",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 61.482,
+   "gain_db": -10.0,
+   "scene": "patagonia_1881",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "paper_slide",
+   "t": 62.7,
+   "gain_db": -6.0,
+   "scene": "patagonia_1881",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 63.598,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "morale_chime",
+   "t": 67.718,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 68.664,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "history-comedy",
+  "music_bed": "epic_playful_history"
+ }
+}
