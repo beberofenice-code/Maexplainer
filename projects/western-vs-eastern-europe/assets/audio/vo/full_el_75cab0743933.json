@@ -1,0 +1,872 @@
+[
+ {
+  "word": "Europe",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "word": "is",
+  "start": 0.48,
+  "end": 0.56
+ },
+ {
+  "word": "split",
+  "start": 0.68,
+  "end": 0.8
+ },
+ {
+  "word": "in",
+  "start": 0.88,
+  "end": 0.96
+ },
+ {
+  "word": "two:",
+  "start": 1.04,
+  "end": 1.76
+ },
+ {
+  "word": "West",
+  "start": 1.96,
+  "end": 2.16
+ },
+ {
+  "word": "and",
+  "start": 2.32,
+  "end": 2.4
+ },
+ {
+  "word": "East.",
+  "start": 2.48,
+  "end": 3.12
+ },
+ {
+  "word": "But",
+  "start": 3.36,
+  "end": 3.44
+ },
+ {
+  "word": "then",
+  "start": 3.52,
+  "end": 3.68
+ },
+ {
+  "word": "come",
+  "start": 3.76,
+  "end": 3.84
+ },
+ {
+  "word": "the",
+  "start": 3.92,
+  "end": 4.0
+ },
+ {
+  "word": "Nordics,",
+  "start": 4.08,
+  "end": 4.72
+ },
+ {
+  "word": "the",
+  "start": 4.8,
+  "end": 4.84
+ },
+ {
+  "word": "Baltics",
+  "start": 4.88,
+  "end": 5.44
+ },
+ {
+  "word": "and",
+  "start": 5.6,
+  "end": 5.64
+ },
+ {
+  "word": "the",
+  "start": 5.68,
+  "end": 5.72
+ },
+ {
+  "word": "Balkans.",
+  "start": 5.76,
+  "end": 6.56
+ },
+ {
+  "word": "So",
+  "start": 6.8,
+  "end": 6.96
+ },
+ {
+  "word": "where",
+  "start": 7.04,
+  "end": 7.2
+ },
+ {
+  "word": "exactly",
+  "start": 7.28,
+  "end": 7.68
+ },
+ {
+  "word": "is",
+  "start": 7.76,
+  "end": 7.84
+ },
+ {
+  "word": "the",
+  "start": 7.92,
+  "end": 7.96
+ },
+ {
+  "word": "line?",
+  "start": 8.0,
+  "end": 8.72
+ },
+ {
+  "word": "For",
+  "start": 9.04,
+  "end": 9.2
+ },
+ {
+  "word": "over",
+  "start": 9.36,
+  "end": 9.52
+ },
+ {
+  "word": "forty",
+  "start": 9.6,
+  "end": 9.84
+ },
+ {
+  "word": "years,",
+  "start": 9.92,
+  "end": 10.48
+ },
+ {
+  "word": "that",
+  "start": 10.56,
+  "end": 10.72
+ },
+ {
+  "word": "line",
+  "start": 10.8,
+  "end": 10.96
+ },
+ {
+  "word": "was",
+  "start": 11.04,
+  "end": 11.2
+ },
+ {
+  "word": "literal.",
+  "start": 11.36,
+  "end": 12.0
+ },
+ {
+  "word": "The",
+  "start": 12.24,
+  "end": 12.32
+ },
+ {
+  "word": "Iron",
+  "start": 12.48,
+  "end": 12.72
+ },
+ {
+  "word": "Curtain",
+  "start": 12.8,
+  "end": 13.2
+ },
+ {
+  "word": "ran",
+  "start": 13.28,
+  "end": 13.44
+ },
+ {
+  "word": "from",
+  "start": 13.52,
+  "end": 13.6
+ },
+ {
+  "word": "the",
+  "start": 13.68,
+  "end": 13.76
+ },
+ {
+  "word": "Baltic",
+  "start": 13.84,
+  "end": 14.16
+ },
+ {
+  "word": "Sea",
+  "start": 14.32,
+  "end": 14.48
+ },
+ {
+  "word": "to",
+  "start": 14.56,
+  "end": 14.64
+ },
+ {
+  "word": "the",
+  "start": 14.72,
+  "end": 14.76
+ },
+ {
+  "word": "Adriatic,",
+  "start": 14.8,
+  "end": 15.84
+ },
+ {
+  "word": "with",
+  "start": 15.92,
+  "end": 16.0
+ },
+ {
+  "word": "Soviet",
+  "start": 16.08,
+  "end": 16.48
+ },
+ {
+  "word": "control",
+  "start": 16.56,
+  "end": 16.88
+ },
+ {
+  "word": "on",
+  "start": 16.96,
+  "end": 17.04
+ },
+ {
+  "word": "one",
+  "start": 17.12,
+  "end": 17.28
+ },
+ {
+  "word": "side",
+  "start": 17.36,
+  "end": 17.68
+ },
+ {
+  "word": "and",
+  "start": 17.92,
+  "end": 18.0
+ },
+ {
+  "word": "the",
+  "start": 18.08,
+  "end": 18.12
+ },
+ {
+  "word": "West",
+  "start": 18.16,
+  "end": 18.4
+ },
+ {
+  "word": "on",
+  "start": 18.48,
+  "end": 18.52
+ },
+ {
+  "word": "the",
+  "start": 18.56,
+  "end": 18.64
+ },
+ {
+  "word": "other.",
+  "start": 18.76,
+  "end": 18.96
+ },
+ {
+  "word": "Up",
+  "start": 19.52,
+  "end": 19.76
+ },
+ {
+  "word": "north",
+  "start": 19.84,
+  "end": 20.08
+ },
+ {
+  "word": "are",
+  "start": 20.16,
+  "end": 20.24
+ },
+ {
+  "word": "the",
+  "start": 20.28,
+  "end": 20.32
+ },
+ {
+  "word": "Nordic",
+  "start": 20.4,
+  "end": 20.64
+ },
+ {
+  "word": "countries:",
+  "start": 20.72,
+  "end": 21.52
+ },
+ {
+  "word": "Norway,",
+  "start": 21.6,
+  "end": 22.32
+ },
+ {
+  "word": "Sweden,",
+  "start": 22.56,
+  "end": 23.04
+ },
+ {
+  "word": "Finland,",
+  "start": 23.12,
+  "end": 23.76
+ },
+ {
+  "word": "Denmark",
+  "start": 23.84,
+  "end": 24.24
+ },
+ {
+  "word": "and",
+  "start": 24.4,
+  "end": 24.48
+ },
+ {
+  "word": "Iceland.",
+  "start": 24.56,
+  "end": 25.12
+ },
+ {
+  "word": "Rich,",
+  "start": 25.6,
+  "end": 26.16
+ },
+ {
+  "word": "cold",
+  "start": 26.24,
+  "end": 26.64
+ },
+ {
+  "word": "and",
+  "start": 26.8,
+  "end": 26.88
+ },
+ {
+  "word": "ridiculously",
+  "start": 26.96,
+  "end": 27.76
+ },
+ {
+  "word": "happy.",
+  "start": 27.84,
+  "end": 28.24
+ },
+ {
+  "word": "Finland",
+  "start": 28.8,
+  "end": 29.2
+ },
+ {
+  "word": "keeps",
+  "start": 29.28,
+  "end": 29.44
+ },
+ {
+  "word": "topping",
+  "start": 29.6,
+  "end": 29.92
+ },
+ {
+  "word": "the",
+  "start": 29.96,
+  "end": 30.0
+ },
+ {
+  "word": "world",
+  "start": 30.08,
+  "end": 30.24
+ },
+ {
+  "word": "happiness",
+  "start": 30.32,
+  "end": 30.72
+ },
+ {
+  "word": "rankings.",
+  "start": 30.8,
+  "end": 31.52
+ },
+ {
+  "word": "Just",
+  "start": 31.84,
+  "end": 32.08
+ },
+ {
+  "word": "south",
+  "start": 32.16,
+  "end": 32.48
+ },
+ {
+  "word": "sit",
+  "start": 32.64,
+  "end": 32.8
+ },
+ {
+  "word": "the",
+  "start": 32.88,
+  "end": 32.96
+ },
+ {
+  "word": "three",
+  "start": 33.08,
+  "end": 33.2
+ },
+ {
+  "word": "Baltic",
+  "start": 33.28,
+  "end": 33.6
+ },
+ {
+  "word": "states:",
+  "start": 33.68,
+  "end": 34.48
+ },
+ {
+  "word": "Estonia,",
+  "start": 34.56,
+  "end": 35.44
+ },
+ {
+  "word": "Latvia",
+  "start": 35.52,
+  "end": 36.0
+ },
+ {
+  "word": "and",
+  "start": 36.16,
+  "end": 36.24
+ },
+ {
+  "word": "Lithuania.",
+  "start": 36.32,
+  "end": 36.96
+ },
+ {
+  "word": "The",
+  "start": 37.52,
+  "end": 37.6
+ },
+ {
+  "word": "Soviet",
+  "start": 37.68,
+  "end": 38.08
+ },
+ {
+  "word": "Union",
+  "start": 38.16,
+  "end": 38.48
+ },
+ {
+  "word": "swallowed",
+  "start": 38.56,
+  "end": 38.96
+ },
+ {
+  "word": "them",
+  "start": 39.04,
+  "end": 39.12
+ },
+ {
+  "word": "in",
+  "start": 39.2,
+  "end": 39.28
+ },
+ {
+  "word": "nineteen",
+  "start": 39.32,
+  "end": 39.6
+ },
+ {
+  "word": "forty,",
+  "start": 39.76,
+  "end": 40.48
+ },
+ {
+  "word": "but",
+  "start": 40.52,
+  "end": 40.56
+ },
+ {
+  "word": "they",
+  "start": 40.64,
+  "end": 40.72
+ },
+ {
+  "word": "broke",
+  "start": 40.8,
+  "end": 41.04
+ },
+ {
+  "word": "free",
+  "start": 41.12,
+  "end": 41.28
+ },
+ {
+  "word": "in",
+  "start": 41.36,
+  "end": 41.44
+ },
+ {
+  "word": "nineteen",
+  "start": 41.52,
+  "end": 41.84
+ },
+ {
+  "word": "ninety-one",
+  "start": 41.92,
+  "end": 42.4
+ },
+ {
+  "word": "and",
+  "start": 42.64,
+  "end": 42.72
+ },
+ {
+  "word": "joined",
+  "start": 42.88,
+  "end": 43.12
+ },
+ {
+  "word": "the",
+  "start": 43.16,
+  "end": 43.2
+ },
+ {
+  "word": "EU",
+  "start": 43.36,
+  "end": 43.6
+ },
+ {
+  "word": "and",
+  "start": 43.68,
+  "end": 43.76
+ },
+ {
+  "word": "NATO.",
+  "start": 43.84,
+  "end": 44.48
+ },
+ {
+  "word": "Down",
+  "start": 44.8,
+  "end": 45.04
+ },
+ {
+  "word": "south",
+  "start": 45.2,
+  "end": 45.44
+ },
+ {
+  "word": "are",
+  "start": 45.52,
+  "end": 45.6
+ },
+ {
+  "word": "the",
+  "start": 45.64,
+  "end": 45.68
+ },
+ {
+  "word": "Balkans.",
+  "start": 45.72,
+  "end": 46.48
+ },
+ {
+  "word": "Starting",
+  "start": 46.72,
+  "end": 47.04
+ },
+ {
+  "word": "in",
+  "start": 47.08,
+  "end": 47.12
+ },
+ {
+  "word": "the",
+  "start": 47.16,
+  "end": 47.2
+ },
+ {
+  "word": "nineties,",
+  "start": 47.28,
+  "end": 47.92
+ },
+ {
+  "word": "Yugoslavia",
+  "start": 48.0,
+  "end": 48.72
+ },
+ {
+  "word": "shattered",
+  "start": 48.88,
+  "end": 49.2
+ },
+ {
+  "word": "into",
+  "start": 49.28,
+  "end": 49.44
+ },
+ {
+  "word": "seven",
+  "start": 49.52,
+  "end": 49.76
+ },
+ {
+  "word": "countries:",
+  "start": 49.84,
+  "end": 50.72
+ },
+ {
+  "word": "Slovenia,",
+  "start": 50.76,
+  "end": 51.6
+ },
+ {
+  "word": "Croatia,",
+  "start": 51.68,
+  "end": 52.56
+ },
+ {
+  "word": "Bosnia,",
+  "start": 52.72,
+  "end": 53.52
+ },
+ {
+  "word": "Serbia,",
+  "start": 53.6,
+  "end": 54.4
+ },
+ {
+  "word": "Montenegro,",
+  "start": 54.48,
+  "end": 55.52
+ },
+ {
+  "word": "Kosovo",
+  "start": 55.6,
+  "end": 56.16
+ },
+ {
+  "word": "and",
+  "start": 56.32,
+  "end": 56.48
+ },
+ {
+  "word": "North",
+  "start": 56.56,
+  "end": 56.72
+ },
+ {
+  "word": "Macedonia.",
+  "start": 56.8,
+  "end": 57.52
+ },
+ {
+  "word": "And",
+  "start": 58.0,
+  "end": 58.16
+ },
+ {
+  "word": "here's",
+  "start": 58.24,
+  "end": 58.4
+ },
+ {
+  "word": "the",
+  "start": 58.44,
+  "end": 58.48
+ },
+ {
+  "word": "twist:",
+  "start": 58.56,
+  "end": 59.44
+ },
+ {
+  "word": "Vienna,",
+  "start": 59.52,
+  "end": 60.16
+ },
+ {
+  "word": "the",
+  "start": 60.24,
+  "end": 60.32
+ },
+ {
+  "word": "classic",
+  "start": 60.4,
+  "end": 60.8
+ },
+ {
+  "word": "Western",
+  "start": 60.88,
+  "end": 61.2
+ },
+ {
+  "word": "capital,",
+  "start": 61.28,
+  "end": 62.0
+ },
+ {
+  "word": "is",
+  "start": 62.08,
+  "end": 62.24
+ },
+ {
+  "word": "actually",
+  "start": 62.32,
+  "end": 62.72
+ },
+ {
+  "word": "further",
+  "start": 62.88,
+  "end": 63.2
+ },
+ {
+  "word": "east",
+  "start": 63.28,
+  "end": 63.44
+ },
+ {
+  "word": "than",
+  "start": 63.52,
+  "end": 63.6
+ },
+ {
+  "word": "Prague,",
+  "start": 63.68,
+  "end": 64.4
+ },
+ {
+  "word": "the",
+  "start": 64.48,
+  "end": 64.56
+ },
+ {
+  "word": "so-called",
+  "start": 64.64,
+  "end": 65.04
+ },
+ {
+  "word": "Eastern",
+  "start": 65.2,
+  "end": 65.52
+ },
+ {
+  "word": "one.",
+  "start": 65.6,
+  "end": 65.84
+ },
+ {
+  "word": "Today",
+  "start": 66.4,
+  "end": 66.8
+ },
+ {
+  "word": "those",
+  "start": 66.92,
+  "end": 67.04
+ },
+ {
+  "word": "old",
+  "start": 67.12,
+  "end": 67.36
+ },
+ {
+  "word": "labels",
+  "start": 67.52,
+  "end": 67.68
+ },
+ {
+  "word": "are",
+  "start": 67.76,
+  "end": 67.84
+ },
+ {
+  "word": "fading",
+  "start": 67.92,
+  "end": 68.16
+ },
+ {
+  "word": "fast.",
+  "start": 68.24,
+  "end": 68.72
+ },
+ {
+  "word": "So",
+  "start": 69.2,
+  "end": 69.28
+ },
+ {
+  "word": "be",
+  "start": 69.36,
+  "end": 69.52
+ },
+ {
+  "word": "honest:",
+  "start": 69.56,
+  "end": 70.32
+ },
+ {
+  "word": "is",
+  "start": 70.4,
+  "end": 70.48
+ },
+ {
+  "word": "your",
+  "start": 70.56,
+  "end": 70.72
+ },
+ {
+  "word": "country",
+  "start": 70.92,
+  "end": 71.12
+ },
+ {
+  "word": "West",
+  "start": 71.28,
+  "end": 71.6
+ },
+ {
+  "word": "or",
+  "start": 71.76,
+  "end": 71.84
+ },
+ {
+  "word": "East?",
+  "start": 72.0,
+  "end": 72.56
+ },
+ {
+  "word": "Tell",
+  "start": 72.8,
+  "end": 72.88
+ },
+ {
+  "word": "me",
+  "start": 72.96,
+  "end": 73.04
+ },
+ {
+  "word": "in",
+  "start": 73.08,
+  "end": 73.12
+ },
+ {
+  "word": "the",
+  "start": 73.16,
+  "end": 73.2
+ },
+ {
+  "word": "comments.",
+  "start": 73.28,
+  "end": 74.0
+ }
+]

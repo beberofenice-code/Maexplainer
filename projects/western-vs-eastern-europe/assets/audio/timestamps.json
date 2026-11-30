@@ -1,0 +1,1359 @@
+{
+ "fps": 30,
+ "total_s": 74.898,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 9.22,
+   "vo_start": 0.3,
+   "vo_end": 9.02
+  },
+  {
+   "id": "iron_curtain",
+   "start": 9.22,
+   "end": 19.7,
+   "vo_start": 9.34,
+   "vo_end": 19.26
+  },
+  {
+   "id": "nordics",
+   "start": 19.7,
+   "end": 32.02,
+   "vo_start": 19.82,
+   "vo_end": 31.82
+  },
+  {
+   "id": "baltics",
+   "start": 32.02,
+   "end": 44.98,
+   "vo_start": 32.14,
+   "vo_end": 44.78
+  },
+  {
+   "id": "balkans",
+   "start": 44.98,
+   "end": 58.18,
+   "vo_start": 45.1,
+   "vo_end": 57.82
+  },
+  {
+   "id": "vienna_twist",
+   "start": 58.18,
+   "end": 66.58,
+   "vo_start": 58.3,
+   "vo_end": 66.14
+  },
+  {
+   "id": "outro",
+   "start": 66.58,
+   "end": 74.898,
+   "vo_start": 66.7,
+   "vo_end": 74.3
+  }
+ ],
+ "words": [
+  {
+   "word": "Europe",
+   "start": 0.3,
+   "end": 0.7,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 0.78,
+   "end": 0.86,
+   "scene": "hook"
+  },
+  {
+   "word": "split",
+   "start": 0.98,
+   "end": 1.1,
+   "scene": "hook"
+  },
+  {
+   "word": "in",
+   "start": 1.18,
+   "end": 1.26,
+   "scene": "hook"
+  },
+  {
+   "word": "two:",
+   "start": 1.34,
+   "end": 2.06,
+   "scene": "hook"
+  },
+  {
+   "word": "West",
+   "start": 2.26,
+   "end": 2.46,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 2.62,
+   "end": 2.7,
+   "scene": "hook"
+  },
+  {
+   "word": "East.",
+   "start": 2.78,
+   "end": 3.42,
+   "scene": "hook"
+  },
+  {
+   "word": "But",
+   "start": 3.66,
+   "end": 3.74,
+   "scene": "hook"
+  },
+  {
+   "word": "then",
+   "start": 3.82,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "come",
+   "start": 4.06,
+   "end": 4.14,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 4.22,
+   "end": 4.3,
+   "scene": "hook"
+  },
+  {
+   "word": "Nordics,",
+   "start": 4.38,
+   "end": 5.02,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 5.1,
+   "end": 5.14,
+   "scene": "hook"
+  },
+  {
+   "word": "Baltics",
+   "start": 5.18,
+   "end": 5.74,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 5.9,
+   "end": 5.94,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 5.98,
+   "end": 6.02,
+   "scene": "hook"
+  },
+  {
+   "word": "Balkans.",
+   "start": 6.06,
+   "end": 6.86,
+   "scene": "hook"
+  },
+  {
+   "word": "So",
+   "start": 7.1,
+   "end": 7.26,
+   "scene": "hook"
+  },
+  {
+   "word": "where",
+   "start": 7.34,
+   "end": 7.5,
+   "scene": "hook"
+  },
+  {
+   "word": "exactly",
+   "start": 7.58,
+   "end": 7.98,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 8.06,
+   "end": 8.14,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 8.22,
+   "end": 8.26,
+   "scene": "hook"
+  },
+  {
+   "word": "line?",
+   "start": 8.3,
+   "end": 9.02,
+   "scene": "hook"
+  },
+  {
+   "word": "For",
+   "start": 9.34,
+   "end": 9.5,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "over",
+   "start": 9.66,
+   "end": 9.82,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "forty",
+   "start": 9.9,
+   "end": 10.14,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "years,",
+   "start": 10.22,
+   "end": 10.78,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "that",
+   "start": 10.86,
+   "end": 11.02,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "line",
+   "start": 11.1,
+   "end": 11.26,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "was",
+   "start": 11.34,
+   "end": 11.5,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "literal.",
+   "start": 11.66,
+   "end": 12.3,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "The",
+   "start": 12.54,
+   "end": 12.62,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "Iron",
+   "start": 12.78,
+   "end": 13.02,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "Curtain",
+   "start": 13.1,
+   "end": 13.5,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "ran",
+   "start": 13.58,
+   "end": 13.74,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "from",
+   "start": 13.82,
+   "end": 13.9,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "the",
+   "start": 13.98,
+   "end": 14.06,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "Baltic",
+   "start": 14.14,
+   "end": 14.46,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "Sea",
+   "start": 14.62,
+   "end": 14.78,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "to",
+   "start": 14.86,
+   "end": 14.94,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "the",
+   "start": 15.02,
+   "end": 15.06,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "Adriatic,",
+   "start": 15.1,
+   "end": 16.14,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "with",
+   "start": 16.22,
+   "end": 16.3,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "Soviet",
+   "start": 16.38,
+   "end": 16.78,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "control",
+   "start": 16.86,
+   "end": 17.18,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "on",
+   "start": 17.26,
+   "end": 17.34,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "one",
+   "start": 17.42,
+   "end": 17.58,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "side",
+   "start": 17.66,
+   "end": 17.98,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "and",
+   "start": 18.22,
+   "end": 18.3,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "the",
+   "start": 18.38,
+   "end": 18.42,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "West",
+   "start": 18.46,
+   "end": 18.7,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "on",
+   "start": 18.78,
+   "end": 18.82,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "the",
+   "start": 18.86,
+   "end": 18.94,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "other.",
+   "start": 19.06,
+   "end": 19.26,
+   "scene": "iron_curtain"
+  },
+  {
+   "word": "Up",
+   "start": 19.82,
+   "end": 20.06,
+   "scene": "nordics"
+  },
+  {
+   "word": "north",
+   "start": 20.14,
+   "end": 20.38,
+   "scene": "nordics"
+  },
+  {
+   "word": "are",
+   "start": 20.46,
+   "end": 20.54,
+   "scene": "nordics"
+  },
+  {
+   "word": "the",
+   "start": 20.58,
+   "end": 20.62,
+   "scene": "nordics"
+  },
+  {
+   "word": "Nordic",
+   "start": 20.7,
+   "end": 20.94,
+   "scene": "nordics"
+  },
+  {
+   "word": "countries:",
+   "start": 21.02,
+   "end": 21.82,
+   "scene": "nordics"
+  },
+  {
+   "word": "Norway,",
+   "start": 21.9,
+   "end": 22.62,
+   "scene": "nordics"
+  },
+  {
+   "word": "Sweden,",
+   "start": 22.86,
+   "end": 23.34,
+   "scene": "nordics"
+  },
+  {
+   "word": "Finland,",
+   "start": 23.42,
+   "end": 24.06,
+   "scene": "nordics"
+  },
+  {
+   "word": "Denmark",
+   "start": 24.14,
+   "end": 24.54,
+   "scene": "nordics"
+  },
+  {
+   "word": "and",
+   "start": 24.7,
+   "end": 24.78,
+   "scene": "nordics"
+  },
+  {
+   "word": "Iceland.",
+   "start": 24.86,
+   "end": 25.42,
+   "scene": "nordics"
+  },
+  {
+   "word": "Rich,",
+   "start": 25.9,
+   "end": 26.46,
+   "scene": "nordics"
+  },
+  {
+   "word": "cold",
+   "start": 26.54,
+   "end": 26.94,
+   "scene": "nordics"
+  },
+  {
+   "word": "and",
+   "start": 27.1,
+   "end": 27.18,
+   "scene": "nordics"
+  },
+  {
+   "word": "ridiculously",
+   "start": 27.26,
+   "end": 28.06,
+   "scene": "nordics"
+  },
+  {
+   "word": "happy.",
+   "start": 28.14,
+   "end": 28.54,
+   "scene": "nordics"
+  },
+  {
+   "word": "Finland",
+   "start": 29.1,
+   "end": 29.5,
+   "scene": "nordics"
+  },
+  {
+   "word": "keeps",
+   "start": 29.58,
+   "end": 29.74,
+   "scene": "nordics"
+  },
+  {
+   "word": "topping",
+   "start": 29.9,
+   "end": 30.22,
+   "scene": "nordics"
+  },
+  {
+   "word": "the",
+   "start": 30.26,
+   "end": 30.3,
+   "scene": "nordics"
+  },
+  {
+   "word": "world",
+   "start": 30.38,
+   "end": 30.54,
+   "scene": "nordics"
+  },
+  {
+   "word": "happiness",
+   "start": 30.62,
+   "end": 31.02,
+   "scene": "nordics"
+  },
+  {
+   "word": "rankings.",
+   "start": 31.1,
+   "end": 31.82,
+   "scene": "nordics"
+  },
+  {
+   "word": "Just",
+   "start": 32.14,
+   "end": 32.38,
+   "scene": "baltics"
+  },
+  {
+   "word": "south",
+   "start": 32.46,
+   "end": 32.78,
+   "scene": "baltics"
+  },
+  {
+   "word": "sit",
+   "start": 32.94,
+   "end": 33.1,
+   "scene": "baltics"
+  },
+  {
+   "word": "the",
+   "start": 33.18,
+   "end": 33.26,
+   "scene": "baltics"
+  },
+  {
+   "word": "three",
+   "start": 33.38,
+   "end": 33.5,
+   "scene": "baltics"
+  },
+  {
+   "word": "Baltic",
+   "start": 33.58,
+   "end": 33.9,
+   "scene": "baltics"
+  },
+  {
+   "word": "states:",
+   "start": 33.98,
+   "end": 34.78,
+   "scene": "baltics"
+  },
+  {
+   "word": "Estonia,",
+   "start": 34.86,
+   "end": 35.74,
+   "scene": "baltics"
+  },
+  {
+   "word": "Latvia",
+   "start": 35.82,
+   "end": 36.3,
+   "scene": "baltics"
+  },
+  {
+   "word": "and",
+   "start": 36.46,
+   "end": 36.54,
+   "scene": "baltics"
+  },
+  {
+   "word": "Lithuania.",
+   "start": 36.62,
+   "end": 37.26,
+   "scene": "baltics"
+  },
+  {
+   "word": "The",
+   "start": 37.82,
+   "end": 37.9,
+   "scene": "baltics"
+  },
+  {
+   "word": "Soviet",
+   "start": 37.98,
+   "end": 38.38,
+   "scene": "baltics"
+  },
+  {
+   "word": "Union",
+   "start": 38.46,
+   "end": 38.78,
+   "scene": "baltics"
+  },
+  {
+   "word": "swallowed",
+   "start": 38.86,
+   "end": 39.26,
+   "scene": "baltics"
+  },
+  {
+   "word": "them",
+   "start": 39.34,
+   "end": 39.42,
+   "scene": "baltics"
+  },
+  {
+   "word": "in",
+   "start": 39.5,
+   "end": 39.58,
+   "scene": "baltics"
+  },
+  {
+   "word": "nineteen",
+   "start": 39.62,
+   "end": 39.9,
+   "scene": "baltics"
+  },
+  {
+   "word": "forty,",
+   "start": 40.06,
+   "end": 40.78,
+   "scene": "baltics"
+  },
+  {
+   "word": "but",
+   "start": 40.82,
+   "end": 40.86,
+   "scene": "baltics"
+  },
+  {
+   "word": "they",
+   "start": 40.94,
+   "end": 41.02,
+   "scene": "baltics"
+  },
+  {
+   "word": "broke",
+   "start": 41.1,
+   "end": 41.34,
+   "scene": "baltics"
+  },
+  {
+   "word": "free",
+   "start": 41.42,
+   "end": 41.58,
+   "scene": "baltics"
+  },
+  {
+   "word": "in",
+   "start": 41.66,
+   "end": 41.74,
+   "scene": "baltics"
+  },
+  {
+   "word": "nineteen",
+   "start": 41.82,
+   "end": 42.14,
+   "scene": "baltics"
+  },
+  {
+   "word": "ninety-one",
+   "start": 42.22,
+   "end": 42.7,
+   "scene": "baltics"
+  },
+  {
+   "word": "and",
+   "start": 42.94,
+   "end": 43.02,
+   "scene": "baltics"
+  },
+  {
+   "word": "joined",
+   "start": 43.18,
+   "end": 43.42,
+   "scene": "baltics"
+  },
+  {
+   "word": "the",
+   "start": 43.46,
+   "end": 43.5,
+   "scene": "baltics"
+  },
+  {
+   "word": "EU",
+   "start": 43.66,
+   "end": 43.9,
+   "scene": "baltics"
+  },
+  {
+   "word": "and",
+   "start": 43.98,
+   "end": 44.06,
+   "scene": "baltics"
+  },
+  {
+   "word": "NATO.",
+   "start": 44.14,
+   "end": 44.78,
+   "scene": "baltics"
+  },
+  {
+   "word": "Down",
+   "start": 45.1,
+   "end": 45.34,
+   "scene": "balkans"
+  },
+  {
+   "word": "south",
+   "start": 45.5,
+   "end": 45.74,
+   "scene": "balkans"
+  },
+  {
+   "word": "are",
+   "start": 45.82,
+   "end": 45.9,
+   "scene": "balkans"
+  },
+  {
+   "word": "the",
+   "start": 45.94,
+   "end": 45.98,
+   "scene": "balkans"
+  },
+  {
+   "word": "Balkans.",
+   "start": 46.02,
+   "end": 46.78,
+   "scene": "balkans"
+  },
+  {
+   "word": "Starting",
+   "start": 47.02,
+   "end": 47.34,
+   "scene": "balkans"
+  },
+  {
+   "word": "in",
+   "start": 47.38,
+   "end": 47.42,
+   "scene": "balkans"
+  },
+  {
+   "word": "the",
+   "start": 47.46,
+   "end": 47.5,
+   "scene": "balkans"
+  },
+  {
+   "word": "nineties,",
+   "start": 47.58,
+   "end": 48.22,
+   "scene": "balkans"
+  },
+  {
+   "word": "Yugoslavia",
+   "start": 48.3,
+   "end": 49.02,
+   "scene": "balkans"
+  },
+  {
+   "word": "shattered",
+   "start": 49.18,
+   "end": 49.5,
+   "scene": "balkans"
+  },
+  {
+   "word": "into",
+   "start": 49.58,
+   "end": 49.74,
+   "scene": "balkans"
+  },
+  {
+   "word": "seven",
+   "start": 49.82,
+   "end": 50.06,
+   "scene": "balkans"
+  },
+  {
+   "word": "countries:",
+   "start": 50.14,
+   "end": 51.02,
+   "scene": "balkans"
+  },
+  {
+   "word": "Slovenia,",
+   "start": 51.06,
+   "end": 51.9,
+   "scene": "balkans"
+  },
+  {
+   "word": "Croatia,",
+   "start": 51.98,
+   "end": 52.86,
+   "scene": "balkans"
+  },
+  {
+   "word": "Bosnia,",
+   "start": 53.02,
+   "end": 53.82,
+   "scene": "balkans"
+  },
+  {
+   "word": "Serbia,",
+   "start": 53.9,
+   "end": 54.7,
+   "scene": "balkans"
+  },
+  {
+   "word": "Montenegro,",
+   "start": 54.78,
+   "end": 55.82,
+   "scene": "balkans"
+  },
+  {
+   "word": "Kosovo",
+   "start": 55.9,
+   "end": 56.46,
+   "scene": "balkans"
+  },
+  {
+   "word": "and",
+   "start": 56.62,
+   "end": 56.78,
+   "scene": "balkans"
+  },
+  {
+   "word": "North",
+   "start": 56.86,
+   "end": 57.02,
+   "scene": "balkans"
+  },
+  {
+   "word": "Macedonia.",
+   "start": 57.1,
+   "end": 57.82,
+   "scene": "balkans"
+  },
+  {
+   "word": "And",
+   "start": 58.3,
+   "end": 58.46,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "here's",
+   "start": 58.54,
+   "end": 58.7,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "the",
+   "start": 58.74,
+   "end": 58.78,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "twist:",
+   "start": 58.86,
+   "end": 59.74,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "Vienna,",
+   "start": 59.82,
+   "end": 60.46,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "the",
+   "start": 60.54,
+   "end": 60.62,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "classic",
+   "start": 60.7,
+   "end": 61.1,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "Western",
+   "start": 61.18,
+   "end": 61.5,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "capital,",
+   "start": 61.58,
+   "end": 62.3,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "is",
+   "start": 62.38,
+   "end": 62.54,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "actually",
+   "start": 62.62,
+   "end": 63.02,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "further",
+   "start": 63.18,
+   "end": 63.5,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "east",
+   "start": 63.58,
+   "end": 63.74,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "than",
+   "start": 63.82,
+   "end": 63.9,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "Prague,",
+   "start": 63.98,
+   "end": 64.7,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "the",
+   "start": 64.78,
+   "end": 64.86,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "so-called",
+   "start": 64.94,
+   "end": 65.34,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "Eastern",
+   "start": 65.5,
+   "end": 65.82,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "one.",
+   "start": 65.9,
+   "end": 66.14,
+   "scene": "vienna_twist"
+  },
+  {
+   "word": "Today",
+   "start": 66.7,
+   "end": 67.1,
+   "scene": "outro"
+  },
+  {
+   "word": "those",
+   "start": 67.22,
+   "end": 67.34,
+   "scene": "outro"
+  },
+  {
+   "word": "old",
+   "start": 67.42,
+   "end": 67.66,
+   "scene": "outro"
+  },
+  {
+   "word": "labels",
+   "start": 67.82,
+   "end": 67.98,
+   "scene": "outro"
+  },
+  {
+   "word": "are",
+   "start": 68.06,
+   "end": 68.14,
+   "scene": "outro"
+  },
+  {
+   "word": "fading",
+   "start": 68.22,
+   "end": 68.46,
+   "scene": "outro"
+  },
+  {
+   "word": "fast.",
+   "start": 68.54,
+   "end": 69.02,
+   "scene": "outro"
+  },
+  {
+   "word": "So",
+   "start": 69.5,
+   "end": 69.58,
+   "scene": "outro"
+  },
+  {
+   "word": "be",
+   "start": 69.66,
+   "end": 69.82,
+   "scene": "outro"
+  },
+  {
+   "word": "honest:",
+   "start": 69.86,
+   "end": 70.62,
+   "scene": "outro"
+  },
+  {
+   "word": "is",
+   "start": 70.7,
+   "end": 70.78,
+   "scene": "outro"
+  },
+  {
+   "word": "your",
+   "start": 70.86,
+   "end": 71.02,
+   "scene": "outro"
+  },
+  {
+   "word": "country",
+   "start": 71.22,
+   "end": 71.42,
+   "scene": "outro"
+  },
+  {
+   "word": "West",
+   "start": 71.58,
+   "end": 71.9,
+   "scene": "outro"
+  },
+  {
+   "word": "or",
+   "start": 72.06,
+   "end": 72.14,
+   "scene": "outro"
+  },
+  {
+   "word": "East?",
+   "start": 72.3,
+   "end": 72.86,
+   "scene": "outro"
+  },
+  {
+   "word": "Tell",
+   "start": 73.1,
+   "end": 73.18,
+   "scene": "outro"
+  },
+  {
+   "word": "me",
+   "start": 73.26,
+   "end": 73.34,
+   "scene": "outro"
+  },
+  {
+   "word": "in",
+   "start": 73.38,
+   "end": 73.42,
+   "scene": "outro"
+  },
+  {
+   "word": "the",
+   "start": 73.46,
+   "end": 73.5,
+   "scene": "outro"
+  },
+  {
+   "word": "comments.",
+   "start": 73.58,
+   "end": 74.3,
+   "scene": "outro"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 8.3,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 9.22,
+   "gain_db": -4.0,
+   "scene": "iron_curtain",
+   "source": "transition"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 11.66,
+   "gain_db": -6.0,
+   "scene": "iron_curtain",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 12.78,
+   "gain_db": -6.0,
+   "scene": "iron_curtain",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 14.14,
+   "gain_db": -6.0,
+   "scene": "iron_curtain",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 15.1,
+   "gain_db": -6.0,
+   "scene": "iron_curtain",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 19.7,
+   "gain_db": -4.0,
+   "scene": "nordics",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 21.9,
+   "gain_db": -6.0,
+   "scene": "nordics",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 22.86,
+   "gain_db": -6.0,
+   "scene": "nordics",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 23.42,
+   "gain_db": -6.0,
+   "scene": "nordics",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 24.14,
+   "gain_db": -6.0,
+   "scene": "nordics",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 24.86,
+   "gain_db": -6.0,
+   "scene": "nordics",
+   "source": "Counter.step"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 29.1,
+   "gain_db": -6.0,
+   "scene": "nordics",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 32.02,
+   "gain_db": -4.0,
+   "scene": "baltics",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 34.86,
+   "gain_db": -6.0,
+   "scene": "baltics",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 35.82,
+   "gain_db": -6.0,
+   "scene": "baltics",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 36.62,
+   "gain_db": -6.0,
+   "scene": "baltics",
+   "source": "Counter.step"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 38.86,
+   "gain_db": -6.0,
+   "scene": "baltics",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 41.1,
+   "gain_db": -6.0,
+   "scene": "baltics",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 44.98,
+   "gain_db": -4.0,
+   "scene": "balkans",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 51.06,
+   "gain_db": -6.0,
+   "scene": "balkans",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 51.98,
+   "gain_db": -6.0,
+   "scene": "balkans",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 53.02,
+   "gain_db": -6.0,
+   "scene": "balkans",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 53.9,
+   "gain_db": -6.0,
+   "scene": "balkans",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 54.78,
+   "gain_db": -6.0,
+   "scene": "balkans",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 55.9,
+   "gain_db": -6.0,
+   "scene": "balkans",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 56.86,
+   "gain_db": -6.0,
+   "scene": "balkans",
+   "source": "Counter.step"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 58.18,
+   "gain_db": -4.0,
+   "scene": "vienna_twist",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 59.82,
+   "gain_db": -6.0,
+   "scene": "vienna_twist",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 63.58,
+   "gain_db": -6.0,
+   "scene": "vienna_twist",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 63.98,
+   "gain_db": -6.0,
+   "scene": "vienna_twist",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "paper_slide",
+   "t": 64.48,
+   "gain_db": -6.0,
+   "scene": "vienna_twist",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 64.94,
+   "gain_db": -6.0,
+   "scene": "vienna_twist",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 66.58,
+   "gain_db": -4.0,
+   "scene": "outro",
+   "source": "transition"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

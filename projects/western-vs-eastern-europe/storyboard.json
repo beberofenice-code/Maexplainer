@@ -1,0 +1,1989 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "western-vs-eastern-europe",
+  "title": "Western vs Eastern Europe 🇪🇺😱 Baltics, Balkans & Nordic Countries",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 12,
+  "voice": {
+   "provider": "auto",
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%",
+   "continuous": true
+  },
+  "music": {
+   "enabled": false,
+   "bpm": 112,
+   "bed_db": -25,
+   "duck_db": -9
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 76
+  },
+  "story_style": "modern-geography",
+  "colors": {
+   "priority": [
+    "finland",
+    "estonia",
+    "latvia",
+    "lithuania",
+    "serbia",
+    "croatia",
+    "austria",
+    "czechia"
+   ],
+   "overrides": {
+    "ussr": "#CC0000",
+    "poland": "#DC143C",
+    "germany": "secondary",
+    "france": "#0055A4",
+    "serbia": "secondary",
+    "croatia": "primary",
+    "bosnia_and_herzegovina": "secondary",
+    "yugoslavia": "#003893",
+    "united_kingdom": "secondary",
+    "spain": "secondary",
+    "norway": "#BA0C2F",
+    "belarus": "secondary",
+    "iceland": "#02909C",
+    "slovenia": "#005DA4",
+    "sweden": "#006AA7",
+    "kosovo": "secondary"
+   }
+  }
+ },
+ "geo": {
+  "context": [
+   "DEU",
+   "FRA",
+   "AUT",
+   "GBR",
+   "ESP",
+   "ITA",
+   "PRT",
+   "BEL",
+   "NLD",
+   "LUX",
+   "IRL",
+   "CHE",
+   "ALB",
+   "GRC",
+   "TUR",
+   "CYP",
+   "RUS",
+   "BLR",
+   "UKR",
+   "MDA",
+   "POL",
+   "CZE",
+   "SVK",
+   "HUN",
+   "ROU",
+   "BGR",
+   "NOR",
+   "SWE",
+   "FIN",
+   "DNK",
+   "ISL",
+   "EST",
+   "LVA",
+   "LTU",
+   "SVN",
+   "HRV",
+   "BIH",
+   "SRB",
+   "MNE",
+   "KOS",
+   "MKD",
+   "GEO",
+   "KAZ",
+   "MAR",
+   "DZA",
+   "TUN",
+   "LIE",
+   "AND",
+   "MCO",
+   "SMR",
+   "MLT"
+  ],
+  "context_simplify_deg": 0.01,
+  "features": [
+   {
+    "id": "norway",
+    "source": "natural_earth",
+    "adm0_a3": "NOR"
+   },
+   {
+    "id": "sweden",
+    "source": "natural_earth",
+    "adm0_a3": "SWE"
+   },
+   {
+    "id": "finland",
+    "source": "natural_earth",
+    "adm0_a3": "FIN"
+   },
+   {
+    "id": "denmark",
+    "source": "natural_earth",
+    "adm0_a3": "DNK"
+   },
+   {
+    "id": "iceland",
+    "source": "natural_earth",
+    "adm0_a3": "ISL"
+   },
+   {
+    "id": "estonia",
+    "source": "natural_earth",
+    "adm0_a3": "EST"
+   },
+   {
+    "id": "latvia",
+    "source": "natural_earth",
+    "adm0_a3": "LVA"
+   },
+   {
+    "id": "lithuania",
+    "source": "natural_earth",
+    "adm0_a3": "LTU"
+   },
+   {
+    "id": "slovenia",
+    "source": "natural_earth",
+    "adm0_a3": "SVN"
+   },
+   {
+    "id": "croatia",
+    "source": "natural_earth",
+    "adm0_a3": "HRV"
+   },
+   {
+    "id": "bosnia_and_herzegovina",
+    "source": "natural_earth",
+    "adm0_a3": "BIH"
+   },
+   {
+    "id": "serbia",
+    "source": "natural_earth",
+    "adm0_a3": "SRB"
+   },
+   {
+    "id": "montenegro",
+    "source": "natural_earth",
+    "adm0_a3": "MNE"
+   },
+   {
+    "id": "kosovo",
+    "source": "natural_earth",
+    "adm0_a3": "KOS"
+   },
+   {
+    "id": "north_macedonia",
+    "source": "natural_earth",
+    "adm0_a3": "MKD"
+   },
+   {
+    "id": "poland",
+    "source": "natural_earth",
+    "adm0_a3": "POL"
+   },
+   {
+    "id": "czechia",
+    "source": "natural_earth",
+    "adm0_a3": "CZE"
+   },
+   {
+    "id": "slovakia",
+    "source": "natural_earth",
+    "adm0_a3": "SVK"
+   },
+   {
+    "id": "hungary",
+    "source": "natural_earth",
+    "adm0_a3": "HUN"
+   },
+   {
+    "id": "romania",
+    "source": "natural_earth",
+    "adm0_a3": "ROU"
+   },
+   {
+    "id": "bulgaria",
+    "source": "natural_earth",
+    "adm0_a3": "BGR"
+   },
+   {
+    "id": "belarus",
+    "source": "natural_earth",
+    "adm0_a3": "BLR"
+   },
+   {
+    "id": "ukraine",
+    "source": "natural_earth",
+    "adm0_a3": "UKR"
+   },
+   {
+    "id": "moldova",
+    "source": "natural_earth",
+    "adm0_a3": "MDA"
+   },
+   {
+    "id": "russia",
+    "source": "natural_earth",
+    "adm0_a3": "RUS"
+   },
+   {
+    "id": "germany",
+    "source": "natural_earth",
+    "adm0_a3": "DEU"
+   },
+   {
+    "id": "france",
+    "source": "natural_earth",
+    "adm0_a3": "FRA"
+   },
+   {
+    "id": "austria",
+    "source": "natural_earth",
+    "adm0_a3": "AUT"
+   },
+   {
+    "id": "united_kingdom",
+    "source": "natural_earth",
+    "adm0_a3": "GBR"
+   },
+   {
+    "id": "spain",
+    "source": "natural_earth",
+    "adm0_a3": "ESP"
+   },
+   {
+    "id": "italy",
+    "source": "natural_earth",
+    "adm0_a3": "ITA"
+   },
+   {
+    "id": "portugal",
+    "source": "natural_earth",
+    "adm0_a3": "PRT"
+   },
+   {
+    "id": "belgium",
+    "source": "natural_earth",
+    "adm0_a3": "BEL"
+   },
+   {
+    "id": "netherlands",
+    "source": "natural_earth",
+    "adm0_a3": "NLD"
+   },
+   {
+    "id": "ireland",
+    "source": "natural_earth",
+    "adm0_a3": "IRL"
+   },
+   {
+    "id": "switzerland",
+    "source": "natural_earth",
+    "adm0_a3": "CHE"
+   },
+   {
+    "id": "east_germany",
+    "source": "inline",
+    "country": "east_germany",
+    "clip_to": [
+     "DEU"
+    ],
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       10.9,
+       55.2
+      ],
+      [
+       10.9,
+       54.0
+      ],
+      [
+       10.6,
+       53.4
+      ],
+      [
+       11.3,
+       53.1
+      ],
+      [
+       10.6,
+       52.5
+      ],
+      [
+       10.9,
+       52.0
+      ],
+      [
+       10.2,
+       51.6
+      ],
+      [
+       9.95,
+       51.0
+      ],
+      [
+       10.2,
+       50.5
+      ],
+      [
+       11.3,
+       50.35
+      ],
+      [
+       12.2,
+       50.25
+      ],
+      [
+       15.5,
+       50.2
+      ],
+      [
+       15.5,
+       55.2
+      ],
+      [
+       10.9,
+       55.2
+      ]
+     ]
+    ],
+    "label": [
+     12.6,
+     52.3
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "tail_s": 0.3,
+   "narration": "Europe is split in two: West and East. But then come the Nordics, the Baltics and the Balkans. So where exactly is the line?",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      14,
+      52
+     ],
+     "zoom": 3.2,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Nordics",
+     "center": [
+      16,
+      55
+     ],
+     "zoom": 3.45,
+     "pitch": 14,
+     "bearing": -3,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "line",
+     "center": [
+      16,
+      52
+     ],
+     "zoom": 3.5,
+     "pitch": 18,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "france",
+     "style": "tint",
+     "at_word": "West"
+    },
+    {
+     "feature": "germany",
+     "style": "tint",
+     "at_word": "West"
+    },
+    {
+     "feature": "united_kingdom",
+     "style": "tint",
+     "at_word": "West"
+    },
+    {
+     "feature": "spain",
+     "style": "tint",
+     "at_word": "West"
+    },
+    {
+     "feature": "italy",
+     "style": "tint",
+     "at_word": "West"
+    },
+    {
+     "feature": "poland",
+     "style": "tint",
+     "at_word": "East"
+    },
+    {
+     "feature": "ukraine",
+     "style": "tint",
+     "at_word": "East"
+    },
+    {
+     "feature": "romania",
+     "style": "tint",
+     "at_word": "East"
+    },
+    {
+     "feature": "belarus",
+     "style": "tint",
+     "at_word": "East"
+    },
+    {
+     "feature": "norway",
+     "style": "tint",
+     "at_word": "Nordics"
+    },
+    {
+     "feature": "sweden",
+     "style": "tint",
+     "at_word": "Nordics"
+    },
+    {
+     "feature": "finland",
+     "style": "tint",
+     "at_word": "Nordics"
+    },
+    {
+     "feature": "estonia",
+     "style": "tint",
+     "at_word": "Baltics"
+    },
+    {
+     "feature": "latvia",
+     "style": "tint",
+     "at_word": "Baltics"
+    },
+    {
+     "feature": "lithuania",
+     "style": "tint",
+     "at_word": "Baltics"
+    },
+    {
+     "feature": "serbia",
+     "style": "tint",
+     "at_word": "Balkans"
+    },
+    {
+     "feature": "croatia",
+     "style": "tint",
+     "at_word": "Balkans"
+    },
+    {
+     "feature": "bosnia_and_herzegovina",
+     "style": "tint",
+     "at_word": "Balkans"
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.1,
+     "accent": "Western vs",
+     "text": "Eastern Europe",
+     "y_pct": 13,
+     "size": 82,
+     "until_word": "Nordics"
+    },
+    {
+     "type": "Label",
+     "at": [
+      2.5,
+      47.0
+     ],
+     "text": "WEST",
+     "size": 60,
+     "sfx": null,
+     "at_word": "West",
+     "until_word": "line"
+    },
+    {
+     "type": "Label",
+     "at": [
+      28,
+      50.5
+     ],
+     "text": "EAST",
+     "size": 60,
+     "sfx": null,
+     "at_word": "East",
+     "until_word": "line"
+    },
+    {
+     "type": "Label",
+     "at": [
+      16,
+      64.5
+     ],
+     "text": "Nordics",
+     "size": 50,
+     "sfx": null,
+     "at_word": "Nordics",
+     "until_word": "line"
+    },
+    {
+     "type": "Label",
+     "at": [
+      31,
+      57.5
+     ],
+     "text": "Baltics",
+     "size": 44,
+     "sfx": null,
+     "at_word": "Baltics",
+     "until_word": "line"
+    },
+    {
+     "type": "Label",
+     "at": [
+      20,
+      42.0
+     ],
+     "text": "Balkans",
+     "size": 46,
+     "sfx": null,
+     "at_word": "Balkans",
+     "until_word": "line"
+    },
+    {
+     "type": "QuestionMarks",
+     "at": [
+      16,
+      51
+     ],
+     "count": 3,
+     "radius": 260,
+     "at_word": "line"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "t": 0.0,
+     "gain_db": -2
+    }
+   ],
+   "transition_sfx": null
+  },
+  {
+   "id": "iron_curtain",
+   "mode": "dark_tactical",
+   "narration": "For over forty years, that line was literal. The Iron Curtain ran from the Baltic Sea to the Adriatic, with Soviet control on one side and the West on the other.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      17,
+      51
+     ],
+     "zoom": 3.75,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Iron",
+     "center": [
+      13.5,
+      50.0
+     ],
+     "zoom": 4.35,
+     "pitch": 10,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "Soviet",
+     "center": [
+      18,
+      51
+     ],
+     "zoom": 3.85,
+     "pitch": 8,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "france",
+     "style": "tactical",
+     "at_word": "West",
+     "occurrence": 1,
+     "color": "france"
+    },
+    {
+     "feature": "italy",
+     "style": "tactical",
+     "at_word": "West",
+     "occurrence": 1,
+     "color": "france"
+    },
+    {
+     "feature": "austria",
+     "style": "tactical",
+     "at_word": "West",
+     "occurrence": 1,
+     "color": "france"
+    },
+    {
+     "feature": "belgium",
+     "style": "tactical",
+     "at_word": "West",
+     "occurrence": 1,
+     "color": "france"
+    },
+    {
+     "feature": "netherlands",
+     "style": "tactical",
+     "at_word": "West",
+     "occurrence": 1,
+     "color": "france"
+    },
+    {
+     "feature": "switzerland",
+     "style": "tactical",
+     "at_word": "West",
+     "occurrence": 1,
+     "color": "france"
+    },
+    {
+     "feature": "germany",
+     "style": "tactical",
+     "t": 0.1,
+     "color": "france"
+    },
+    {
+     "feature": "poland",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    },
+    {
+     "feature": "czechia",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    },
+    {
+     "feature": "slovakia",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    },
+    {
+     "feature": "hungary",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    },
+    {
+     "feature": "romania",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    },
+    {
+     "feature": "bulgaria",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    },
+    {
+     "feature": "estonia",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    },
+    {
+     "feature": "latvia",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    },
+    {
+     "feature": "lithuania",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    },
+    {
+     "feature": "belarus",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    },
+    {
+     "feature": "ukraine",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    },
+    {
+     "feature": "moldova",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    },
+    {
+     "feature": "russia",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    },
+    {
+     "feature": "east_germany",
+     "style": "tactical",
+     "at_word": "Soviet",
+     "color": "ussr"
+    }
+   ],
+   "elements": [
+    {
+     "type": "AlertBanner",
+     "tag": "⚠ 1945–1989",
+     "text": "The Iron Curtain",
+     "color": "#35D0FF",
+     "y_pct": 9,
+     "at_word": "literal"
+    },
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       10.87,
+       53.95
+      ],
+      [
+       10.6,
+       53.4
+      ],
+      [
+       11.3,
+       53.1
+      ],
+      [
+       10.6,
+       52.5
+      ],
+      [
+       10.9,
+       52.0
+      ],
+      [
+       10.2,
+       51.6
+      ],
+      [
+       9.95,
+       51.0
+      ],
+      [
+       10.2,
+       50.5
+      ],
+      [
+       11.3,
+       50.35
+      ],
+      [
+       12.1,
+       50.3
+      ],
+      [
+       12.5,
+       49.9
+      ],
+      [
+       13.0,
+       49.3
+      ],
+      [
+       13.8,
+       48.8
+      ],
+      [
+       14.9,
+       48.95
+      ],
+      [
+       16.9,
+       48.6
+      ],
+      [
+       17.15,
+       48.0
+      ],
+      [
+       16.4,
+       47.3
+      ],
+      [
+       16.1,
+       46.85
+      ],
+      [
+       15.0,
+       46.6
+      ],
+      [
+       13.7,
+       46.5
+      ],
+      [
+       13.6,
+       46.3
+      ],
+      [
+       13.6,
+       45.8
+      ],
+      [
+       13.77,
+       45.65
+      ]
+     ],
+     "width": 9,
+     "draw_s": 1.6,
+     "at_word": "Iron",
+     "color": "#FF3B30"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      10.87,
+      53.95
+     ],
+     "label": "Baltic Sea",
+     "size": 0.7,
+     "label_size": 38,
+     "at_word": "Baltic",
+     "label_dx": -120,
+     "label_dy": -40
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      13.77,
+      45.65
+     ],
+     "label": "Adriatic",
+     "size": 0.7,
+     "label_size": 38,
+     "at_word": "Adriatic",
+     "label_dx": 120,
+     "label_dy": 20
+    },
+    {
+     "type": "Label",
+     "at": [
+      30,
+      53
+     ],
+     "text": "SOVIET BLOC",
+     "size": 50,
+     "sfx": null,
+     "at_word": "Soviet",
+     "text_color": "#FF6B6B"
+    },
+    {
+     "type": "Label",
+     "at": [
+      0.5,
+      49.5
+     ],
+     "text": "THE WEST",
+     "size": 50,
+     "sfx": null,
+     "at_word": "West",
+     "occurrence": 2,
+     "text_color": "#35D0FF"
+    }
+   ]
+  },
+  {
+   "id": "nordics",
+   "mode": "satellite",
+   "narration": "Up north are the Nordic countries: Norway, Sweden, Finland, Denmark and Iceland. Rich, cold and ridiculously happy. Finland keeps topping the world happiness rankings.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      16,
+      62
+     ],
+     "zoom": 3.9,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "Iceland",
+     "center": [
+      6,
+      63
+     ],
+     "zoom": 3.55,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "Finland",
+     "occurrence": 2,
+     "center": [
+      25.5,
+      63.5
+     ],
+     "zoom": 4.6,
+     "pitch": 22,
+     "bearing": -4,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "norway",
+     "style": "tint",
+     "at_word": "Norway"
+    },
+    {
+     "feature": "sweden",
+     "style": "tint",
+     "at_word": "Sweden"
+    },
+    {
+     "feature": "finland",
+     "style": "tint",
+     "at_word": "Finland"
+    },
+    {
+     "feature": "denmark",
+     "style": "tint",
+     "at_word": "Denmark"
+    },
+    {
+     "feature": "iceland",
+     "style": "tint",
+     "at_word": "Iceland"
+    }
+   ],
+   "elements": [
+    {
+     "type": "Counter",
+     "label": "Nordic countries",
+     "y_pct": 12,
+     "t": 0,
+     "until_word": "Rich",
+     "steps": [
+      {
+       "at_word": "Norway",
+       "value": 1
+      },
+      {
+       "at_word": "Sweden",
+       "value": 2
+      },
+      {
+       "at_word": "Finland",
+       "value": 3
+      },
+      {
+       "at_word": "Denmark",
+       "value": 4
+      },
+      {
+       "at_word": "Iceland",
+       "value": 5
+      }
+     ]
+    },
+    {
+     "type": "Label",
+     "at": [
+      11.5,
+      65.5
+     ],
+     "text": "Norway",
+     "size": 44,
+     "sfx": null,
+     "at_word": "Norway",
+     "until_word": "Finland",
+     "until_occurrence": 2
+    },
+    {
+     "type": "Label",
+     "at": [
+      15.5,
+      60.3
+     ],
+     "text": "Sweden",
+     "size": 44,
+     "sfx": null,
+     "at_word": "Sweden",
+     "until_word": "Finland",
+     "until_occurrence": 2
+    },
+    {
+     "type": "Label",
+     "at": [
+      27.5,
+      64.8
+     ],
+     "text": "Finland",
+     "size": 44,
+     "sfx": null,
+     "at_word": "Finland"
+    },
+    {
+     "type": "Label",
+     "at": [
+      9.5,
+      56.0
+     ],
+     "text": "Denmark",
+     "size": 40,
+     "sfx": null,
+     "at_word": "Denmark",
+     "until_word": "Finland",
+     "until_occurrence": 2
+    },
+    {
+     "type": "Label",
+     "at": [
+      -18.5,
+      64.9
+     ],
+     "text": "Iceland",
+     "size": 44,
+     "sfx": null,
+     "at_word": "Iceland",
+     "until_word": "Finland",
+     "until_occurrence": 2
+    },
+    {
+     "type": "StatBadge",
+     "text": "#1 Happiest",
+     "label": "Finland, year after year",
+     "at_pct": [
+      50,
+      20
+     ],
+     "size": 64,
+     "at_word": "Finland",
+     "occurrence": 2
+    }
+   ]
+  },
+  {
+   "id": "baltics",
+   "mode": "dark_cutaway",
+   "narration": "Just south sit the three Baltic states: Estonia, Latvia and Lithuania. The Soviet Union swallowed them in nineteen forty, but they broke free in nineteen ninety-one and joined the EU and NATO.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      24.5,
+      57.0
+     ],
+     "zoom": 5.3,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Soviet",
+     "center": [
+      25.5,
+      56.5
+     ],
+     "zoom": 5.0,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "NATO",
+     "center": [
+      24.5,
+      57.0
+     ],
+     "zoom": 5.45,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "estonia",
+     "style": "hatch",
+     "at_word": "Estonia",
+     "lift": 14
+    },
+    {
+     "feature": "latvia",
+     "style": "hatch",
+     "at_word": "Latvia",
+     "lift": 14
+    },
+    {
+     "feature": "lithuania",
+     "style": "hatch",
+     "at_word": "Lithuania",
+     "lift": 14
+    },
+    {
+     "feature": "russia",
+     "style": "silhouette",
+     "at_word": "Soviet",
+     "until_word": "free"
+    },
+    {
+     "feature": "belarus",
+     "style": "silhouette",
+     "at_word": "Soviet",
+     "until_word": "free"
+    }
+   ],
+   "elements": [
+    {
+     "type": "Counter",
+     "label": "Baltic states",
+     "y_pct": 12,
+     "t": 0,
+     "until_word": "Soviet",
+     "steps": [
+      {
+       "at_word": "Estonia",
+       "value": 1
+      },
+      {
+       "at_word": "Latvia",
+       "value": 2
+      },
+      {
+       "at_word": "Lithuania",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      24.75,
+      59.44
+     ],
+     "label": "Tallinn",
+     "size": 0.7,
+     "label_size": 38,
+     "at_word": "Estonia",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      24.11,
+      56.95
+     ],
+     "label": "Riga",
+     "size": 0.7,
+     "label_size": 38,
+     "at_word": "Latvia",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      25.28,
+      54.69
+     ],
+     "label": "Vilnius",
+     "size": 0.7,
+     "label_size": 38,
+     "at_word": "Lithuania",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "text": "USSR 1940",
+     "label": "annexed",
+     "at_pct": [
+      50,
+      12
+     ],
+     "size": 60,
+     "color": "ussr",
+     "at_word": "swallowed",
+     "until_word": "broke"
+    },
+    {
+     "type": "StatBadge",
+     "text": "Free 1991",
+     "label": "EU + NATO since 2004",
+     "at_pct": [
+      50,
+      12
+     ],
+     "size": 60,
+     "at_word": "broke"
+    }
+   ]
+  },
+  {
+   "id": "balkans",
+   "mode": "satellite",
+   "narration": "Down south are the Balkans. Starting in the nineties, Yugoslavia shattered into seven countries: Slovenia, Croatia, Bosnia, Serbia, Montenegro, Kosovo and North Macedonia.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      20,
+      44.5
+     ],
+     "zoom": 4.6,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "Yugoslavia",
+     "center": [
+      18.6,
+      43.8
+     ],
+     "zoom": 5.55,
+     "pitch": 20,
+     "bearing": -3,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "Macedonia",
+     "center": [
+      18.6,
+      43.6
+     ],
+     "zoom": 5.7,
+     "pitch": 22,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "slovenia",
+     "style": "tint",
+     "color": "yugoslavia",
+     "at_word": "Yugoslavia",
+     "until_word": "Slovenia"
+    },
+    {
+     "feature": "croatia",
+     "style": "tint",
+     "color": "yugoslavia",
+     "at_word": "Yugoslavia",
+     "until_word": "Slovenia"
+    },
+    {
+     "feature": "bosnia_and_herzegovina",
+     "style": "tint",
+     "color": "yugoslavia",
+     "at_word": "Yugoslavia",
+     "until_word": "Slovenia"
+    },
+    {
+     "feature": "serbia",
+     "style": "tint",
+     "color": "yugoslavia",
+     "at_word": "Yugoslavia",
+     "until_word": "Slovenia"
+    },
+    {
+     "feature": "montenegro",
+     "style": "tint",
+     "color": "yugoslavia",
+     "at_word": "Yugoslavia",
+     "until_word": "Slovenia"
+    },
+    {
+     "feature": "kosovo",
+     "style": "tint",
+     "color": "yugoslavia",
+     "at_word": "Yugoslavia",
+     "until_word": "Slovenia"
+    },
+    {
+     "feature": "north_macedonia",
+     "style": "tint",
+     "color": "yugoslavia",
+     "at_word": "Yugoslavia",
+     "until_word": "Slovenia"
+    },
+    {
+     "feature": "slovenia",
+     "style": "tint",
+     "at_word": "Slovenia"
+    },
+    {
+     "feature": "croatia",
+     "style": "tint",
+     "at_word": "Croatia"
+    },
+    {
+     "feature": "bosnia_and_herzegovina",
+     "style": "tint",
+     "at_word": "Bosnia"
+    },
+    {
+     "feature": "serbia",
+     "style": "tint",
+     "at_word": "Serbia"
+    },
+    {
+     "feature": "montenegro",
+     "style": "tint",
+     "at_word": "Montenegro"
+    },
+    {
+     "feature": "kosovo",
+     "style": "tint",
+     "at_word": "Kosovo"
+    },
+    {
+     "feature": "north_macedonia",
+     "style": "tint",
+     "at_word": "North"
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at_pct": [
+      50,
+      22
+     ],
+     "text": "Yugoslavia",
+     "size": 66,
+     "at_word": "Yugoslavia",
+     "until_word": "Slovenia",
+     "sfx": null
+    },
+    {
+     "type": "Counter",
+     "label": "new countries",
+     "y_pct": 12,
+     "at_word": "seven",
+     "steps": [
+      {
+       "at_word": "Slovenia",
+       "value": 1
+      },
+      {
+       "at_word": "Croatia",
+       "value": 2
+      },
+      {
+       "at_word": "Bosnia",
+       "value": 3
+      },
+      {
+       "at_word": "Serbia",
+       "value": 4
+      },
+      {
+       "at_word": "Montenegro",
+       "value": 5
+      },
+      {
+       "at_word": "Kosovo",
+       "value": 6
+      },
+      {
+       "at_word": "North",
+       "value": 7
+      }
+     ]
+    },
+    {
+     "type": "Label",
+     "at": [
+      14.8,
+      46.1
+     ],
+     "text": "Slovenia",
+     "size": 34,
+     "sfx": null,
+     "at_word": "Slovenia"
+    },
+    {
+     "type": "Label",
+     "at": [
+      16.0,
+      45.5
+     ],
+     "text": "Croatia",
+     "size": 38,
+     "sfx": null,
+     "at_word": "Croatia"
+    },
+    {
+     "type": "Label",
+     "at": [
+      17.8,
+      44.2
+     ],
+     "text": "Bosnia",
+     "size": 38,
+     "sfx": null,
+     "at_word": "Bosnia"
+    },
+    {
+     "type": "Label",
+     "at": [
+      20.8,
+      44.0
+     ],
+     "text": "Serbia",
+     "size": 38,
+     "sfx": null,
+     "at_word": "Serbia"
+    },
+    {
+     "type": "Label",
+     "at": [
+      18.9,
+      42.5
+     ],
+     "text": "Montenegro",
+     "size": 30,
+     "sfx": null,
+     "at_word": "Montenegro"
+    },
+    {
+     "type": "Label",
+     "at": [
+      21.1,
+      42.75
+     ],
+     "text": "Kosovo",
+     "size": 30,
+     "sfx": null,
+     "at_word": "Kosovo"
+    },
+    {
+     "type": "Label",
+     "at": [
+      21.7,
+      41.6
+     ],
+     "text": "N. Macedonia",
+     "size": 38,
+     "sfx": null,
+     "at_word": "North"
+    }
+   ]
+  },
+  {
+   "id": "vienna_twist",
+   "mode": "satellite",
+   "narration": "And here's the twist: Vienna, the classic Western capital, is actually further east than Prague, the so-called Eastern one.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      15.4,
+      48.9
+     ],
+     "zoom": 5.6,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "Vienna",
+     "center": [
+      15.4,
+      49.1
+     ],
+     "zoom": 6.5,
+     "pitch": 20,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "Eastern",
+     "center": [
+      15.4,
+      49.0
+     ],
+     "zoom": 6.65,
+     "pitch": 22,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "austria",
+     "style": "tint",
+     "at_word": "Vienna"
+    },
+    {
+     "feature": "czechia",
+     "style": "tint",
+     "at_word": "Prague"
+    }
+   ],
+   "elements": [
+    {
+     "type": "HotspotPin",
+     "at": [
+      16.37,
+      48.21
+     ],
+     "label": "Vienna",
+     "size": 0.7,
+     "label_size": 38,
+     "at_word": "Vienna",
+     "label_dx": 0,
+     "label_dy": 60
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      14.42,
+      50.08
+     ],
+     "label": "Prague",
+     "size": 0.7,
+     "label_size": 38,
+     "at_word": "Prague",
+     "label_dy": -60
+    },
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       16.37,
+       47.2
+      ],
+      [
+       16.37,
+       51.2
+      ]
+     ],
+     "width": 6,
+     "draw_s": 0.8,
+     "at_word": "east"
+    },
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       14.42,
+       47.2
+      ],
+      [
+       14.42,
+       51.2
+      ]
+     ],
+     "width": 6,
+     "draw_s": 0.8,
+     "at_word": "Prague",
+     "sfx": null
+    },
+    {
+     "type": "CalloutArrow",
+     "from": [
+      14.6,
+      49.2
+     ],
+     "to": [
+      16.2,
+      49.2
+     ],
+     "curve": 0.0,
+     "label": "+2° east",
+     "at_word": "Prague",
+     "offset": 0.5
+    },
+    {
+     "type": "StatBadge",
+     "text": "16.4°E  vs  14.4°E",
+     "label": "Vienna vs Prague",
+     "at_pct": [
+      50,
+      18
+     ],
+     "size": 56,
+     "at_word": "so-called"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "mode": "dark_cutaway",
+   "narration": "Today those old labels are fading fast. So be honest: is your country West or East? Tell me in the comments.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      15,
+      53
+     ],
+     "zoom": 3.35,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 8,
+     "center": [
+      15,
+      52.5
+     ],
+     "zoom": 3.5,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "france",
+     "style": "hatch",
+     "t": 0.1,
+     "lift": 6,
+     "color": "france"
+    },
+    {
+     "feature": "germany",
+     "style": "hatch",
+     "t": 0.1,
+     "lift": 6,
+     "color": "france"
+    },
+    {
+     "feature": "united_kingdom",
+     "style": "hatch",
+     "t": 0.1,
+     "lift": 6,
+     "color": "france"
+    },
+    {
+     "feature": "spain",
+     "style": "hatch",
+     "t": 0.1,
+     "lift": 6,
+     "color": "france"
+    },
+    {
+     "feature": "italy",
+     "style": "hatch",
+     "t": 0.1,
+     "lift": 6,
+     "color": "france"
+    },
+    {
+     "feature": "portugal",
+     "style": "hatch",
+     "t": 0.1,
+     "lift": 6,
+     "color": "france"
+    },
+    {
+     "feature": "belgium",
+     "style": "hatch",
+     "t": 0.1,
+     "lift": 6,
+     "color": "france"
+    },
+    {
+     "feature": "netherlands",
+     "style": "hatch",
+     "t": 0.1,
+     "lift": 6,
+     "color": "france"
+    },
+    {
+     "feature": "ireland",
+     "style": "hatch",
+     "t": 0.1,
+     "lift": 6,
+     "color": "france"
+    },
+    {
+     "feature": "austria",
+     "style": "hatch",
+     "t": 0.1,
+     "lift": 6,
+     "color": "france"
+    },
+    {
+     "feature": "switzerland",
+     "style": "hatch",
+     "t": 0.1,
+     "lift": 6,
+     "color": "france"
+    },
+    {
+     "feature": "poland",
+     "style": "hatch",
+     "t": 0.4,
+     "lift": 6,
+     "color": "poland"
+    },
+    {
+     "feature": "czechia",
+     "style": "hatch",
+     "t": 0.4,
+     "lift": 6,
+     "color": "poland"
+    },
+    {
+     "feature": "slovakia",
+     "style": "hatch",
+     "t": 0.4,
+     "lift": 6,
+     "color": "poland"
+    },
+    {
+     "feature": "hungary",
+     "style": "hatch",
+     "t": 0.4,
+     "lift": 6,
+     "color": "poland"
+    },
+    {
+     "feature": "romania",
+     "style": "hatch",
+     "t": 0.4,
+     "lift": 6,
+     "color": "poland"
+    },
+    {
+     "feature": "bulgaria",
+     "style": "hatch",
+     "t": 0.4,
+     "lift": 6,
+     "color": "poland"
+    },
+    {
+     "feature": "ukraine",
+     "style": "hatch",
+     "t": 0.4,
+     "lift": 6,
+     "color": "poland"
+    },
+    {
+     "feature": "belarus",
+     "style": "hatch",
+     "t": 0.4,
+     "lift": 6,
+     "color": "poland"
+    },
+    {
+     "feature": "moldova",
+     "style": "hatch",
+     "t": 0.4,
+     "lift": 6,
+     "color": "poland"
+    },
+    {
+     "feature": "norway",
+     "style": "hatch",
+     "t": 0.7,
+     "lift": 10,
+     "color": "iceland"
+    },
+    {
+     "feature": "sweden",
+     "style": "hatch",
+     "t": 0.7,
+     "lift": 10,
+     "color": "iceland"
+    },
+    {
+     "feature": "finland",
+     "style": "hatch",
+     "t": 0.7,
+     "lift": 10,
+     "color": "iceland"
+    },
+    {
+     "feature": "denmark",
+     "style": "hatch",
+     "t": 0.7,
+     "lift": 10,
+     "color": "iceland"
+    },
+    {
+     "feature": "iceland",
+     "style": "hatch",
+     "t": 0.7,
+     "lift": 10,
+     "color": "iceland"
+    },
+    {
+     "feature": "estonia",
+     "style": "hatch",
+     "t": 1.0,
+     "lift": 10,
+     "color": "lithuania"
+    },
+    {
+     "feature": "latvia",
+     "style": "hatch",
+     "t": 1.0,
+     "lift": 10,
+     "color": "lithuania"
+    },
+    {
+     "feature": "lithuania",
+     "style": "hatch",
+     "t": 1.0,
+     "lift": 10,
+     "color": "lithuania"
+    },
+    {
+     "feature": "slovenia",
+     "style": "hatch",
+     "t": 1.3,
+     "lift": 10,
+     "color": "serbia"
+    },
+    {
+     "feature": "croatia",
+     "style": "hatch",
+     "t": 1.3,
+     "lift": 10,
+     "color": "serbia"
+    },
+    {
+     "feature": "bosnia_and_herzegovina",
+     "style": "hatch",
+     "t": 1.3,
+     "lift": 10,
+     "color": "serbia"
+    },
+    {
+     "feature": "serbia",
+     "style": "hatch",
+     "t": 1.3,
+     "lift": 10,
+     "color": "serbia"
+    },
+    {
+     "feature": "montenegro",
+     "style": "hatch",
+     "t": 1.3,
+     "lift": 10,
+     "color": "serbia"
+    },
+    {
+     "feature": "kosovo",
+     "style": "hatch",
+     "t": 1.3,
+     "lift": 10,
+     "color": "serbia"
+    },
+    {
+     "feature": "north_macedonia",
+     "style": "hatch",
+     "t": 1.3,
+     "lift": 10,
+     "color": "serbia"
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at": [
+      2.5,
+      47
+     ],
+     "text": "WEST",
+     "size": 52,
+     "sfx": null,
+     "t": 0.2
+    },
+    {
+     "type": "Label",
+     "at": [
+      27,
+      49.5
+     ],
+     "text": "EAST",
+     "size": 52,
+     "sfx": null,
+     "t": 0.5
+    },
+    {
+     "type": "Label",
+     "at": [
+      15,
+      64
+     ],
+     "text": "NORDIC",
+     "size": 44,
+     "sfx": null,
+     "t": 0.8
+    },
+    {
+     "type": "Label",
+     "at": [
+      31,
+      57.5
+     ],
+     "text": "BALTIC",
+     "size": 38,
+     "sfx": null,
+     "t": 1.1
+    },
+    {
+     "type": "Label",
+     "at": [
+      20,
+      42
+     ],
+     "text": "BALKAN",
+     "size": 40,
+     "sfx": null,
+     "t": 1.4
+    },
+    {
+     "type": "HookTitle",
+     "accent": "West or East?",
+     "text": "Comment below",
+     "y_pct": 13,
+     "size": 76,
+     "at_word": "honest"
+    }
+   ]
+  }
+ ]
+}
