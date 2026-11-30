@@ -251,12 +251,24 @@ def feature_country(spec, db: FlagDB, legacy_keys=None):
     return None, None
 
 
+def custom_keys(sb, db: FlagDB):
+    """Sub-national / non-country palette keys (emirates, states, provinces): keys of
+    meta.colors.overrides with a hex value that are not in the flag DB."""
+    ov = (sb.get("meta", {}).get("colors", {}) or {}).get("overrides", {}) or {}
+    return {k for k, v in ov.items() if isinstance(v, str) and v.startswith("#") and not db.canonical(k)}
+
+
 def analyse(sb, db: FlagDB, legacy_keys=None):
     """-> (feature_country map, scene groups [ordered list of keys], conquests list, appearance order).
     legacy_keys: {legacy palette key -> locked root country} (v1 storyboards only)."""
     legacy_keys = legacy_keys or {}
+    extra = custom_keys(sb, db)
     fmap, parents = {}, {}
     for f in sb.get("geo", {}).get("features", []):
+        own = next((f.get(fld) for fld in ("color", "country", "id") if f.get(fld) in extra), None)
+        if own:
+            fmap[f["id"]] = own
+            continue
         c, parent = feature_country(f, db, legacy_keys)
         if c:
             fmap[f["id"]] = c
@@ -272,6 +284,8 @@ def analyse(sb, db: FlagDB, legacy_keys=None):
                 parents.pop(fid)
 
     def key_of(name):
+        if name in extra:
+            return name
         if name in fmap:
             return fmap[name]
         return legacy_keys[name] if name in legacy_keys else db.canonical(name)
@@ -408,6 +422,14 @@ def build_palette(sb, db: FlagDB | None = None):
             "glow": glow_of(fill), "stroke": e["colors"][3], "flag": e["colors"],
             **({"slot": res[k]["slot"]} if k in res else {}),
         }
+    names = {f["id"]: f.get("name") for f in sb.get("geo", {}).get("features", [])}
+    for k in custom_keys(sb, db):  # sub-national keys from meta.colors.overrides
+        if k in res and k not in pal["countries"]:
+            fill = res[k]["fill"]
+            pal["countries"][k] = {"name": names.get(k) or k.replace("_", " ").title(), "fill": fill,
+                                   "tint": rgba(fill, legacy_pal["defaults"]["tint_opacity"]), "border": "#FFFFFF",
+                                   "glow": glow_of(fill), "stroke": fill, "flag": [fill, "#FFFFFF", fill, fill],
+                                   "slot": res[k]["slot"], "custom": True}
     for k, e in db.entries.items():  # aliases resolve through the territory parent chain
         for a in e.get("aliases", []):
             if a not in pal["countries"] and a not in pal["territories"]:

@@ -1,0 +1,822 @@
+[
+ {
+  "word": "Dubai,",
+  "start": 0.0,
+  "end": 0.88
+ },
+ {
+  "word": "Abu",
+  "start": 0.96,
+  "end": 1.16
+ },
+ {
+  "word": "Dhabi,",
+  "start": 1.2,
+  "end": 1.92
+ },
+ {
+  "word": "the",
+  "start": 2.0,
+  "end": 2.08
+ },
+ {
+  "word": "UAE.",
+  "start": 2.16,
+  "end": 3.0
+ },
+ {
+  "word": "Most",
+  "start": 3.28,
+  "end": 3.52
+ },
+ {
+  "word": "people",
+  "start": 3.6,
+  "end": 3.76
+ },
+ {
+  "word": "think",
+  "start": 3.84,
+  "end": 4.0
+ },
+ {
+  "word": "they're",
+  "start": 4.04,
+  "end": 4.16
+ },
+ {
+  "word": "the",
+  "start": 4.24,
+  "end": 4.32
+ },
+ {
+  "word": "same",
+  "start": 4.44,
+  "end": 4.56
+ },
+ {
+  "word": "place.",
+  "start": 4.64,
+  "end": 5.28
+ },
+ {
+  "word": "They're",
+  "start": 5.52,
+  "end": 5.68
+ },
+ {
+  "word": "not.",
+  "start": 5.88,
+  "end": 6.32
+ },
+ {
+  "word": "The",
+  "start": 6.56,
+  "end": 6.64
+ },
+ {
+  "word": "UAE",
+  "start": 6.8,
+  "end": 7.28
+ },
+ {
+  "word": "is",
+  "start": 7.36,
+  "end": 7.44
+ },
+ {
+  "word": "the",
+  "start": 7.48,
+  "end": 7.52
+ },
+ {
+  "word": "country,",
+  "start": 7.6,
+  "end": 8.32
+ },
+ {
+  "word": "a",
+  "start": 8.4,
+  "end": 8.48
+ },
+ {
+  "word": "federation",
+  "start": 8.56,
+  "end": 9.12
+ },
+ {
+  "word": "of",
+  "start": 9.16,
+  "end": 9.2
+ },
+ {
+  "word": "seven",
+  "start": 9.36,
+  "end": 9.6
+ },
+ {
+  "word": "emirates,",
+  "start": 9.76,
+  "end": 10.48
+ },
+ {
+  "word": "each",
+  "start": 10.56,
+  "end": 10.72
+ },
+ {
+  "word": "with",
+  "start": 10.8,
+  "end": 10.88
+ },
+ {
+  "word": "its",
+  "start": 10.96,
+  "end": 11.04
+ },
+ {
+  "word": "own",
+  "start": 11.12,
+  "end": 11.2
+ },
+ {
+  "word": "ruler:",
+  "start": 11.28,
+  "end": 12.08
+ },
+ {
+  "word": "Abu",
+  "start": 12.16,
+  "end": 12.36
+ },
+ {
+  "word": "Dhabi,",
+  "start": 12.4,
+  "end": 13.12
+ },
+ {
+  "word": "Dubai,",
+  "start": 13.2,
+  "end": 14.08
+ },
+ {
+  "word": "Sharjah,",
+  "start": 14.16,
+  "end": 15.04
+ },
+ {
+  "word": "Ajman,",
+  "start": 15.12,
+  "end": 16.08
+ },
+ {
+  "word": "Umm",
+  "start": 16.16,
+  "end": 16.32
+ },
+ {
+  "word": "al-Quwain,",
+  "start": 16.4,
+  "end": 17.36
+ },
+ {
+  "word": "Ras",
+  "start": 17.44,
+  "end": 17.76
+ },
+ {
+  "word": "al-Khaimah,",
+  "start": 17.84,
+  "end": 18.72
+ },
+ {
+  "word": "and",
+  "start": 18.8,
+  "end": 18.88
+ },
+ {
+  "word": "Fujairah.",
+  "start": 18.96,
+  "end": 19.52
+ },
+ {
+  "word": "Abu",
+  "start": 20.08,
+  "end": 20.32
+ },
+ {
+  "word": "Dhabi",
+  "start": 20.4,
+  "end": 20.72
+ },
+ {
+  "word": "is",
+  "start": 20.8,
+  "end": 20.88
+ },
+ {
+  "word": "the",
+  "start": 20.92,
+  "end": 20.96
+ },
+ {
+  "word": "giant.",
+  "start": 21.04,
+  "end": 21.72
+ },
+ {
+  "word": "It",
+  "start": 21.92,
+  "end": 22.08
+ },
+ {
+  "word": "covers",
+  "start": 22.24,
+  "end": 22.4
+ },
+ {
+  "word": "over",
+  "start": 22.48,
+  "end": 22.8
+ },
+ {
+  "word": "eighty",
+  "start": 22.88,
+  "end": 23.04
+ },
+ {
+  "word": "percent",
+  "start": 23.12,
+  "end": 23.36
+ },
+ {
+  "word": "of",
+  "start": 23.4,
+  "end": 23.44
+ },
+ {
+  "word": "the",
+  "start": 23.52,
+  "end": 23.56
+ },
+ {
+  "word": "land,",
+  "start": 23.6,
+  "end": 24.32
+ },
+ {
+  "word": "holds",
+  "start": 24.48,
+  "end": 24.64
+ },
+ {
+  "word": "almost",
+  "start": 24.72,
+  "end": 25.12
+ },
+ {
+  "word": "all",
+  "start": 25.2,
+  "end": 25.28
+ },
+ {
+  "word": "the",
+  "start": 25.36,
+  "end": 25.44
+ },
+ {
+  "word": "oil,",
+  "start": 25.52,
+  "end": 26.16
+ },
+ {
+  "word": "and",
+  "start": 26.24,
+  "end": 26.32
+ },
+ {
+  "word": "its",
+  "start": 26.44,
+  "end": 26.56
+ },
+ {
+  "word": "city",
+  "start": 26.64,
+  "end": 26.88
+ },
+ {
+  "word": "is",
+  "start": 26.92,
+  "end": 26.96
+ },
+ {
+  "word": "the",
+  "start": 27.04,
+  "end": 27.12
+ },
+ {
+  "word": "nation's",
+  "start": 27.28,
+  "end": 27.52
+ },
+ {
+  "word": "capital.",
+  "start": 27.72,
+  "end": 28.56
+ },
+ {
+  "word": "Dubai",
+  "start": 28.64,
+  "end": 28.96
+ },
+ {
+  "word": "is",
+  "start": 29.08,
+  "end": 29.2
+ },
+ {
+  "word": "tiny",
+  "start": 29.28,
+  "end": 29.6
+ },
+ {
+  "word": "by",
+  "start": 29.68,
+  "end": 29.76
+ },
+ {
+  "word": "comparison,",
+  "start": 30.08,
+  "end": 30.72
+ },
+ {
+  "word": "about",
+  "start": 30.92,
+  "end": 31.12
+ },
+ {
+  "word": "five",
+  "start": 31.2,
+  "end": 31.28
+ },
+ {
+  "word": "percent",
+  "start": 31.36,
+  "end": 31.68
+ },
+ {
+  "word": "of",
+  "start": 31.72,
+  "end": 31.76
+ },
+ {
+  "word": "the",
+  "start": 31.8,
+  "end": 31.84
+ },
+ {
+  "word": "land.",
+  "start": 31.92,
+  "end": 32.72
+ },
+ {
+  "word": "But",
+  "start": 32.76,
+  "end": 32.8
+ },
+ {
+  "word": "around",
+  "start": 32.88,
+  "end": 33.28
+ },
+ {
+  "word": "four",
+  "start": 33.36,
+  "end": 33.44
+ },
+ {
+  "word": "million",
+  "start": 33.6,
+  "end": 33.92
+ },
+ {
+  "word": "people",
+  "start": 34.08,
+  "end": 34.24
+ },
+ {
+  "word": "live",
+  "start": 34.32,
+  "end": 34.4
+ },
+ {
+  "word": "there,",
+  "start": 34.48,
+  "end": 35.0
+ },
+ {
+  "word": "and",
+  "start": 35.04,
+  "end": 35.2
+ },
+ {
+  "word": "oil",
+  "start": 35.28,
+  "end": 35.52
+ },
+ {
+  "word": "is",
+  "start": 35.6,
+  "end": 35.68
+ },
+ {
+  "word": "less",
+  "start": 35.76,
+  "end": 35.84
+ },
+ {
+  "word": "than",
+  "start": 35.92,
+  "end": 36.16
+ },
+ {
+  "word": "one",
+  "start": 36.24,
+  "end": 36.32
+ },
+ {
+  "word": "percent",
+  "start": 36.4,
+  "end": 36.72
+ },
+ {
+  "word": "of",
+  "start": 36.76,
+  "end": 36.8
+ },
+ {
+  "word": "its",
+  "start": 36.88,
+  "end": 36.96
+ },
+ {
+  "word": "economy.",
+  "start": 37.0,
+  "end": 38.0
+ },
+ {
+  "word": "The",
+  "start": 38.08,
+  "end": 38.16
+ },
+ {
+  "word": "confusing",
+  "start": 38.32,
+  "end": 38.72
+ },
+ {
+  "word": "part?",
+  "start": 38.88,
+  "end": 39.52
+ },
+ {
+  "word": "Dubai",
+  "start": 39.6,
+  "end": 40.0
+ },
+ {
+  "word": "and",
+  "start": 40.04,
+  "end": 40.08
+ },
+ {
+  "word": "Abu",
+  "start": 40.16,
+  "end": 40.36
+ },
+ {
+  "word": "Dhabi",
+  "start": 40.4,
+  "end": 40.8
+ },
+ {
+  "word": "are",
+  "start": 40.92,
+  "end": 41.04
+ },
+ {
+  "word": "both",
+  "start": 41.16,
+  "end": 41.28
+ },
+ {
+  "word": "cities",
+  "start": 41.36,
+  "end": 41.68
+ },
+ {
+  "word": "inside",
+  "start": 41.76,
+  "end": 42.16
+ },
+ {
+  "word": "emirates",
+  "start": 42.24,
+  "end": 42.64
+ },
+ {
+  "word": "with",
+  "start": 42.68,
+  "end": 42.72
+ },
+ {
+  "word": "the",
+  "start": 42.8,
+  "end": 42.88
+ },
+ {
+  "word": "same",
+  "start": 42.96,
+  "end": 43.2
+ },
+ {
+  "word": "name,",
+  "start": 43.36,
+  "end": 43.92
+ },
+ {
+  "word": "like",
+  "start": 44.0,
+  "end": 44.16
+ },
+ {
+  "word": "New",
+  "start": 44.24,
+  "end": 44.32
+ },
+ {
+  "word": "York",
+  "start": 44.4,
+  "end": 44.56
+ },
+ {
+  "word": "City",
+  "start": 44.64,
+  "end": 45.04
+ },
+ {
+  "word": "inside",
+  "start": 45.24,
+  "end": 45.44
+ },
+ {
+  "word": "New",
+  "start": 45.52,
+  "end": 45.6
+ },
+ {
+  "word": "York",
+  "start": 45.68,
+  "end": 45.76
+ },
+ {
+  "word": "State.",
+  "start": 45.84,
+  "end": 46.72
+ },
+ {
+  "word": "And",
+  "start": 46.8,
+  "end": 46.88
+ },
+ {
+  "word": "the",
+  "start": 46.92,
+  "end": 46.96
+ },
+ {
+  "word": "borders",
+  "start": 47.12,
+  "end": 47.52
+ },
+ {
+  "word": "are",
+  "start": 47.6,
+  "end": 47.76
+ },
+ {
+  "word": "a",
+  "start": 47.8,
+  "end": 47.84
+ },
+ {
+  "word": "mess.",
+  "start": 48.0,
+  "end": 48.88
+ },
+ {
+  "word": "Dubai",
+  "start": 48.96,
+  "end": 49.36
+ },
+ {
+  "word": "owns",
+  "start": 49.48,
+  "end": 49.6
+ },
+ {
+  "word": "Hatta,",
+  "start": 49.64,
+  "end": 50.32
+ },
+ {
+  "word": "a",
+  "start": 50.4,
+  "end": 50.48
+ },
+ {
+  "word": "mountain",
+  "start": 50.6,
+  "end": 50.8
+ },
+ {
+  "word": "town",
+  "start": 50.88,
+  "end": 51.12
+ },
+ {
+  "word": "cut",
+  "start": 51.2,
+  "end": 51.36
+ },
+ {
+  "word": "off",
+  "start": 51.44,
+  "end": 51.52
+ },
+ {
+  "word": "from",
+  "start": 51.6,
+  "end": 51.68
+ },
+ {
+  "word": "the",
+  "start": 51.72,
+  "end": 51.76
+ },
+ {
+  "word": "rest,",
+  "start": 51.84,
+  "end": 52.56
+ },
+ {
+  "word": "while",
+  "start": 52.64,
+  "end": 52.8
+ },
+ {
+  "word": "Sharjah",
+  "start": 52.88,
+  "end": 53.36
+ },
+ {
+  "word": "and",
+  "start": 53.44,
+  "end": 53.52
+ },
+ {
+  "word": "Ajman",
+  "start": 53.6,
+  "end": 54.08
+ },
+ {
+  "word": "are",
+  "start": 54.16,
+  "end": 54.24
+ },
+ {
+  "word": "scattered",
+  "start": 54.32,
+  "end": 54.64
+ },
+ {
+  "word": "in",
+  "start": 54.68,
+  "end": 54.72
+ },
+ {
+  "word": "pieces.",
+  "start": 54.8,
+  "end": 55.84
+ },
+ {
+  "word": "So",
+  "start": 55.92,
+  "end": 56.0
+ },
+ {
+  "word": "the",
+  "start": 56.04,
+  "end": 56.08
+ },
+ {
+  "word": "UAE",
+  "start": 56.24,
+  "end": 56.72
+ },
+ {
+  "word": "is",
+  "start": 56.76,
+  "end": 56.8
+ },
+ {
+  "word": "the",
+  "start": 56.88,
+  "end": 56.96
+ },
+ {
+  "word": "country,",
+  "start": 57.04,
+  "end": 57.84
+ },
+ {
+  "word": "Abu",
+  "start": 57.92,
+  "end": 58.08
+ },
+ {
+  "word": "Dhabi",
+  "start": 58.16,
+  "end": 58.4
+ },
+ {
+  "word": "runs",
+  "start": 58.48,
+  "end": 58.72
+ },
+ {
+  "word": "it,",
+  "start": 58.8,
+  "end": 59.2
+ },
+ {
+  "word": "and",
+  "start": 59.28,
+  "end": 59.36
+ },
+ {
+  "word": "Dubai",
+  "start": 59.44,
+  "end": 59.84
+ },
+ {
+  "word": "is",
+  "start": 59.92,
+  "end": 60.0
+ },
+ {
+  "word": "the",
+  "start": 60.04,
+  "end": 60.08
+ },
+ {
+  "word": "one",
+  "start": 60.16,
+  "end": 60.32
+ },
+ {
+  "word": "everyone's",
+  "start": 60.48,
+  "end": 60.96
+ },
+ {
+  "word": "heard",
+  "start": 61.04,
+  "end": 61.2
+ },
+ {
+  "word": "of.",
+  "start": 61.32,
+  "end": 61.92
+ },
+ {
+  "word": "Seven",
+  "start": 62.0,
+  "end": 62.24
+ },
+ {
+  "word": "emirates,",
+  "start": 62.32,
+  "end": 63.04
+ },
+ {
+  "word": "one",
+  "start": 63.12,
+  "end": 63.28
+ },
+ {
+  "word": "flag.",
+  "start": 63.36,
+  "end": 64.08
+ }
+]

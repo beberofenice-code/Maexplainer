@@ -56,7 +56,8 @@ primaries collide (CIEDE2000 ΔE < 18 or hue within 15°), the later one falls b
 then accent, then a hue-shifted primary — one stable color per country for the whole video.
 Enclaves (`"parent"`) and NE dependencies inherit their sovereign; conquest pairs are guaranteed distinct.
 Steer with `meta.colors.priority` (who keeps their primary) and `meta.colors.overrides`
-(`{"japan": "secondary"}` or a hex). Historical regions on modern geometry: inline rough polygon +
+(`{"japan": "secondary"}` or a hex). Sub-national regions (emirates, states, provinces) are not in the flag DB: give each
+`meta.colors.overrides` a hex keyed by its feature id and it becomes its own palette key. Historical regions on modern geometry: inline rough polygon +
 `"country": "england"` + `"clip_to": ["FRA"]` (clipped to real coastlines). Storyboards without
 `story_style` keep the legacy locked palette (`references/country-colors.json`) unchanged.
 Check any group quickly: `python3 $SK/scripts/color_resolver.py --pair spain france portugal`.

@@ -212,5 +212,19 @@ class TestStoryboardPalette(unittest.TestCase):
         self.assertEqual(pal["territories"]["english_france_1429"]["parent"], "england")
 
 
+class TestSubnationalKeys(unittest.TestCase):
+    def test_override_keys_reach_palette(self):
+        sb = {"schema_version": 2, "meta": {"story_style": "modern-geography",
+              "colors": {"overrides": {"dubai": "#F5B70A", "abu_dhabi": "#E5484D"}}},
+              "geo": {"features": [{"id": "dubai", "name": "Dubai", "source": "osm", "osm": "R1"},
+                                   {"id": "abu_dhabi", "source": "osm", "osm": "R2"}]},
+              "scenes": [{"id": "a", "layers": [{"feature": "dubai"}, {"feature": "abu_dhabi"}]}]}
+        pal = cr.build_palette(sb)
+        self.assertEqual(pal["countries"]["dubai"]["fill"], "#F5B70A")
+        self.assertEqual(pal["countries"]["dubai"]["name"], "Dubai")
+        self.assertEqual(pal["countries"]["abu_dhabi"]["name"], "Abu Dhabi")
+        self.assertIn("dubai", pal["resolution"]["scenes"][0]["keys"])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

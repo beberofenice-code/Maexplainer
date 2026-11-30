@@ -1,0 +1,1233 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "uae-dubai-abu-dhabi",
+  "title": "The Difference Between UAE, Dubai & Abu Dhabi 🇦🇪 What Are the Emirates 🤯",
+  "story_style": "modern-geography",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 13,
+  "voice": {
+   "provider": "auto",
+   "continuous": true,
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%"
+  },
+  "colors": {
+   "overrides": {
+    "abu_dhabi": "#E5484D",
+    "dubai": "#F5B70A",
+    "sharjah": "#2FB25B",
+    "ajman": "#9B6BE8",
+    "umm_al_quwain": "#22C3D8",
+    "ras_al_khaimah": "#F07A2B",
+    "fujairah": "#3E7BE0"
+   }
+  },
+  "music": {
+   "enabled": false
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 76
+  }
+ },
+ "geo": {
+  "context": [
+   "ARE",
+   "OMN",
+   "SAU",
+   "QAT",
+   "IRN",
+   "BHR",
+   "KWT",
+   "IRQ",
+   "YEM",
+   "JOR"
+  ],
+  "context_simplify_deg": 0.003,
+  "features": [
+   {
+    "id": "uae",
+    "source": "natural_earth",
+    "adm0_a3": "ARE"
+   },
+   {
+    "id": "oman",
+    "source": "natural_earth",
+    "adm0_a3": "OMN"
+   },
+   {
+    "id": "saudi_arabia",
+    "source": "natural_earth",
+    "adm0_a3": "SAU"
+   },
+   {
+    "id": "abu_dhabi",
+    "name": "Abu Dhabi",
+    "source": "osm",
+    "osm": "R3766481",
+    "nominatim": "Abu Dhabi Emirate, United Arab Emirates",
+    "clip_to": [
+     "ARE"
+    ]
+   },
+   {
+    "id": "dubai",
+    "name": "Dubai",
+    "source": "osm",
+    "osm": "R3766483",
+    "nominatim": "Dubai Emirate, United Arab Emirates",
+    "clip_to": [
+     "ARE"
+    ]
+   },
+   {
+    "id": "sharjah",
+    "name": "Sharjah",
+    "source": "osm",
+    "osm": "R3766486",
+    "nominatim": "Sharjah Emirate, United Arab Emirates",
+    "clip_to": [
+     "ARE"
+    ]
+   },
+   {
+    "id": "ajman",
+    "name": "Ajman",
+    "source": "osm",
+    "osm": "R3766482",
+    "nominatim": "Ajman Emirate, United Arab Emirates",
+    "clip_to": [
+     "ARE"
+    ]
+   },
+   {
+    "id": "umm_al_quwain",
+    "name": "Umm al-Quwain",
+    "source": "osm",
+    "osm": "R3766487",
+    "nominatim": "Umm al-Quwain Emirate, United Arab Emirates",
+    "clip_to": [
+     "ARE"
+    ]
+   },
+   {
+    "id": "ras_al_khaimah",
+    "name": "Ras al-Khaimah",
+    "source": "osm",
+    "osm": "R3766485",
+    "nominatim": "Ras al-Khaimah Emirate, United Arab Emirates",
+    "clip_to": [
+     "ARE"
+    ]
+   },
+   {
+    "id": "fujairah",
+    "name": "Fujairah",
+    "source": "osm",
+    "osm": "R3766484",
+    "nominatim": "Fujairah Emirate, United Arab Emirates",
+    "clip_to": [
+     "ARE"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "narration": "Dubai, Abu Dhabi, the UAE. Most people think they're the same place. They're not.",
+   "min_duration_s": 5.0,
+   "tail_s": 0.3,
+   "transition_sfx": null,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      52.5,
+      24.0
+     ],
+     "zoom": 4.6,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 1.6,
+     "center": [
+      54.4,
+      24.4
+     ],
+     "zoom": 6.75,
+     "pitch": 20,
+     "bearing": -4,
+     "easing": "easeOutQuart"
+    },
+    {
+     "t": 8,
+     "center": [
+      54.5,
+      24.45
+     ],
+     "zoom": 6.9,
+     "pitch": 24,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "uae",
+     "style": "tint",
+     "at_word": "UAE"
+    },
+    {
+     "feature": "uae",
+     "style": "highlight",
+     "at_word": "UAE",
+     "until_word": "Most",
+     "width": 4
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.2,
+     "accent": "UAE vs Dubai",
+     "text": "vs Abu Dhabi?",
+     "y_pct": 14,
+     "until_word": "not"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Dubai",
+     "at": [
+      55.27,
+      25.2
+     ],
+     "label": "Dubai",
+     "label_size": 42,
+     "size": 0.8
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Abu",
+     "at": [
+      54.37,
+      24.47
+     ],
+     "label": "Abu Dhabi",
+     "label_size": 42,
+     "size": 0.8
+    },
+    {
+     "type": "QuestionMarks",
+     "at_word": "same",
+     "at": [
+      54.4,
+      24.0
+     ],
+     "count": 3,
+     "radius": 170,
+     "until_word": "not",
+     "sfx": "pop_marimba"
+    },
+    {
+     "type": "Label",
+     "at_word": "not",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "NOT the same!",
+     "size": 78,
+     "text_color": "#FFE600"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "t": 0.0,
+     "gain_db": -2
+    }
+   ]
+  },
+  {
+   "id": "seven",
+   "mode": "dark_cutaway",
+   "narration": "The UAE is the country, a federation of seven emirates, each with its own ruler: Abu Dhabi, Dubai, Sharjah, Ajman, Umm al-Quwain, Ras al-Khaimah, and Fujairah.",
+   "min_duration_s": 10,
+   "tail_s": 0.4,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      54.2,
+      24.2
+     ],
+     "zoom": 7.15,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Dubai",
+     "occurrence": 1,
+     "center": [
+      54.6,
+      24.6
+     ],
+     "zoom": 7.1,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "Sharjah",
+     "center": [
+      55.85,
+      25.28
+     ],
+     "zoom": 8.55,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 16,
+     "center": [
+      55.85,
+      25.3
+     ],
+     "zoom": 8.65,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "uae",
+     "style": "hatch",
+     "t": 0,
+     "lift": 10,
+     "until_word": "federation"
+    },
+    {
+     "feature": "uae",
+     "style": "silhouette",
+     "at_word": "federation"
+    },
+    {
+     "feature": "abu_dhabi",
+     "style": "hatch",
+     "at_word": "Abu",
+     "lift": 10
+    },
+    {
+     "feature": "dubai",
+     "style": "hatch",
+     "at_word": "Dubai",
+     "lift": 10
+    },
+    {
+     "feature": "sharjah",
+     "style": "hatch",
+     "at_word": "Sharjah",
+     "lift": 10
+    },
+    {
+     "feature": "ajman",
+     "style": "hatch",
+     "at_word": "Ajman",
+     "lift": 10
+    },
+    {
+     "feature": "umm_al_quwain",
+     "style": "hatch",
+     "at_word": "Umm",
+     "lift": 10
+    },
+    {
+     "feature": "ras_al_khaimah",
+     "style": "hatch",
+     "at_word": "Ras",
+     "lift": 10
+    },
+    {
+     "feature": "fujairah",
+     "style": "hatch",
+     "at_word": "Fujairah",
+     "lift": 10
+    }
+   ],
+   "elements": [
+    {
+     "type": "StatBadge",
+     "at_word": "country",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "1 country",
+     "label": "United Arab Emirates",
+     "size": 66,
+     "until_word": "seven",
+     "sfx": null
+    },
+    {
+     "type": "Counter",
+     "at_word": "seven",
+     "label": "emirates",
+     "y_pct": 12,
+     "size": 150,
+     "steps": [
+      {
+       "at_word": "seven",
+       "value": 0
+      },
+      {
+       "at_word": "Abu",
+       "value": 1
+      },
+      {
+       "at_word": "Dubai",
+       "value": 2
+      },
+      {
+       "at_word": "Sharjah",
+       "value": 3
+      },
+      {
+       "at_word": "Ajman",
+       "value": 4
+      },
+      {
+       "at_word": "Umm",
+       "value": 5
+      },
+      {
+       "at_word": "Ras",
+       "value": 6
+      },
+      {
+       "at_word": "Fujairah",
+       "value": 7
+      }
+     ],
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Abu",
+     "at": [
+      53.6,
+      23.4
+     ],
+     "text": "Abu Dhabi",
+     "size": 54,
+     "until_word": "Sharjah",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Dubai",
+     "at": [
+      55.2,
+      24.9
+     ],
+     "text": "Dubai",
+     "size": 40,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Sharjah",
+     "at": [
+      55.78,
+      25.12
+     ],
+     "text": "Sharjah",
+     "size": 40,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Ajman",
+     "at": [
+      55.22,
+      25.5
+     ],
+     "text": "Ajman",
+     "size": 38,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Umm",
+     "at": [
+      55.42,
+      25.7
+     ],
+     "text": "Umm al-Quwain",
+     "size": 36,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Ras",
+     "at": [
+      56.02,
+      25.98
+     ],
+     "text": "Ras al-Khaimah",
+     "size": 36,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Fujairah",
+     "at": [
+      56.5,
+      25.32
+     ],
+     "text": "Fujairah",
+     "size": 38,
+     "sfx": null
+    }
+   ]
+  },
+  {
+   "id": "abu_dhabi",
+   "mode": "dark_cutaway",
+   "narration": "Abu Dhabi is the giant. It covers over eighty percent of the land, holds almost all the oil, and its city is the nation's capital.",
+   "mode_at": [
+    {
+     "at_word": "city",
+     "mode": "satellite"
+    }
+   ],
+   "min_duration_s": 8.5,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      54.2,
+      23.95
+     ],
+     "zoom": 7.2,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "oil",
+     "center": [
+      54.2,
+      23.9
+     ],
+     "zoom": 7.3,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    },
+    {
+     "at_word": "city",
+     "center": [
+      54.37,
+      24.47
+     ],
+     "zoom": 10.6,
+     "pitch": 26,
+     "bearing": -6,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 14,
+     "center": [
+      54.38,
+      24.47
+     ],
+     "zoom": 10.9,
+     "pitch": 28,
+     "bearing": -3,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "dubai",
+     "style": "hatch",
+     "t": 0,
+     "lift": 4,
+     "until_word": "city"
+    },
+    {
+     "feature": "sharjah",
+     "style": "hatch",
+     "t": 0,
+     "lift": 4,
+     "until_word": "city"
+    },
+    {
+     "feature": "ajman",
+     "style": "hatch",
+     "t": 0,
+     "lift": 4,
+     "until_word": "city"
+    },
+    {
+     "feature": "umm_al_quwain",
+     "style": "hatch",
+     "t": 0,
+     "lift": 4,
+     "until_word": "city"
+    },
+    {
+     "feature": "ras_al_khaimah",
+     "style": "hatch",
+     "t": 0,
+     "lift": 4,
+     "until_word": "city"
+    },
+    {
+     "feature": "fujairah",
+     "style": "hatch",
+     "t": 0,
+     "lift": 4,
+     "until_word": "city"
+    },
+    {
+     "feature": "abu_dhabi",
+     "style": "hatch",
+     "t": 0,
+     "lift": 6,
+     "until_word": "giant"
+    },
+    {
+     "feature": "abu_dhabi",
+     "style": "hatch",
+     "at_word": "giant",
+     "lift": 22,
+     "until_word": "city"
+    },
+    {
+     "feature": "abu_dhabi",
+     "style": "tint",
+     "at_word": "city"
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "at_word": "giant",
+     "accent": "Abu Dhabi",
+     "text": "the giant",
+     "y_pct": 14,
+     "until_word": "covers"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "eighty",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "80%+",
+     "label": "of the UAE's land",
+     "color": "abu_dhabi",
+     "size": 70,
+     "until_word": "oil",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "oil",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "~96% of the oil",
+     "label": "UAE oil reserves",
+     "color": "abu_dhabi",
+     "size": 62,
+     "until_word": "city",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "capital",
+     "at": [
+      54.37,
+      24.47
+     ],
+     "label": "Abu Dhabi · Capital",
+     "label_size": 44,
+     "size": 0.85
+    }
+   ]
+  },
+  {
+   "id": "dubai",
+   "mode": "satellite",
+   "narration": "Dubai is tiny by comparison, about five percent of the land. But around four million people live there, and oil is less than one percent of its economy.",
+   "min_duration_s": 9,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      54.5,
+      24.5
+     ],
+     "zoom": 7.4,
+     "pitch": 16,
+     "bearing": 0
+    },
+    {
+     "at_word": "tiny",
+     "center": [
+      55.35,
+      24.95
+     ],
+     "zoom": 8.6,
+     "pitch": 18,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "million",
+     "center": [
+      55.27,
+      25.18
+     ],
+     "zoom": 11.1,
+     "pitch": 30,
+     "bearing": -8,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 14,
+     "center": [
+      55.27,
+      25.19
+     ],
+     "zoom": 11.4,
+     "pitch": 30,
+     "bearing": -4,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "abu_dhabi",
+     "style": "tint",
+     "t": 0,
+     "until_word": "tiny"
+    },
+    {
+     "feature": "dubai",
+     "style": "highlight",
+     "at_word": "Dubai",
+     "until_word": "million",
+     "width": 4
+    },
+    {
+     "feature": "dubai",
+     "style": "outline",
+     "at_word": "million",
+     "width": 4
+    }
+   ],
+   "elements": [
+    {
+     "type": "StatBadge",
+     "at_word": "five",
+     "at_pct": [
+      50,
+      15
+     ],
+     "value": 5,
+     "prefix": "≈ ",
+     "suffix": "%",
+     "label": "of the UAE's land",
+     "color": "dubai",
+     "size": 70,
+     "until_word": "million",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "million",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "~4 million",
+     "label": "people in Dubai",
+     "color": "dubai",
+     "size": 66,
+     "until_word": "oil",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "million",
+     "offset": 0.3,
+     "at": [
+      55.274,
+      25.197
+     ],
+     "label": "Burj Khalifa",
+     "label_size": 40,
+     "size": 0.75,
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "oil",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "< 1%",
+     "label": "of Dubai's economy is oil",
+     "color": "dubai",
+     "size": 72,
+     "sfx": null
+    }
+   ]
+  },
+  {
+   "id": "city_vs_emirate",
+   "mode": "satellite",
+   "narration": "The confusing part? Dubai and Abu Dhabi are both cities inside emirates with the same name, like New York City inside New York State.",
+   "min_duration_s": 8,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      55.27,
+      25.19
+     ],
+     "zoom": 11.2,
+     "pitch": 28,
+     "bearing": -4
+    },
+    {
+     "at_word": "cities",
+     "center": [
+      55.27,
+      25.15
+     ],
+     "zoom": 10.4,
+     "pitch": 20,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "emirates",
+     "center": [
+      55.35,
+      24.95
+     ],
+     "zoom": 8.75,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 14,
+     "center": [
+      55.35,
+      24.95
+     ],
+     "zoom": 8.6,
+     "pitch": 12,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "dubai",
+     "style": "tint",
+     "at_word": "emirates"
+    },
+    {
+     "feature": "dubai",
+     "style": "highlight",
+     "at_word": "emirates",
+     "until_word": "like",
+     "width": 5
+    }
+   ],
+   "elements": [
+    {
+     "type": "QuestionMarks",
+     "at_word": "confusing",
+     "at": [
+      55.27,
+      25.15
+     ],
+     "count": 3,
+     "radius": 150,
+     "until_word": "cities",
+     "sfx": "pop_marimba"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "cities",
+     "at": [
+      55.274,
+      25.197
+     ],
+     "label": "Dubai city",
+     "label_size": 42,
+     "size": 0.8
+    },
+    {
+     "type": "Label",
+     "at_word": "emirates",
+     "at": [
+      55.55,
+      24.85
+     ],
+     "text": "Dubai emirate",
+     "size": 48,
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "like",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "NYC ⊂ New York State",
+     "label": "same idea",
+     "size": 58,
+     "sfx": null
+    }
+   ]
+  },
+  {
+   "id": "exclaves",
+   "mode": "dark_cutaway",
+   "narration": "And the borders are a mess. Dubai owns Hatta, a mountain town cut off from the rest, while Sharjah and Ajman are scattered in pieces.",
+   "min_duration_s": 8.5,
+   "tail_s": 0.4,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      55.85,
+      25.28
+     ],
+     "zoom": 8.55,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Hatta",
+     "center": [
+      55.85,
+      25.0
+     ],
+     "zoom": 8.8,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "Sharjah",
+     "center": [
+      56.02,
+      25.15
+     ],
+     "zoom": 8.6,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 14,
+     "center": [
+      56.02,
+      25.15
+     ],
+     "zoom": 8.5,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "abu_dhabi",
+     "style": "silhouette",
+     "t": 0
+    },
+    {
+     "feature": "dubai",
+     "style": "silhouette",
+     "t": 0
+    },
+    {
+     "feature": "sharjah",
+     "style": "silhouette",
+     "t": 0
+    },
+    {
+     "feature": "ajman",
+     "style": "silhouette",
+     "t": 0
+    },
+    {
+     "feature": "umm_al_quwain",
+     "style": "silhouette",
+     "t": 0
+    },
+    {
+     "feature": "ras_al_khaimah",
+     "style": "silhouette",
+     "t": 0
+    },
+    {
+     "feature": "fujairah",
+     "style": "silhouette",
+     "t": 0
+    },
+    {
+     "feature": "dubai",
+     "style": "hatch",
+     "at_word": "Dubai",
+     "lift": 14
+    },
+    {
+     "feature": "sharjah",
+     "style": "hatch",
+     "at_word": "Sharjah",
+     "lift": 14
+    },
+    {
+     "feature": "ajman",
+     "style": "hatch",
+     "at_word": "Ajman",
+     "lift": 14
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at_word": "mess",
+     "at_pct": [
+      50,
+      13
+     ],
+     "text": "A border mess",
+     "size": 70,
+     "text_color": "#FFE600",
+     "until_word": "Dubai",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Hatta",
+     "at": [
+      56.12,
+      24.8
+     ],
+     "label": "Hatta (Dubai)",
+     "label_size": 40,
+     "size": 0.8
+    },
+    {
+     "type": "CalloutArrow",
+     "at_word": "cut",
+     "from_pct": [
+      22,
+      60
+     ],
+     "to": [
+      56.05,
+      24.83
+     ],
+     "curve": -0.3,
+     "label": "cut off!",
+     "until_word": "Sharjah"
+    },
+    {
+     "type": "Label",
+     "at_word": "Sharjah",
+     "at_pct": [
+      50,
+      13
+     ],
+     "text": "Sharjah + Ajman",
+     "size": 64,
+     "text_color": "#FFE600",
+     "sfx": null
+    },
+    {
+     "type": "QuestionMarks",
+     "at_word": "pieces",
+     "at": [
+      56.1,
+      25.2
+     ],
+     "count": 3,
+     "radius": 200
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "mode": "satellite",
+   "narration": "So the UAE is the country, Abu Dhabi runs it, and Dubai is the one everyone's heard of. Seven emirates, one flag.",
+   "min_duration_s": 7.5,
+   "tail_s": 1.2,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      55.0,
+      24.8
+     ],
+     "zoom": 7.6,
+     "pitch": 14,
+     "bearing": 0
+    },
+    {
+     "at_word": "country",
+     "center": [
+      54.3,
+      24.35
+     ],
+     "zoom": 6.85,
+     "pitch": 20,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 14,
+     "center": [
+      54.3,
+      24.35
+     ],
+     "zoom": 6.7,
+     "pitch": 22,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "uae",
+     "style": "tint",
+     "at_word": "UAE",
+     "until_word": "Seven"
+    },
+    {
+     "feature": "abu_dhabi",
+     "style": "highlight",
+     "at_word": "Abu",
+     "until_word": "Dubai",
+     "width": 4
+    },
+    {
+     "feature": "dubai",
+     "style": "highlight",
+     "at_word": "Dubai",
+     "until_word": "Seven",
+     "width": 4
+    },
+    {
+     "feature": "abu_dhabi",
+     "style": "tint",
+     "at_word": "Seven"
+    },
+    {
+     "feature": "dubai",
+     "style": "tint",
+     "at_word": "Seven"
+    },
+    {
+     "feature": "sharjah",
+     "style": "tint",
+     "at_word": "Seven"
+    },
+    {
+     "feature": "ajman",
+     "style": "tint",
+     "at_word": "Seven"
+    },
+    {
+     "feature": "umm_al_quwain",
+     "style": "tint",
+     "at_word": "Seven"
+    },
+    {
+     "feature": "ras_al_khaimah",
+     "style": "tint",
+     "at_word": "Seven"
+    },
+    {
+     "feature": "fujairah",
+     "style": "tint",
+     "at_word": "Seven"
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at_word": "country",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "UAE = the country",
+     "size": 64,
+     "until_word": "Abu",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Abu",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "Abu Dhabi = the capital",
+     "size": 60,
+     "until_word": "Dubai",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Dubai",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "Dubai = the famous one",
+     "size": 60,
+     "until_word": "Seven",
+     "sfx": null
+    },
+    {
+     "type": "HookTitle",
+     "at_word": "Seven",
+     "accent": "7 Emirates",
+     "text": "1 Flag",
+     "y_pct": 14
+    }
+   ]
+  }
+ ]
+}
