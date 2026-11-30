@@ -1,0 +1,1099 @@
+{
+ "fps": 30,
+ "total_s": 76.046,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 9.86,
+   "vo_start": 0.3,
+   "vo_end": 9.5
+  },
+  {
+   "id": "two_continents",
+   "start": 9.86,
+   "end": 19.06,
+   "vo_start": 9.98,
+   "vo_end": 18.62
+  },
+  {
+   "id": "central",
+   "start": 19.06,
+   "end": 30.18,
+   "vo_start": 19.18,
+   "vo_end": 29.82
+  },
+  {
+   "id": "caribbean",
+   "start": 30.18,
+   "end": 39.78,
+   "vo_start": 30.3,
+   "vo_end": 39.62
+  },
+  {
+   "id": "latin",
+   "start": 39.78,
+   "end": 51.62,
+   "vo_start": 39.9,
+   "vo_end": 51.26
+  },
+  {
+   "id": "exceptions",
+   "start": 51.62,
+   "end": 61.86,
+   "vo_start": 51.74,
+   "vo_end": 61.5
+  },
+  {
+   "id": "finale",
+   "start": 61.86,
+   "end": 76.046,
+   "vo_start": 61.98,
+   "vo_end": 75.42
+  }
+ ],
+ "words": [
+  {
+   "word": "North,",
+   "start": 0.3,
+   "end": 0.7,
+   "scene": "hook"
+  },
+  {
+   "word": "Central,",
+   "start": 0.94,
+   "end": 1.74,
+   "scene": "hook"
+  },
+  {
+   "word": "South",
+   "start": 1.9,
+   "end": 2.14,
+   "scene": "hook"
+  },
+  {
+   "word": "America,",
+   "start": 2.38,
+   "end": 2.86,
+   "scene": "hook"
+  },
+  {
+   "word": "Latin",
+   "start": 3.02,
+   "end": 3.26,
+   "scene": "hook"
+  },
+  {
+   "word": "America,",
+   "start": 3.5,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 4.02,
+   "end": 4.06,
+   "scene": "hook"
+  },
+  {
+   "word": "Caribbean.",
+   "start": 4.14,
+   "end": 5.02,
+   "scene": "hook"
+  },
+  {
+   "word": "Five",
+   "start": 5.34,
+   "end": 5.66,
+   "scene": "hook"
+  },
+  {
+   "word": "names",
+   "start": 5.74,
+   "end": 6.06,
+   "scene": "hook"
+  },
+  {
+   "word": "for",
+   "start": 6.14,
+   "end": 6.22,
+   "scene": "hook"
+  },
+  {
+   "word": "one",
+   "start": 6.38,
+   "end": 6.54,
+   "scene": "hook"
+  },
+  {
+   "word": "side",
+   "start": 6.62,
+   "end": 6.78,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 6.82,
+   "end": 6.86,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 6.9,
+   "end": 6.94,
+   "scene": "hook"
+  },
+  {
+   "word": "planet,",
+   "start": 7.02,
+   "end": 7.58,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 7.66,
+   "end": 7.74,
+   "scene": "hook"
+  },
+  {
+   "word": "almost",
+   "start": 7.94,
+   "end": 8.14,
+   "scene": "hook"
+  },
+  {
+   "word": "everyone",
+   "start": 8.3,
+   "end": 8.7,
+   "scene": "hook"
+  },
+  {
+   "word": "mixes",
+   "start": 8.78,
+   "end": 9.02,
+   "scene": "hook"
+  },
+  {
+   "word": "them",
+   "start": 9.1,
+   "end": 9.18,
+   "scene": "hook"
+  },
+  {
+   "word": "up.",
+   "start": 9.26,
+   "end": 9.5,
+   "scene": "hook"
+  },
+  {
+   "word": "Geography",
+   "start": 9.98,
+   "end": 10.54,
+   "scene": "two_continents"
+  },
+  {
+   "word": "first:",
+   "start": 10.62,
+   "end": 11.42,
+   "scene": "two_continents"
+  },
+  {
+   "word": "there",
+   "start": 11.5,
+   "end": 11.58,
+   "scene": "two_continents"
+  },
+  {
+   "word": "are",
+   "start": 11.7,
+   "end": 11.82,
+   "scene": "two_continents"
+  },
+  {
+   "word": "only",
+   "start": 11.9,
+   "end": 12.14,
+   "scene": "two_continents"
+  },
+  {
+   "word": "two",
+   "start": 12.3,
+   "end": 12.46,
+   "scene": "two_continents"
+  },
+  {
+   "word": "continents.",
+   "start": 12.54,
+   "end": 13.46,
+   "scene": "two_continents"
+  },
+  {
+   "word": "North",
+   "start": 13.74,
+   "end": 13.98,
+   "scene": "two_continents"
+  },
+  {
+   "word": "America",
+   "start": 14.06,
+   "end": 14.46,
+   "scene": "two_continents"
+  },
+  {
+   "word": "runs",
+   "start": 14.54,
+   "end": 14.7,
+   "scene": "two_continents"
+  },
+  {
+   "word": "from",
+   "start": 14.78,
+   "end": 14.86,
+   "scene": "two_continents"
+  },
+  {
+   "word": "Canada",
+   "start": 15.02,
+   "end": 15.42,
+   "scene": "two_continents"
+  },
+  {
+   "word": "down",
+   "start": 15.58,
+   "end": 15.74,
+   "scene": "two_continents"
+  },
+  {
+   "word": "to",
+   "start": 15.78,
+   "end": 15.82,
+   "scene": "two_continents"
+  },
+  {
+   "word": "Panama.",
+   "start": 15.9,
+   "end": 16.38,
+   "scene": "two_continents"
+  },
+  {
+   "word": "South",
+   "start": 16.86,
+   "end": 17.18,
+   "scene": "two_continents"
+  },
+  {
+   "word": "America",
+   "start": 17.38,
+   "end": 17.58,
+   "scene": "two_continents"
+  },
+  {
+   "word": "starts",
+   "start": 17.66,
+   "end": 17.9,
+   "scene": "two_continents"
+  },
+  {
+   "word": "at",
+   "start": 17.98,
+   "end": 18.06,
+   "scene": "two_continents"
+  },
+  {
+   "word": "Colombia.",
+   "start": 18.14,
+   "end": 18.62,
+   "scene": "two_continents"
+  },
+  {
+   "word": "So",
+   "start": 19.18,
+   "end": 19.34,
+   "scene": "central"
+  },
+  {
+   "word": "Central",
+   "start": 19.5,
+   "end": 19.82,
+   "scene": "central"
+  },
+  {
+   "word": "America",
+   "start": 19.9,
+   "end": 20.38,
+   "scene": "central"
+  },
+  {
+   "word": "isn't",
+   "start": 20.54,
+   "end": 20.78,
+   "scene": "central"
+  },
+  {
+   "word": "a",
+   "start": 20.82,
+   "end": 20.86,
+   "scene": "central"
+  },
+  {
+   "word": "continent.",
+   "start": 20.94,
+   "end": 21.5,
+   "scene": "central"
+  },
+  {
+   "word": "It's",
+   "start": 21.9,
+   "end": 22.06,
+   "scene": "central"
+  },
+  {
+   "word": "the",
+   "start": 22.1,
+   "end": 22.14,
+   "scene": "central"
+  },
+  {
+   "word": "skinny",
+   "start": 22.3,
+   "end": 22.62,
+   "scene": "central"
+  },
+  {
+   "word": "bridge",
+   "start": 22.7,
+   "end": 22.94,
+   "scene": "central"
+  },
+  {
+   "word": "of",
+   "start": 22.98,
+   "end": 23.02,
+   "scene": "central"
+  },
+  {
+   "word": "North",
+   "start": 23.1,
+   "end": 23.26,
+   "scene": "central"
+  },
+  {
+   "word": "America:",
+   "start": 23.5,
+   "end": 24.22,
+   "scene": "central"
+  },
+  {
+   "word": "seven",
+   "start": 24.3,
+   "end": 24.54,
+   "scene": "central"
+  },
+  {
+   "word": "countries,",
+   "start": 24.62,
+   "end": 25.34,
+   "scene": "central"
+  },
+  {
+   "word": "from",
+   "start": 25.42,
+   "end": 25.5,
+   "scene": "central"
+  },
+  {
+   "word": "Guatemala",
+   "start": 25.66,
+   "end": 26.22,
+   "scene": "central"
+  },
+  {
+   "word": "and",
+   "start": 26.26,
+   "end": 26.3,
+   "scene": "central"
+  },
+  {
+   "word": "Belize",
+   "start": 26.38,
+   "end": 26.86,
+   "scene": "central"
+  },
+  {
+   "word": "to",
+   "start": 27.02,
+   "end": 27.1,
+   "scene": "central"
+  },
+  {
+   "word": "Panama.",
+   "start": 27.18,
+   "end": 27.66,
+   "scene": "central"
+  },
+  {
+   "word": "Mexico?",
+   "start": 28.14,
+   "end": 28.7,
+   "scene": "central"
+  },
+  {
+   "word": "Not",
+   "start": 29.1,
+   "end": 29.26,
+   "scene": "central"
+  },
+  {
+   "word": "included.",
+   "start": 29.5,
+   "end": 29.82,
+   "scene": "central"
+  },
+  {
+   "word": "The",
+   "start": 30.3,
+   "end": 30.38,
+   "scene": "caribbean"
+  },
+  {
+   "word": "Caribbean",
+   "start": 30.46,
+   "end": 30.94,
+   "scene": "caribbean"
+  },
+  {
+   "word": "is",
+   "start": 30.98,
+   "end": 31.02,
+   "scene": "caribbean"
+  },
+  {
+   "word": "the",
+   "start": 31.1,
+   "end": 31.18,
+   "scene": "caribbean"
+  },
+  {
+   "word": "islands",
+   "start": 31.26,
+   "end": 31.58,
+   "scene": "caribbean"
+  },
+  {
+   "word": "next",
+   "start": 31.66,
+   "end": 31.82,
+   "scene": "caribbean"
+  },
+  {
+   "word": "door:",
+   "start": 31.9,
+   "end": 32.62,
+   "scene": "caribbean"
+  },
+  {
+   "word": "thirteen",
+   "start": 32.7,
+   "end": 33.1,
+   "scene": "caribbean"
+  },
+  {
+   "word": "countries,",
+   "start": 33.18,
+   "end": 33.9,
+   "scene": "caribbean"
+  },
+  {
+   "word": "from",
+   "start": 33.98,
+   "end": 34.06,
+   "scene": "caribbean"
+  },
+  {
+   "word": "Cuba",
+   "start": 34.22,
+   "end": 34.54,
+   "scene": "caribbean"
+  },
+  {
+   "word": "to",
+   "start": 34.7,
+   "end": 34.78,
+   "scene": "caribbean"
+  },
+  {
+   "word": "Trinidad,",
+   "start": 34.86,
+   "end": 35.66,
+   "scene": "caribbean"
+  },
+  {
+   "word": "plus",
+   "start": 35.78,
+   "end": 35.9,
+   "scene": "caribbean"
+  },
+  {
+   "word": "territories.",
+   "start": 35.98,
+   "end": 36.62,
+   "scene": "caribbean"
+  },
+  {
+   "word": "Geographically?",
+   "start": 37.1,
+   "end": 37.9,
+   "scene": "caribbean"
+  },
+  {
+   "word": "Also",
+   "start": 38.3,
+   "end": 38.62,
+   "scene": "caribbean"
+  },
+  {
+   "word": "North",
+   "start": 38.7,
+   "end": 38.86,
+   "scene": "caribbean"
+  },
+  {
+   "word": "America.",
+   "start": 38.94,
+   "end": 39.62,
+   "scene": "caribbean"
+  },
+  {
+   "word": "Now",
+   "start": 39.9,
+   "end": 40.14,
+   "scene": "latin"
+  },
+  {
+   "word": "the",
+   "start": 40.18,
+   "end": 40.22,
+   "scene": "latin"
+  },
+  {
+   "word": "twist.",
+   "start": 40.3,
+   "end": 40.86,
+   "scene": "latin"
+  },
+  {
+   "word": "Latin",
+   "start": 41.34,
+   "end": 41.58,
+   "scene": "latin"
+  },
+  {
+   "word": "America",
+   "start": 41.66,
+   "end": 42.14,
+   "scene": "latin"
+  },
+  {
+   "word": "isn't",
+   "start": 42.3,
+   "end": 42.5,
+   "scene": "latin"
+  },
+  {
+   "word": "geography,",
+   "start": 42.54,
+   "end": 43.42,
+   "scene": "latin"
+  },
+  {
+   "word": "it's",
+   "start": 43.5,
+   "end": 43.66,
+   "scene": "latin"
+  },
+  {
+   "word": "language:",
+   "start": 43.74,
+   "end": 44.7,
+   "scene": "latin"
+  },
+  {
+   "word": "countries",
+   "start": 44.78,
+   "end": 45.18,
+   "scene": "latin"
+  },
+  {
+   "word": "speaking",
+   "start": 45.26,
+   "end": 45.58,
+   "scene": "latin"
+  },
+  {
+   "word": "Spanish,",
+   "start": 45.66,
+   "end": 46.38,
+   "scene": "latin"
+  },
+  {
+   "word": "Portuguese",
+   "start": 46.46,
+   "end": 47.02,
+   "scene": "latin"
+  },
+  {
+   "word": "or",
+   "start": 47.1,
+   "end": 47.18,
+   "scene": "latin"
+  },
+  {
+   "word": "French,",
+   "start": 47.34,
+   "end": 48.14,
+   "scene": "latin"
+  },
+  {
+   "word": "all",
+   "start": 48.26,
+   "end": 48.38,
+   "scene": "latin"
+  },
+  {
+   "word": "born",
+   "start": 48.46,
+   "end": 48.62,
+   "scene": "latin"
+  },
+  {
+   "word": "from",
+   "start": 48.7,
+   "end": 48.86,
+   "scene": "latin"
+  },
+  {
+   "word": "Latin,",
+   "start": 48.94,
+   "end": 49.58,
+   "scene": "latin"
+  },
+  {
+   "word": "from",
+   "start": 49.66,
+   "end": 49.74,
+   "scene": "latin"
+  },
+  {
+   "word": "Mexico",
+   "start": 49.82,
+   "end": 50.3,
+   "scene": "latin"
+  },
+  {
+   "word": "to",
+   "start": 50.46,
+   "end": 50.54,
+   "scene": "latin"
+  },
+  {
+   "word": "Argentina.",
+   "start": 50.62,
+   "end": 51.26,
+   "scene": "latin"
+  },
+  {
+   "word": "Which",
+   "start": 51.74,
+   "end": 51.9,
+   "scene": "exceptions"
+  },
+  {
+   "word": "makes",
+   "start": 51.98,
+   "end": 52.22,
+   "scene": "exceptions"
+  },
+  {
+   "word": "weird",
+   "start": 52.3,
+   "end": 52.46,
+   "scene": "exceptions"
+  },
+  {
+   "word": "exceptions.",
+   "start": 52.54,
+   "end": 53.26,
+   "scene": "exceptions"
+  },
+  {
+   "word": "Belize,",
+   "start": 53.66,
+   "end": 54.38,
+   "scene": "exceptions"
+  },
+  {
+   "word": "Guyana",
+   "start": 54.46,
+   "end": 54.94,
+   "scene": "exceptions"
+  },
+  {
+   "word": "and",
+   "start": 55.02,
+   "end": 55.1,
+   "scene": "exceptions"
+  },
+  {
+   "word": "Suriname",
+   "start": 55.26,
+   "end": 55.82,
+   "scene": "exceptions"
+  },
+  {
+   "word": "are",
+   "start": 55.9,
+   "end": 56.06,
+   "scene": "exceptions"
+  },
+  {
+   "word": "on",
+   "start": 56.1,
+   "end": 56.14,
+   "scene": "exceptions"
+  },
+  {
+   "word": "the",
+   "start": 56.22,
+   "end": 56.3,
+   "scene": "exceptions"
+  },
+  {
+   "word": "mainland,",
+   "start": 56.38,
+   "end": 57.02,
+   "scene": "exceptions"
+  },
+  {
+   "word": "but",
+   "start": 57.1,
+   "end": 57.18,
+   "scene": "exceptions"
+  },
+  {
+   "word": "speak",
+   "start": 57.26,
+   "end": 57.5,
+   "scene": "exceptions"
+  },
+  {
+   "word": "English",
+   "start": 57.58,
+   "end": 57.98,
+   "scene": "exceptions"
+  },
+  {
+   "word": "and",
+   "start": 58.02,
+   "end": 58.06,
+   "scene": "exceptions"
+  },
+  {
+   "word": "Dutch.",
+   "start": 58.14,
+   "end": 58.74,
+   "scene": "exceptions"
+  },
+  {
+   "word": "So,",
+   "start": 58.94,
+   "end": 59.34,
+   "scene": "exceptions"
+  },
+  {
+   "word": "not",
+   "start": 59.5,
+   "end": 59.66,
+   "scene": "exceptions"
+  },
+  {
+   "word": "Latin.",
+   "start": 59.74,
+   "end": 60.14,
+   "scene": "exceptions"
+  },
+  {
+   "word": "Same",
+   "start": 60.62,
+   "end": 60.78,
+   "scene": "exceptions"
+  },
+  {
+   "word": "for",
+   "start": 60.86,
+   "end": 60.94,
+   "scene": "exceptions"
+  },
+  {
+   "word": "Jamaica.",
+   "start": 61.02,
+   "end": 61.5,
+   "scene": "exceptions"
+  },
+  {
+   "word": "Quick",
+   "start": 61.98,
+   "end": 62.14,
+   "scene": "finale"
+  },
+  {
+   "word": "test.",
+   "start": 62.22,
+   "end": 62.82,
+   "scene": "finale"
+  },
+  {
+   "word": "Mexico?",
+   "start": 63.02,
+   "end": 63.66,
+   "scene": "finale"
+  },
+  {
+   "word": "North",
+   "start": 64.14,
+   "end": 64.3,
+   "scene": "finale"
+  },
+  {
+   "word": "America,",
+   "start": 64.38,
+   "end": 65.1,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 65.18,
+   "end": 65.34,
+   "scene": "finale"
+  },
+  {
+   "word": "Latin.",
+   "start": 65.42,
+   "end": 65.9,
+   "scene": "finale"
+  },
+  {
+   "word": "Jamaica?",
+   "start": 66.3,
+   "end": 66.78,
+   "scene": "finale"
+  },
+  {
+   "word": "Caribbean,",
+   "start": 67.26,
+   "end": 68.06,
+   "scene": "finale"
+  },
+  {
+   "word": "not",
+   "start": 68.14,
+   "end": 68.3,
+   "scene": "finale"
+  },
+  {
+   "word": "Latin.",
+   "start": 68.38,
+   "end": 68.78,
+   "scene": "finale"
+  },
+  {
+   "word": "Brazil?",
+   "start": 69.18,
+   "end": 69.74,
+   "scene": "finale"
+  },
+  {
+   "word": "South",
+   "start": 70.22,
+   "end": 70.46,
+   "scene": "finale"
+  },
+  {
+   "word": "America,",
+   "start": 70.54,
+   "end": 71.18,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 71.26,
+   "end": 71.34,
+   "scene": "finale"
+  },
+  {
+   "word": "Latin.",
+   "start": 71.42,
+   "end": 71.9,
+   "scene": "finale"
+  },
+  {
+   "word": "Two",
+   "start": 72.38,
+   "end": 72.46,
+   "scene": "finale"
+  },
+  {
+   "word": "continents,",
+   "start": 72.54,
+   "end": 73.34,
+   "scene": "finale"
+  },
+  {
+   "word": "five",
+   "start": 73.42,
+   "end": 73.66,
+   "scene": "finale"
+  },
+  {
+   "word": "labels.",
+   "start": 73.74,
+   "end": 74.46,
+   "scene": "finale"
+  },
+  {
+   "word": "Now",
+   "start": 74.54,
+   "end": 74.7,
+   "scene": "finale"
+  },
+  {
+   "word": "you",
+   "start": 74.78,
+   "end": 74.86,
+   "scene": "finale"
+  },
+  {
+   "word": "know.",
+   "start": 74.98,
+   "end": 75.42,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 8.78,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 9.86,
+   "gain_db": -4.0,
+   "scene": "two_continents",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 18.14,
+   "gain_db": -6.0,
+   "scene": "two_continents",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 18.14,
+   "gain_db": -6.0,
+   "scene": "two_continents",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 19.06,
+   "gain_db": -4.0,
+   "scene": "central",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 25.66,
+   "gain_db": -6.0,
+   "scene": "central",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 30.18,
+   "gain_db": -4.0,
+   "scene": "caribbean",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 34.22,
+   "gain_db": -6.0,
+   "scene": "caribbean",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 39.78,
+   "gain_db": -4.0,
+   "scene": "latin",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 47.34,
+   "gain_db": -6.0,
+   "scene": "latin",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 51.62,
+   "gain_db": -4.0,
+   "scene": "exceptions",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 53.66,
+   "gain_db": -6.0,
+   "scene": "exceptions",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 61.02,
+   "gain_db": -6.0,
+   "scene": "exceptions",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 61.86,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}
