@@ -30,10 +30,7 @@
     "kiribati",
     "samoa",
     "new_zealand"
-   ],
-   "overrides": {
-    "american_samoa": "#4FA3FF"
-   }
+   ]
   }
  },
  "geo": {
@@ -773,7 +770,9 @@
     {
      "feature": "american_samoa",
      "style": "tint",
-     "at_word": "American"
+     "at_word": "American",
+     "color": "#4FA3FF",
+     "opacity": 0.75
     },
     {
      "feature": "date_line",
@@ -819,7 +818,7 @@
       -14.279
      ],
      "label": "125 km (78 mi)",
-     "label_offset": 110,
+     "label_offset": -120,
      "at_word": "hundred",
      "until_word": "Hop"
     },

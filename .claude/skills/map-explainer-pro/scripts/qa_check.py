@@ -57,6 +57,8 @@ def hue_deg(rgb):
 
 
 def resolve_fill(key, colors):
+    if isinstance(key, str) and key.startswith("#"):
+        return key
     for _ in range(6):
         for group in ("countries", "overlays"):
             if key in colors[group]:
