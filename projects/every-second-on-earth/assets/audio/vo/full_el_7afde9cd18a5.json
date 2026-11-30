@@ -1,0 +1,972 @@
+[
+ {
+  "word": "Every",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "word": "single",
+  "start": 0.48,
+  "end": 0.72
+ },
+ {
+  "word": "second,",
+  "start": 0.96,
+  "end": 1.6
+ },
+ {
+  "word": "our",
+  "start": 1.72,
+  "end": 1.84
+ },
+ {
+  "word": "planet",
+  "start": 2.04,
+  "end": 2.24
+ },
+ {
+  "word": "does",
+  "start": 2.32,
+  "end": 2.4
+ },
+ {
+  "word": "something",
+  "start": 2.48,
+  "end": 2.88
+ },
+ {
+  "word": "completely",
+  "start": 3.04,
+  "end": 3.68
+ },
+ {
+  "word": "mind",
+  "start": 3.76,
+  "end": 4.0
+ },
+ {
+  "word": "blowing.",
+  "start": 4.04,
+  "end": 4.8
+ },
+ {
+  "word": "And",
+  "start": 4.88,
+  "end": 4.96
+ },
+ {
+  "word": "you",
+  "start": 5.04,
+  "end": 5.2
+ },
+ {
+  "word": "never",
+  "start": 5.28,
+  "end": 5.52
+ },
+ {
+  "word": "notice",
+  "start": 5.64,
+  "end": 5.76
+ },
+ {
+  "word": "a",
+  "start": 5.84,
+  "end": 5.92
+ },
+ {
+  "word": "thing.",
+  "start": 6.08,
+  "end": 6.88
+ },
+ {
+  "word": "First,",
+  "start": 7.08,
+  "end": 7.52
+ },
+ {
+  "word": "you",
+  "start": 7.6,
+  "end": 7.68
+ },
+ {
+  "word": "are",
+  "start": 7.76,
+  "end": 7.84
+ },
+ {
+  "word": "spinning.",
+  "start": 7.92,
+  "end": 8.72
+ },
+ {
+  "word": "At",
+  "start": 8.8,
+  "end": 8.88
+ },
+ {
+  "word": "the",
+  "start": 8.96,
+  "end": 9.0
+ },
+ {
+  "word": "equator,",
+  "start": 9.04,
+  "end": 9.8
+ },
+ {
+  "word": "the",
+  "start": 9.84,
+  "end": 9.92
+ },
+ {
+  "word": "ground",
+  "start": 10.08,
+  "end": 10.24
+ },
+ {
+  "word": "under",
+  "start": 10.36,
+  "end": 10.48
+ },
+ {
+  "word": "your",
+  "start": 10.56,
+  "end": 10.64
+ },
+ {
+  "word": "feet",
+  "start": 10.72,
+  "end": 10.96
+ },
+ {
+  "word": "moves",
+  "start": 11.04,
+  "end": 11.36
+ },
+ {
+  "word": "four",
+  "start": 11.44,
+  "end": 11.52
+ },
+ {
+  "word": "hundred",
+  "start": 11.68,
+  "end": 11.92
+ },
+ {
+  "word": "and",
+  "start": 12.04,
+  "end": 12.16
+ },
+ {
+  "word": "sixty",
+  "start": 12.28,
+  "end": 12.48
+ },
+ {
+  "word": "five",
+  "start": 12.56,
+  "end": 12.64
+ },
+ {
+  "word": "meters",
+  "start": 12.88,
+  "end": 13.28
+ },
+ {
+  "word": "every",
+  "start": 13.36,
+  "end": 13.6
+ },
+ {
+  "word": "second.",
+  "start": 13.68,
+  "end": 14.48
+ },
+ {
+  "word": "That",
+  "start": 14.56,
+  "end": 14.64
+ },
+ {
+  "word": "is",
+  "start": 14.76,
+  "end": 14.88
+ },
+ {
+  "word": "faster",
+  "start": 14.92,
+  "end": 15.28
+ },
+ {
+  "word": "than",
+  "start": 15.36,
+  "end": 15.44
+ },
+ {
+  "word": "a",
+  "start": 15.52,
+  "end": 15.6
+ },
+ {
+  "word": "jet",
+  "start": 15.68,
+  "end": 15.76
+ },
+ {
+  "word": "airliner.",
+  "start": 15.84,
+  "end": 16.8
+ },
+ {
+  "word": "Ecuador",
+  "start": 16.88,
+  "end": 17.36
+ },
+ {
+  "word": "is",
+  "start": 17.44,
+  "end": 17.68
+ },
+ {
+  "word": "literally",
+  "start": 17.76,
+  "end": 18.16
+ },
+ {
+  "word": "named",
+  "start": 18.28,
+  "end": 18.4
+ },
+ {
+  "word": "after",
+  "start": 18.48,
+  "end": 18.64
+ },
+ {
+  "word": "it.",
+  "start": 18.72,
+  "end": 19.36
+ },
+ {
+  "word": "Meanwhile,",
+  "start": 19.64,
+  "end": 20.16
+ },
+ {
+  "word": "Earth",
+  "start": 20.28,
+  "end": 20.4
+ },
+ {
+  "word": "races",
+  "start": 20.48,
+  "end": 20.8
+ },
+ {
+  "word": "around",
+  "start": 20.88,
+  "end": 21.12
+ },
+ {
+  "word": "the",
+  "start": 21.2,
+  "end": 21.28
+ },
+ {
+  "word": "Sun",
+  "start": 21.44,
+  "end": 21.6
+ },
+ {
+  "word": "at",
+  "start": 21.68,
+  "end": 21.92
+ },
+ {
+  "word": "thirty",
+  "start": 21.973,
+  "end": 22.08
+ },
+ {
+  "word": "kilometers",
+  "start": 22.24,
+  "end": 22.72
+ },
+ {
+  "word": "per",
+  "start": 22.8,
+  "end": 22.88
+ },
+ {
+  "word": "second.",
+  "start": 22.96,
+  "end": 23.76
+ },
+ {
+  "word": "So",
+  "start": 23.84,
+  "end": 23.92
+ },
+ {
+  "word": "in",
+  "start": 24.0,
+  "end": 24.16
+ },
+ {
+  "word": "one",
+  "start": 24.24,
+  "end": 24.4
+ },
+ {
+  "word": "single",
+  "start": 24.56,
+  "end": 24.8
+ },
+ {
+  "word": "second,",
+  "start": 24.96,
+  "end": 25.52
+ },
+ {
+  "word": "you",
+  "start": 25.6,
+  "end": 25.68
+ },
+ {
+  "word": "travel",
+  "start": 25.92,
+  "end": 26.16
+ },
+ {
+  "word": "farther",
+  "start": 26.28,
+  "end": 26.56
+ },
+ {
+  "word": "than",
+  "start": 26.64,
+  "end": 26.72
+ },
+ {
+  "word": "the",
+  "start": 26.8,
+  "end": 26.88
+ },
+ {
+  "word": "entire",
+  "start": 27.04,
+  "end": 27.44
+ },
+ {
+  "word": "length",
+  "start": 27.56,
+  "end": 27.68
+ },
+ {
+  "word": "of",
+  "start": 27.72,
+  "end": 27.76
+ },
+ {
+  "word": "Manhattan.",
+  "start": 27.84,
+  "end": 28.88
+ },
+ {
+  "word": "Lightning",
+  "start": 28.96,
+  "end": 29.36
+ },
+ {
+  "word": "strikes",
+  "start": 29.44,
+  "end": 29.68
+ },
+ {
+  "word": "our",
+  "start": 29.76,
+  "end": 29.92
+ },
+ {
+  "word": "planet",
+  "start": 30.08,
+  "end": 30.24
+ },
+ {
+  "word": "about",
+  "start": 30.32,
+  "end": 30.64
+ },
+ {
+  "word": "forty",
+  "start": 30.76,
+  "end": 30.92
+ },
+ {
+  "word": "four",
+  "start": 30.96,
+  "end": 31.12
+ },
+ {
+  "word": "times",
+  "start": 31.2,
+  "end": 31.52
+ },
+ {
+  "word": "every",
+  "start": 31.68,
+  "end": 31.92
+ },
+ {
+  "word": "second.",
+  "start": 32.0,
+  "end": 32.8
+ },
+ {
+  "word": "Its",
+  "start": 32.88,
+  "end": 32.96
+ },
+ {
+  "word": "world",
+  "start": 33.04,
+  "end": 33.28
+ },
+ {
+  "word": "capital",
+  "start": 33.36,
+  "end": 33.84
+ },
+ {
+  "word": "is",
+  "start": 34.0,
+  "end": 34.08
+ },
+ {
+  "word": "Lake",
+  "start": 34.16,
+  "end": 34.4
+ },
+ {
+  "word": "Maracaibo",
+  "start": 34.48,
+  "end": 35.12
+ },
+ {
+  "word": "in",
+  "start": 35.16,
+  "end": 35.2
+ },
+ {
+  "word": "Venezuela,",
+  "start": 35.28,
+  "end": 36.32
+ },
+ {
+  "word": "where",
+  "start": 36.4,
+  "end": 36.48
+ },
+ {
+  "word": "storms",
+  "start": 36.56,
+  "end": 36.96
+ },
+ {
+  "word": "light",
+  "start": 37.12,
+  "end": 37.28
+ },
+ {
+  "word": "up",
+  "start": 37.32,
+  "end": 37.36
+ },
+ {
+  "word": "the",
+  "start": 37.44,
+  "end": 37.52
+ },
+ {
+  "word": "sky",
+  "start": 37.6,
+  "end": 37.92
+ },
+ {
+  "word": "nearly",
+  "start": 38.0,
+  "end": 38.32
+ },
+ {
+  "word": "three",
+  "start": 38.4,
+  "end": 38.56
+ },
+ {
+  "word": "hundred",
+  "start": 38.72,
+  "end": 38.96
+ },
+ {
+  "word": "nights",
+  "start": 39.04,
+  "end": 39.28
+ },
+ {
+  "word": "a",
+  "start": 39.32,
+  "end": 39.36
+ },
+ {
+  "word": "year.",
+  "start": 39.44,
+  "end": 40.24
+ },
+ {
+  "word": "Every",
+  "start": 40.4,
+  "end": 40.56
+ },
+ {
+  "word": "second,",
+  "start": 40.72,
+  "end": 41.28
+ },
+ {
+  "word": "about",
+  "start": 41.48,
+  "end": 41.68
+ },
+ {
+  "word": "four",
+  "start": 41.8,
+  "end": 41.92
+ },
+ {
+  "word": "babies",
+  "start": 42.0,
+  "end": 42.32
+ },
+ {
+  "word": "are",
+  "start": 42.4,
+  "end": 42.48
+ },
+ {
+  "word": "born",
+  "start": 42.6,
+  "end": 42.72
+ },
+ {
+  "word": "somewhere",
+  "start": 42.88,
+  "end": 43.2
+ },
+ {
+  "word": "on",
+  "start": 43.28,
+  "end": 43.36
+ },
+ {
+  "word": "Earth.",
+  "start": 43.44,
+  "end": 44.16
+ },
+ {
+  "word": "One,",
+  "start": 44.32,
+  "end": 44.8
+ },
+ {
+  "word": "two,",
+  "start": 44.88,
+  "end": 45.52
+ },
+ {
+  "word": "three,",
+  "start": 45.68,
+  "end": 46.24
+ },
+ {
+  "word": "four.",
+  "start": 46.4,
+  "end": 47.04
+ },
+ {
+  "word": "And",
+  "start": 47.12,
+  "end": 47.2
+ },
+ {
+  "word": "roughly",
+  "start": 47.28,
+  "end": 47.76
+ },
+ {
+  "word": "one",
+  "start": 47.84,
+  "end": 47.92
+ },
+ {
+  "word": "in",
+  "start": 48.0,
+  "end": 48.08
+ },
+ {
+  "word": "every",
+  "start": 48.24,
+  "end": 48.4
+ },
+ {
+  "word": "six",
+  "start": 48.52,
+  "end": 48.64
+ },
+ {
+  "word": "of",
+  "start": 48.68,
+  "end": 48.72
+ },
+ {
+  "word": "them",
+  "start": 48.8,
+  "end": 48.96
+ },
+ {
+  "word": "is",
+  "start": 49.12,
+  "end": 49.28
+ },
+ {
+  "word": "born",
+  "start": 49.4,
+  "end": 49.52
+ },
+ {
+  "word": "right",
+  "start": 49.6,
+  "end": 49.76
+ },
+ {
+  "word": "here,",
+  "start": 49.84,
+  "end": 50.36
+ },
+ {
+  "word": "in",
+  "start": 50.4,
+  "end": 50.48
+ },
+ {
+  "word": "India.",
+  "start": 50.56,
+  "end": 51.36
+ },
+ {
+  "word": "And",
+  "start": 51.4,
+  "end": 51.44
+ },
+ {
+  "word": "in",
+  "start": 51.52,
+  "end": 51.6
+ },
+ {
+  "word": "Brazil,",
+  "start": 51.68,
+  "end": 52.4
+ },
+ {
+  "word": "the",
+  "start": 52.48,
+  "end": 52.56
+ },
+ {
+  "word": "Amazon",
+  "start": 52.64,
+  "end": 53.12
+ },
+ {
+  "word": "River",
+  "start": 53.28,
+  "end": 53.44
+ },
+ {
+  "word": "pours",
+  "start": 53.52,
+  "end": 53.84
+ },
+ {
+  "word": "two",
+  "start": 53.92,
+  "end": 54.08
+ },
+ {
+  "word": "hundred",
+  "start": 54.16,
+  "end": 54.48
+ },
+ {
+  "word": "thousand",
+  "start": 54.56,
+  "end": 54.96
+ },
+ {
+  "word": "cubic",
+  "start": 55.04,
+  "end": 55.36
+ },
+ {
+  "word": "meters",
+  "start": 55.44,
+  "end": 55.68
+ },
+ {
+  "word": "of",
+  "start": 55.76,
+  "end": 55.84
+ },
+ {
+  "word": "water",
+  "start": 55.92,
+  "end": 56.24
+ },
+ {
+  "word": "into",
+  "start": 56.36,
+  "end": 56.48
+ },
+ {
+  "word": "the",
+  "start": 56.52,
+  "end": 56.56
+ },
+ {
+  "word": "Atlantic,",
+  "start": 56.64,
+  "end": 57.4
+ },
+ {
+  "word": "every",
+  "start": 57.44,
+  "end": 57.76
+ },
+ {
+  "word": "second.",
+  "start": 57.84,
+  "end": 58.747
+ },
+ {
+  "word": "That",
+  "start": 58.773,
+  "end": 58.8
+ },
+ {
+  "word": "is",
+  "start": 58.88,
+  "end": 59.12
+ },
+ {
+  "word": "one",
+  "start": 59.2,
+  "end": 59.44
+ },
+ {
+  "word": "fifth",
+  "start": 59.52,
+  "end": 59.76
+ },
+ {
+  "word": "of",
+  "start": 59.88,
+  "end": 60.0
+ },
+ {
+  "word": "all",
+  "start": 60.08,
+  "end": 60.24
+ },
+ {
+  "word": "the",
+  "start": 60.32,
+  "end": 60.4
+ },
+ {
+  "word": "river",
+  "start": 60.56,
+  "end": 60.72
+ },
+ {
+  "word": "water",
+  "start": 60.84,
+  "end": 60.96
+ },
+ {
+  "word": "on",
+  "start": 61.0,
+  "end": 61.04
+ },
+ {
+  "word": "the",
+  "start": 61.12,
+  "end": 61.2
+ },
+ {
+  "word": "planet.",
+  "start": 61.6,
+  "end": 62.08
+ },
+ {
+  "word": "So",
+  "start": 62.16,
+  "end": 62.24
+ },
+ {
+  "word": "in",
+  "start": 62.28,
+  "end": 62.32
+ },
+ {
+  "word": "the",
+  "start": 62.4,
+  "end": 62.48
+ },
+ {
+  "word": "time",
+  "start": 62.6,
+  "end": 62.72
+ },
+ {
+  "word": "you",
+  "start": 62.8,
+  "end": 62.88
+ },
+ {
+  "word": "watched",
+  "start": 62.96,
+  "end": 63.2
+ },
+ {
+  "word": "this",
+  "start": 63.28,
+  "end": 63.36
+ },
+ {
+  "word": "video,",
+  "start": 63.44,
+  "end": 64.12
+ },
+ {
+  "word": "lightning",
+  "start": 64.16,
+  "end": 64.56
+ },
+ {
+  "word": "struck",
+  "start": 64.64,
+  "end": 64.88
+ },
+ {
+  "word": "over",
+  "start": 65.04,
+  "end": 65.2
+ },
+ {
+  "word": "two",
+  "start": 65.28,
+  "end": 65.36
+ },
+ {
+  "word": "thousand",
+  "start": 65.44,
+  "end": 65.84
+ },
+ {
+  "word": "times,",
+  "start": 66.2,
+  "end": 66.6
+ },
+ {
+  "word": "and",
+  "start": 66.64,
+  "end": 66.72
+ },
+ {
+  "word": "about",
+  "start": 66.88,
+  "end": 67.04
+ },
+ {
+  "word": "two",
+  "start": 67.12,
+  "end": 67.28
+ },
+ {
+  "word": "hundred",
+  "start": 67.32,
+  "end": 67.52
+ },
+ {
+  "word": "and",
+  "start": 67.6,
+  "end": 67.76
+ },
+ {
+  "word": "fifty",
+  "start": 67.84,
+  "end": 68.08
+ },
+ {
+  "word": "new",
+  "start": 68.16,
+  "end": 68.32
+ },
+ {
+  "word": "babies",
+  "start": 68.4,
+  "end": 68.64
+ },
+ {
+  "word": "were",
+  "start": 68.72,
+  "end": 68.8
+ },
+ {
+  "word": "born.",
+  "start": 69.16,
+  "end": 69.56
+ },
+ {
+  "word": "And",
+  "start": 69.6,
+  "end": 69.76
+ },
+ {
+  "word": "you",
+  "start": 69.84,
+  "end": 69.92
+ },
+ {
+  "word": "didn't",
+  "start": 70.0,
+  "end": 70.16
+ },
+ {
+  "word": "notice",
+  "start": 70.28,
+  "end": 70.4
+ },
+ {
+  "word": "a",
+  "start": 70.56,
+  "end": 70.6
+ },
+ {
+  "word": "thing.",
+  "start": 70.64,
+  "end": 71.12
+ }
+]

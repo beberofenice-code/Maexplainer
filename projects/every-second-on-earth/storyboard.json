@@ -1,0 +1,1267 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "every-second-on-earth",
+  "title": "This Happens Every Second on Earth ⏱️ We Never Notice 🤯",
+  "story_style": "modern-geography",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 14,
+  "voice": {
+   "provider": "auto",
+   "continuous": true,
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%"
+  },
+  "music": {
+   "enabled": false
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 78
+  },
+  "colors": {
+   "priority": [
+    "ecuador",
+    "venezuela",
+    "brazil",
+    "india"
+   ]
+  }
+ },
+ "geo": {
+  "context": [
+   "USA",
+   "CAN",
+   "MEX",
+   "GTM",
+   "HND",
+   "NIC",
+   "CRI",
+   "PAN",
+   "COL",
+   "VEN",
+   "GUY",
+   "SUR",
+   "ECU",
+   "PER",
+   "BRA",
+   "BOL",
+   "CHL",
+   "ARG",
+   "PRY",
+   "URY",
+   "CUB",
+   "IND",
+   "PAK",
+   "CHN",
+   "NPL",
+   "BGD",
+   "LKA",
+   "MMR",
+   "AFG",
+   "IRN",
+   "BTN",
+   "THA"
+  ],
+  "features": [
+   {
+    "id": "ecuador",
+    "source": "natural_earth",
+    "adm0_a3": "ECU",
+    "label": [
+     -78.3,
+     -1.6
+    ]
+   },
+   {
+    "id": "venezuela",
+    "source": "natural_earth",
+    "adm0_a3": "VEN",
+    "label": [
+     -65.5,
+     7.0
+    ]
+   },
+   {
+    "id": "brazil",
+    "source": "natural_earth",
+    "adm0_a3": "BRA",
+    "label": [
+     -52.0,
+     -10.0
+    ]
+   },
+   {
+    "id": "india",
+    "source": "natural_earth",
+    "adm0_a3": "IND",
+    "label": [
+     78.5,
+     22.0
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "narration": "Every single second, our planet does something completely mind blowing. And you never notice a thing.",
+   "tail_s": 0.25,
+   "transition_sfx": null,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -66,
+      2
+     ],
+     "zoom": 2.55,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "never",
+     "center": [
+      -68,
+      0
+     ],
+     "zoom": 2.9,
+     "pitch": 10,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.05,
+     "accent": "Every Second",
+     "text": "On Earth",
+     "y_pct": 14,
+     "size": 92,
+     "until_word": "never"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -78.47,
+      -0.18
+     ],
+     "label": "",
+     "size": 0.7,
+     "at_word": "planet",
+     "sfx": "pop_marimba"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -71.65,
+      9.8
+     ],
+     "label": "",
+     "size": 0.7,
+     "at_word": "completely"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -50.4,
+      0.0
+     ],
+     "label": "",
+     "size": 0.7,
+     "at_word": "mind"
+    },
+    {
+     "type": "HookTitle",
+     "at_word": "never",
+     "accent": "",
+     "text": "You never notice",
+     "y_pct": 15,
+     "size": 84
+    },
+    {
+     "type": "QuestionMarks",
+     "at": [
+      -68,
+      2
+     ],
+     "count": 3,
+     "radius": 160,
+     "size": 110,
+     "at_word": "notice"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "t": 0,
+     "gain_db": -3
+    }
+   ]
+  },
+  {
+   "id": "spin",
+   "mode": "satellite",
+   "transition": "dip",
+   "narration": "First, you are spinning. At the equator, the ground under your feet moves four hundred and sixty five meters every second. That is faster than a jet airliner. Ecuador is literally named after it.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -80,
+      -1
+     ],
+     "zoom": 4.4,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "four",
+     "center": [
+      -79,
+      -0.8
+     ],
+     "zoom": 5.3,
+     "pitch": 18,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "Ecuador",
+     "center": [
+      -78.5,
+      -1.0
+     ],
+     "zoom": 6.1,
+     "pitch": 24,
+     "bearing": -4,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "ecuador",
+     "style": "highlight",
+     "at_word": "Ecuador",
+     "width": 5
+    }
+   ],
+   "elements": [
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       -96,
+       0
+      ],
+      [
+       -62,
+       0
+      ]
+     ],
+     "width": 8,
+     "draw_s": 1.2,
+     "at_word": "equator"
+    },
+    {
+     "type": "Label",
+     "at": [
+      -82.2,
+      0.9
+     ],
+     "text": "Equator 0°",
+     "size": 46,
+     "at_word": "equator",
+     "until_word": "Ecuador",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "value": 465,
+     "suffix": " m/s",
+     "label": "every second",
+     "at_pct": [
+      50,
+      20
+     ],
+     "size": 76,
+     "at_word": "four",
+     "until_word": "jet"
+    },
+    {
+     "type": "StatBadge",
+     "value": 1670,
+     "suffix": " km/h",
+     "label": "faster than a jet (900 km/h)",
+     "at_pct": [
+      50,
+      20
+     ],
+     "size": 76,
+     "at_word": "jet",
+     "until_word": "Ecuador"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -78.47,
+      -0.18
+     ],
+     "label": "Ecuador = Equator",
+     "size": 0.85,
+     "label_size": 44,
+     "at_word": "Ecuador"
+    }
+   ]
+  },
+  {
+   "id": "orbit",
+   "mode": "satellite",
+   "narration": "Meanwhile, Earth races around the Sun at thirty kilometers per second. So in one single second, you travel farther than the entire length of Manhattan.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -73.96,
+      40.83
+     ],
+     "zoom": 8.6,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "single",
+     "center": [
+      -73.95,
+      40.83
+     ],
+     "zoom": 9.55,
+     "pitch": 20,
+     "bearing": -8,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 11,
+     "center": [
+      -73.95,
+      40.83
+     ],
+     "zoom": 9.7,
+     "pitch": 24,
+     "bearing": -10,
+     "easing": "linear"
+    }
+   ],
+   "layers": [],
+   "elements": [
+    {
+     "type": "StatBadge",
+     "value": 30,
+     "suffix": " km/s",
+     "label": "around the Sun",
+     "at_pct": [
+      50,
+      19
+     ],
+     "size": 84,
+     "at_word": "thirty",
+     "until_word": "single"
+    },
+    {
+     "type": "Counter",
+     "y_pct": 16,
+     "size": 170,
+     "label": "one second",
+     "steps": [
+      {
+       "at_word": "single",
+       "value": "1 s"
+      }
+     ]
+    },
+    {
+     "type": "DistanceRuler",
+     "from": [
+      -74.016,
+      40.703
+     ],
+     "to": [
+      -73.86,
+      40.95
+     ],
+     "label": "30 km in 1 second",
+     "label_offset": 110,
+     "at_word": "travel"
+    },
+    {
+     "type": "Label",
+     "at": [
+      -73.97,
+      40.785
+     ],
+     "text": "Manhattan",
+     "size": 50,
+     "at_word": "Manhattan",
+     "sfx": "pop_marimba"
+    }
+   ]
+  },
+  {
+   "id": "lightning",
+   "mode": "satellite",
+   "transition": "dip",
+   "narration": "Lightning strikes our planet about forty four times every second. Its world capital is Lake Maracaibo in Venezuela, where storms light up the sky nearly three hundred nights a year.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -71.5,
+      10.0
+     ],
+     "zoom": 6.1,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Maracaibo",
+     "center": [
+      -71.6,
+      9.8
+     ],
+     "zoom": 7.3,
+     "pitch": 22,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 12,
+     "center": [
+      -71.6,
+      9.75
+     ],
+     "zoom": 7.5,
+     "pitch": 26,
+     "bearing": 3,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "venezuela",
+     "style": "tint",
+     "at_word": "Venezuela"
+    }
+   ],
+   "elements": [
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       -74.3,
+       13.4
+      ],
+      [
+       -74.768,
+       12.412
+      ],
+      [
+       -74.092,
+       11.788
+      ],
+      [
+       -74.612,
+       10.8
+      ],
+      [
+       -74.04,
+       10.15
+      ],
+      [
+       -74.43,
+       9.37
+      ]
+     ],
+     "width": 11,
+     "draw_s": 0.15,
+     "color": "#BFE9FF",
+     "at_word": "Lightning",
+     "duration": 0.7
+    },
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       -68.9,
+       13.2
+      ],
+      [
+       -69.332,
+       12.288
+      ],
+      [
+       -68.708,
+       11.712
+      ],
+      [
+       -69.188,
+       10.8
+      ],
+      [
+       -68.66,
+       10.2
+      ],
+      [
+       -69.02,
+       9.48
+      ]
+     ],
+     "width": 11,
+     "draw_s": 0.15,
+     "color": "#BFE9FF",
+     "at_word": "strikes",
+     "duration": 0.7,
+     "sfx": null
+    },
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       -71.6,
+       13.6
+      ],
+      [
+       -72.122,
+       12.498
+      ],
+      [
+       -71.368,
+       11.802
+      ],
+      [
+       -71.948,
+       10.7
+      ],
+      [
+       -71.31,
+       9.975
+      ],
+      [
+       -71.745,
+       9.105
+      ]
+     ],
+     "width": 11,
+     "draw_s": 0.15,
+     "color": "#BFE9FF",
+     "at_word": "forty",
+     "duration": 0.7,
+     "sfx": null
+    },
+    {
+     "type": "Counter",
+     "y_pct": 15,
+     "size": 190,
+     "label": "strikes per second",
+     "steps": [
+      {
+       "at_word": "forty",
+       "value": "11"
+      },
+      {
+       "at_word": "forty",
+       "offset": 0.15,
+       "value": "27"
+      },
+      {
+       "at_word": "four",
+       "value": "44"
+      }
+     ],
+     "until_word": "capital"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -71.6,
+      9.75
+     ],
+     "label": "Lake Maracaibo",
+     "size": 0.9,
+     "label_size": 46,
+     "at_word": "Maracaibo"
+    },
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       -70.6,
+       12.4
+      ],
+      [
+       -70.96,
+       11.64
+      ],
+      [
+       -70.44,
+       11.16
+      ],
+      [
+       -70.84,
+       10.4
+      ],
+      [
+       -70.4,
+       9.9
+      ],
+      [
+       -70.7,
+       9.3
+      ]
+     ],
+     "width": 11,
+     "draw_s": 0.15,
+     "color": "#BFE9FF",
+     "at_word": "storms",
+     "duration": 0.6,
+     "sfx": null
+    },
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       -72.9,
+       12.2
+      ],
+      [
+       -73.242,
+       11.478
+      ],
+      [
+       -72.748,
+       11.022
+      ],
+      [
+       -73.128,
+       10.3
+      ],
+      [
+       -72.71,
+       9.825
+      ],
+      [
+       -72.995,
+       9.255
+      ]
+     ],
+     "width": 11,
+     "draw_s": 0.15,
+     "color": "#BFE9FF",
+     "at_word": "light",
+     "duration": 0.6,
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "value": 297,
+     "suffix": " nights/yr",
+     "label": "lightning capital of the world",
+     "at_pct": [
+      50,
+      18
+     ],
+     "size": 72,
+     "at_word": "three"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "at_word": "Lightning",
+     "gain_db": -4
+    }
+   ]
+  },
+  {
+   "id": "births",
+   "mode": "dark_cutaway",
+   "transition": "dip",
+   "narration": "Every second, about four babies are born somewhere on Earth. One, two, three, four. And roughly one in every six of them is born right here, in India.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      78,
+      22
+     ],
+     "zoom": 3.45,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "India",
+     "center": [
+      79,
+      22
+     ],
+     "zoom": 4.0,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "india",
+     "style": "hatch",
+     "at_word": "here"
+    }
+   ],
+   "elements": [
+    {
+     "type": "Counter",
+     "y_pct": 15,
+     "size": 220,
+     "label": "babies per second",
+     "steps": [
+      {
+       "at_word": "One",
+       "value": "1"
+      },
+      {
+       "at_word": "two",
+       "value": "2"
+      },
+      {
+       "at_word": "three",
+       "value": "3"
+      },
+      {
+       "at_word": "four",
+       "occurrence": 2,
+       "value": "4"
+      }
+     ],
+     "until_word": "roughly"
+    },
+    {
+     "type": "StatBadge",
+     "text": "1 in 6",
+     "label": "of all babies born in India",
+     "at_pct": [
+      50,
+      18
+     ],
+     "size": 96,
+     "at_word": "six"
+    },
+    {
+     "type": "Label",
+     "at": [
+      78.5,
+      22.5
+     ],
+     "text": "India",
+     "size": 62,
+     "at_word": "India",
+     "sfx": null
+    }
+   ]
+  },
+  {
+   "id": "amazon",
+   "mode": "satellite",
+   "transition": "dip",
+   "narration": "And in Brazil, the Amazon River pours two hundred thousand cubic meters of water into the Atlantic, every second. That is one fifth of all the river water on the planet.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -60,
+      -3.5
+     ],
+     "zoom": 4.6,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "pours",
+     "center": [
+      -56,
+      -2.2
+     ],
+     "zoom": 5.0,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "Atlantic",
+     "center": [
+      -51.2,
+      -0.6
+     ],
+     "zoom": 6.3,
+     "pitch": 24,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "brazil",
+     "style": "tint",
+     "at_word": "Brazil",
+     "until_word": "pours"
+    }
+   ],
+   "elements": [
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       -73.489,
+       -4.445
+      ],
+      [
+       -73.431,
+       -4.277
+      ],
+      [
+       -73.366,
+       -4.133
+      ],
+      [
+       -73.221,
+       -4.13
+      ],
+      [
+       -73.211,
+       -3.783
+      ],
+      [
+       -72.997,
+       -3.504
+      ],
+      [
+       -72.476,
+       -3.481
+      ],
+      [
+       -71.914,
+       -3.384
+      ],
+      [
+       -71.718,
+       -3.492
+      ],
+      [
+       -71.521,
+       -3.826
+      ],
+      [
+       -71.193,
+       -3.903
+      ],
+      [
+       -70.9,
+       -3.96
+      ],
+      [
+       -70.486,
+       -3.869
+      ],
+      [
+       -70.339,
+       -3.814
+      ],
+      [
+       -70.198,
+       -3.995
+      ],
+      [
+       -70.017,
+       -4.162
+      ],
+      [
+       -69.847,
+       -4.331
+      ],
+      [
+       -69.459,
+       -4.223
+      ],
+      [
+       -69.478,
+       -4.049
+      ],
+      [
+       -69.416,
+       -3.764
+      ],
+      [
+       -69.084,
+       -3.449
+      ],
+      [
+       -68.095,
+       -3.334
+      ],
+      [
+       -67.927,
+       -3.223
+      ],
+      [
+       -67.736,
+       -2.838
+      ],
+      [
+       -67.384,
+       -2.623
+      ],
+      [
+       -66.925,
+       -2.727
+      ],
+      [
+       -66.641,
+       -2.659
+      ],
+      [
+       -66.531,
+       -2.429
+      ],
+      [
+       -66.334,
+       -2.537
+      ],
+      [
+       -66.153,
+       -2.442
+      ],
+      [
+       -65.977,
+       -2.466
+      ],
+      [
+       -65.558,
+       -2.594
+      ],
+      [
+       -65.395,
+       -2.707
+      ],
+      [
+       -65.07,
+       -2.971
+      ],
+      [
+       -64.576,
+       -3.398
+      ],
+      [
+       -64.035,
+       -3.765
+      ],
+      [
+       -63.654,
+       -3.872
+      ],
+      [
+       -63.283,
+       -3.923
+      ],
+      [
+       -63.152,
+       -4.072
+      ],
+      [
+       -62.863,
+       -3.938
+      ],
+      [
+       -62.449,
+       -3.802
+      ],
+      [
+       -62.367,
+       -3.718
+      ],
+      [
+       -61.893,
+       -3.947
+      ],
+      [
+       -61.598,
+       -3.796
+      ],
+      [
+       -61.036,
+       -3.61
+      ],
+      [
+       -60.598,
+       -3.319
+      ],
+      [
+       -60.203,
+       -3.325
+      ],
+      [
+       -59.925,
+       -3.206
+      ],
+      [
+       -59.837,
+       -3.092
+      ],
+      [
+       -59.381,
+       -3.184
+      ],
+      [
+       -58.982,
+       -3.271
+      ],
+      [
+       -58.689,
+       -3.342
+      ],
+      [
+       -58.453,
+       -3.182
+      ],
+      [
+       -58.268,
+       -3.214
+      ],
+      [
+       -58.135,
+       -2.959
+      ],
+      [
+       -57.74,
+       -2.662
+      ],
+      [
+       -57.44,
+       -2.405
+      ],
+      [
+       -57.143,
+       -2.551
+      ],
+      [
+       -56.847,
+       -2.567
+      ],
+      [
+       -56.607,
+       -2.556
+      ],
+      [
+       -56.401,
+       -2.336
+      ],
+      [
+       -55.981,
+       -2.006
+      ],
+      [
+       -55.669,
+       -1.927
+      ],
+      [
+       -55.515,
+       -1.949
+      ],
+      [
+       -55.269,
+       -2.145
+      ],
+      [
+       -54.957,
+       -2.104
+      ],
+      [
+       -54.734,
+       -2.152
+      ],
+      [
+       -54.676,
+       -2.359
+      ],
+      [
+       -54.525,
+       -2.44
+      ],
+      [
+       -54.064,
+       -2.267
+      ],
+      [
+       -53.843,
+       -1.958
+      ],
+      [
+       -53.145,
+       -1.764
+      ],
+      [
+       -52.664,
+       -1.552
+      ],
+      [
+       -52.0,
+       -1.2
+      ],
+      [
+       -51.2,
+       -0.35
+      ],
+      [
+       -50.3,
+       0.15
+      ]
+     ],
+     "width": 7,
+     "draw_s": 1.8,
+     "color": "#35D0FF",
+     "at_word": "Amazon"
+    },
+    {
+     "type": "Label",
+     "at": [
+      -60,
+      -1.6
+     ],
+     "text": "Amazon River",
+     "size": 50,
+     "at_word": "Amazon",
+     "until_word": "Atlantic",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "value": 209000,
+     "suffix": " m³/s",
+     "label": "into the Atlantic",
+     "at_pct": [
+      50,
+      19
+     ],
+     "size": 72,
+     "at_word": "two"
+    },
+    {
+     "type": "TravelArc",
+     "variant": "trade",
+     "from": [
+      -50.4,
+      0.1
+     ],
+     "to": [
+      -47.8,
+      1.6
+     ],
+     "height": 0.12,
+     "draw_s": 0.8,
+     "color": "#35D0FF",
+     "at_word": "Atlantic"
+    },
+    {
+     "type": "Label",
+     "at": [
+      -48.0,
+      2.3
+     ],
+     "text": "Atlantic",
+     "size": 48,
+     "at_word": "Atlantic",
+     "sfx": null,
+     "until_word": "fifth"
+    },
+    {
+     "type": "HookTitle",
+     "accent": "1/5",
+     "text": "of all river water",
+     "y_pct": 30,
+     "size": 66,
+     "at_word": "fifth"
+    }
+   ]
+  },
+  {
+   "id": "finale",
+   "mode": "satellite",
+   "transition": "dip",
+   "narration": "So in the time you watched this video, lightning struck over three thousand times, and about three hundred new babies were born. And you didn't notice a thing.",
+   "tail_s": 0.6,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -30,
+      10
+     ],
+     "zoom": 2.2,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 11,
+     "center": [
+      -20,
+      8
+     ],
+     "zoom": 2.45,
+     "pitch": 8,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [],
+   "elements": [
+    {
+     "type": "HookBigStat",
+     "value": 3000,
+     "suffix": "+",
+     "text": "lightning strikes",
+     "at_word": "lightning",
+     "until_word": "babies",
+     "y_pct": 15,
+     "size": 190,
+     "count_s": 0.9
+    },
+    {
+     "type": "HookBigStat",
+     "value": 300,
+     "text": "babies born",
+     "at_word": "babies",
+     "until_word": "didn't",
+     "y_pct": 15,
+     "size": 200,
+     "count_s": 0.8
+    },
+    {
+     "type": "HookTitle",
+     "accent": "Every Second",
+     "text": "You never notice",
+     "y_pct": 15,
+     "size": 84,
+     "at_word": "didn't"
+    }
+   ]
+  }
+ ]
+}
