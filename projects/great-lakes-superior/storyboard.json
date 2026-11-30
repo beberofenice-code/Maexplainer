@@ -8988,8 +8988,8 @@
     "color": "great_lakes_water",
     "name": "Great Lakes",
     "label": [
-     -84.5,
-     45.3
+     -82.4,
+     44.9
     ],
     "type": "MultiPolygon",
     "coordinates": [
@@ -44261,7 +44261,7 @@
      "bearing": 0
     },
     {
-     "t": 9.0,
+     "t": 10.0,
      "center": [
       -83.9,
       45.1
@@ -44400,7 +44400,7 @@
      "at_word": "Together",
      "at_pct": [
       50,
-      9
+      15
      ],
      "value": 244000,
      "suffix": " km²",
@@ -44412,12 +44412,10 @@
     {
      "type": "TrueScaleCityCompare",
      "feature": "united_kingdom",
-     "at_word": "United",
+     "at_word": "cover",
      "color": "united_kingdom",
-     "target": [
-      -84.6,
-      47.7
-     ]
+     "target_feature": "great_lakes",
+     "duration": 2.0
     },
     {
      "type": "StatBadge",
@@ -44425,7 +44423,7 @@
      "offset": 0.3,
      "at_pct": [
       50,
-      9
+      15
      ],
      "value": 242500,
      "suffix": " km²",
