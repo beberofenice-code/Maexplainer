@@ -1,0 +1,919 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "huajiang-canyon-bridge",
+    "title": "The Highest Bridge in the World 😱 Huajiang Canyon Bridge in China 🇨🇳",
+    "story_style": "modern-geography",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 17,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_voice_id": "wfC9TpCSCTGAwxF7hSNi",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.5,
+      "similarity_boost": 0.8,
+      "style": 0.3,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": false,
+      "bpm": 112,
+      "bed_db": -25,
+      "duck_db": -9
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 76
+    }
+  },
+  "geo": {
+    "context": [
+      "CHN",
+      "MNG",
+      "RUS",
+      "IND",
+      "NPL",
+      "BTN",
+      "MMR",
+      "LAO",
+      "VNM",
+      "KOR",
+      "PRK",
+      "JPN",
+      "KAZ",
+      "KGZ",
+      "TJK",
+      "AFG",
+      "PAK",
+      "BGD",
+      "THA",
+      "TWN",
+      "KHM"
+    ],
+    "context_simplify_deg": 0.004,
+    "features": [
+      {
+        "id": "china",
+        "source": "natural_earth",
+        "adm0_a3": "CHN",
+        "label": [
+          96.0,
+          35.0
+        ]
+      },
+      {
+        "id": "guizhou",
+        "source": "osm",
+        "osm": "R286937",
+        "nominatim": "Guizhou, China",
+        "color": "highlight",
+        "name": "Guizhou",
+        "label": [
+          106.8,
+          26.9
+        ],
+        "fallback_coordinates": [
+          [
+            [
+              104.0,
+              26.3
+            ],
+            [
+              104.6,
+              27.6
+            ],
+            [
+              105.6,
+              28.3
+            ],
+            [
+              106.4,
+              28.6
+            ],
+            [
+              107.4,
+              29.2
+            ],
+            [
+              108.6,
+              28.6
+            ],
+            [
+              109.4,
+              27.6
+            ],
+            [
+              109.5,
+              26.0
+            ],
+            [
+              108.5,
+              25.3
+            ],
+            [
+              106.4,
+              24.7
+            ],
+            [
+              104.6,
+              24.6
+            ],
+            [
+              103.9,
+              25.4
+            ],
+            [
+              104.0,
+              26.3
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "bridge_line",
+        "source": "inline",
+        "type": "LineString",
+        "color": "highlight",
+        "name": "Huajiang Grand Canyon Bridge",
+        "coordinates": [
+          [
+            105.5771396,
+            25.6952827
+          ],
+          [
+            105.5783154,
+            25.6960519
+          ],
+          [
+            105.5794549,
+            25.6967978
+          ],
+          [
+            105.5802926,
+            25.6974162
+          ],
+          [
+            105.5807375,
+            25.6978316
+          ],
+          [
+            105.5820349,
+            25.6990791
+          ],
+          [
+            105.5935979,
+            25.7097441
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "This is the highest bridge in the world. Its road hangs six hundred and twenty-five meters above a river in southern China.",
+      "min_duration_s": 7.0,
+      "tail_s": 0.4,
+      "show_context_borders": true,
+      "transition_sfx": null,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            104.5,
+            32.5
+          ],
+          "zoom": 3.5,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "world",
+          "center": [
+            106.6,
+            26.8
+          ],
+          "zoom": 5.6,
+          "pitch": 10,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "six",
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 12.2,
+          "pitch": 24,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 11.0,
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 14.4,
+          "pitch": 30,
+          "bearing": -6,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "china",
+          "style": "tint",
+          "t": 0.2,
+          "until_word": "world"
+        },
+        {
+          "feature": "guizhou",
+          "style": "outline",
+          "color": "highlight",
+          "width": 5,
+          "at_word": "world",
+          "until_word": "road"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.15,
+          "accent": "625 m",
+          "text": "The Highest Bridge on Earth",
+          "y_pct": 15,
+          "size": 66
+        },
+        {
+          "type": "GlowingBorderBar",
+          "feature": "bridge_line",
+          "at_word": "road",
+          "width": 10,
+          "draw_s": 1.0
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "six",
+          "at_pct": [
+            50,
+            30
+          ],
+          "value": 625,
+          "suffix": " m",
+          "label": "above the river",
+          "size": 70,
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "southern",
+          "at": [
+            105.586,
+            25.703
+          ],
+          "label": "Guizhou, China",
+          "label_size": 42,
+          "size": 0.85
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.0,
+          "gain_db": -2
+        }
+      ]
+    },
+    {
+      "id": "guizhou",
+      "mode": "dark_cutaway",
+      "narration": "It's in Guizhou, a mountain province so rugged that it's home to nearly half of the world's one hundred highest bridges.",
+      "min_duration_s": 8.0,
+      "tail_s": 0.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            104.0,
+            33.5
+          ],
+          "zoom": 3.55,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "mountain",
+          "center": [
+            106.7,
+            26.9
+          ],
+          "zoom": 5.7,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 12.0,
+          "center": [
+            106.7,
+            26.9
+          ],
+          "zoom": 5.9,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "china",
+          "style": "hatch",
+          "t": 0,
+          "lift": 10
+        },
+        {
+          "feature": "guizhou",
+          "style": "hatch",
+          "color": "highlight",
+          "at_word": "Guizhou",
+          "lift": 20
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "t": 0.1,
+          "at": [
+            100.0,
+            36.0
+          ],
+          "text": "China",
+          "size": 56,
+          "until_word": "mountain",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at_word": "Guizhou",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "GUIZHOU",
+          "size": 64,
+          "text_color": "#FFE600",
+          "until_word": "nearly",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "nearly",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "≈ 50 of the top 100",
+          "label": "world's highest bridges are here",
+          "size": 58,
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "bridges",
+          "at": [
+            105.586,
+            25.703
+          ],
+          "label": "Huajiang",
+          "label_size": 40,
+          "size": 0.8
+        }
+      ]
+    },
+    {
+      "id": "canyon",
+      "mode": "satellite",
+      "narration": "Meet the Huajiang Grand Canyon Bridge, slung across a giant crack in the earth carved by the Beipan River.",
+      "min_duration_s": 7.0,
+      "tail_s": 0.4,
+      "show_context_borders": false,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 12.6,
+          "pitch": 20,
+          "bearing": 0
+        },
+        {
+          "at_word": "crack",
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 14.0,
+          "pitch": 28,
+          "bearing": -10,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 11.0,
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 14.4,
+          "pitch": 30,
+          "bearing": -4,
+          "easing": "linear"
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "Label",
+          "at_word": "Huajiang",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "HUAJIANG GRAND CANYON BRIDGE",
+          "size": 52,
+          "text_color": "#FFE600",
+          "until_word": "crack",
+          "sfx": null
+        },
+        {
+          "type": "GlowingBorderBar",
+          "feature": "bridge_line",
+          "at_word": "Bridge",
+          "width": 10,
+          "draw_s": 1.0
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "crack",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "\"The Crack of the Earth\"",
+          "label": "Beipan River canyon",
+          "size": 54,
+          "sfx": null
+        },
+        {
+          "type": "CalloutArrow",
+          "at_word": "Beipan",
+          "from_pct": [
+            24,
+            62
+          ],
+          "to": [
+            105.5905,
+            25.7036
+          ],
+          "curve": 0.3,
+          "label": "Beipan River",
+          "color": "caspian_water",
+          "gap": 16
+        }
+      ]
+    },
+    {
+      "id": "height",
+      "mode": "satellite",
+      "narration": "Six hundred and twenty-five meters is about two hundred stories. You could stack almost two Eiffel Towers under the deck, and still not touch it.",
+      "min_duration_s": 8.5,
+      "tail_s": 0.4,
+      "show_context_borders": false,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 15.2,
+          "pitch": 32,
+          "bearing": -25
+        },
+        {
+          "at_word": "stack",
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 14.6,
+          "pitch": 32,
+          "bearing": 20,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 12.0,
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 14.4,
+          "pitch": 32,
+          "bearing": 30,
+          "easing": "linear"
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "StatBadge",
+          "at_word": "Six",
+          "at_pct": [
+            50,
+            16
+          ],
+          "value": 625,
+          "suffix": " m",
+          "label": "deck height above the river",
+          "size": 66,
+          "until_word": "two",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "two",
+          "at_pct": [
+            50,
+            16
+          ],
+          "value": 200,
+          "prefix": "≈ ",
+          "suffix": " stories",
+          "label": "a 200-floor skyscraper",
+          "size": 64,
+          "until_word": "stack",
+          "sfx": null
+        },
+        {
+          "type": "Counter",
+          "label": "Eiffel Towers (330 m)",
+          "y_pct": 15,
+          "at_word": "stack",
+          "steps": [
+            {
+              "at_word": "stack",
+              "value": 1
+            },
+            {
+              "at_word": "Eiffel",
+              "value": 1.9
+            }
+          ],
+          "sfx": null
+        },
+        {
+          "type": "GlowingBorderBar",
+          "feature": "bridge_line",
+          "t": 0.1,
+          "width": 10,
+          "draw_s": 0.8
+        }
+      ]
+    },
+    {
+      "id": "span",
+      "mode": "satellite",
+      "narration": "Its main span stretches one thousand four hundred and twenty meters. The whole bridge runs almost three kilometers, the longest span ever built in mountains like these.",
+      "min_duration_s": 9.0,
+      "tail_s": 0.4,
+      "show_context_borders": false,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            105.5878,
+            25.7045
+          ],
+          "zoom": 15.0,
+          "pitch": 10,
+          "bearing": 0
+        },
+        {
+          "at_word": "whole",
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 14.3,
+          "pitch": 16,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 12.0,
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 14.2,
+          "pitch": 18,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "DistanceRuler",
+          "at_word": "main",
+          "from": [
+            105.5828,
+            25.6999
+          ],
+          "to": [
+            105.5928,
+            25.709
+          ],
+          "label": "1,420 m main span",
+          "label_offset": -90,
+          "until_word": "whole"
+        },
+        {
+          "type": "GlowingBorderBar",
+          "feature": "bridge_line",
+          "at_word": "whole",
+          "width": 10,
+          "draw_s": 1.2
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "whole",
+          "at_pct": [
+            50,
+            16
+          ],
+          "value": 2890,
+          "suffix": " m",
+          "label": "total length",
+          "size": 64,
+          "until_word": "longest",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "longest",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "#1 Mountain Span",
+          "label": "longest ever built in mountains",
+          "size": 58,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "mode": "satellite",
+      "narration": "Before it opened in September twenty twenty-five, crossing this canyon meant a two-hour drive down and back up. Now it takes about two minutes.",
+      "min_duration_s": 8.5,
+      "tail_s": 0.4,
+      "show_context_borders": false,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 12.0,
+          "pitch": 18,
+          "bearing": 0
+        },
+        {
+          "at_word": "Now",
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 13.8,
+          "pitch": 28,
+          "bearing": 8,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 12.0,
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 14.0,
+          "pitch": 30,
+          "bearing": 10,
+          "easing": "linear"
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "StatBadge",
+          "at_word": "September",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "Opened Sept 28, 2025",
+          "label": "after ~3 years of construction",
+          "size": 54,
+          "until_word": "crossing",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "two-hour",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "Before: 2 hours",
+          "label": "down into the canyon and back up",
+          "size": 58,
+          "until_word": "Now",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "minutes",
+          "offset": -0.3,
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "Now: 2 minutes",
+          "label": "straight across",
+          "size": 64,
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "at_word": "Now",
+          "from": [
+            105.5771,
+            25.6953
+          ],
+          "to": [
+            105.5936,
+            25.7097
+          ],
+          "height": 0.25,
+          "draw_s": 0.9
+        }
+      ]
+    },
+    {
+      "id": "record",
+      "mode": "dark_cutaway",
+      "mode_at": [
+        {
+          "at_word": "neighbor",
+          "mode": "satellite"
+        }
+      ],
+      "narration": "And the bridge it dethroned? The Duge Bridge, five hundred and sixty-five meters high, just a hundred and twenty kilometers away. In Guizhou, the world's highest bridges are neighbors.",
+      "min_duration_s": 10.0,
+      "tail_s": 1.2,
+      "show_context_borders": false,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            105.1,
+            26.05
+          ],
+          "zoom": 7.6,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "neighbors",
+          "offset": -0.04,
+          "center": [
+            105.13,
+            26.05
+          ],
+          "zoom": 7.8,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        },
+        {
+          "at_word": "neighbors",
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 13.6,
+          "pitch": 28,
+          "bearing": -6,
+          "easing": "linear"
+        },
+        {
+          "t": 16.0,
+          "center": [
+            105.586,
+            25.703
+          ],
+          "zoom": 13.0,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "guizhou",
+          "style": "outline",
+          "color": "highlight",
+          "width": 5,
+          "t": 0,
+          "until_word": "neighbors"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at_word": "dethroned",
+          "at": [
+            105.586,
+            25.703
+          ],
+          "label": "Huajiang · 625 m",
+          "label_size": 40,
+          "size": 0.85,
+          "until_word": "neighbors"
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "Duge",
+          "at": [
+            104.6755,
+            26.3866
+          ],
+          "label": "Duge · 565 m",
+          "label_size": 40,
+          "size": 0.85,
+          "color": "china",
+          "until_word": "neighbors"
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "Duge",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "Old record: 565 m",
+          "label": "Duge Bridge (2016)",
+          "size": 56,
+          "until_word": "just",
+          "sfx": null
+        },
+        {
+          "type": "DistanceRuler",
+          "at_word": "hundred",
+          "occurrence": 2,
+          "from": [
+            105.586,
+            25.703
+          ],
+          "to": [
+            104.6755,
+            26.3866
+          ],
+          "label": "≈ 120 km",
+          "label_offset": -80,
+          "until_word": "neighbors"
+        },
+        {
+          "type": "HookTitle",
+          "at_word": "neighbors",
+          "accent": "625 m",
+          "text": "Huajiang Canyon Bridge",
+          "y_pct": 16,
+          "size": 66
+        }
+      ]
+    }
+  ]
+}

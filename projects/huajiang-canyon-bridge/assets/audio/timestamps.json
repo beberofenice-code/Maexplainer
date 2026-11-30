@@ -1,0 +1,1212 @@
+{
+ "fps": 30,
+ "total_s": 60.554,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 7.7,
+   "vo_start": 0.3,
+   "vo_end": 7.74
+  },
+  {
+   "id": "guizhou",
+   "start": 7.7,
+   "end": 14.9,
+   "vo_start": 7.82,
+   "vo_end": 14.94
+  },
+  {
+   "id": "canyon",
+   "start": 14.9,
+   "end": 21.82,
+   "vo_start": 15.02,
+   "vo_end": 21.82
+  },
+  {
+   "id": "height",
+   "start": 21.82,
+   "end": 30.22,
+   "vo_start": 21.94,
+   "vo_end": 30.22
+  },
+  {
+   "id": "span",
+   "start": 30.22,
+   "end": 40.26,
+   "vo_start": 30.34,
+   "vo_end": 40.22
+  },
+  {
+   "id": "time",
+   "start": 40.26,
+   "end": 48.62,
+   "vo_start": 40.38,
+   "vo_end": 48.7
+  },
+  {
+   "id": "record",
+   "start": 48.62,
+   "end": 60.554,
+   "vo_start": 48.74,
+   "vo_end": 59.5
+  }
+ ],
+ "words": [
+  {
+   "word": "This",
+   "start": 0.3,
+   "end": 0.54,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 0.7,
+   "end": 0.78,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 0.86,
+   "end": 0.94,
+   "scene": "hook"
+  },
+  {
+   "word": "highest",
+   "start": 1.02,
+   "end": 1.42,
+   "scene": "hook"
+  },
+  {
+   "word": "bridge",
+   "start": 1.5,
+   "end": 1.74,
+   "scene": "hook"
+  },
+  {
+   "word": "in",
+   "start": 1.82,
+   "end": 1.9,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 1.94,
+   "end": 1.98,
+   "scene": "hook"
+  },
+  {
+   "word": "world.",
+   "start": 2.06,
+   "end": 2.78,
+   "scene": "hook"
+  },
+  {
+   "word": "Its",
+   "start": 2.86,
+   "end": 3.02,
+   "scene": "hook"
+  },
+  {
+   "word": "road",
+   "start": 3.1,
+   "end": 3.34,
+   "scene": "hook"
+  },
+  {
+   "word": "hangs",
+   "start": 3.42,
+   "end": 3.74,
+   "scene": "hook"
+  },
+  {
+   "word": "six",
+   "start": 3.82,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "hundred",
+   "start": 4.06,
+   "end": 4.3,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 4.38,
+   "end": 4.46,
+   "scene": "hook"
+  },
+  {
+   "word": "twenty-five",
+   "start": 4.54,
+   "end": 5.02,
+   "scene": "hook"
+  },
+  {
+   "word": "meters",
+   "start": 5.18,
+   "end": 5.5,
+   "scene": "hook"
+  },
+  {
+   "word": "above",
+   "start": 5.58,
+   "end": 5.82,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 5.86,
+   "end": 5.9,
+   "scene": "hook"
+  },
+  {
+   "word": "river",
+   "start": 5.98,
+   "end": 6.3,
+   "scene": "hook"
+  },
+  {
+   "word": "in",
+   "start": 6.38,
+   "end": 6.46,
+   "scene": "hook"
+  },
+  {
+   "word": "southern",
+   "start": 6.54,
+   "end": 6.86,
+   "scene": "hook"
+  },
+  {
+   "word": "China.",
+   "start": 7.06,
+   "end": 7.74,
+   "scene": "hook"
+  },
+  {
+   "word": "It's",
+   "start": 7.82,
+   "end": 7.94,
+   "scene": "guizhou"
+  },
+  {
+   "word": "in",
+   "start": 7.98,
+   "end": 8.06,
+   "scene": "guizhou"
+  },
+  {
+   "word": "Guizhou,",
+   "start": 8.14,
+   "end": 8.86,
+   "scene": "guizhou"
+  },
+  {
+   "word": "a",
+   "start": 8.94,
+   "end": 9.02,
+   "scene": "guizhou"
+  },
+  {
+   "word": "mountain",
+   "start": 9.14,
+   "end": 9.34,
+   "scene": "guizhou"
+  },
+  {
+   "word": "province",
+   "start": 9.42,
+   "end": 9.9,
+   "scene": "guizhou"
+  },
+  {
+   "word": "so",
+   "start": 10.02,
+   "end": 10.14,
+   "scene": "guizhou"
+  },
+  {
+   "word": "rugged",
+   "start": 10.22,
+   "end": 10.62,
+   "scene": "guizhou"
+  },
+  {
+   "word": "that",
+   "start": 10.66,
+   "end": 10.7,
+   "scene": "guizhou"
+  },
+  {
+   "word": "it's",
+   "start": 10.78,
+   "end": 10.94,
+   "scene": "guizhou"
+  },
+  {
+   "word": "home",
+   "start": 11.06,
+   "end": 11.18,
+   "scene": "guizhou"
+  },
+  {
+   "word": "to",
+   "start": 11.26,
+   "end": 11.34,
+   "scene": "guizhou"
+  },
+  {
+   "word": "nearly",
+   "start": 11.473,
+   "end": 11.74,
+   "scene": "guizhou"
+  },
+  {
+   "word": "half",
+   "start": 11.82,
+   "end": 12.06,
+   "scene": "guizhou"
+  },
+  {
+   "word": "of",
+   "start": 12.14,
+   "end": 12.22,
+   "scene": "guizhou"
+  },
+  {
+   "word": "the",
+   "start": 12.3,
+   "end": 12.38,
+   "scene": "guizhou"
+  },
+  {
+   "word": "world's",
+   "start": 12.5,
+   "end": 12.86,
+   "scene": "guizhou"
+  },
+  {
+   "word": "one",
+   "start": 12.94,
+   "end": 13.1,
+   "scene": "guizhou"
+  },
+  {
+   "word": "hundred",
+   "start": 13.18,
+   "end": 13.5,
+   "scene": "guizhou"
+  },
+  {
+   "word": "highest",
+   "start": 13.58,
+   "end": 13.9,
+   "scene": "guizhou"
+  },
+  {
+   "word": "bridges.",
+   "start": 13.98,
+   "end": 14.94,
+   "scene": "guizhou"
+  },
+  {
+   "word": "Meet",
+   "start": 15.02,
+   "end": 15.26,
+   "scene": "canyon"
+  },
+  {
+   "word": "the",
+   "start": 15.34,
+   "end": 15.42,
+   "scene": "canyon"
+  },
+  {
+   "word": "Huajiang",
+   "start": 15.46,
+   "end": 15.98,
+   "scene": "canyon"
+  },
+  {
+   "word": "Grand",
+   "start": 16.06,
+   "end": 16.3,
+   "scene": "canyon"
+  },
+  {
+   "word": "Canyon",
+   "start": 16.38,
+   "end": 16.7,
+   "scene": "canyon"
+  },
+  {
+   "word": "Bridge,",
+   "start": 16.78,
+   "end": 17.5,
+   "scene": "canyon"
+  },
+  {
+   "word": "slung",
+   "start": 17.58,
+   "end": 17.82,
+   "scene": "canyon"
+  },
+  {
+   "word": "across",
+   "start": 17.9,
+   "end": 18.22,
+   "scene": "canyon"
+  },
+  {
+   "word": "a",
+   "start": 18.34,
+   "end": 18.46,
+   "scene": "canyon"
+  },
+  {
+   "word": "giant",
+   "start": 18.5,
+   "end": 18.78,
+   "scene": "canyon"
+  },
+  {
+   "word": "crack",
+   "start": 18.86,
+   "end": 19.1,
+   "scene": "canyon"
+  },
+  {
+   "word": "in",
+   "start": 19.18,
+   "end": 19.26,
+   "scene": "canyon"
+  },
+  {
+   "word": "the",
+   "start": 19.3,
+   "end": 19.34,
+   "scene": "canyon"
+  },
+  {
+   "word": "earth",
+   "start": 19.42,
+   "end": 19.66,
+   "scene": "canyon"
+  },
+  {
+   "word": "carved",
+   "start": 19.74,
+   "end": 20.14,
+   "scene": "canyon"
+  },
+  {
+   "word": "by",
+   "start": 20.22,
+   "end": 20.3,
+   "scene": "canyon"
+  },
+  {
+   "word": "the",
+   "start": 20.34,
+   "end": 20.38,
+   "scene": "canyon"
+  },
+  {
+   "word": "Beipan",
+   "start": 20.46,
+   "end": 20.86,
+   "scene": "canyon"
+  },
+  {
+   "word": "River.",
+   "start": 20.94,
+   "end": 21.82,
+   "scene": "canyon"
+  },
+  {
+   "word": "Six",
+   "start": 21.94,
+   "end": 22.06,
+   "scene": "height"
+  },
+  {
+   "word": "hundred",
+   "start": 22.1,
+   "end": 22.3,
+   "scene": "height"
+  },
+  {
+   "word": "and",
+   "start": 22.38,
+   "end": 22.46,
+   "scene": "height"
+  },
+  {
+   "word": "twenty-five",
+   "start": 22.54,
+   "end": 22.94,
+   "scene": "height"
+  },
+  {
+   "word": "meters",
+   "start": 23.1,
+   "end": 23.42,
+   "scene": "height"
+  },
+  {
+   "word": "is",
+   "start": 23.5,
+   "end": 23.58,
+   "scene": "height"
+  },
+  {
+   "word": "about",
+   "start": 23.66,
+   "end": 23.98,
+   "scene": "height"
+  },
+  {
+   "word": "two",
+   "start": 24.06,
+   "end": 24.22,
+   "scene": "height"
+  },
+  {
+   "word": "hundred",
+   "start": 24.38,
+   "end": 24.7,
+   "scene": "height"
+  },
+  {
+   "word": "stories.",
+   "start": 24.86,
+   "end": 25.74,
+   "scene": "height"
+  },
+  {
+   "word": "You",
+   "start": 25.78,
+   "end": 25.82,
+   "scene": "height"
+  },
+  {
+   "word": "could",
+   "start": 25.9,
+   "end": 25.98,
+   "scene": "height"
+  },
+  {
+   "word": "stack",
+   "start": 26.14,
+   "end": 26.3,
+   "scene": "height"
+  },
+  {
+   "word": "almost",
+   "start": 26.5,
+   "end": 26.7,
+   "scene": "height"
+  },
+  {
+   "word": "two",
+   "start": 26.78,
+   "end": 26.94,
+   "scene": "height"
+  },
+  {
+   "word": "Eiffel",
+   "start": 27.1,
+   "end": 27.34,
+   "scene": "height"
+  },
+  {
+   "word": "Towers",
+   "start": 27.42,
+   "end": 27.82,
+   "scene": "height"
+  },
+  {
+   "word": "under",
+   "start": 27.94,
+   "end": 28.06,
+   "scene": "height"
+  },
+  {
+   "word": "the",
+   "start": 28.1,
+   "end": 28.14,
+   "scene": "height"
+  },
+  {
+   "word": "deck,",
+   "start": 28.22,
+   "end": 28.54,
+   "scene": "height"
+  },
+  {
+   "word": "and",
+   "start": 28.58,
+   "end": 28.62,
+   "scene": "height"
+  },
+  {
+   "word": "still",
+   "start": 28.78,
+   "end": 29.1,
+   "scene": "height"
+  },
+  {
+   "word": "not",
+   "start": 29.18,
+   "end": 29.34,
+   "scene": "height"
+  },
+  {
+   "word": "touch",
+   "start": 29.42,
+   "end": 29.58,
+   "scene": "height"
+  },
+  {
+   "word": "it.",
+   "start": 29.66,
+   "end": 30.22,
+   "scene": "height"
+  },
+  {
+   "word": "Its",
+   "start": 30.34,
+   "end": 30.46,
+   "scene": "span"
+  },
+  {
+   "word": "main",
+   "start": 30.58,
+   "end": 30.7,
+   "scene": "span"
+  },
+  {
+   "word": "span",
+   "start": 30.86,
+   "end": 31.02,
+   "scene": "span"
+  },
+  {
+   "word": "stretches",
+   "start": 31.1,
+   "end": 31.58,
+   "scene": "span"
+  },
+  {
+   "word": "one",
+   "start": 31.66,
+   "end": 31.74,
+   "scene": "span"
+  },
+  {
+   "word": "thousand",
+   "start": 31.9,
+   "end": 32.22,
+   "scene": "span"
+  },
+  {
+   "word": "four",
+   "start": 32.38,
+   "end": 32.54,
+   "scene": "span"
+  },
+  {
+   "word": "hundred",
+   "start": 32.62,
+   "end": 32.86,
+   "scene": "span"
+  },
+  {
+   "word": "and",
+   "start": 32.94,
+   "end": 33.1,
+   "scene": "span"
+  },
+  {
+   "word": "twenty",
+   "start": 33.22,
+   "end": 33.34,
+   "scene": "span"
+  },
+  {
+   "word": "meters.",
+   "start": 33.42,
+   "end": 34.22,
+   "scene": "span"
+  },
+  {
+   "word": "The",
+   "start": 34.3,
+   "end": 34.38,
+   "scene": "span"
+  },
+  {
+   "word": "whole",
+   "start": 34.5,
+   "end": 34.62,
+   "scene": "span"
+  },
+  {
+   "word": "bridge",
+   "start": 34.7,
+   "end": 34.94,
+   "scene": "span"
+  },
+  {
+   "word": "runs",
+   "start": 35.02,
+   "end": 35.26,
+   "scene": "span"
+  },
+  {
+   "word": "almost",
+   "start": 35.34,
+   "end": 35.66,
+   "scene": "span"
+  },
+  {
+   "word": "three",
+   "start": 35.74,
+   "end": 35.9,
+   "scene": "span"
+  },
+  {
+   "word": "kilometers,",
+   "start": 36.06,
+   "end": 36.94,
+   "scene": "span"
+  },
+  {
+   "word": "the",
+   "start": 37.02,
+   "end": 37.1,
+   "scene": "span"
+  },
+  {
+   "word": "longest",
+   "start": 37.18,
+   "end": 37.5,
+   "scene": "span"
+  },
+  {
+   "word": "span",
+   "start": 37.58,
+   "end": 37.9,
+   "scene": "span"
+  },
+  {
+   "word": "ever",
+   "start": 38.06,
+   "end": 38.3,
+   "scene": "span"
+  },
+  {
+   "word": "built",
+   "start": 38.38,
+   "end": 38.62,
+   "scene": "span"
+  },
+  {
+   "word": "in",
+   "start": 38.7,
+   "end": 38.78,
+   "scene": "span"
+  },
+  {
+   "word": "mountains",
+   "start": 38.9,
+   "end": 39.18,
+   "scene": "span"
+  },
+  {
+   "word": "like",
+   "start": 39.3,
+   "end": 39.42,
+   "scene": "span"
+  },
+  {
+   "word": "these.",
+   "start": 39.58,
+   "end": 40.22,
+   "scene": "span"
+  },
+  {
+   "word": "Before",
+   "start": 40.38,
+   "end": 40.54,
+   "scene": "time"
+  },
+  {
+   "word": "it",
+   "start": 40.58,
+   "end": 40.62,
+   "scene": "time"
+  },
+  {
+   "word": "opened",
+   "start": 40.7,
+   "end": 40.94,
+   "scene": "time"
+  },
+  {
+   "word": "in",
+   "start": 40.98,
+   "end": 41.02,
+   "scene": "time"
+  },
+  {
+   "word": "September",
+   "start": 41.1,
+   "end": 41.5,
+   "scene": "time"
+  },
+  {
+   "word": "twenty",
+   "start": 41.58,
+   "end": 41.74,
+   "scene": "time"
+  },
+  {
+   "word": "twenty-five,",
+   "start": 41.82,
+   "end": 42.7,
+   "scene": "time"
+  },
+  {
+   "word": "crossing",
+   "start": 42.78,
+   "end": 43.1,
+   "scene": "time"
+  },
+  {
+   "word": "this",
+   "start": 43.18,
+   "end": 43.34,
+   "scene": "time"
+  },
+  {
+   "word": "canyon",
+   "start": 43.38,
+   "end": 43.74,
+   "scene": "time"
+  },
+  {
+   "word": "meant",
+   "start": 43.78,
+   "end": 43.98,
+   "scene": "time"
+  },
+  {
+   "word": "a",
+   "start": 44.06,
+   "end": 44.14,
+   "scene": "time"
+  },
+  {
+   "word": "two-hour",
+   "start": 44.22,
+   "end": 44.54,
+   "scene": "time"
+  },
+  {
+   "word": "drive",
+   "start": 44.7,
+   "end": 45.02,
+   "scene": "time"
+  },
+  {
+   "word": "down",
+   "start": 45.1,
+   "end": 45.5,
+   "scene": "time"
+  },
+  {
+   "word": "and",
+   "start": 45.62,
+   "end": 45.74,
+   "scene": "time"
+  },
+  {
+   "word": "back",
+   "start": 45.86,
+   "end": 45.98,
+   "scene": "time"
+  },
+  {
+   "word": "up.",
+   "start": 46.06,
+   "end": 46.62,
+   "scene": "time"
+  },
+  {
+   "word": "Now",
+   "start": 46.7,
+   "end": 47.02,
+   "scene": "time"
+  },
+  {
+   "word": "it",
+   "start": 47.1,
+   "end": 47.18,
+   "scene": "time"
+  },
+  {
+   "word": "takes",
+   "start": 47.26,
+   "end": 47.34,
+   "scene": "time"
+  },
+  {
+   "word": "about",
+   "start": 47.42,
+   "end": 47.66,
+   "scene": "time"
+  },
+  {
+   "word": "two",
+   "start": 47.74,
+   "end": 47.82,
+   "scene": "time"
+  },
+  {
+   "word": "minutes.",
+   "start": 47.9,
+   "end": 48.7,
+   "scene": "time"
+  },
+  {
+   "word": "And",
+   "start": 48.74,
+   "end": 48.78,
+   "scene": "record"
+  },
+  {
+   "word": "the",
+   "start": 48.86,
+   "end": 48.9,
+   "scene": "record"
+  },
+  {
+   "word": "bridge",
+   "start": 48.94,
+   "end": 49.18,
+   "scene": "record"
+  },
+  {
+   "word": "it",
+   "start": 49.22,
+   "end": 49.26,
+   "scene": "record"
+  },
+  {
+   "word": "dethroned?",
+   "start": 49.3,
+   "end": 50.22,
+   "scene": "record"
+  },
+  {
+   "word": "The",
+   "start": 50.26,
+   "end": 50.3,
+   "scene": "record"
+  },
+  {
+   "word": "Duge",
+   "start": 50.38,
+   "end": 50.7,
+   "scene": "record"
+  },
+  {
+   "word": "Bridge,",
+   "start": 50.78,
+   "end": 51.42,
+   "scene": "record"
+  },
+  {
+   "word": "five",
+   "start": 51.5,
+   "end": 51.74,
+   "scene": "record"
+  },
+  {
+   "word": "hundred",
+   "start": 51.78,
+   "end": 51.98,
+   "scene": "record"
+  },
+  {
+   "word": "and",
+   "start": 52.06,
+   "end": 52.22,
+   "scene": "record"
+  },
+  {
+   "word": "sixty-five",
+   "start": 52.34,
+   "end": 52.78,
+   "scene": "record"
+  },
+  {
+   "word": "meters",
+   "start": 52.86,
+   "end": 53.18,
+   "scene": "record"
+  },
+  {
+   "word": "high,",
+   "start": 53.26,
+   "end": 53.66,
+   "scene": "record"
+  },
+  {
+   "word": "just",
+   "start": 53.74,
+   "end": 53.82,
+   "scene": "record"
+  },
+  {
+   "word": "a",
+   "start": 53.9,
+   "end": 53.98,
+   "scene": "record"
+  },
+  {
+   "word": "hundred",
+   "start": 54.02,
+   "end": 54.3,
+   "scene": "record"
+  },
+  {
+   "word": "and",
+   "start": 54.38,
+   "end": 54.46,
+   "scene": "record"
+  },
+  {
+   "word": "twenty",
+   "start": 54.54,
+   "end": 54.62,
+   "scene": "record"
+  },
+  {
+   "word": "kilometers",
+   "start": 54.78,
+   "end": 55.26,
+   "scene": "record"
+  },
+  {
+   "word": "away.",
+   "start": 55.42,
+   "end": 56.06,
+   "scene": "record"
+  },
+  {
+   "word": "In",
+   "start": 56.14,
+   "end": 56.22,
+   "scene": "record"
+  },
+  {
+   "word": "Guizhou,",
+   "start": 56.3,
+   "end": 57.02,
+   "scene": "record"
+  },
+  {
+   "word": "the",
+   "start": 57.1,
+   "end": 57.18,
+   "scene": "record"
+  },
+  {
+   "word": "world's",
+   "start": 57.3,
+   "end": 57.58,
+   "scene": "record"
+  },
+  {
+   "word": "highest",
+   "start": 57.78,
+   "end": 57.98,
+   "scene": "record"
+  },
+  {
+   "word": "bridges",
+   "start": 58.06,
+   "end": 58.54,
+   "scene": "record"
+  },
+  {
+   "word": "are",
+   "start": 58.62,
+   "end": 58.7,
+   "scene": "record"
+  },
+  {
+   "word": "neighbors.",
+   "start": 58.98,
+   "end": 59.5,
+   "scene": "record"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 3.1,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 6.54,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 7.7,
+   "gain_db": -4.0,
+   "scene": "guizhou",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 13.98,
+   "gain_db": -6.0,
+   "scene": "guizhou",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 14.9,
+   "gain_db": -4.0,
+   "scene": "canyon",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 16.78,
+   "gain_db": -6.0,
+   "scene": "canyon",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "paper_slide",
+   "t": 20.46,
+   "gain_db": -6.0,
+   "scene": "canyon",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 21.82,
+   "gain_db": -4.0,
+   "scene": "height",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 21.92,
+   "gain_db": -6.0,
+   "scene": "height",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 30.22,
+   "gain_db": -4.0,
+   "scene": "span",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 30.58,
+   "gain_db": -6.0,
+   "scene": "span",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 34.5,
+   "gain_db": -6.0,
+   "scene": "span",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 40.26,
+   "gain_db": -4.0,
+   "scene": "time",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 46.7,
+   "gain_db": -6.0,
+   "scene": "time",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 48.62,
+   "gain_db": -4.0,
+   "scene": "record",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 49.3,
+   "gain_db": -6.0,
+   "scene": "record",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 50.38,
+   "gain_db": -6.0,
+   "scene": "record",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "paper_slide",
+   "t": 54.02,
+   "gain_db": -6.0,
+   "scene": "record",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 58.98,
+   "gain_db": -5.0,
+   "scene": "record",
+   "source": "mode_cut"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.2,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

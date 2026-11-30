@@ -1,0 +1,837 @@
+[
+ {
+  "word": "This",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "is",
+  "start": 0.4,
+  "end": 0.48
+ },
+ {
+  "word": "the",
+  "start": 0.56,
+  "end": 0.64
+ },
+ {
+  "word": "highest",
+  "start": 0.72,
+  "end": 1.12
+ },
+ {
+  "word": "bridge",
+  "start": 1.2,
+  "end": 1.44
+ },
+ {
+  "word": "in",
+  "start": 1.52,
+  "end": 1.6
+ },
+ {
+  "word": "the",
+  "start": 1.64,
+  "end": 1.68
+ },
+ {
+  "word": "world.",
+  "start": 1.76,
+  "end": 2.48
+ },
+ {
+  "word": "Its",
+  "start": 2.56,
+  "end": 2.72
+ },
+ {
+  "word": "road",
+  "start": 2.8,
+  "end": 3.04
+ },
+ {
+  "word": "hangs",
+  "start": 3.12,
+  "end": 3.44
+ },
+ {
+  "word": "six",
+  "start": 3.52,
+  "end": 3.68
+ },
+ {
+  "word": "hundred",
+  "start": 3.76,
+  "end": 4.0
+ },
+ {
+  "word": "and",
+  "start": 4.08,
+  "end": 4.16
+ },
+ {
+  "word": "twenty-five",
+  "start": 4.24,
+  "end": 4.72
+ },
+ {
+  "word": "meters",
+  "start": 4.88,
+  "end": 5.2
+ },
+ {
+  "word": "above",
+  "start": 5.28,
+  "end": 5.52
+ },
+ {
+  "word": "a",
+  "start": 5.56,
+  "end": 5.6
+ },
+ {
+  "word": "river",
+  "start": 5.68,
+  "end": 6.0
+ },
+ {
+  "word": "in",
+  "start": 6.08,
+  "end": 6.16
+ },
+ {
+  "word": "southern",
+  "start": 6.24,
+  "end": 6.56
+ },
+ {
+  "word": "China.",
+  "start": 6.76,
+  "end": 7.44
+ },
+ {
+  "word": "It's",
+  "start": 7.52,
+  "end": 7.64
+ },
+ {
+  "word": "in",
+  "start": 7.68,
+  "end": 7.76
+ },
+ {
+  "word": "Guizhou,",
+  "start": 7.84,
+  "end": 8.56
+ },
+ {
+  "word": "a",
+  "start": 8.64,
+  "end": 8.72
+ },
+ {
+  "word": "mountain",
+  "start": 8.84,
+  "end": 9.04
+ },
+ {
+  "word": "province",
+  "start": 9.12,
+  "end": 9.6
+ },
+ {
+  "word": "so",
+  "start": 9.72,
+  "end": 9.84
+ },
+ {
+  "word": "rugged",
+  "start": 9.92,
+  "end": 10.32
+ },
+ {
+  "word": "that",
+  "start": 10.36,
+  "end": 10.4
+ },
+ {
+  "word": "it's",
+  "start": 10.48,
+  "end": 10.64
+ },
+ {
+  "word": "home",
+  "start": 10.76,
+  "end": 10.88
+ },
+ {
+  "word": "to",
+  "start": 10.96,
+  "end": 11.04
+ },
+ {
+  "word": "nearly",
+  "start": 11.173,
+  "end": 11.44
+ },
+ {
+  "word": "half",
+  "start": 11.52,
+  "end": 11.76
+ },
+ {
+  "word": "of",
+  "start": 11.84,
+  "end": 11.92
+ },
+ {
+  "word": "the",
+  "start": 12.0,
+  "end": 12.08
+ },
+ {
+  "word": "world's",
+  "start": 12.2,
+  "end": 12.56
+ },
+ {
+  "word": "one",
+  "start": 12.64,
+  "end": 12.8
+ },
+ {
+  "word": "hundred",
+  "start": 12.88,
+  "end": 13.2
+ },
+ {
+  "word": "highest",
+  "start": 13.28,
+  "end": 13.6
+ },
+ {
+  "word": "bridges.",
+  "start": 13.68,
+  "end": 14.64
+ },
+ {
+  "word": "Meet",
+  "start": 14.72,
+  "end": 14.96
+ },
+ {
+  "word": "the",
+  "start": 15.04,
+  "end": 15.12
+ },
+ {
+  "word": "Huajiang",
+  "start": 15.16,
+  "end": 15.68
+ },
+ {
+  "word": "Grand",
+  "start": 15.76,
+  "end": 16.0
+ },
+ {
+  "word": "Canyon",
+  "start": 16.08,
+  "end": 16.4
+ },
+ {
+  "word": "Bridge,",
+  "start": 16.48,
+  "end": 17.2
+ },
+ {
+  "word": "slung",
+  "start": 17.28,
+  "end": 17.52
+ },
+ {
+  "word": "across",
+  "start": 17.6,
+  "end": 17.92
+ },
+ {
+  "word": "a",
+  "start": 18.04,
+  "end": 18.16
+ },
+ {
+  "word": "giant",
+  "start": 18.2,
+  "end": 18.48
+ },
+ {
+  "word": "crack",
+  "start": 18.56,
+  "end": 18.8
+ },
+ {
+  "word": "in",
+  "start": 18.88,
+  "end": 18.96
+ },
+ {
+  "word": "the",
+  "start": 19.0,
+  "end": 19.04
+ },
+ {
+  "word": "earth",
+  "start": 19.12,
+  "end": 19.36
+ },
+ {
+  "word": "carved",
+  "start": 19.44,
+  "end": 19.84
+ },
+ {
+  "word": "by",
+  "start": 19.92,
+  "end": 20.0
+ },
+ {
+  "word": "the",
+  "start": 20.04,
+  "end": 20.08
+ },
+ {
+  "word": "Beipan",
+  "start": 20.16,
+  "end": 20.56
+ },
+ {
+  "word": "River.",
+  "start": 20.64,
+  "end": 21.52
+ },
+ {
+  "word": "Six",
+  "start": 21.64,
+  "end": 21.76
+ },
+ {
+  "word": "hundred",
+  "start": 21.8,
+  "end": 22.0
+ },
+ {
+  "word": "and",
+  "start": 22.08,
+  "end": 22.16
+ },
+ {
+  "word": "twenty-five",
+  "start": 22.24,
+  "end": 22.64
+ },
+ {
+  "word": "meters",
+  "start": 22.8,
+  "end": 23.12
+ },
+ {
+  "word": "is",
+  "start": 23.2,
+  "end": 23.28
+ },
+ {
+  "word": "about",
+  "start": 23.36,
+  "end": 23.68
+ },
+ {
+  "word": "two",
+  "start": 23.76,
+  "end": 23.92
+ },
+ {
+  "word": "hundred",
+  "start": 24.08,
+  "end": 24.4
+ },
+ {
+  "word": "stories.",
+  "start": 24.56,
+  "end": 25.44
+ },
+ {
+  "word": "You",
+  "start": 25.48,
+  "end": 25.52
+ },
+ {
+  "word": "could",
+  "start": 25.6,
+  "end": 25.68
+ },
+ {
+  "word": "stack",
+  "start": 25.84,
+  "end": 26.0
+ },
+ {
+  "word": "almost",
+  "start": 26.2,
+  "end": 26.4
+ },
+ {
+  "word": "two",
+  "start": 26.48,
+  "end": 26.64
+ },
+ {
+  "word": "Eiffel",
+  "start": 26.8,
+  "end": 27.04
+ },
+ {
+  "word": "Towers",
+  "start": 27.12,
+  "end": 27.52
+ },
+ {
+  "word": "under",
+  "start": 27.64,
+  "end": 27.76
+ },
+ {
+  "word": "the",
+  "start": 27.8,
+  "end": 27.84
+ },
+ {
+  "word": "deck,",
+  "start": 27.92,
+  "end": 28.24
+ },
+ {
+  "word": "and",
+  "start": 28.28,
+  "end": 28.32
+ },
+ {
+  "word": "still",
+  "start": 28.48,
+  "end": 28.8
+ },
+ {
+  "word": "not",
+  "start": 28.88,
+  "end": 29.04
+ },
+ {
+  "word": "touch",
+  "start": 29.12,
+  "end": 29.28
+ },
+ {
+  "word": "it.",
+  "start": 29.36,
+  "end": 29.92
+ },
+ {
+  "word": "Its",
+  "start": 30.04,
+  "end": 30.16
+ },
+ {
+  "word": "main",
+  "start": 30.28,
+  "end": 30.4
+ },
+ {
+  "word": "span",
+  "start": 30.56,
+  "end": 30.72
+ },
+ {
+  "word": "stretches",
+  "start": 30.8,
+  "end": 31.28
+ },
+ {
+  "word": "one",
+  "start": 31.36,
+  "end": 31.44
+ },
+ {
+  "word": "thousand",
+  "start": 31.6,
+  "end": 31.92
+ },
+ {
+  "word": "four",
+  "start": 32.08,
+  "end": 32.24
+ },
+ {
+  "word": "hundred",
+  "start": 32.32,
+  "end": 32.56
+ },
+ {
+  "word": "and",
+  "start": 32.64,
+  "end": 32.8
+ },
+ {
+  "word": "twenty",
+  "start": 32.92,
+  "end": 33.04
+ },
+ {
+  "word": "meters.",
+  "start": 33.12,
+  "end": 33.92
+ },
+ {
+  "word": "The",
+  "start": 34.0,
+  "end": 34.08
+ },
+ {
+  "word": "whole",
+  "start": 34.2,
+  "end": 34.32
+ },
+ {
+  "word": "bridge",
+  "start": 34.4,
+  "end": 34.64
+ },
+ {
+  "word": "runs",
+  "start": 34.72,
+  "end": 34.96
+ },
+ {
+  "word": "almost",
+  "start": 35.04,
+  "end": 35.36
+ },
+ {
+  "word": "three",
+  "start": 35.44,
+  "end": 35.6
+ },
+ {
+  "word": "kilometers,",
+  "start": 35.76,
+  "end": 36.64
+ },
+ {
+  "word": "the",
+  "start": 36.72,
+  "end": 36.8
+ },
+ {
+  "word": "longest",
+  "start": 36.88,
+  "end": 37.2
+ },
+ {
+  "word": "span",
+  "start": 37.28,
+  "end": 37.6
+ },
+ {
+  "word": "ever",
+  "start": 37.76,
+  "end": 38.0
+ },
+ {
+  "word": "built",
+  "start": 38.08,
+  "end": 38.32
+ },
+ {
+  "word": "in",
+  "start": 38.4,
+  "end": 38.48
+ },
+ {
+  "word": "mountains",
+  "start": 38.6,
+  "end": 38.88
+ },
+ {
+  "word": "like",
+  "start": 39.0,
+  "end": 39.12
+ },
+ {
+  "word": "these.",
+  "start": 39.28,
+  "end": 39.92
+ },
+ {
+  "word": "Before",
+  "start": 40.08,
+  "end": 40.24
+ },
+ {
+  "word": "it",
+  "start": 40.28,
+  "end": 40.32
+ },
+ {
+  "word": "opened",
+  "start": 40.4,
+  "end": 40.64
+ },
+ {
+  "word": "in",
+  "start": 40.68,
+  "end": 40.72
+ },
+ {
+  "word": "September",
+  "start": 40.8,
+  "end": 41.2
+ },
+ {
+  "word": "twenty",
+  "start": 41.28,
+  "end": 41.44
+ },
+ {
+  "word": "twenty-five,",
+  "start": 41.52,
+  "end": 42.4
+ },
+ {
+  "word": "crossing",
+  "start": 42.48,
+  "end": 42.8
+ },
+ {
+  "word": "this",
+  "start": 42.88,
+  "end": 43.04
+ },
+ {
+  "word": "canyon",
+  "start": 43.08,
+  "end": 43.44
+ },
+ {
+  "word": "meant",
+  "start": 43.48,
+  "end": 43.68
+ },
+ {
+  "word": "a",
+  "start": 43.76,
+  "end": 43.84
+ },
+ {
+  "word": "two-hour",
+  "start": 43.92,
+  "end": 44.24
+ },
+ {
+  "word": "drive",
+  "start": 44.4,
+  "end": 44.72
+ },
+ {
+  "word": "down",
+  "start": 44.8,
+  "end": 45.2
+ },
+ {
+  "word": "and",
+  "start": 45.32,
+  "end": 45.44
+ },
+ {
+  "word": "back",
+  "start": 45.56,
+  "end": 45.68
+ },
+ {
+  "word": "up.",
+  "start": 45.76,
+  "end": 46.32
+ },
+ {
+  "word": "Now",
+  "start": 46.4,
+  "end": 46.72
+ },
+ {
+  "word": "it",
+  "start": 46.8,
+  "end": 46.88
+ },
+ {
+  "word": "takes",
+  "start": 46.96,
+  "end": 47.04
+ },
+ {
+  "word": "about",
+  "start": 47.12,
+  "end": 47.36
+ },
+ {
+  "word": "two",
+  "start": 47.44,
+  "end": 47.52
+ },
+ {
+  "word": "minutes.",
+  "start": 47.6,
+  "end": 48.4
+ },
+ {
+  "word": "And",
+  "start": 48.44,
+  "end": 48.48
+ },
+ {
+  "word": "the",
+  "start": 48.56,
+  "end": 48.6
+ },
+ {
+  "word": "bridge",
+  "start": 48.64,
+  "end": 48.88
+ },
+ {
+  "word": "it",
+  "start": 48.92,
+  "end": 48.96
+ },
+ {
+  "word": "dethroned?",
+  "start": 49.0,
+  "end": 49.92
+ },
+ {
+  "word": "The",
+  "start": 49.96,
+  "end": 50.0
+ },
+ {
+  "word": "Duge",
+  "start": 50.08,
+  "end": 50.4
+ },
+ {
+  "word": "Bridge,",
+  "start": 50.48,
+  "end": 51.12
+ },
+ {
+  "word": "five",
+  "start": 51.2,
+  "end": 51.44
+ },
+ {
+  "word": "hundred",
+  "start": 51.48,
+  "end": 51.68
+ },
+ {
+  "word": "and",
+  "start": 51.76,
+  "end": 51.92
+ },
+ {
+  "word": "sixty-five",
+  "start": 52.04,
+  "end": 52.48
+ },
+ {
+  "word": "meters",
+  "start": 52.56,
+  "end": 52.88
+ },
+ {
+  "word": "high,",
+  "start": 52.96,
+  "end": 53.36
+ },
+ {
+  "word": "just",
+  "start": 53.44,
+  "end": 53.52
+ },
+ {
+  "word": "a",
+  "start": 53.6,
+  "end": 53.68
+ },
+ {
+  "word": "hundred",
+  "start": 53.72,
+  "end": 54.0
+ },
+ {
+  "word": "and",
+  "start": 54.08,
+  "end": 54.16
+ },
+ {
+  "word": "twenty",
+  "start": 54.24,
+  "end": 54.32
+ },
+ {
+  "word": "kilometers",
+  "start": 54.48,
+  "end": 54.96
+ },
+ {
+  "word": "away.",
+  "start": 55.12,
+  "end": 55.76
+ },
+ {
+  "word": "In",
+  "start": 55.84,
+  "end": 55.92
+ },
+ {
+  "word": "Guizhou,",
+  "start": 56.0,
+  "end": 56.72
+ },
+ {
+  "word": "the",
+  "start": 56.8,
+  "end": 56.88
+ },
+ {
+  "word": "world's",
+  "start": 57.0,
+  "end": 57.28
+ },
+ {
+  "word": "highest",
+  "start": 57.48,
+  "end": 57.68
+ },
+ {
+  "word": "bridges",
+  "start": 57.76,
+  "end": 58.24
+ },
+ {
+  "word": "are",
+  "start": 58.32,
+  "end": 58.4
+ },
+ {
+  "word": "neighbors.",
+  "start": 58.68,
+  "end": 59.2
+ }
+]

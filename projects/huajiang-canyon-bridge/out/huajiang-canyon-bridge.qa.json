@@ -1,0 +1,51 @@
+{
+ "video": "/home/user/Maexplainer/projects/huajiang-canyon-bridge/out/huajiang-canyon-bridge.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "60.55s (timeline 0.00->60.55s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.3 LUFS (target -15), true peak -1.0 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.0 dBFS"
+  },
+  {
+   "check": "color guizhou/guizhou (hatch)",
+   "ok": true,
+   "detail": "got #FDE500 vs locked #FFE600 (ΔRGB 2, probe 1)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [73, 89, 68, 69, 68, 69, 71]"
+  }
+ ]
+}
