@@ -1,0 +1,1246 @@
+{
+ "fps": 30,
+ "total_s": 61.956,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 9.94,
+   "vo_start": 0.3,
+   "vo_end": 9.74
+  },
+  {
+   "id": "state",
+   "start": 9.94,
+   "end": 18.66,
+   "vo_start": 10.06,
+   "vo_end": 18.22
+  },
+  {
+   "id": "share",
+   "start": 18.66,
+   "end": 27.14,
+   "vo_start": 18.78,
+   "vo_end": 26.94
+  },
+  {
+   "id": "boroughs",
+   "start": 27.14,
+   "end": 37.14,
+   "vo_start": 27.26,
+   "vo_end": 36.98
+  },
+  {
+   "id": "manhattan",
+   "start": 37.14,
+   "end": 44.9,
+   "vo_start": 37.26,
+   "vo_end": 44.38
+  },
+  {
+   "id": "long_island",
+   "start": 44.9,
+   "end": 54.5,
+   "vo_start": 45.02,
+   "vo_end": 54.34
+  },
+  {
+   "id": "finale",
+   "start": 54.5,
+   "end": 61.956,
+   "vo_start": 54.62,
+   "vo_end": 61.58
+  }
+ ],
+ "words": [
+  {
+   "word": "When",
+   "start": 0.3,
+   "end": 0.46,
+   "scene": "hook"
+  },
+  {
+   "word": "someone",
+   "start": 0.54,
+   "end": 0.86,
+   "scene": "hook"
+  },
+  {
+   "word": "says",
+   "start": 0.94,
+   "end": 1.18,
+   "scene": "hook"
+  },
+  {
+   "word": "New",
+   "start": 1.26,
+   "end": 1.42,
+   "scene": "hook"
+  },
+  {
+   "word": "York,",
+   "start": 1.5,
+   "end": 2.22,
+   "scene": "hook"
+  },
+  {
+   "word": "which",
+   "start": 2.3,
+   "end": 2.46,
+   "scene": "hook"
+  },
+  {
+   "word": "one",
+   "start": 2.54,
+   "end": 2.62,
+   "scene": "hook"
+  },
+  {
+   "word": "do",
+   "start": 2.66,
+   "end": 2.7,
+   "scene": "hook"
+  },
+  {
+   "word": "they",
+   "start": 2.78,
+   "end": 2.86,
+   "scene": "hook"
+  },
+  {
+   "word": "mean?",
+   "start": 2.94,
+   "end": 3.5,
+   "scene": "hook"
+  },
+  {
+   "word": "Because",
+   "start": 3.74,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "New",
+   "start": 4.06,
+   "end": 4.22,
+   "scene": "hook"
+  },
+  {
+   "word": "York",
+   "start": 4.34,
+   "end": 4.46,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 4.5,
+   "end": 4.54,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 4.62,
+   "end": 4.7,
+   "scene": "hook"
+  },
+  {
+   "word": "state,",
+   "start": 4.78,
+   "end": 5.42,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 5.5,
+   "end": 5.58,
+   "scene": "hook"
+  },
+  {
+   "word": "city,",
+   "start": 5.66,
+   "end": 6.22,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 6.26,
+   "end": 6.3,
+   "scene": "hook"
+  },
+  {
+   "word": "even",
+   "start": 6.38,
+   "end": 6.54,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 6.62,
+   "end": 6.66,
+   "scene": "hook"
+  },
+  {
+   "word": "county,",
+   "start": 6.7,
+   "end": 7.58,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 7.62,
+   "end": 7.66,
+   "scene": "hook"
+  },
+  {
+   "word": "they",
+   "start": 7.74,
+   "end": 7.82,
+   "scene": "hook"
+  },
+  {
+   "word": "are",
+   "start": 7.9,
+   "end": 8.14,
+   "scene": "hook"
+  },
+  {
+   "word": "wildly",
+   "start": 8.3,
+   "end": 8.54,
+   "scene": "hook"
+  },
+  {
+   "word": "different",
+   "start": 8.62,
+   "end": 8.86,
+   "scene": "hook"
+  },
+  {
+   "word": "sizes.",
+   "start": 8.94,
+   "end": 9.74,
+   "scene": "hook"
+  },
+  {
+   "word": "This",
+   "start": 10.06,
+   "end": 10.38,
+   "scene": "state"
+  },
+  {
+   "word": "is",
+   "start": 10.46,
+   "end": 10.54,
+   "scene": "state"
+  },
+  {
+   "word": "New",
+   "start": 10.62,
+   "end": 10.7,
+   "scene": "state"
+  },
+  {
+   "word": "York",
+   "start": 10.82,
+   "end": 10.94,
+   "scene": "state"
+  },
+  {
+   "word": "State.",
+   "start": 11.02,
+   "end": 11.5,
+   "scene": "state"
+  },
+  {
+   "word": "It",
+   "start": 11.82,
+   "end": 11.9,
+   "scene": "state"
+  },
+  {
+   "word": "runs",
+   "start": 11.98,
+   "end": 12.14,
+   "scene": "state"
+  },
+  {
+   "word": "from",
+   "start": 12.22,
+   "end": 12.3,
+   "scene": "state"
+  },
+  {
+   "word": "Niagara",
+   "start": 12.38,
+   "end": 12.78,
+   "scene": "state"
+  },
+  {
+   "word": "Falls",
+   "start": 12.94,
+   "end": 13.26,
+   "scene": "state"
+  },
+  {
+   "word": "up",
+   "start": 13.42,
+   "end": 13.5,
+   "scene": "state"
+  },
+  {
+   "word": "to",
+   "start": 13.58,
+   "end": 13.66,
+   "scene": "state"
+  },
+  {
+   "word": "the",
+   "start": 13.7,
+   "end": 13.74,
+   "scene": "state"
+  },
+  {
+   "word": "Canadian",
+   "start": 13.82,
+   "end": 14.22,
+   "scene": "state"
+  },
+  {
+   "word": "border,",
+   "start": 14.3,
+   "end": 15.02,
+   "scene": "state"
+  },
+  {
+   "word": "and",
+   "start": 15.06,
+   "end": 15.1,
+   "scene": "state"
+  },
+  {
+   "word": "its",
+   "start": 15.18,
+   "end": 15.34,
+   "scene": "state"
+  },
+  {
+   "word": "capital",
+   "start": 15.58,
+   "end": 15.82,
+   "scene": "state"
+  },
+  {
+   "word": "isn't",
+   "start": 15.9,
+   "end": 16.14,
+   "scene": "state"
+  },
+  {
+   "word": "New",
+   "start": 16.22,
+   "end": 16.3,
+   "scene": "state"
+  },
+  {
+   "word": "York",
+   "start": 16.38,
+   "end": 16.46,
+   "scene": "state"
+  },
+  {
+   "word": "City",
+   "start": 16.54,
+   "end": 16.78,
+   "scene": "state"
+  },
+  {
+   "word": "at",
+   "start": 16.82,
+   "end": 16.86,
+   "scene": "state"
+  },
+  {
+   "word": "all.",
+   "start": 16.94,
+   "end": 17.34,
+   "scene": "state"
+  },
+  {
+   "word": "It's",
+   "start": 17.5,
+   "end": 17.66,
+   "scene": "state"
+  },
+  {
+   "word": "Albany.",
+   "start": 17.74,
+   "end": 18.22,
+   "scene": "state"
+  },
+  {
+   "word": "New",
+   "start": 18.78,
+   "end": 18.94,
+   "scene": "share"
+  },
+  {
+   "word": "York",
+   "start": 19.06,
+   "end": 19.18,
+   "scene": "share"
+  },
+  {
+   "word": "City",
+   "start": 19.26,
+   "end": 19.5,
+   "scene": "share"
+  },
+  {
+   "word": "is",
+   "start": 19.58,
+   "end": 19.74,
+   "scene": "share"
+  },
+  {
+   "word": "just",
+   "start": 19.9,
+   "end": 20.06,
+   "scene": "share"
+  },
+  {
+   "word": "this",
+   "start": 20.14,
+   "end": 20.3,
+   "scene": "share"
+  },
+  {
+   "word": "tiny",
+   "start": 20.38,
+   "end": 20.7,
+   "scene": "share"
+  },
+  {
+   "word": "corner.",
+   "start": 20.78,
+   "end": 21.18,
+   "scene": "share"
+  },
+  {
+   "word": "It",
+   "start": 21.66,
+   "end": 21.74,
+   "scene": "share"
+  },
+  {
+   "word": "covers",
+   "start": 21.82,
+   "end": 22.14,
+   "scene": "share"
+  },
+  {
+   "word": "less",
+   "start": 22.22,
+   "end": 22.38,
+   "scene": "share"
+  },
+  {
+   "word": "than",
+   "start": 22.46,
+   "end": 22.54,
+   "scene": "share"
+  },
+  {
+   "word": "one",
+   "start": 22.7,
+   "end": 22.78,
+   "scene": "share"
+  },
+  {
+   "word": "percent",
+   "start": 22.94,
+   "end": 23.18,
+   "scene": "share"
+  },
+  {
+   "word": "of",
+   "start": 23.26,
+   "end": 23.3,
+   "scene": "share"
+  },
+  {
+   "word": "the",
+   "start": 23.34,
+   "end": 23.38,
+   "scene": "share"
+  },
+  {
+   "word": "state's",
+   "start": 23.42,
+   "end": 23.74,
+   "scene": "share"
+  },
+  {
+   "word": "land,",
+   "start": 23.82,
+   "end": 24.46,
+   "scene": "share"
+  },
+  {
+   "word": "yet",
+   "start": 24.54,
+   "end": 24.7,
+   "scene": "share"
+  },
+  {
+   "word": "holds",
+   "start": 24.86,
+   "end": 25.02,
+   "scene": "share"
+  },
+  {
+   "word": "over",
+   "start": 25.14,
+   "end": 25.26,
+   "scene": "share"
+  },
+  {
+   "word": "forty",
+   "start": 25.42,
+   "end": 25.66,
+   "scene": "share"
+  },
+  {
+   "word": "percent",
+   "start": 25.74,
+   "end": 25.98,
+   "scene": "share"
+  },
+  {
+   "word": "of",
+   "start": 26.06,
+   "end": 26.113,
+   "scene": "share"
+  },
+  {
+   "word": "its",
+   "start": 26.167,
+   "end": 26.22,
+   "scene": "share"
+  },
+  {
+   "word": "people.",
+   "start": 26.3,
+   "end": 26.94,
+   "scene": "share"
+  },
+  {
+   "word": "The",
+   "start": 27.26,
+   "end": 27.34,
+   "scene": "boroughs"
+  },
+  {
+   "word": "city",
+   "start": 27.5,
+   "end": 27.66,
+   "scene": "boroughs"
+  },
+  {
+   "word": "is",
+   "start": 27.74,
+   "end": 27.82,
+   "scene": "boroughs"
+  },
+  {
+   "word": "split",
+   "start": 27.9,
+   "end": 28.14,
+   "scene": "boroughs"
+  },
+  {
+   "word": "into",
+   "start": 28.26,
+   "end": 28.38,
+   "scene": "boroughs"
+  },
+  {
+   "word": "five",
+   "start": 28.46,
+   "end": 28.7,
+   "scene": "boroughs"
+  },
+  {
+   "word": "boroughs:",
+   "start": 28.78,
+   "end": 29.58,
+   "scene": "boroughs"
+  },
+  {
+   "word": "Manhattan,",
+   "start": 29.66,
+   "end": 30.3,
+   "scene": "boroughs"
+  },
+  {
+   "word": "Brooklyn,",
+   "start": 30.62,
+   "end": 31.26,
+   "scene": "boroughs"
+  },
+  {
+   "word": "Queens,",
+   "start": 31.42,
+   "end": 32.22,
+   "scene": "boroughs"
+  },
+  {
+   "word": "the",
+   "start": 32.26,
+   "end": 32.3,
+   "scene": "boroughs"
+  },
+  {
+   "word": "Bronx,",
+   "start": 32.38,
+   "end": 33.02,
+   "scene": "boroughs"
+  },
+  {
+   "word": "and",
+   "start": 33.06,
+   "end": 33.1,
+   "scene": "boroughs"
+  },
+  {
+   "word": "Staten",
+   "start": 33.18,
+   "end": 33.5,
+   "scene": "boroughs"
+  },
+  {
+   "word": "Island.",
+   "start": 33.58,
+   "end": 33.98,
+   "scene": "boroughs"
+  },
+  {
+   "word": "And",
+   "start": 34.38,
+   "end": 34.54,
+   "scene": "boroughs"
+  },
+  {
+   "word": "each",
+   "start": 34.62,
+   "end": 34.86,
+   "scene": "boroughs"
+  },
+  {
+   "word": "borough",
+   "start": 34.94,
+   "end": 35.26,
+   "scene": "boroughs"
+  },
+  {
+   "word": "is",
+   "start": 35.34,
+   "end": 35.42,
+   "scene": "boroughs"
+  },
+  {
+   "word": "secretly",
+   "start": 35.5,
+   "end": 35.9,
+   "scene": "boroughs"
+  },
+  {
+   "word": "its",
+   "start": 35.98,
+   "end": 36.06,
+   "scene": "boroughs"
+  },
+  {
+   "word": "own",
+   "start": 36.14,
+   "end": 36.3,
+   "scene": "boroughs"
+  },
+  {
+   "word": "county.",
+   "start": 36.38,
+   "end": 36.98,
+   "scene": "boroughs"
+  },
+  {
+   "word": "Manhattan's",
+   "start": 37.26,
+   "end": 37.78,
+   "scene": "manhattan"
+  },
+  {
+   "word": "official",
+   "start": 37.82,
+   "end": 38.14,
+   "scene": "manhattan"
+  },
+  {
+   "word": "county",
+   "start": 38.22,
+   "end": 38.46,
+   "scene": "manhattan"
+  },
+  {
+   "word": "name?",
+   "start": 38.54,
+   "end": 39.02,
+   "scene": "manhattan"
+  },
+  {
+   "word": "New",
+   "start": 39.26,
+   "end": 39.34,
+   "scene": "manhattan"
+  },
+  {
+   "word": "York",
+   "start": 39.42,
+   "end": 39.58,
+   "scene": "manhattan"
+  },
+  {
+   "word": "County.",
+   "start": 39.66,
+   "end": 40.06,
+   "scene": "manhattan"
+  },
+  {
+   "word": "So",
+   "start": 40.62,
+   "end": 40.7,
+   "scene": "manhattan"
+  },
+  {
+   "word": "when",
+   "start": 40.78,
+   "end": 40.86,
+   "scene": "manhattan"
+  },
+  {
+   "word": "you",
+   "start": 40.94,
+   "end": 41.02,
+   "scene": "manhattan"
+  },
+  {
+   "word": "write",
+   "start": 41.14,
+   "end": 41.26,
+   "scene": "manhattan"
+  },
+  {
+   "word": "New",
+   "start": 41.42,
+   "end": 41.5,
+   "scene": "manhattan"
+  },
+  {
+   "word": "York,",
+   "start": 41.58,
+   "end": 41.82,
+   "scene": "manhattan"
+  },
+  {
+   "word": "New",
+   "start": 41.9,
+   "end": 41.98,
+   "scene": "manhattan"
+  },
+  {
+   "word": "York,",
+   "start": 42.14,
+   "end": 42.62,
+   "scene": "manhattan"
+  },
+  {
+   "word": "you're",
+   "start": 42.7,
+   "end": 42.86,
+   "scene": "manhattan"
+  },
+  {
+   "word": "literally",
+   "start": 43.02,
+   "end": 43.42,
+   "scene": "manhattan"
+  },
+  {
+   "word": "saying",
+   "start": 43.5,
+   "end": 43.74,
+   "scene": "manhattan"
+  },
+  {
+   "word": "Manhattan.",
+   "start": 43.86,
+   "end": 44.38,
+   "scene": "manhattan"
+  },
+  {
+   "word": "Now",
+   "start": 45.02,
+   "end": 45.26,
+   "scene": "long_island"
+  },
+  {
+   "word": "the",
+   "start": 45.3,
+   "end": 45.34,
+   "scene": "long_island"
+  },
+  {
+   "word": "twist.",
+   "start": 45.42,
+   "end": 46.18,
+   "scene": "long_island"
+  },
+  {
+   "word": "Brooklyn",
+   "start": 46.46,
+   "end": 46.78,
+   "scene": "long_island"
+  },
+  {
+   "word": "and",
+   "start": 46.86,
+   "end": 46.94,
+   "scene": "long_island"
+  },
+  {
+   "word": "Queens",
+   "start": 47.02,
+   "end": 47.42,
+   "scene": "long_island"
+  },
+  {
+   "word": "aren't",
+   "start": 47.5,
+   "end": 47.74,
+   "scene": "long_island"
+  },
+  {
+   "word": "just",
+   "start": 47.82,
+   "end": 47.9,
+   "scene": "long_island"
+  },
+  {
+   "word": "boroughs.",
+   "start": 47.98,
+   "end": 48.54,
+   "scene": "long_island"
+  },
+  {
+   "word": "They",
+   "start": 48.86,
+   "end": 49.1,
+   "scene": "long_island"
+  },
+  {
+   "word": "physically",
+   "start": 49.22,
+   "end": 49.66,
+   "scene": "long_island"
+  },
+  {
+   "word": "sit",
+   "start": 49.74,
+   "end": 49.82,
+   "scene": "long_island"
+  },
+  {
+   "word": "on",
+   "start": 49.9,
+   "end": 49.98,
+   "scene": "long_island"
+  },
+  {
+   "word": "Long",
+   "start": 50.1,
+   "end": 50.22,
+   "scene": "long_island"
+  },
+  {
+   "word": "Island,",
+   "start": 50.3,
+   "end": 50.94,
+   "scene": "long_island"
+  },
+  {
+   "word": "a",
+   "start": 51.02,
+   "end": 51.1,
+   "scene": "long_island"
+  },
+  {
+   "word": "hundred",
+   "start": 51.18,
+   "end": 51.42,
+   "scene": "long_island"
+  },
+  {
+   "word": "and",
+   "start": 51.5,
+   "end": 51.58,
+   "scene": "long_island"
+  },
+  {
+   "word": "eighteen",
+   "start": 51.7,
+   "end": 51.9,
+   "scene": "long_island"
+  },
+  {
+   "word": "mile",
+   "start": 52.06,
+   "end": 52.3,
+   "scene": "long_island"
+  },
+  {
+   "word": "island",
+   "start": 52.38,
+   "end": 52.7,
+   "scene": "long_island"
+  },
+  {
+   "word": "stretching",
+   "start": 52.78,
+   "end": 53.18,
+   "scene": "long_island"
+  },
+  {
+   "word": "into",
+   "start": 53.3,
+   "end": 53.42,
+   "scene": "long_island"
+  },
+  {
+   "word": "the",
+   "start": 53.46,
+   "end": 53.5,
+   "scene": "long_island"
+  },
+  {
+   "word": "Atlantic.",
+   "start": 53.78,
+   "end": 54.34,
+   "scene": "long_island"
+  },
+  {
+   "word": "So",
+   "start": 54.62,
+   "end": 54.78,
+   "scene": "finale"
+  },
+  {
+   "word": "nearly",
+   "start": 54.86,
+   "end": 55.26,
+   "scene": "finale"
+  },
+  {
+   "word": "six",
+   "start": 55.34,
+   "end": 55.58,
+   "scene": "finale"
+  },
+  {
+   "word": "in",
+   "start": 55.66,
+   "end": 55.74,
+   "scene": "finale"
+  },
+  {
+   "word": "ten",
+   "start": 55.82,
+   "end": 55.98,
+   "scene": "finale"
+  },
+  {
+   "word": "New",
+   "start": 56.06,
+   "end": 56.14,
+   "scene": "finale"
+  },
+  {
+   "word": "York",
+   "start": 56.22,
+   "end": 56.38,
+   "scene": "finale"
+  },
+  {
+   "word": "City",
+   "start": 56.5,
+   "end": 56.62,
+   "scene": "finale"
+  },
+  {
+   "word": "residents",
+   "start": 56.7,
+   "end": 57.26,
+   "scene": "finale"
+  },
+  {
+   "word": "actually",
+   "start": 57.5,
+   "end": 57.74,
+   "scene": "finale"
+  },
+  {
+   "word": "live",
+   "start": 57.9,
+   "end": 58.06,
+   "scene": "finale"
+  },
+  {
+   "word": "on",
+   "start": 58.14,
+   "end": 58.22,
+   "scene": "finale"
+  },
+  {
+   "word": "Long",
+   "start": 58.3,
+   "end": 58.38,
+   "scene": "finale"
+  },
+  {
+   "word": "Island.",
+   "start": 58.46,
+   "end": 59.26,
+   "scene": "finale"
+  },
+  {
+   "word": "They",
+   "start": 59.34,
+   "end": 59.42,
+   "scene": "finale"
+  },
+  {
+   "word": "just",
+   "start": 59.54,
+   "end": 59.66,
+   "scene": "finale"
+  },
+  {
+   "word": "will",
+   "start": 59.74,
+   "end": 59.82,
+   "scene": "finale"
+  },
+  {
+   "word": "never,",
+   "start": 59.98,
+   "end": 60.54,
+   "scene": "finale"
+  },
+  {
+   "word": "ever",
+   "start": 60.62,
+   "end": 60.78,
+   "scene": "finale"
+  },
+  {
+   "word": "admit",
+   "start": 60.86,
+   "end": 61.18,
+   "scene": "finale"
+  },
+  {
+   "word": "it.",
+   "start": 61.26,
+   "end": 61.58,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 2.3,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 9.94,
+   "gain_db": -4.0,
+   "scene": "state",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 12.38,
+   "gain_db": -6.0,
+   "scene": "state",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 16.22,
+   "gain_db": -6.0,
+   "scene": "state",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 17.74,
+   "gain_db": -6.0,
+   "scene": "state",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 17.74,
+   "gain_db": -6.0,
+   "scene": "state",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 18.66,
+   "gain_db": -4.0,
+   "scene": "share",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 20.38,
+   "gain_db": -6.0,
+   "scene": "share",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 22.22,
+   "gain_db": -6.0,
+   "scene": "share",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 25.42,
+   "gain_db": -6.0,
+   "scene": "share",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 27.14,
+   "gain_db": -4.0,
+   "scene": "boroughs",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 35.5,
+   "gain_db": -6.0,
+   "scene": "boroughs",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 37.14,
+   "gain_db": -4.0,
+   "scene": "manhattan",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 37.82,
+   "gain_db": -6.0,
+   "scene": "manhattan",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 39.26,
+   "gain_db": -6.0,
+   "scene": "manhattan",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 41.14,
+   "gain_db": -6.0,
+   "scene": "manhattan",
+   "source": "Label"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 44.9,
+   "gain_db": -4.0,
+   "scene": "long_island",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 45.42,
+   "gain_db": -6.0,
+   "scene": "long_island",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 50.1,
+   "gain_db": -6.0,
+   "scene": "long_island",
+   "source": "StatBadge"
+  },
+  {
+   "name": "paper_slide",
+   "t": 51.18,
+   "gain_db": -6.0,
+   "scene": "long_island",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 54.5,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 55.34,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 59.98,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "QuestionMarks"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

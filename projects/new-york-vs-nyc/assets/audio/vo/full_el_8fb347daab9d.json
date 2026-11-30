@@ -1,0 +1,842 @@
+[
+ {
+  "word": "When",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "word": "someone",
+  "start": 0.24,
+  "end": 0.56
+ },
+ {
+  "word": "says",
+  "start": 0.64,
+  "end": 0.88
+ },
+ {
+  "word": "New",
+  "start": 0.96,
+  "end": 1.12
+ },
+ {
+  "word": "York,",
+  "start": 1.2,
+  "end": 1.92
+ },
+ {
+  "word": "which",
+  "start": 2.0,
+  "end": 2.16
+ },
+ {
+  "word": "one",
+  "start": 2.24,
+  "end": 2.32
+ },
+ {
+  "word": "do",
+  "start": 2.36,
+  "end": 2.4
+ },
+ {
+  "word": "they",
+  "start": 2.48,
+  "end": 2.56
+ },
+ {
+  "word": "mean?",
+  "start": 2.64,
+  "end": 3.2
+ },
+ {
+  "word": "Because",
+  "start": 3.44,
+  "end": 3.68
+ },
+ {
+  "word": "New",
+  "start": 3.76,
+  "end": 3.92
+ },
+ {
+  "word": "York",
+  "start": 4.04,
+  "end": 4.16
+ },
+ {
+  "word": "is",
+  "start": 4.2,
+  "end": 4.24
+ },
+ {
+  "word": "a",
+  "start": 4.32,
+  "end": 4.4
+ },
+ {
+  "word": "state,",
+  "start": 4.48,
+  "end": 5.12
+ },
+ {
+  "word": "a",
+  "start": 5.2,
+  "end": 5.28
+ },
+ {
+  "word": "city,",
+  "start": 5.36,
+  "end": 5.92
+ },
+ {
+  "word": "and",
+  "start": 5.96,
+  "end": 6.0
+ },
+ {
+  "word": "even",
+  "start": 6.08,
+  "end": 6.24
+ },
+ {
+  "word": "a",
+  "start": 6.32,
+  "end": 6.36
+ },
+ {
+  "word": "county,",
+  "start": 6.4,
+  "end": 7.28
+ },
+ {
+  "word": "and",
+  "start": 7.32,
+  "end": 7.36
+ },
+ {
+  "word": "they",
+  "start": 7.44,
+  "end": 7.52
+ },
+ {
+  "word": "are",
+  "start": 7.6,
+  "end": 7.84
+ },
+ {
+  "word": "wildly",
+  "start": 8.0,
+  "end": 8.24
+ },
+ {
+  "word": "different",
+  "start": 8.32,
+  "end": 8.56
+ },
+ {
+  "word": "sizes.",
+  "start": 8.64,
+  "end": 9.44
+ },
+ {
+  "word": "This",
+  "start": 9.76,
+  "end": 10.08
+ },
+ {
+  "word": "is",
+  "start": 10.16,
+  "end": 10.24
+ },
+ {
+  "word": "New",
+  "start": 10.32,
+  "end": 10.4
+ },
+ {
+  "word": "York",
+  "start": 10.52,
+  "end": 10.64
+ },
+ {
+  "word": "State.",
+  "start": 10.72,
+  "end": 11.2
+ },
+ {
+  "word": "It",
+  "start": 11.52,
+  "end": 11.6
+ },
+ {
+  "word": "runs",
+  "start": 11.68,
+  "end": 11.84
+ },
+ {
+  "word": "from",
+  "start": 11.92,
+  "end": 12.0
+ },
+ {
+  "word": "Niagara",
+  "start": 12.08,
+  "end": 12.48
+ },
+ {
+  "word": "Falls",
+  "start": 12.64,
+  "end": 12.96
+ },
+ {
+  "word": "up",
+  "start": 13.12,
+  "end": 13.2
+ },
+ {
+  "word": "to",
+  "start": 13.28,
+  "end": 13.36
+ },
+ {
+  "word": "the",
+  "start": 13.4,
+  "end": 13.44
+ },
+ {
+  "word": "Canadian",
+  "start": 13.52,
+  "end": 13.92
+ },
+ {
+  "word": "border,",
+  "start": 14.0,
+  "end": 14.72
+ },
+ {
+  "word": "and",
+  "start": 14.76,
+  "end": 14.8
+ },
+ {
+  "word": "its",
+  "start": 14.88,
+  "end": 15.04
+ },
+ {
+  "word": "capital",
+  "start": 15.28,
+  "end": 15.52
+ },
+ {
+  "word": "isn't",
+  "start": 15.6,
+  "end": 15.84
+ },
+ {
+  "word": "New",
+  "start": 15.92,
+  "end": 16.0
+ },
+ {
+  "word": "York",
+  "start": 16.08,
+  "end": 16.16
+ },
+ {
+  "word": "City",
+  "start": 16.24,
+  "end": 16.48
+ },
+ {
+  "word": "at",
+  "start": 16.52,
+  "end": 16.56
+ },
+ {
+  "word": "all.",
+  "start": 16.64,
+  "end": 17.04
+ },
+ {
+  "word": "It's",
+  "start": 17.2,
+  "end": 17.36
+ },
+ {
+  "word": "Albany.",
+  "start": 17.44,
+  "end": 17.92
+ },
+ {
+  "word": "New",
+  "start": 18.48,
+  "end": 18.64
+ },
+ {
+  "word": "York",
+  "start": 18.76,
+  "end": 18.88
+ },
+ {
+  "word": "City",
+  "start": 18.96,
+  "end": 19.2
+ },
+ {
+  "word": "is",
+  "start": 19.28,
+  "end": 19.44
+ },
+ {
+  "word": "just",
+  "start": 19.6,
+  "end": 19.76
+ },
+ {
+  "word": "this",
+  "start": 19.84,
+  "end": 20.0
+ },
+ {
+  "word": "tiny",
+  "start": 20.08,
+  "end": 20.4
+ },
+ {
+  "word": "corner.",
+  "start": 20.48,
+  "end": 20.88
+ },
+ {
+  "word": "It",
+  "start": 21.36,
+  "end": 21.44
+ },
+ {
+  "word": "covers",
+  "start": 21.52,
+  "end": 21.84
+ },
+ {
+  "word": "less",
+  "start": 21.92,
+  "end": 22.08
+ },
+ {
+  "word": "than",
+  "start": 22.16,
+  "end": 22.24
+ },
+ {
+  "word": "one",
+  "start": 22.4,
+  "end": 22.48
+ },
+ {
+  "word": "percent",
+  "start": 22.64,
+  "end": 22.88
+ },
+ {
+  "word": "of",
+  "start": 22.96,
+  "end": 23.0
+ },
+ {
+  "word": "the",
+  "start": 23.04,
+  "end": 23.08
+ },
+ {
+  "word": "state's",
+  "start": 23.12,
+  "end": 23.44
+ },
+ {
+  "word": "land,",
+  "start": 23.52,
+  "end": 24.16
+ },
+ {
+  "word": "yet",
+  "start": 24.24,
+  "end": 24.4
+ },
+ {
+  "word": "holds",
+  "start": 24.56,
+  "end": 24.72
+ },
+ {
+  "word": "over",
+  "start": 24.84,
+  "end": 24.96
+ },
+ {
+  "word": "forty",
+  "start": 25.12,
+  "end": 25.36
+ },
+ {
+  "word": "percent",
+  "start": 25.44,
+  "end": 25.68
+ },
+ {
+  "word": "of",
+  "start": 25.76,
+  "end": 25.813
+ },
+ {
+  "word": "its",
+  "start": 25.867,
+  "end": 25.92
+ },
+ {
+  "word": "people.",
+  "start": 26.0,
+  "end": 26.64
+ },
+ {
+  "word": "The",
+  "start": 26.96,
+  "end": 27.04
+ },
+ {
+  "word": "city",
+  "start": 27.2,
+  "end": 27.36
+ },
+ {
+  "word": "is",
+  "start": 27.44,
+  "end": 27.52
+ },
+ {
+  "word": "split",
+  "start": 27.6,
+  "end": 27.84
+ },
+ {
+  "word": "into",
+  "start": 27.96,
+  "end": 28.08
+ },
+ {
+  "word": "five",
+  "start": 28.16,
+  "end": 28.4
+ },
+ {
+  "word": "boroughs:",
+  "start": 28.48,
+  "end": 29.28
+ },
+ {
+  "word": "Manhattan,",
+  "start": 29.36,
+  "end": 30.0
+ },
+ {
+  "word": "Brooklyn,",
+  "start": 30.32,
+  "end": 30.96
+ },
+ {
+  "word": "Queens,",
+  "start": 31.12,
+  "end": 31.92
+ },
+ {
+  "word": "the",
+  "start": 31.96,
+  "end": 32.0
+ },
+ {
+  "word": "Bronx,",
+  "start": 32.08,
+  "end": 32.72
+ },
+ {
+  "word": "and",
+  "start": 32.76,
+  "end": 32.8
+ },
+ {
+  "word": "Staten",
+  "start": 32.88,
+  "end": 33.2
+ },
+ {
+  "word": "Island.",
+  "start": 33.28,
+  "end": 33.68
+ },
+ {
+  "word": "And",
+  "start": 34.08,
+  "end": 34.24
+ },
+ {
+  "word": "each",
+  "start": 34.32,
+  "end": 34.56
+ },
+ {
+  "word": "borough",
+  "start": 34.64,
+  "end": 34.96
+ },
+ {
+  "word": "is",
+  "start": 35.04,
+  "end": 35.12
+ },
+ {
+  "word": "secretly",
+  "start": 35.2,
+  "end": 35.6
+ },
+ {
+  "word": "its",
+  "start": 35.68,
+  "end": 35.76
+ },
+ {
+  "word": "own",
+  "start": 35.84,
+  "end": 36.0
+ },
+ {
+  "word": "county.",
+  "start": 36.08,
+  "end": 36.68
+ },
+ {
+  "word": "Manhattan's",
+  "start": 36.96,
+  "end": 37.48
+ },
+ {
+  "word": "official",
+  "start": 37.52,
+  "end": 37.84
+ },
+ {
+  "word": "county",
+  "start": 37.92,
+  "end": 38.16
+ },
+ {
+  "word": "name?",
+  "start": 38.24,
+  "end": 38.72
+ },
+ {
+  "word": "New",
+  "start": 38.96,
+  "end": 39.04
+ },
+ {
+  "word": "York",
+  "start": 39.12,
+  "end": 39.28
+ },
+ {
+  "word": "County.",
+  "start": 39.36,
+  "end": 39.76
+ },
+ {
+  "word": "So",
+  "start": 40.32,
+  "end": 40.4
+ },
+ {
+  "word": "when",
+  "start": 40.48,
+  "end": 40.56
+ },
+ {
+  "word": "you",
+  "start": 40.64,
+  "end": 40.72
+ },
+ {
+  "word": "write",
+  "start": 40.84,
+  "end": 40.96
+ },
+ {
+  "word": "New",
+  "start": 41.12,
+  "end": 41.2
+ },
+ {
+  "word": "York,",
+  "start": 41.28,
+  "end": 41.52
+ },
+ {
+  "word": "New",
+  "start": 41.6,
+  "end": 41.68
+ },
+ {
+  "word": "York,",
+  "start": 41.84,
+  "end": 42.32
+ },
+ {
+  "word": "you're",
+  "start": 42.4,
+  "end": 42.56
+ },
+ {
+  "word": "literally",
+  "start": 42.72,
+  "end": 43.12
+ },
+ {
+  "word": "saying",
+  "start": 43.2,
+  "end": 43.44
+ },
+ {
+  "word": "Manhattan.",
+  "start": 43.56,
+  "end": 44.08
+ },
+ {
+  "word": "Now",
+  "start": 44.72,
+  "end": 44.96
+ },
+ {
+  "word": "the",
+  "start": 45.0,
+  "end": 45.04
+ },
+ {
+  "word": "twist.",
+  "start": 45.12,
+  "end": 45.88
+ },
+ {
+  "word": "Brooklyn",
+  "start": 46.16,
+  "end": 46.48
+ },
+ {
+  "word": "and",
+  "start": 46.56,
+  "end": 46.64
+ },
+ {
+  "word": "Queens",
+  "start": 46.72,
+  "end": 47.12
+ },
+ {
+  "word": "aren't",
+  "start": 47.2,
+  "end": 47.44
+ },
+ {
+  "word": "just",
+  "start": 47.52,
+  "end": 47.6
+ },
+ {
+  "word": "boroughs.",
+  "start": 47.68,
+  "end": 48.24
+ },
+ {
+  "word": "They",
+  "start": 48.56,
+  "end": 48.8
+ },
+ {
+  "word": "physically",
+  "start": 48.92,
+  "end": 49.36
+ },
+ {
+  "word": "sit",
+  "start": 49.44,
+  "end": 49.52
+ },
+ {
+  "word": "on",
+  "start": 49.6,
+  "end": 49.68
+ },
+ {
+  "word": "Long",
+  "start": 49.8,
+  "end": 49.92
+ },
+ {
+  "word": "Island,",
+  "start": 50.0,
+  "end": 50.64
+ },
+ {
+  "word": "a",
+  "start": 50.72,
+  "end": 50.8
+ },
+ {
+  "word": "hundred",
+  "start": 50.88,
+  "end": 51.12
+ },
+ {
+  "word": "and",
+  "start": 51.2,
+  "end": 51.28
+ },
+ {
+  "word": "eighteen",
+  "start": 51.4,
+  "end": 51.6
+ },
+ {
+  "word": "mile",
+  "start": 51.76,
+  "end": 52.0
+ },
+ {
+  "word": "island",
+  "start": 52.08,
+  "end": 52.4
+ },
+ {
+  "word": "stretching",
+  "start": 52.48,
+  "end": 52.88
+ },
+ {
+  "word": "into",
+  "start": 53.0,
+  "end": 53.12
+ },
+ {
+  "word": "the",
+  "start": 53.16,
+  "end": 53.2
+ },
+ {
+  "word": "Atlantic.",
+  "start": 53.48,
+  "end": 54.04
+ },
+ {
+  "word": "So",
+  "start": 54.32,
+  "end": 54.48
+ },
+ {
+  "word": "nearly",
+  "start": 54.56,
+  "end": 54.96
+ },
+ {
+  "word": "six",
+  "start": 55.04,
+  "end": 55.28
+ },
+ {
+  "word": "in",
+  "start": 55.36,
+  "end": 55.44
+ },
+ {
+  "word": "ten",
+  "start": 55.52,
+  "end": 55.68
+ },
+ {
+  "word": "New",
+  "start": 55.76,
+  "end": 55.84
+ },
+ {
+  "word": "York",
+  "start": 55.92,
+  "end": 56.08
+ },
+ {
+  "word": "City",
+  "start": 56.2,
+  "end": 56.32
+ },
+ {
+  "word": "residents",
+  "start": 56.4,
+  "end": 56.96
+ },
+ {
+  "word": "actually",
+  "start": 57.2,
+  "end": 57.44
+ },
+ {
+  "word": "live",
+  "start": 57.6,
+  "end": 57.76
+ },
+ {
+  "word": "on",
+  "start": 57.84,
+  "end": 57.92
+ },
+ {
+  "word": "Long",
+  "start": 58.0,
+  "end": 58.08
+ },
+ {
+  "word": "Island.",
+  "start": 58.16,
+  "end": 58.96
+ },
+ {
+  "word": "They",
+  "start": 59.04,
+  "end": 59.12
+ },
+ {
+  "word": "just",
+  "start": 59.24,
+  "end": 59.36
+ },
+ {
+  "word": "will",
+  "start": 59.44,
+  "end": 59.52
+ },
+ {
+  "word": "never,",
+  "start": 59.68,
+  "end": 60.24
+ },
+ {
+  "word": "ever",
+  "start": 60.32,
+  "end": 60.48
+ },
+ {
+  "word": "admit",
+  "start": 60.56,
+  "end": 60.88
+ },
+ {
+  "word": "it.",
+  "start": 60.96,
+  "end": 61.28
+ }
+]
