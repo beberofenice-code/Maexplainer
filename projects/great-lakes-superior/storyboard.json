@@ -17871,8 +17871,8 @@
     "color": "great_lakes_water",
     "name": "Lake Michigan-Huron",
     "label": [
-     -84.5,
-     44.6
+     -82.4,
+     44.9
     ],
     "type": "Polygon",
     "coordinates": [
@@ -44400,7 +44400,7 @@
      "at_word": "Together",
      "at_pct": [
       50,
-      15
+      9
      ],
      "value": 244000,
      "suffix": " km²",
@@ -44414,7 +44414,10 @@
      "feature": "united_kingdom",
      "at_word": "United",
      "color": "united_kingdom",
-     "target_feature": "great_lakes"
+     "target": [
+      -84.6,
+      47.7
+     ]
     },
     {
      "type": "StatBadge",
@@ -44422,7 +44425,7 @@
      "offset": 0.3,
      "at_pct": [
       50,
-      15
+      9
      ],
      "value": 242500,
      "suffix": " km²",
