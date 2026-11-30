@@ -1,0 +1,827 @@
+[
+ {
+  "word": "Your",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "phone",
+  "start": 0.36,
+  "end": 0.48
+ },
+ {
+  "word": "knows",
+  "start": 0.56,
+  "end": 0.8
+ },
+ {
+  "word": "where",
+  "start": 0.88,
+  "end": 0.96
+ },
+ {
+  "word": "you",
+  "start": 1.04,
+  "end": 1.12
+ },
+ {
+  "word": "are",
+  "start": 1.2,
+  "end": 1.36
+ },
+ {
+  "word": "to",
+  "start": 1.44,
+  "end": 1.52
+ },
+ {
+  "word": "within",
+  "start": 1.6,
+  "end": 1.92
+ },
+ {
+  "word": "five",
+  "start": 2.0,
+  "end": 2.24
+ },
+ {
+  "word": "meters,",
+  "start": 2.4,
+  "end": 3.12
+ },
+ {
+  "word": "and",
+  "start": 3.2,
+  "end": 3.28
+ },
+ {
+  "word": "it",
+  "start": 3.36,
+  "end": 3.44
+ },
+ {
+  "word": "never",
+  "start": 3.6,
+  "end": 3.84
+ },
+ {
+  "word": "sends",
+  "start": 3.92,
+  "end": 4.16
+ },
+ {
+  "word": "a",
+  "start": 4.24,
+  "end": 4.32
+ },
+ {
+  "word": "single",
+  "start": 4.4,
+  "end": 4.72
+ },
+ {
+  "word": "signal",
+  "start": 4.8,
+  "end": 5.12
+ },
+ {
+  "word": "to",
+  "start": 5.16,
+  "end": 5.2
+ },
+ {
+  "word": "space.",
+  "start": 5.44,
+  "end": 5.96
+ },
+ {
+  "word": "So",
+  "start": 6.24,
+  "end": 6.4
+ },
+ {
+  "word": "how",
+  "start": 6.48,
+  "end": 6.56
+ },
+ {
+  "word": "does",
+  "start": 6.64,
+  "end": 6.72
+ },
+ {
+  "word": "GPS",
+  "start": 6.8,
+  "end": 7.28
+ },
+ {
+  "word": "actually",
+  "start": 7.44,
+  "end": 7.84
+ },
+ {
+  "word": "work?",
+  "start": 7.92,
+  "end": 8.52
+ },
+ {
+  "word": "Twenty",
+  "start": 8.8,
+  "end": 9.04
+ },
+ {
+  "word": "thousand",
+  "start": 9.12,
+  "end": 9.44
+ },
+ {
+  "word": "kilometers",
+  "start": 9.52,
+  "end": 10.0
+ },
+ {
+  "word": "up,",
+  "start": 10.16,
+  "end": 10.72
+ },
+ {
+  "word": "thirty",
+  "start": 10.8,
+  "end": 11.04
+ },
+ {
+  "word": "one",
+  "start": 11.08,
+  "end": 11.2
+ },
+ {
+  "word": "GPS",
+  "start": 11.36,
+  "end": 11.84
+ },
+ {
+  "word": "satellites",
+  "start": 11.92,
+  "end": 12.48
+ },
+ {
+  "word": "circle",
+  "start": 12.64,
+  "end": 12.96
+ },
+ {
+  "word": "the",
+  "start": 13.04,
+  "end": 13.08
+ },
+ {
+  "word": "Earth",
+  "start": 13.12,
+  "end": 13.36
+ },
+ {
+  "word": "twice",
+  "start": 13.44,
+  "end": 13.68
+ },
+ {
+  "word": "a",
+  "start": 13.72,
+  "end": 13.76
+ },
+ {
+  "word": "day,",
+  "start": 13.84,
+  "end": 14.48
+ },
+ {
+  "word": "so",
+  "start": 14.56,
+  "end": 14.64
+ },
+ {
+  "word": "at",
+  "start": 14.72,
+  "end": 14.8
+ },
+ {
+  "word": "least",
+  "start": 14.92,
+  "end": 15.04
+ },
+ {
+  "word": "four",
+  "start": 15.2,
+  "end": 15.44
+ },
+ {
+  "word": "are",
+  "start": 15.52,
+  "end": 15.76
+ },
+ {
+  "word": "always",
+  "start": 15.84,
+  "end": 16.08
+ },
+ {
+  "word": "above",
+  "start": 16.24,
+  "end": 16.4
+ },
+ {
+  "word": "you.",
+  "start": 16.48,
+  "end": 16.64
+ },
+ {
+  "word": "Each",
+  "start": 17.2,
+  "end": 17.44
+ },
+ {
+  "word": "satellite",
+  "start": 17.52,
+  "end": 18.0
+ },
+ {
+  "word": "carries",
+  "start": 18.08,
+  "end": 18.32
+ },
+ {
+  "word": "atomic",
+  "start": 18.56,
+  "end": 18.8
+ },
+ {
+  "word": "clocks",
+  "start": 18.88,
+  "end": 19.36
+ },
+ {
+  "word": "and",
+  "start": 19.48,
+  "end": 19.6
+ },
+ {
+  "word": "endlessly",
+  "start": 19.68,
+  "end": 20.16
+ },
+ {
+  "word": "shouts",
+  "start": 20.24,
+  "end": 20.56
+ },
+ {
+  "word": "one",
+  "start": 20.72,
+  "end": 20.8
+ },
+ {
+  "word": "message:",
+  "start": 20.88,
+  "end": 21.84
+ },
+ {
+  "word": "this",
+  "start": 21.92,
+  "end": 22.0
+ },
+ {
+  "word": "is",
+  "start": 22.08,
+  "end": 22.16
+ },
+ {
+  "word": "where",
+  "start": 22.24,
+  "end": 22.4
+ },
+ {
+  "word": "I",
+  "start": 22.56,
+  "end": 22.6
+ },
+ {
+  "word": "am,",
+  "start": 22.64,
+  "end": 23.12
+ },
+ {
+  "word": "and",
+  "start": 23.2,
+  "end": 23.36
+ },
+ {
+  "word": "this",
+  "start": 23.44,
+  "end": 23.52
+ },
+ {
+  "word": "is",
+  "start": 23.6,
+  "end": 23.68
+ },
+ {
+  "word": "exactly",
+  "start": 23.84,
+  "end": 24.32
+ },
+ {
+  "word": "what",
+  "start": 24.4,
+  "end": 24.48
+ },
+ {
+  "word": "time",
+  "start": 24.6,
+  "end": 24.72
+ },
+ {
+  "word": "it",
+  "start": 24.76,
+  "end": 24.8
+ },
+ {
+  "word": "is.",
+  "start": 24.88,
+  "end": 25.6
+ },
+ {
+  "word": "Your",
+  "start": 25.72,
+  "end": 25.84
+ },
+ {
+  "word": "phone",
+  "start": 26.0,
+  "end": 26.16
+ },
+ {
+  "word": "hears",
+  "start": 26.2,
+  "end": 26.4
+ },
+ {
+  "word": "it",
+  "start": 26.48,
+  "end": 26.56
+ },
+ {
+  "word": "a",
+  "start": 26.64,
+  "end": 26.72
+ },
+ {
+  "word": "split",
+  "start": 26.88,
+  "end": 27.04
+ },
+ {
+  "word": "second",
+  "start": 27.12,
+  "end": 27.36
+ },
+ {
+  "word": "later.",
+  "start": 27.44,
+  "end": 28.24
+ },
+ {
+  "word": "Light",
+  "start": 28.32,
+  "end": 28.48
+ },
+ {
+  "word": "is",
+  "start": 28.56,
+  "end": 28.64
+ },
+ {
+  "word": "fast,",
+  "start": 28.72,
+  "end": 29.32
+ },
+ {
+  "word": "so",
+  "start": 29.36,
+  "end": 29.52
+ },
+ {
+  "word": "that",
+  "start": 29.6,
+  "end": 29.68
+ },
+ {
+  "word": "delay",
+  "start": 29.88,
+  "end": 30.08
+ },
+ {
+  "word": "reveals",
+  "start": 30.2,
+  "end": 30.48
+ },
+ {
+  "word": "your",
+  "start": 30.52,
+  "end": 30.56
+ },
+ {
+  "word": "distance.",
+  "start": 30.64,
+  "end": 31.6
+ },
+ {
+  "word": "One",
+  "start": 31.68,
+  "end": 31.76
+ },
+ {
+  "word": "satellite",
+  "start": 31.92,
+  "end": 32.4
+ },
+ {
+  "word": "puts",
+  "start": 32.48,
+  "end": 32.56
+ },
+ {
+  "word": "you",
+  "start": 32.64,
+  "end": 32.72
+ },
+ {
+  "word": "on",
+  "start": 32.76,
+  "end": 32.8
+ },
+ {
+  "word": "a",
+  "start": 32.88,
+  "end": 32.96
+ },
+ {
+  "word": "circle.",
+  "start": 33.16,
+  "end": 33.84
+ },
+ {
+  "word": "Two",
+  "start": 34.0,
+  "end": 34.16
+ },
+ {
+  "word": "leave",
+  "start": 34.4,
+  "end": 34.64
+ },
+ {
+  "word": "just",
+  "start": 34.76,
+  "end": 34.88
+ },
+ {
+  "word": "two",
+  "start": 34.96,
+  "end": 35.04
+ },
+ {
+  "word": "points.",
+  "start": 35.12,
+  "end": 36.0
+ },
+ {
+  "word": "Three,",
+  "start": 36.08,
+  "end": 36.72
+ },
+ {
+  "word": "and",
+  "start": 36.8,
+  "end": 36.88
+ },
+ {
+  "word": "only",
+  "start": 36.96,
+  "end": 37.28
+ },
+ {
+  "word": "one",
+  "start": 37.36,
+  "end": 37.44
+ },
+ {
+  "word": "spot",
+  "start": 37.52,
+  "end": 37.84
+ },
+ {
+  "word": "fits.",
+  "start": 37.92,
+  "end": 38.8
+ },
+ {
+  "word": "A",
+  "start": 38.92,
+  "end": 39.04
+ },
+ {
+  "word": "fourth",
+  "start": 39.12,
+  "end": 39.28
+ },
+ {
+  "word": "satellite",
+  "start": 39.36,
+  "end": 39.84
+ },
+ {
+  "word": "fixes",
+  "start": 39.92,
+  "end": 40.24
+ },
+ {
+  "word": "your",
+  "start": 40.32,
+  "end": 40.4
+ },
+ {
+  "word": "phone's",
+  "start": 40.52,
+  "end": 40.8
+ },
+ {
+  "word": "cheap",
+  "start": 40.92,
+  "end": 41.04
+ },
+ {
+  "word": "clock.",
+  "start": 41.24,
+  "end": 41.84
+ },
+ {
+  "word": "And",
+  "start": 41.92,
+  "end": 42.0
+ },
+ {
+  "word": "Einstein",
+  "start": 42.08,
+  "end": 42.56
+ },
+ {
+  "word": "matters",
+  "start": 42.64,
+  "end": 42.96
+ },
+ {
+  "word": "too:",
+  "start": 43.08,
+  "end": 43.76
+ },
+ {
+  "word": "up",
+  "start": 43.84,
+  "end": 44.0
+ },
+ {
+  "word": "there,",
+  "start": 44.08,
+  "end": 44.64
+ },
+ {
+  "word": "time",
+  "start": 44.8,
+  "end": 44.96
+ },
+ {
+  "word": "runs",
+  "start": 45.04,
+  "end": 45.36
+ },
+ {
+  "word": "thirty",
+  "start": 45.4,
+  "end": 45.6
+ },
+ {
+  "word": "eight",
+  "start": 45.64,
+  "end": 45.84
+ },
+ {
+  "word": "microseconds",
+  "start": 46.0,
+  "end": 46.48
+ },
+ {
+  "word": "a",
+  "start": 46.52,
+  "end": 46.56
+ },
+ {
+  "word": "day",
+  "start": 46.64,
+  "end": 46.72
+ },
+ {
+  "word": "faster.",
+  "start": 46.88,
+  "end": 47.84
+ },
+ {
+  "word": "Ignore",
+  "start": 48.08,
+  "end": 48.32
+ },
+ {
+  "word": "it,",
+  "start": 48.4,
+  "end": 48.64
+ },
+ {
+  "word": "and",
+  "start": 48.72,
+  "end": 48.8
+ },
+ {
+  "word": "your",
+  "start": 48.88,
+  "end": 48.96
+ },
+ {
+  "word": "blue",
+  "start": 49.08,
+  "end": 49.2
+ },
+ {
+  "word": "dot",
+  "start": 49.28,
+  "end": 49.52
+ },
+ {
+  "word": "drifts",
+  "start": 49.6,
+  "end": 49.92
+ },
+ {
+  "word": "ten",
+  "start": 50.0,
+  "end": 50.08
+ },
+ {
+  "word": "kilometers",
+  "start": 50.24,
+  "end": 50.8
+ },
+ {
+  "word": "every",
+  "start": 50.96,
+  "end": 51.2
+ },
+ {
+  "word": "single",
+  "start": 51.36,
+  "end": 51.52
+ },
+ {
+  "word": "day.",
+  "start": 51.6,
+  "end": 52.4
+ },
+ {
+  "word": "So",
+  "start": 52.52,
+  "end": 52.64
+ },
+ {
+  "word": "every",
+  "start": 52.72,
+  "end": 52.96
+ },
+ {
+  "word": "blue",
+  "start": 53.12,
+  "end": 53.28
+ },
+ {
+  "word": "dot",
+  "start": 53.36,
+  "end": 53.6
+ },
+ {
+  "word": "is",
+  "start": 53.76,
+  "end": 53.84
+ },
+ {
+  "word": "a",
+  "start": 53.88,
+  "end": 53.92
+ },
+ {
+  "word": "speed",
+  "start": 54.0,
+  "end": 54.24
+ },
+ {
+  "word": "of",
+  "start": 54.32,
+  "end": 54.4
+ },
+ {
+  "word": "light",
+  "start": 54.52,
+  "end": 54.64
+ },
+ {
+  "word": "race",
+  "start": 54.72,
+  "end": 54.88
+ },
+ {
+  "word": "with",
+  "start": 54.96,
+  "end": 55.04
+ },
+ {
+  "word": "space.",
+  "start": 55.12,
+  "end": 56.08
+ },
+ {
+  "word": "And",
+  "start": 56.16,
+  "end": 56.24
+ },
+ {
+  "word": "it",
+  "start": 56.28,
+  "end": 56.32
+ },
+ {
+  "word": "is",
+  "start": 56.4,
+  "end": 56.56
+ },
+ {
+  "word": "free",
+  "start": 56.64,
+  "end": 56.88
+ },
+ {
+  "word": "for",
+  "start": 56.96,
+  "end": 57.2
+ },
+ {
+  "word": "everyone",
+  "start": 57.28,
+  "end": 57.6
+ },
+ {
+  "word": "on",
+  "start": 57.68,
+  "end": 57.76
+ },
+ {
+  "word": "Earth,",
+  "start": 57.92,
+  "end": 58.4
+ },
+ {
+  "word": "run",
+  "start": 58.48,
+  "end": 58.64
+ },
+ {
+  "word": "by",
+  "start": 58.72,
+  "end": 58.8
+ },
+ {
+  "word": "the",
+  "start": 58.84,
+  "end": 58.88
+ },
+ {
+  "word": "U.S.",
+  "start": 59.04,
+  "end": 59.24
+ },
+ {
+  "word": "Space",
+  "start": 59.28,
+  "end": 59.6
+ },
+ {
+  "word": "Force.",
+  "start": 59.68,
+  "end": 60.32
+ }
+]

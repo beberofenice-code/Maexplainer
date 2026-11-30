@@ -1,0 +1,1291 @@
+{
+ "fps": 30,
+ "total_s": 61.026,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 8.98,
+   "vo_start": 0.3,
+   "vo_end": 8.82
+  },
+  {
+   "id": "constellation",
+   "start": 8.98,
+   "end": 17.38,
+   "vo_start": 9.1,
+   "vo_end": 16.94
+  },
+  {
+   "id": "broadcast",
+   "start": 17.38,
+   "end": 25.9,
+   "vo_start": 17.5,
+   "vo_end": 25.9
+  },
+  {
+   "id": "trilateration",
+   "start": 25.9,
+   "end": 39.1,
+   "vo_start": 26.02,
+   "vo_end": 39.1
+  },
+  {
+   "id": "einstein",
+   "start": 39.1,
+   "end": 52.7,
+   "vo_start": 39.22,
+   "vo_end": 52.7
+  },
+  {
+   "id": "finale",
+   "start": 52.7,
+   "end": 61.026,
+   "vo_start": 52.82,
+   "vo_end": 60.62
+  }
+ ],
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.3,
+   "end": 0.54,
+   "scene": "hook"
+  },
+  {
+   "word": "phone",
+   "start": 0.66,
+   "end": 0.78,
+   "scene": "hook"
+  },
+  {
+   "word": "knows",
+   "start": 0.86,
+   "end": 1.1,
+   "scene": "hook"
+  },
+  {
+   "word": "where",
+   "start": 1.18,
+   "end": 1.26,
+   "scene": "hook"
+  },
+  {
+   "word": "you",
+   "start": 1.34,
+   "end": 1.42,
+   "scene": "hook"
+  },
+  {
+   "word": "are",
+   "start": 1.5,
+   "end": 1.66,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 1.74,
+   "end": 1.82,
+   "scene": "hook"
+  },
+  {
+   "word": "within",
+   "start": 1.9,
+   "end": 2.22,
+   "scene": "hook"
+  },
+  {
+   "word": "five",
+   "start": 2.3,
+   "end": 2.54,
+   "scene": "hook"
+  },
+  {
+   "word": "meters,",
+   "start": 2.7,
+   "end": 3.42,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 3.5,
+   "end": 3.58,
+   "scene": "hook"
+  },
+  {
+   "word": "it",
+   "start": 3.66,
+   "end": 3.74,
+   "scene": "hook"
+  },
+  {
+   "word": "never",
+   "start": 3.9,
+   "end": 4.14,
+   "scene": "hook"
+  },
+  {
+   "word": "sends",
+   "start": 4.22,
+   "end": 4.46,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 4.54,
+   "end": 4.62,
+   "scene": "hook"
+  },
+  {
+   "word": "single",
+   "start": 4.7,
+   "end": 5.02,
+   "scene": "hook"
+  },
+  {
+   "word": "signal",
+   "start": 5.1,
+   "end": 5.42,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 5.46,
+   "end": 5.5,
+   "scene": "hook"
+  },
+  {
+   "word": "space.",
+   "start": 5.74,
+   "end": 6.26,
+   "scene": "hook"
+  },
+  {
+   "word": "So",
+   "start": 6.54,
+   "end": 6.7,
+   "scene": "hook"
+  },
+  {
+   "word": "how",
+   "start": 6.78,
+   "end": 6.86,
+   "scene": "hook"
+  },
+  {
+   "word": "does",
+   "start": 6.94,
+   "end": 7.02,
+   "scene": "hook"
+  },
+  {
+   "word": "GPS",
+   "start": 7.1,
+   "end": 7.58,
+   "scene": "hook"
+  },
+  {
+   "word": "actually",
+   "start": 7.74,
+   "end": 8.14,
+   "scene": "hook"
+  },
+  {
+   "word": "work?",
+   "start": 8.22,
+   "end": 8.82,
+   "scene": "hook"
+  },
+  {
+   "word": "Twenty",
+   "start": 9.1,
+   "end": 9.34,
+   "scene": "constellation"
+  },
+  {
+   "word": "thousand",
+   "start": 9.42,
+   "end": 9.74,
+   "scene": "constellation"
+  },
+  {
+   "word": "kilometers",
+   "start": 9.82,
+   "end": 10.3,
+   "scene": "constellation"
+  },
+  {
+   "word": "up,",
+   "start": 10.46,
+   "end": 11.02,
+   "scene": "constellation"
+  },
+  {
+   "word": "thirty",
+   "start": 11.1,
+   "end": 11.34,
+   "scene": "constellation"
+  },
+  {
+   "word": "one",
+   "start": 11.38,
+   "end": 11.5,
+   "scene": "constellation"
+  },
+  {
+   "word": "GPS",
+   "start": 11.66,
+   "end": 12.14,
+   "scene": "constellation"
+  },
+  {
+   "word": "satellites",
+   "start": 12.22,
+   "end": 12.78,
+   "scene": "constellation"
+  },
+  {
+   "word": "circle",
+   "start": 12.94,
+   "end": 13.26,
+   "scene": "constellation"
+  },
+  {
+   "word": "the",
+   "start": 13.34,
+   "end": 13.38,
+   "scene": "constellation"
+  },
+  {
+   "word": "Earth",
+   "start": 13.42,
+   "end": 13.66,
+   "scene": "constellation"
+  },
+  {
+   "word": "twice",
+   "start": 13.74,
+   "end": 13.98,
+   "scene": "constellation"
+  },
+  {
+   "word": "a",
+   "start": 14.02,
+   "end": 14.06,
+   "scene": "constellation"
+  },
+  {
+   "word": "day,",
+   "start": 14.14,
+   "end": 14.78,
+   "scene": "constellation"
+  },
+  {
+   "word": "so",
+   "start": 14.86,
+   "end": 14.94,
+   "scene": "constellation"
+  },
+  {
+   "word": "at",
+   "start": 15.02,
+   "end": 15.1,
+   "scene": "constellation"
+  },
+  {
+   "word": "least",
+   "start": 15.22,
+   "end": 15.34,
+   "scene": "constellation"
+  },
+  {
+   "word": "four",
+   "start": 15.5,
+   "end": 15.74,
+   "scene": "constellation"
+  },
+  {
+   "word": "are",
+   "start": 15.82,
+   "end": 16.06,
+   "scene": "constellation"
+  },
+  {
+   "word": "always",
+   "start": 16.14,
+   "end": 16.38,
+   "scene": "constellation"
+  },
+  {
+   "word": "above",
+   "start": 16.54,
+   "end": 16.7,
+   "scene": "constellation"
+  },
+  {
+   "word": "you.",
+   "start": 16.78,
+   "end": 16.94,
+   "scene": "constellation"
+  },
+  {
+   "word": "Each",
+   "start": 17.5,
+   "end": 17.74,
+   "scene": "broadcast"
+  },
+  {
+   "word": "satellite",
+   "start": 17.82,
+   "end": 18.3,
+   "scene": "broadcast"
+  },
+  {
+   "word": "carries",
+   "start": 18.38,
+   "end": 18.62,
+   "scene": "broadcast"
+  },
+  {
+   "word": "atomic",
+   "start": 18.86,
+   "end": 19.1,
+   "scene": "broadcast"
+  },
+  {
+   "word": "clocks",
+   "start": 19.18,
+   "end": 19.66,
+   "scene": "broadcast"
+  },
+  {
+   "word": "and",
+   "start": 19.78,
+   "end": 19.9,
+   "scene": "broadcast"
+  },
+  {
+   "word": "endlessly",
+   "start": 19.98,
+   "end": 20.46,
+   "scene": "broadcast"
+  },
+  {
+   "word": "shouts",
+   "start": 20.54,
+   "end": 20.86,
+   "scene": "broadcast"
+  },
+  {
+   "word": "one",
+   "start": 21.02,
+   "end": 21.1,
+   "scene": "broadcast"
+  },
+  {
+   "word": "message:",
+   "start": 21.18,
+   "end": 22.14,
+   "scene": "broadcast"
+  },
+  {
+   "word": "this",
+   "start": 22.22,
+   "end": 22.3,
+   "scene": "broadcast"
+  },
+  {
+   "word": "is",
+   "start": 22.38,
+   "end": 22.46,
+   "scene": "broadcast"
+  },
+  {
+   "word": "where",
+   "start": 22.54,
+   "end": 22.7,
+   "scene": "broadcast"
+  },
+  {
+   "word": "I",
+   "start": 22.86,
+   "end": 22.9,
+   "scene": "broadcast"
+  },
+  {
+   "word": "am,",
+   "start": 22.94,
+   "end": 23.42,
+   "scene": "broadcast"
+  },
+  {
+   "word": "and",
+   "start": 23.5,
+   "end": 23.66,
+   "scene": "broadcast"
+  },
+  {
+   "word": "this",
+   "start": 23.74,
+   "end": 23.82,
+   "scene": "broadcast"
+  },
+  {
+   "word": "is",
+   "start": 23.9,
+   "end": 23.98,
+   "scene": "broadcast"
+  },
+  {
+   "word": "exactly",
+   "start": 24.14,
+   "end": 24.62,
+   "scene": "broadcast"
+  },
+  {
+   "word": "what",
+   "start": 24.7,
+   "end": 24.78,
+   "scene": "broadcast"
+  },
+  {
+   "word": "time",
+   "start": 24.9,
+   "end": 25.02,
+   "scene": "broadcast"
+  },
+  {
+   "word": "it",
+   "start": 25.06,
+   "end": 25.1,
+   "scene": "broadcast"
+  },
+  {
+   "word": "is.",
+   "start": 25.18,
+   "end": 25.9,
+   "scene": "broadcast"
+  },
+  {
+   "word": "Your",
+   "start": 26.02,
+   "end": 26.14,
+   "scene": "trilateration"
+  },
+  {
+   "word": "phone",
+   "start": 26.3,
+   "end": 26.46,
+   "scene": "trilateration"
+  },
+  {
+   "word": "hears",
+   "start": 26.5,
+   "end": 26.7,
+   "scene": "trilateration"
+  },
+  {
+   "word": "it",
+   "start": 26.78,
+   "end": 26.86,
+   "scene": "trilateration"
+  },
+  {
+   "word": "a",
+   "start": 26.94,
+   "end": 27.02,
+   "scene": "trilateration"
+  },
+  {
+   "word": "split",
+   "start": 27.18,
+   "end": 27.34,
+   "scene": "trilateration"
+  },
+  {
+   "word": "second",
+   "start": 27.42,
+   "end": 27.66,
+   "scene": "trilateration"
+  },
+  {
+   "word": "later.",
+   "start": 27.74,
+   "end": 28.54,
+   "scene": "trilateration"
+  },
+  {
+   "word": "Light",
+   "start": 28.62,
+   "end": 28.78,
+   "scene": "trilateration"
+  },
+  {
+   "word": "is",
+   "start": 28.86,
+   "end": 28.94,
+   "scene": "trilateration"
+  },
+  {
+   "word": "fast,",
+   "start": 29.02,
+   "end": 29.62,
+   "scene": "trilateration"
+  },
+  {
+   "word": "so",
+   "start": 29.66,
+   "end": 29.82,
+   "scene": "trilateration"
+  },
+  {
+   "word": "that",
+   "start": 29.9,
+   "end": 29.98,
+   "scene": "trilateration"
+  },
+  {
+   "word": "delay",
+   "start": 30.18,
+   "end": 30.38,
+   "scene": "trilateration"
+  },
+  {
+   "word": "reveals",
+   "start": 30.5,
+   "end": 30.78,
+   "scene": "trilateration"
+  },
+  {
+   "word": "your",
+   "start": 30.82,
+   "end": 30.86,
+   "scene": "trilateration"
+  },
+  {
+   "word": "distance.",
+   "start": 30.94,
+   "end": 31.9,
+   "scene": "trilateration"
+  },
+  {
+   "word": "One",
+   "start": 31.98,
+   "end": 32.06,
+   "scene": "trilateration"
+  },
+  {
+   "word": "satellite",
+   "start": 32.22,
+   "end": 32.7,
+   "scene": "trilateration"
+  },
+  {
+   "word": "puts",
+   "start": 32.78,
+   "end": 32.86,
+   "scene": "trilateration"
+  },
+  {
+   "word": "you",
+   "start": 32.94,
+   "end": 33.02,
+   "scene": "trilateration"
+  },
+  {
+   "word": "on",
+   "start": 33.06,
+   "end": 33.1,
+   "scene": "trilateration"
+  },
+  {
+   "word": "a",
+   "start": 33.18,
+   "end": 33.26,
+   "scene": "trilateration"
+  },
+  {
+   "word": "circle.",
+   "start": 33.46,
+   "end": 34.14,
+   "scene": "trilateration"
+  },
+  {
+   "word": "Two",
+   "start": 34.3,
+   "end": 34.46,
+   "scene": "trilateration"
+  },
+  {
+   "word": "leave",
+   "start": 34.7,
+   "end": 34.94,
+   "scene": "trilateration"
+  },
+  {
+   "word": "just",
+   "start": 35.06,
+   "end": 35.18,
+   "scene": "trilateration"
+  },
+  {
+   "word": "two",
+   "start": 35.26,
+   "end": 35.34,
+   "scene": "trilateration"
+  },
+  {
+   "word": "points.",
+   "start": 35.42,
+   "end": 36.3,
+   "scene": "trilateration"
+  },
+  {
+   "word": "Three,",
+   "start": 36.38,
+   "end": 37.02,
+   "scene": "trilateration"
+  },
+  {
+   "word": "and",
+   "start": 37.1,
+   "end": 37.18,
+   "scene": "trilateration"
+  },
+  {
+   "word": "only",
+   "start": 37.26,
+   "end": 37.58,
+   "scene": "trilateration"
+  },
+  {
+   "word": "one",
+   "start": 37.66,
+   "end": 37.74,
+   "scene": "trilateration"
+  },
+  {
+   "word": "spot",
+   "start": 37.82,
+   "end": 38.14,
+   "scene": "trilateration"
+  },
+  {
+   "word": "fits.",
+   "start": 38.22,
+   "end": 39.1,
+   "scene": "trilateration"
+  },
+  {
+   "word": "A",
+   "start": 39.22,
+   "end": 39.34,
+   "scene": "einstein"
+  },
+  {
+   "word": "fourth",
+   "start": 39.42,
+   "end": 39.58,
+   "scene": "einstein"
+  },
+  {
+   "word": "satellite",
+   "start": 39.66,
+   "end": 40.14,
+   "scene": "einstein"
+  },
+  {
+   "word": "fixes",
+   "start": 40.22,
+   "end": 40.54,
+   "scene": "einstein"
+  },
+  {
+   "word": "your",
+   "start": 40.62,
+   "end": 40.7,
+   "scene": "einstein"
+  },
+  {
+   "word": "phone's",
+   "start": 40.82,
+   "end": 41.1,
+   "scene": "einstein"
+  },
+  {
+   "word": "cheap",
+   "start": 41.22,
+   "end": 41.34,
+   "scene": "einstein"
+  },
+  {
+   "word": "clock.",
+   "start": 41.54,
+   "end": 42.14,
+   "scene": "einstein"
+  },
+  {
+   "word": "And",
+   "start": 42.22,
+   "end": 42.3,
+   "scene": "einstein"
+  },
+  {
+   "word": "Einstein",
+   "start": 42.38,
+   "end": 42.86,
+   "scene": "einstein"
+  },
+  {
+   "word": "matters",
+   "start": 42.94,
+   "end": 43.26,
+   "scene": "einstein"
+  },
+  {
+   "word": "too:",
+   "start": 43.38,
+   "end": 44.06,
+   "scene": "einstein"
+  },
+  {
+   "word": "up",
+   "start": 44.14,
+   "end": 44.3,
+   "scene": "einstein"
+  },
+  {
+   "word": "there,",
+   "start": 44.38,
+   "end": 44.94,
+   "scene": "einstein"
+  },
+  {
+   "word": "time",
+   "start": 45.1,
+   "end": 45.26,
+   "scene": "einstein"
+  },
+  {
+   "word": "runs",
+   "start": 45.34,
+   "end": 45.66,
+   "scene": "einstein"
+  },
+  {
+   "word": "thirty",
+   "start": 45.7,
+   "end": 45.9,
+   "scene": "einstein"
+  },
+  {
+   "word": "eight",
+   "start": 45.94,
+   "end": 46.14,
+   "scene": "einstein"
+  },
+  {
+   "word": "microseconds",
+   "start": 46.3,
+   "end": 46.78,
+   "scene": "einstein"
+  },
+  {
+   "word": "a",
+   "start": 46.82,
+   "end": 46.86,
+   "scene": "einstein"
+  },
+  {
+   "word": "day",
+   "start": 46.94,
+   "end": 47.02,
+   "scene": "einstein"
+  },
+  {
+   "word": "faster.",
+   "start": 47.18,
+   "end": 48.14,
+   "scene": "einstein"
+  },
+  {
+   "word": "Ignore",
+   "start": 48.38,
+   "end": 48.62,
+   "scene": "einstein"
+  },
+  {
+   "word": "it,",
+   "start": 48.7,
+   "end": 48.94,
+   "scene": "einstein"
+  },
+  {
+   "word": "and",
+   "start": 49.02,
+   "end": 49.1,
+   "scene": "einstein"
+  },
+  {
+   "word": "your",
+   "start": 49.18,
+   "end": 49.26,
+   "scene": "einstein"
+  },
+  {
+   "word": "blue",
+   "start": 49.38,
+   "end": 49.5,
+   "scene": "einstein"
+  },
+  {
+   "word": "dot",
+   "start": 49.58,
+   "end": 49.82,
+   "scene": "einstein"
+  },
+  {
+   "word": "drifts",
+   "start": 49.9,
+   "end": 50.22,
+   "scene": "einstein"
+  },
+  {
+   "word": "ten",
+   "start": 50.3,
+   "end": 50.38,
+   "scene": "einstein"
+  },
+  {
+   "word": "kilometers",
+   "start": 50.54,
+   "end": 51.1,
+   "scene": "einstein"
+  },
+  {
+   "word": "every",
+   "start": 51.26,
+   "end": 51.5,
+   "scene": "einstein"
+  },
+  {
+   "word": "single",
+   "start": 51.66,
+   "end": 51.82,
+   "scene": "einstein"
+  },
+  {
+   "word": "day.",
+   "start": 51.9,
+   "end": 52.7,
+   "scene": "einstein"
+  },
+  {
+   "word": "So",
+   "start": 52.82,
+   "end": 52.94,
+   "scene": "finale"
+  },
+  {
+   "word": "every",
+   "start": 53.02,
+   "end": 53.26,
+   "scene": "finale"
+  },
+  {
+   "word": "blue",
+   "start": 53.42,
+   "end": 53.58,
+   "scene": "finale"
+  },
+  {
+   "word": "dot",
+   "start": 53.66,
+   "end": 53.9,
+   "scene": "finale"
+  },
+  {
+   "word": "is",
+   "start": 54.06,
+   "end": 54.14,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 54.18,
+   "end": 54.22,
+   "scene": "finale"
+  },
+  {
+   "word": "speed",
+   "start": 54.3,
+   "end": 54.54,
+   "scene": "finale"
+  },
+  {
+   "word": "of",
+   "start": 54.62,
+   "end": 54.7,
+   "scene": "finale"
+  },
+  {
+   "word": "light",
+   "start": 54.82,
+   "end": 54.94,
+   "scene": "finale"
+  },
+  {
+   "word": "race",
+   "start": 55.02,
+   "end": 55.18,
+   "scene": "finale"
+  },
+  {
+   "word": "with",
+   "start": 55.26,
+   "end": 55.34,
+   "scene": "finale"
+  },
+  {
+   "word": "space.",
+   "start": 55.42,
+   "end": 56.38,
+   "scene": "finale"
+  },
+  {
+   "word": "And",
+   "start": 56.46,
+   "end": 56.54,
+   "scene": "finale"
+  },
+  {
+   "word": "it",
+   "start": 56.58,
+   "end": 56.62,
+   "scene": "finale"
+  },
+  {
+   "word": "is",
+   "start": 56.7,
+   "end": 56.86,
+   "scene": "finale"
+  },
+  {
+   "word": "free",
+   "start": 56.94,
+   "end": 57.18,
+   "scene": "finale"
+  },
+  {
+   "word": "for",
+   "start": 57.26,
+   "end": 57.5,
+   "scene": "finale"
+  },
+  {
+   "word": "everyone",
+   "start": 57.58,
+   "end": 57.9,
+   "scene": "finale"
+  },
+  {
+   "word": "on",
+   "start": 57.98,
+   "end": 58.06,
+   "scene": "finale"
+  },
+  {
+   "word": "Earth,",
+   "start": 58.22,
+   "end": 58.7,
+   "scene": "finale"
+  },
+  {
+   "word": "run",
+   "start": 58.78,
+   "end": 58.94,
+   "scene": "finale"
+  },
+  {
+   "word": "by",
+   "start": 59.02,
+   "end": 59.1,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 59.14,
+   "end": 59.18,
+   "scene": "finale"
+  },
+  {
+   "word": "U.S.",
+   "start": 59.34,
+   "end": 59.54,
+   "scene": "finale"
+  },
+  {
+   "word": "Space",
+   "start": 59.58,
+   "end": 59.9,
+   "scene": "finale"
+  },
+  {
+   "word": "Force.",
+   "start": 59.98,
+   "end": 60.62,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "pop_marimba",
+   "t": 0.66,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 2.3,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 3.9,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 7.1,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 8.98,
+   "gain_db": -4.0,
+   "scene": "constellation",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 9.08,
+   "gain_db": -6.0,
+   "scene": "constellation",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 9.1,
+   "gain_db": -6.0,
+   "scene": "constellation",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 11.1,
+   "gain_db": -6.0,
+   "scene": "constellation",
+   "source": "Counter.step"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 12.94,
+   "gain_db": -6.0,
+   "scene": "constellation",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 15.5,
+   "gain_db": -6.0,
+   "scene": "constellation",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 15.5,
+   "gain_db": -6.0,
+   "scene": "constellation",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 16.54,
+   "gain_db": -6.0,
+   "scene": "constellation",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 17.38,
+   "gain_db": -4.0,
+   "scene": "broadcast",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 17.43,
+   "gain_db": -6.0,
+   "scene": "broadcast",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 18.86,
+   "gain_db": -6.0,
+   "scene": "broadcast",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 20.54,
+   "gain_db": -6.0,
+   "scene": "broadcast",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chat_pop",
+   "t": 22.54,
+   "gain_db": -6.0,
+   "scene": "broadcast",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "chat_pop",
+   "t": 24.14,
+   "gain_db": -6.0,
+   "scene": "broadcast",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 25.9,
+   "gain_db": -4.0,
+   "scene": "trilateration",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 27.18,
+   "gain_db": -6.0,
+   "scene": "trilateration",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 35.42,
+   "gain_db": -6.0,
+   "scene": "trilateration",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 36.38,
+   "gain_db": -6.0,
+   "scene": "trilateration",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 37.26,
+   "gain_db": -6.0,
+   "scene": "trilateration",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 39.1,
+   "gain_db": -4.0,
+   "scene": "einstein",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 39.2,
+   "gain_db": -6.0,
+   "scene": "einstein",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 40.22,
+   "gain_db": -6.0,
+   "scene": "einstein",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 42.38,
+   "gain_db": -6.0,
+   "scene": "einstein",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 45.7,
+   "gain_db": -6.0,
+   "scene": "einstein",
+   "source": "StatBadge"
+  },
+  {
+   "name": "paper_slide",
+   "t": 49.9,
+   "gain_db": -6.0,
+   "scene": "einstein",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 50.3,
+   "gain_db": -6.0,
+   "scene": "einstein",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 50.4,
+   "gain_db": -6.0,
+   "scene": "einstein",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 52.7,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 53.42,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 56.94,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "StatBadge"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "geopolitics-modern",
+  "music_bed": "tense_geopolitics"
+ }
+}
