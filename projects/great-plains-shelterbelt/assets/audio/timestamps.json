@@ -1,0 +1,1412 @@
+{
+ "fps": 30,
+ "total_s": 67.603,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 11.54,
+   "vo_start": 0.3,
+   "vo_end": 11.58
+  },
+  {
+   "id": "dust_bowl",
+   "start": 11.54,
+   "end": 23.26,
+   "vo_start": 11.66,
+   "vo_end": 23.26
+  },
+  {
+   "id": "black_blizzard",
+   "start": 23.26,
+   "end": 34.9,
+   "vo_start": 23.38,
+   "vo_end": 34.94
+  },
+  {
+   "id": "fdr_plan",
+   "start": 34.9,
+   "end": 47.38,
+   "vo_start": 35.02,
+   "vo_end": 47.42
+  },
+  {
+   "id": "planting",
+   "start": 47.38,
+   "end": 57.62,
+   "vo_start": 47.5,
+   "vo_end": 57.7
+  },
+  {
+   "id": "finale",
+   "start": 57.62,
+   "end": 67.603,
+   "vo_start": 57.74,
+   "vo_end": 67.26
+  }
+ ],
+ "words": [
+  {
+   "word": "In",
+   "start": 0.3,
+   "end": 0.42,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 0.46,
+   "end": 0.527,
+   "scene": "hook"
+  },
+  {
+   "word": "nineteen",
+   "start": 0.54,
+   "end": 0.94,
+   "scene": "hook"
+  },
+  {
+   "word": "thirties,",
+   "start": 1.02,
+   "end": 1.74,
+   "scene": "hook"
+  },
+  {
+   "word": "America",
+   "start": 1.82,
+   "end": 2.22,
+   "scene": "hook"
+  },
+  {
+   "word": "built",
+   "start": 2.3,
+   "end": 2.46,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 2.54,
+   "end": 2.62,
+   "scene": "hook"
+  },
+  {
+   "word": "giant",
+   "start": 2.7,
+   "end": 3.1,
+   "scene": "hook"
+  },
+  {
+   "word": "wall",
+   "start": 3.18,
+   "end": 3.42,
+   "scene": "hook"
+  },
+  {
+   "word": "from",
+   "start": 3.54,
+   "end": 3.66,
+   "scene": "hook"
+  },
+  {
+   "word": "Canada",
+   "start": 3.74,
+   "end": 4.22,
+   "scene": "hook"
+  },
+  {
+   "word": "all",
+   "start": 4.34,
+   "end": 4.46,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 4.5,
+   "end": 4.54,
+   "scene": "hook"
+  },
+  {
+   "word": "way",
+   "start": 4.62,
+   "end": 4.7,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 4.78,
+   "end": 4.86,
+   "scene": "hook"
+  },
+  {
+   "word": "Texas.",
+   "start": 5.14,
+   "end": 5.9,
+   "scene": "hook"
+  },
+  {
+   "word": "But",
+   "start": 5.98,
+   "end": 6.06,
+   "scene": "hook"
+  },
+  {
+   "word": "this",
+   "start": 6.18,
+   "end": 6.3,
+   "scene": "hook"
+  },
+  {
+   "word": "wall",
+   "start": 6.42,
+   "end": 6.54,
+   "scene": "hook"
+  },
+  {
+   "word": "wasn't",
+   "start": 6.62,
+   "end": 6.86,
+   "scene": "hook"
+  },
+  {
+   "word": "made",
+   "start": 6.94,
+   "end": 7.02,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 7.1,
+   "end": 7.18,
+   "scene": "hook"
+  },
+  {
+   "word": "bricks.",
+   "start": 7.22,
+   "end": 7.98,
+   "scene": "hook"
+  },
+  {
+   "word": "It",
+   "start": 8.06,
+   "end": 8.14,
+   "scene": "hook"
+  },
+  {
+   "word": "was",
+   "start": 8.22,
+   "end": 8.3,
+   "scene": "hook"
+  },
+  {
+   "word": "made",
+   "start": 8.38,
+   "end": 8.54,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 8.62,
+   "end": 8.7,
+   "scene": "hook"
+  },
+  {
+   "word": "two",
+   "start": 8.78,
+   "end": 8.94,
+   "scene": "hook"
+  },
+  {
+   "word": "hundred",
+   "start": 9.02,
+   "end": 9.26,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 9.34,
+   "end": 9.5,
+   "scene": "hook"
+  },
+  {
+   "word": "twenty",
+   "start": 9.58,
+   "end": 9.82,
+   "scene": "hook"
+  },
+  {
+   "word": "million",
+   "start": 10.06,
+   "end": 10.46,
+   "scene": "hook"
+  },
+  {
+   "word": "trees!",
+   "start": 10.74,
+   "end": 11.58,
+   "scene": "hook"
+  },
+  {
+   "word": "Rewind",
+   "start": 11.66,
+   "end": 12.14,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "to",
+   "start": 12.22,
+   "end": 12.3,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "nineteen",
+   "start": 12.38,
+   "end": 12.78,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "thirty",
+   "start": 12.82,
+   "end": 13.1,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "four.",
+   "start": 13.5,
+   "end": 13.98,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "Farmers",
+   "start": 14.1,
+   "end": 14.38,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "had",
+   "start": 14.46,
+   "end": 14.62,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "plowed",
+   "start": 14.7,
+   "end": 14.94,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "up",
+   "start": 14.98,
+   "end": 15.02,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "the",
+   "start": 15.1,
+   "end": 15.18,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "prairie",
+   "start": 15.26,
+   "end": 15.58,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "grass,",
+   "start": 15.9,
+   "end": 16.26,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "then",
+   "start": 16.3,
+   "end": 16.38,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "a",
+   "start": 16.46,
+   "end": 16.54,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "brutal",
+   "start": 16.62,
+   "end": 16.94,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "drought",
+   "start": 16.98,
+   "end": 17.26,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "hit,",
+   "start": 17.54,
+   "end": 17.86,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "and",
+   "start": 17.9,
+   "end": 17.98,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "the",
+   "start": 18.06,
+   "end": 18.14,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "soil",
+   "start": 18.22,
+   "end": 18.62,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "simply",
+   "start": 18.7,
+   "end": 19.02,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "blew",
+   "start": 19.1,
+   "end": 19.26,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "away.",
+   "start": 19.34,
+   "end": 20.18,
+   "scene": "dust_bowl"
+  },
+  {
+   "word": "My",
+   "start": 20.22,
+   "end": 20.54,
+   "scene": "dust_bowl",
+   "style": "line",
+   "speaker": "farmer",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "farm!",
+   "start": 20.98,
+   "end": 21.447,
+   "scene": "dust_bowl",
+   "style": "line",
+   "speaker": "farmer",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "It's",
+   "start": 21.473,
+   "end": 21.58,
+   "scene": "dust_bowl",
+   "style": "line",
+   "speaker": "farmer",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "in",
+   "start": 21.62,
+   "end": 21.66,
+   "scene": "dust_bowl",
+   "style": "line",
+   "speaker": "farmer",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "Oklahoma",
+   "start": 21.74,
+   "end": 22.3,
+   "scene": "dust_bowl",
+   "style": "line",
+   "speaker": "farmer",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "now!",
+   "start": 22.38,
+   "end": 23.26,
+   "scene": "dust_bowl",
+   "style": "line",
+   "speaker": "farmer",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "Then",
+   "start": 23.38,
+   "end": 23.5,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "came",
+   "start": 23.58,
+   "end": 23.74,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "the",
+   "start": 23.82,
+   "end": 23.9,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "black",
+   "start": 24.02,
+   "end": 24.14,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "blizzards.",
+   "start": 24.22,
+   "end": 25.18,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "One",
+   "start": 25.26,
+   "end": 25.42,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "storm",
+   "start": 25.5,
+   "end": 25.9,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "carried",
+   "start": 25.98,
+   "end": 26.3,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "Plains",
+   "start": 26.34,
+   "end": 26.7,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "dust",
+   "start": 26.74,
+   "end": 27.1,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "all",
+   "start": 27.18,
+   "end": 27.26,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "the",
+   "start": 27.34,
+   "end": 27.42,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "way",
+   "start": 27.46,
+   "end": 27.5,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "to",
+   "start": 27.58,
+   "end": 27.66,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "Washington,",
+   "start": 28.14,
+   "end": 28.66,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "right",
+   "start": 28.7,
+   "end": 28.86,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "as",
+   "start": 28.94,
+   "end": 29.02,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "Congress",
+   "start": 29.22,
+   "end": 29.42,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "was",
+   "start": 29.5,
+   "end": 29.58,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "debating",
+   "start": 29.66,
+   "end": 30.06,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "soil",
+   "start": 30.14,
+   "end": 30.3,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "erosion.",
+   "start": 30.38,
+   "end": 31.34,
+   "scene": "black_blizzard"
+  },
+  {
+   "word": "Why",
+   "start": 31.42,
+   "end": 31.5,
+   "scene": "black_blizzard",
+   "style": "line",
+   "speaker": "congress",
+   "speaker_country": "united_states",
+   "pitch": 2
+  },
+  {
+   "word": "is",
+   "start": 31.58,
+   "end": 31.66,
+   "scene": "black_blizzard",
+   "style": "line",
+   "speaker": "congress",
+   "speaker_country": "united_states",
+   "pitch": 2
+  },
+  {
+   "word": "the",
+   "start": 31.74,
+   "end": 31.82,
+   "scene": "black_blizzard",
+   "style": "line",
+   "speaker": "congress",
+   "speaker_country": "united_states",
+   "pitch": 2
+  },
+  {
+   "word": "sky",
+   "start": 31.98,
+   "end": 32.14,
+   "scene": "black_blizzard",
+   "style": "line",
+   "speaker": "congress",
+   "speaker_country": "united_states",
+   "pitch": 2
+  },
+  {
+   "word": "brown?",
+   "start": 32.58,
+   "end": 33.06,
+   "scene": "black_blizzard",
+   "style": "line",
+   "speaker": "congress",
+   "speaker_country": "united_states",
+   "pitch": 2
+  },
+  {
+   "word": "Sorry,",
+   "start": 33.1,
+   "end": 33.62,
+   "scene": "black_blizzard",
+   "style": "line",
+   "speaker": "kansas",
+   "speaker_country": "united_states",
+   "pitch": -3
+  },
+  {
+   "word": "that's",
+   "start": 33.66,
+   "end": 33.82,
+   "scene": "black_blizzard",
+   "style": "line",
+   "speaker": "kansas",
+   "speaker_country": "united_states",
+   "pitch": -3
+  },
+  {
+   "word": "Kansas.",
+   "start": 33.9,
+   "end": 34.94,
+   "scene": "black_blizzard",
+   "style": "line",
+   "speaker": "kansas",
+   "speaker_country": "united_states",
+   "pitch": -3
+  },
+  {
+   "word": "So",
+   "start": 35.02,
+   "end": 35.1,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "President",
+   "start": 35.18,
+   "end": 35.58,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "Franklin",
+   "start": 35.66,
+   "end": 36.06,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "Roosevelt",
+   "start": 36.1,
+   "end": 36.7,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "pitched",
+   "start": 36.78,
+   "end": 36.94,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "a",
+   "start": 37.02,
+   "end": 37.1,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "wild",
+   "start": 37.18,
+   "end": 37.5,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "fix:",
+   "start": 37.58,
+   "end": 38.42,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "a",
+   "start": 38.54,
+   "end": 38.58,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "hundred",
+   "start": 38.62,
+   "end": 38.94,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "mile",
+   "start": 39.02,
+   "end": 39.26,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "wide",
+   "start": 39.34,
+   "end": 39.66,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "wall",
+   "start": 39.74,
+   "end": 39.82,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "of",
+   "start": 39.9,
+   "end": 39.98,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "trees",
+   "start": 40.06,
+   "end": 40.38,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "to",
+   "start": 40.46,
+   "end": 40.54,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "break",
+   "start": 40.66,
+   "end": 40.78,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "the",
+   "start": 40.82,
+   "end": 40.86,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "wind.",
+   "start": 40.94,
+   "end": 41.82,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "Experts",
+   "start": 41.9,
+   "end": 42.3,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "scoffed.",
+   "start": 42.46,
+   "end": 43.3,
+   "scene": "fdr_plan"
+  },
+  {
+   "word": "Trees?",
+   "start": 43.34,
+   "end": 44.273,
+   "scene": "fdr_plan",
+   "style": "line",
+   "speaker": "expert",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "On",
+   "start": 44.327,
+   "end": 44.38,
+   "scene": "fdr_plan",
+   "style": "line",
+   "speaker": "expert",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "the",
+   "start": 44.42,
+   "end": 44.46,
+   "scene": "fdr_plan",
+   "style": "line",
+   "speaker": "expert",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "prairie?",
+   "start": 44.54,
+   "end": 45.58,
+   "scene": "fdr_plan",
+   "style": "line",
+   "speaker": "expert",
+   "speaker_country": "united_states",
+   "pitch": 3
+  },
+  {
+   "word": "Yes.",
+   "start": 45.66,
+   "end": 46.34,
+   "scene": "fdr_plan",
+   "style": "line",
+   "speaker": "fdr",
+   "speaker_country": "united_states",
+   "pitch": -2
+  },
+  {
+   "word": "Trees.",
+   "start": 46.38,
+   "end": 47.42,
+   "scene": "fdr_plan",
+   "style": "line",
+   "speaker": "fdr",
+   "speaker_country": "united_states",
+   "pitch": -2
+  },
+  {
+   "word": "Workers",
+   "start": 47.5,
+   "end": 47.82,
+   "scene": "planting"
+  },
+  {
+   "word": "planted",
+   "start": 47.9,
+   "end": 48.22,
+   "scene": "planting"
+  },
+  {
+   "word": "cottonwoods,",
+   "start": 48.26,
+   "end": 49.14,
+   "scene": "planting"
+  },
+  {
+   "word": "cedars",
+   "start": 49.18,
+   "end": 49.58,
+   "scene": "planting"
+  },
+  {
+   "word": "and",
+   "start": 49.66,
+   "end": 49.74,
+   "scene": "planting"
+  },
+  {
+   "word": "elms",
+   "start": 49.82,
+   "end": 50.14,
+   "scene": "planting"
+  },
+  {
+   "word": "on",
+   "start": 50.22,
+   "end": 50.38,
+   "scene": "planting"
+  },
+  {
+   "word": "thirty",
+   "start": 50.46,
+   "end": 50.7,
+   "scene": "planting"
+  },
+  {
+   "word": "thousand",
+   "start": 50.74,
+   "end": 51.1,
+   "scene": "planting"
+  },
+  {
+   "word": "farms,",
+   "start": 51.14,
+   "end": 51.94,
+   "scene": "planting"
+  },
+  {
+   "word": "building",
+   "start": 51.98,
+   "end": 52.3,
+   "scene": "planting"
+  },
+  {
+   "word": "over",
+   "start": 52.38,
+   "end": 52.62,
+   "scene": "planting"
+  },
+  {
+   "word": "eighteen",
+   "start": 52.7,
+   "end": 53.18,
+   "scene": "planting"
+  },
+  {
+   "word": "thousand",
+   "start": 53.26,
+   "end": 53.66,
+   "scene": "planting"
+  },
+  {
+   "word": "miles",
+   "start": 53.7,
+   "end": 53.9,
+   "scene": "planting"
+  },
+  {
+   "word": "of",
+   "start": 53.98,
+   "end": 54.06,
+   "scene": "planting"
+  },
+  {
+   "word": "windbreaks,",
+   "start": 54.14,
+   "end": 54.98,
+   "scene": "planting"
+  },
+  {
+   "word": "from",
+   "start": 55.02,
+   "end": 55.18,
+   "scene": "planting"
+  },
+  {
+   "word": "North",
+   "start": 55.3,
+   "end": 55.42,
+   "scene": "planting"
+  },
+  {
+   "word": "Dakota",
+   "start": 55.46,
+   "end": 56.06,
+   "scene": "planting"
+  },
+  {
+   "word": "to",
+   "start": 56.1,
+   "end": 56.14,
+   "scene": "planting"
+  },
+  {
+   "word": "the",
+   "start": 56.22,
+   "end": 56.3,
+   "scene": "planting"
+  },
+  {
+   "word": "Texas",
+   "start": 56.38,
+   "end": 56.7,
+   "scene": "planting"
+  },
+  {
+   "word": "Panhandle.",
+   "start": 56.78,
+   "end": 57.7,
+   "scene": "planting"
+  },
+  {
+   "word": "And",
+   "start": 57.74,
+   "end": 57.82,
+   "scene": "finale"
+  },
+  {
+   "word": "it",
+   "start": 57.9,
+   "end": 58.06,
+   "scene": "finale"
+  },
+  {
+   "word": "worked.",
+   "start": 58.14,
+   "end": 58.9,
+   "scene": "finale"
+  },
+  {
+   "word": "Erosion",
+   "start": 58.94,
+   "end": 59.5,
+   "scene": "finale"
+  },
+  {
+   "word": "dropped,",
+   "start": 59.62,
+   "end": 60.18,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 60.22,
+   "end": 60.3,
+   "scene": "finale"
+  },
+  {
+   "word": "rains",
+   "start": 60.38,
+   "end": 60.62,
+   "scene": "finale"
+  },
+  {
+   "word": "came",
+   "start": 60.7,
+   "end": 60.94,
+   "scene": "finale"
+  },
+  {
+   "word": "back,",
+   "start": 61.26,
+   "end": 61.62,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 61.66,
+   "end": 61.82,
+   "scene": "finale"
+  },
+  {
+   "word": "many",
+   "start": 61.9,
+   "end": 62.06,
+   "scene": "finale"
+  },
+  {
+   "word": "of",
+   "start": 62.14,
+   "end": 62.22,
+   "scene": "finale"
+  },
+  {
+   "word": "those",
+   "start": 62.34,
+   "end": 62.46,
+   "scene": "finale"
+  },
+  {
+   "word": "trees",
+   "start": 62.54,
+   "end": 62.86,
+   "scene": "finale"
+  },
+  {
+   "word": "still",
+   "start": 62.94,
+   "end": 63.18,
+   "scene": "finale"
+  },
+  {
+   "word": "stand",
+   "start": 63.26,
+   "end": 63.5,
+   "scene": "finale"
+  },
+  {
+   "word": "today,",
+   "start": 63.94,
+   "end": 64.42,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 64.46,
+   "end": 64.62,
+   "scene": "finale"
+  },
+  {
+   "word": "living",
+   "start": 64.7,
+   "end": 65.02,
+   "scene": "finale"
+  },
+  {
+   "word": "wall",
+   "start": 65.22,
+   "end": 65.42,
+   "scene": "finale"
+  },
+  {
+   "word": "guarding",
+   "start": 65.5,
+   "end": 65.66,
+   "scene": "finale"
+  },
+  {
+   "word": "America's",
+   "start": 65.74,
+   "end": 66.3,
+   "scene": "finale"
+  },
+  {
+   "word": "breadbasket.",
+   "start": 66.42,
+   "end": 67.26,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "paper_slide",
+   "t": 3.74,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 7.22,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 9.02,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "morale_chime",
+   "t": 10.74,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "whip_pan",
+   "t": 11.54,
+   "gain_db": -4.0,
+   "scene": "dust_bowl",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 11.62,
+   "gain_db": -6.0,
+   "scene": "dust_bowl",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 14.1,
+   "gain_db": -6.0,
+   "scene": "dust_bowl",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 19.1,
+   "gain_db": -6.0,
+   "scene": "dust_bowl",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whip_pan",
+   "t": 20.22,
+   "gain_db": -5.0,
+   "scene": "dust_bowl",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 20.22,
+   "gain_db": -6.0,
+   "scene": "dust_bowl",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 21.74,
+   "gain_db": -4.0,
+   "scene": "dust_bowl",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "whip_pan",
+   "t": 23.26,
+   "gain_db": -4.0,
+   "scene": "black_blizzard",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 23.26,
+   "gain_db": -6.0,
+   "scene": "black_blizzard",
+   "source": "StrategyHud"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 24.02,
+   "gain_db": -6.0,
+   "scene": "black_blizzard",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 25.98,
+   "gain_db": -6.0,
+   "scene": "black_blizzard",
+   "source": "TravelArc"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 29.66,
+   "gain_db": -6.0,
+   "scene": "black_blizzard",
+   "source": "HealthBar.change"
+  },
+  {
+   "name": "chat_pop",
+   "t": 31.42,
+   "gain_db": -6.0,
+   "scene": "black_blizzard",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 33.05,
+   "gain_db": -6.0,
+   "scene": "black_blizzard",
+   "source": "StrategyChat.zoom"
+  },
+  {
+   "name": "chat_pop",
+   "t": 33.1,
+   "gain_db": -6.0,
+   "scene": "black_blizzard",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 34.9,
+   "gain_db": -4.0,
+   "scene": "fdr_plan",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 36.1,
+   "gain_db": -6.0,
+   "scene": "fdr_plan",
+   "source": "EraLabel"
+  },
+  {
+   "name": "paper_slide",
+   "t": 38.62,
+   "gain_db": -6.0,
+   "scene": "fdr_plan",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "whip_pan",
+   "t": 41.9,
+   "gain_db": -5.0,
+   "scene": "fdr_plan",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 41.9,
+   "gain_db": -6.0,
+   "scene": "fdr_plan",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 45.66,
+   "gain_db": -4.0,
+   "scene": "fdr_plan",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 45.66,
+   "gain_db": -6.0,
+   "scene": "fdr_plan",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 47.38,
+   "gain_db": -4.0,
+   "scene": "planting",
+   "source": "transition"
+  },
+  {
+   "name": "border_flip",
+   "t": 47.68,
+   "gain_db": -6.0,
+   "scene": "planting",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 48.98,
+   "gain_db": -10.0,
+   "scene": "planting",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "paper_slide",
+   "t": 50.46,
+   "gain_db": -6.0,
+   "scene": "planting",
+   "source": "RpgStatCard"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 50.81,
+   "gain_db": -8.0,
+   "scene": "planting",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 51.16,
+   "gain_db": -8.0,
+   "scene": "planting",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 51.51,
+   "gain_db": -8.0,
+   "scene": "planting",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "fire_crackle",
+   "t": 57.62,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "morale_chime",
+   "t": 58.14,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 58.94,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HealthBar.change"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 62.94,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 66.42,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "Label"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "history-comedy",
+  "music_bed": "epic_playful_history"
+ }
+}

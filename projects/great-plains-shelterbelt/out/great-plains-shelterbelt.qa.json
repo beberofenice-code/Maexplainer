@@ -1,0 +1,81 @@
+{
+ "video": "out/great-plains-shelterbelt.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "67.60s (timeline 0.00->67.60s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.1 LUFS (target -15), true peak -1.2 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.2 dBFS"
+  },
+  {
+   "check": "color hook/united_states (tint)",
+   "ok": true,
+   "detail": "skipped: only 0px on screen"
+  },
+  {
+   "check": "color hook/canada (tint over imagery)",
+   "ok": true,
+   "detail": "#771B1A hue Δ8° vs locked #D80621 (probe 1)"
+  },
+  {
+   "check": "scene dust_bowl",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "color black_blizzard/united_states (game)",
+   "ok": true,
+   "detail": "skipped: only 0px on screen"
+  },
+  {
+   "check": "scene fdr_plan",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "color planting/united_states (tint)",
+   "ok": true,
+   "detail": "skipped: only 0px on screen"
+  },
+  {
+   "check": "color finale/united_states (tint)",
+   "ok": true,
+   "detail": "skipped: only 0px on screen"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [85, 112, 63, 59, 76, 78]"
+  }
+ ]
+}

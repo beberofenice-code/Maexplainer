@@ -1,0 +1,1045 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "great-plains-shelterbelt",
+  "title": "Why USA Built a Giant Wall from Canada to Texas",
+  "story_style": "history-comedy",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 12,
+  "voice": {
+   "provider": "auto",
+   "continuous": true,
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.4,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%"
+  },
+  "music": {
+   "enabled": true,
+   "bed": "epic_playful_history",
+   "bpm": 104,
+   "bed_db": -24,
+   "duck_db": -6
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 80
+  },
+  "colors": {
+   "priority": [
+    "united_states",
+    "canada",
+    "mexico"
+   ]
+  }
+ },
+ "geo": {
+  "context": [
+   "USA",
+   "CAN",
+   "MEX"
+  ],
+  "features": [
+   {
+    "id": "united_states",
+    "source": "natural_earth",
+    "adm0_a3": "USA",
+    "label": [
+     -98.5,
+     39.5
+    ]
+   },
+   {
+    "id": "canada",
+    "source": "natural_earth",
+    "adm0_a3": "CAN",
+    "label": [
+     -100.0,
+     53.5
+    ]
+   },
+   {
+    "id": "shelterbelt",
+    "source": "inline",
+    "color": "#3DBE5A",
+    "clip_to": [
+     "USA"
+    ],
+    "label": [
+     -99.15,
+     41.0
+    ],
+    "name": "Shelterbelt Zone",
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -100.5,
+       49
+      ],
+      [
+       -100.3,
+       46
+      ],
+      [
+       -100.1,
+       43
+      ],
+      [
+       -100.15,
+       40
+      ],
+      [
+       -100.2,
+       37
+      ],
+      [
+       -100.7,
+       35
+      ],
+      [
+       -101.1,
+       34.2
+      ],
+      [
+       -99.1,
+       34.2
+      ],
+      [
+       -98.7,
+       35
+      ],
+      [
+       -98.2,
+       37
+      ],
+      [
+       -98.15,
+       40
+      ],
+      [
+       -98.1,
+       43
+      ],
+      [
+       -98.3,
+       46
+      ],
+      [
+       -98.5,
+       49
+      ],
+      [
+       -100.5,
+       49
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "dust_bowl",
+    "source": "inline",
+    "color": "#C98A3E",
+    "clip_to": [
+     "USA"
+    ],
+    "label": [
+     -102.0,
+     36.6
+    ],
+    "name": "Dust Bowl",
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -104.2,
+       38.6
+      ],
+      [
+       -100.3,
+       38.6
+      ],
+      [
+       -99.6,
+       37.0
+      ],
+      [
+       -99.8,
+       35.4
+      ],
+      [
+       -100.6,
+       34.3
+      ],
+      [
+       -103.6,
+       34.4
+      ],
+      [
+       -104.2,
+       35.8
+      ],
+      [
+       -104.2,
+       38.6
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "transition_sfx": null,
+   "tail_s": 0.3,
+   "narration": "In the nineteen thirties, America built a giant wall from Canada all the way to Texas. But this wall wasn't made of bricks. It was made of two hundred and twenty million trees!",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -97.0,
+      41.0
+     ],
+     "zoom": 3.7,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Canada",
+     "center": [
+      -98.8,
+      41.6
+     ],
+     "zoom": 4.75,
+     "pitch": 18,
+     "bearing": 0,
+     "easing": "easeOutQuart"
+    },
+    {
+     "at_word": "trees",
+     "center": [
+      -99.0,
+      41.3
+     ],
+     "zoom": 5.0,
+     "pitch": 22,
+     "bearing": -3,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "united_states",
+     "style": "tint",
+     "at_word": "America"
+    },
+    {
+     "feature": "canada",
+     "style": "tint",
+     "at_word": "Canada"
+    },
+    {
+     "feature": "shelterbelt",
+     "style": "highlight",
+     "color": "#3DBE5A",
+     "at_word": "wall",
+     "width": 5
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.1,
+     "accent": "Why USA Built",
+     "text": "A Giant Wall?",
+     "y_pct": 14,
+     "size": 80,
+     "until_word": "Canada"
+    },
+    {
+     "type": "Label",
+     "at": [
+      -100.5,
+      53.2
+     ],
+     "text": "Canada",
+     "size": 54,
+     "at_word": "Canada",
+     "until_word": "bricks",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at": [
+      -100.0,
+      31.6
+     ],
+     "text": "Texas",
+     "size": 54,
+     "at_word": "Texas",
+     "until_word": "bricks",
+     "sfx": null
+    },
+    {
+     "type": "DistanceRuler",
+     "from": [
+      -99.5,
+      49.0
+     ],
+     "to": [
+      -100.1,
+      34.3
+     ],
+     "label": "≈ 1,000 mi",
+     "label_offset": 150,
+     "at_word": "Canada",
+     "until_word": "bricks"
+    },
+    {
+     "type": "QuestionMarks",
+     "at": [
+      -99.2,
+      41.5
+     ],
+     "at_word": "bricks",
+     "until_word": "made",
+     "until_occurrence": 2,
+     "count": 3,
+     "radius": 130,
+     "size": 100,
+     "sfx": "pop_marimba"
+    },
+    {
+     "type": "HookBigStat",
+     "value": 220,
+     "suffix": "M",
+     "text": "trees planted",
+     "at_word": "hundred",
+     "y_pct": 14,
+     "size": 200,
+     "count_s": 0.9
+    },
+    {
+     "type": "MoralePulse",
+     "color": "#3DBE5A",
+     "at": [
+      -99.2,
+      41.5
+     ],
+     "text": "🌳",
+     "at_word": "trees",
+     "rings": 3,
+     "popups": 3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "t": 0.0,
+     "gain_db": -2
+    }
+   ]
+  },
+  {
+   "id": "dust_bowl",
+   "mode": "parchment",
+   "mode_at": [
+    {
+     "at_word": "My",
+     "mode": "cutaway"
+    }
+   ],
+   "narration": "Rewind to nineteen thirty four. Farmers had plowed up the prairie grass, then a brutal drought hit, and the soil simply blew away. My farm! It's in Oklahoma now!",
+   "dialogue": [
+    {
+     "text": "My farm! It's in Oklahoma now!",
+     "speaker": "farmer",
+     "country": "united_states",
+     "pitch": 3
+    }
+   ],
+   "cutaway": {
+    "backdrop": "village",
+    "panels": 2,
+    "start_panel": 0,
+    "time_of_day": "dusk",
+    "drift": 3,
+    "pans": [
+     {
+      "at_word": "Oklahoma",
+      "panel": 1,
+      "duration_s": 0.32
+     }
+    ]
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -100.0,
+      38.6
+     ],
+     "zoom": 5.2,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "drought",
+     "center": [
+      -101.0,
+      37.0
+     ],
+     "zoom": 5.75,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "united_states",
+     "t": 0,
+     "style": "outline",
+     "color": "#3C3B6E",
+     "width": 4
+    },
+    {
+     "feature": "dust_bowl",
+     "color": "#C98A3E",
+     "at_word": "drought"
+    }
+   ],
+   "elements": [
+    {
+     "type": "DateStamp",
+     "text": "1934",
+     "t": 0.08,
+     "until_word": "Farmers",
+     "y_pct": 13
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      -99.5,
+      41.2
+     ],
+     "text": "Great Plains",
+     "date": "1934",
+     "pin": true,
+     "at_word": "Farmers",
+     "until_word": "drought",
+     "size": 58
+    },
+    {
+     "type": "EraLabel",
+     "at": [
+      -102.0,
+      36.6
+     ],
+     "text": "Dust Bowl",
+     "date": "1934",
+     "pin": true,
+     "at_word": "drought",
+     "until_word": "My",
+     "size": 58,
+     "sfx": null
+    },
+    {
+     "type": "TravelArc",
+     "variant": "military",
+     "from": [
+      -102.5,
+      37.4
+     ],
+     "to": [
+      -97.5,
+      35.5
+     ],
+     "color": "#C98A3E",
+     "height": 0.25,
+     "draw_s": 0.8,
+     "at_word": "blew",
+     "until_word": "My"
+    },
+    {
+     "type": "CharacterPuppet",
+     "id": "farmer",
+     "speaker": "farmer",
+     "country": "united_states",
+     "panel": 0,
+     "at_pct": [
+      42,
+      76
+     ],
+     "scale": 1.5,
+     "headwear": "peasant_scarf",
+     "beard": true,
+     "expression": "shocked",
+     "pose": "shrug",
+     "bubble": "My farm?!",
+     "at_word": "My"
+    },
+    {
+     "type": "CharacterPuppet",
+     "country": "united_states",
+     "panel": 1,
+     "at_pct": [
+      60,
+      76
+     ],
+     "scale": 1.45,
+     "facing": "left",
+     "headwear": "peasant_scarf",
+     "expression": "happy",
+     "pose": "wave",
+     "bubble": "Thanks, Kansas!",
+     "at_word": "Oklahoma",
+     "sfx": null
+    }
+   ]
+  },
+  {
+   "id": "black_blizzard",
+   "mode": "strategy_hud",
+   "narration": "Then came the black blizzards. One storm carried Plains dust all the way to Washington, right as Congress was debating soil erosion. Why is the sky brown? Sorry, that's Kansas.",
+   "dialogue": [
+    {
+     "text": "Why is the sky brown?",
+     "speaker": "congress",
+     "country": "united_states",
+     "pitch": 2
+    },
+    {
+     "text": "Sorry, that's Kansas.",
+     "speaker": "kansas",
+     "country": "united_states",
+     "pitch": -3
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -90.0,
+      37.2
+     ],
+     "zoom": 4.45,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 11.0,
+     "center": [
+      -89.0,
+      36.8
+     ],
+     "zoom": 4.6,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "united_states",
+     "t": 0
+    },
+    {
+     "feature": "dust_bowl",
+     "color": "#C98A3E",
+     "t": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "StrategyHud",
+     "player": "united_states",
+     "date": [
+      1935,
+      4,
+      2
+     ],
+     "days_per_s": 3,
+     "resources": {
+      "gold": 310,
+      "men": 6000,
+      "prestige": 4
+     },
+     "minimap": {
+      "center": [
+       -96.0,
+       39.0
+      ],
+      "zoom": 2.6
+     },
+     "t": 0
+    },
+    {
+     "type": "NotificationToast",
+     "country": "united_states",
+     "title": "BLACK BLIZZARD",
+     "text": "Giant dust storm moving east",
+     "tone": "bad",
+     "at_word": "black",
+     "until_word": "Washington",
+     "y_pct": 14
+    },
+    {
+     "type": "TravelArc",
+     "variant": "military",
+     "from": [
+      -101.5,
+      37.0
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ],
+     "color": "#C98A3E",
+     "height": 0.3,
+     "draw_s": 1.1,
+     "at_word": "carried",
+     "until_word": "Why"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington, D.C.",
+     "size": 0.75,
+     "label_size": 38,
+     "label_dx": -60,
+     "label_dy": -95,
+     "at_word": "Washington",
+     "until_word": "Why",
+     "sfx": null
+    },
+    {
+     "type": "NationHealthBar",
+     "y_pct": 50,
+     "width": 650,
+     "at_word": "Congress",
+     "until_word": "Why",
+     "bars": [
+      {
+       "country": "united_states",
+       "label": "Great Plains Topsoil",
+       "value": 100,
+       "to": 22,
+       "at_word": "debating",
+       "duration_s": 1.3
+      }
+     ]
+    },
+    {
+     "type": "StrategyChat",
+     "at_word": "Why",
+     "zoom_at_word": "Sorry",
+     "zoom_offset": -0.05,
+     "messages": [
+      {
+       "from": "CONGRESS",
+       "country": "united_states",
+       "text": "why is the sky brown??",
+       "at_word": "Why"
+      },
+      {
+       "from": "KANSAS",
+       "country": "#C98A3E",
+       "text": "sorry, that's me 😬",
+       "at_word": "Sorry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fdr_plan",
+   "mode": "parchment",
+   "mode_at": [
+    {
+     "at_word": "Experts",
+     "mode": "cutaway"
+    }
+   ],
+   "narration": "So President Franklin Roosevelt pitched a wild fix: a hundred mile wide wall of trees to break the wind. Experts scoffed. Trees? On the prairie? Yes. Trees.",
+   "dialogue": [
+    {
+     "text": "Trees? On the prairie?",
+     "speaker": "expert",
+     "country": "united_states",
+     "pitch": 3
+    },
+    {
+     "text": "Yes. Trees.",
+     "speaker": "fdr",
+     "country": "united_states",
+     "pitch": -2
+    }
+   ],
+   "cutaway": {
+    "backdrop": "parliament",
+    "panels": 2,
+    "start_panel": 0,
+    "drift": 2,
+    "pans": [
+     {
+      "at_word": "Yes",
+      "panel": 1,
+      "duration_s": 0.3
+     }
+    ]
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -99.2,
+      41.6
+     ],
+     "zoom": 4.95,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "wind",
+     "center": [
+      -99.2,
+      41.6
+     ],
+     "zoom": 5.1,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "united_states",
+     "t": 0,
+     "style": "outline",
+     "color": "#3C3B6E",
+     "width": 4
+    },
+    {
+     "feature": "shelterbelt",
+     "color": "#3DBE5A",
+     "at_word": "wall"
+    }
+   ],
+   "elements": [
+    {
+     "type": "EraLabel",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "Roosevelt's Plan",
+     "date": "1934",
+     "tone": "ink",
+     "at_word": "Roosevelt",
+     "until_word": "Experts",
+     "size": 56
+    },
+    {
+     "type": "DistanceRuler",
+     "from": [
+      -100.15,
+      42.3
+     ],
+     "to": [
+      -98.15,
+      42.3
+     ],
+     "label": "100 mi wide",
+     "label_offset": 110,
+     "at_word": "hundred",
+     "until_word": "Experts"
+    },
+    {
+     "type": "TravelArc",
+     "variant": "military",
+     "from": [
+      -106.0,
+      40.5
+     ],
+     "to": [
+      -100.4,
+      40.5
+     ],
+     "color": "#C98A3E",
+     "height": 0.05,
+     "draw_s": 0.6,
+     "at_word": "wind",
+     "until_word": "Experts",
+     "sfx": null
+    },
+    {
+     "type": "CharacterPuppet",
+     "id": "expert",
+     "speaker": "expert",
+     "country": "united_states",
+     "panel": 0,
+     "at_pct": [
+      38,
+      76
+     ],
+     "scale": 1.45,
+     "headwear": "modern_suit",
+     "hair": "short",
+     "expression": "smug",
+     "pose": "shrug",
+     "bubble": "Trees?! On the prairie?",
+     "at_word": "Experts"
+    },
+    {
+     "type": "CharacterPuppet",
+     "country": "united_states",
+     "panel": 0,
+     "at_pct": [
+      70,
+      77
+     ],
+     "scale": 1.35,
+     "facing": "left",
+     "headwear": "modern_suit",
+     "hair": "short",
+     "beard": true,
+     "expression": "shocked",
+     "pose": "cross",
+     "at_word": "scoffed",
+     "sfx": null
+    },
+    {
+     "type": "CharacterPuppet",
+     "id": "fdr",
+     "speaker": "fdr",
+     "country": "united_states",
+     "panel": 1,
+     "at_pct": [
+      50,
+      76
+     ],
+     "scale": 1.55,
+     "headwear": "modern_suit",
+     "hair": "short",
+     "hair_color": "#9A9A9A",
+     "expression": "determined",
+     "pose": "point",
+     "prop": "scroll",
+     "bubble": "Yes. Trees.",
+     "at_word": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "planting",
+   "mode": "satellite",
+   "transition": "dip",
+   "narration": "Workers planted cottonwoods, cedars and elms on thirty thousand farms, building over eighteen thousand miles of windbreaks, from North Dakota to the Texas Panhandle.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -99.2,
+      41.4
+     ],
+     "zoom": 4.9,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "t": 11.0,
+     "center": [
+      -99.3,
+      41.2
+     ],
+     "zoom": 5.1,
+     "pitch": 16,
+     "bearing": -2,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "united_states",
+     "style": "tint",
+     "t": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "TerritoryConquestWipe",
+     "feature": "shelterbelt",
+     "from": "#C98A3E",
+     "to": "#3DBE5A",
+     "t": 0.2,
+     "delay_s": 0.1,
+     "duration_s": 2.6,
+     "direction_deg": 90
+    },
+    {
+     "type": "RpgStatCard",
+     "title": "SHELTERBELT",
+     "subtitle": "1935–1942",
+     "country": "united_states",
+     "at_pct": [
+      50,
+      20
+     ],
+     "at_word": "thirty",
+     "width": 860,
+     "stats": [
+      {
+       "icon": "people",
+       "label": "Farms",
+       "value": 30,
+       "suffix": "k"
+      },
+      {
+       "icon": "star",
+       "label": "Trees",
+       "value": 220,
+       "suffix": "M"
+      },
+      {
+       "icon": "shield",
+       "label": "Windbreaks",
+       "value": 18,
+       "suffix": "k mi"
+      }
+     ],
+     "stat_step_s": 0.35
+    },
+    {
+     "type": "Label",
+     "at": [
+      -95.0,
+      47.2
+     ],
+     "text": "North Dakota",
+     "size": 44,
+     "at_word": "North",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at": [
+      -104.2,
+      34.0
+     ],
+     "text": "Texas Panhandle",
+     "size": 44,
+     "at_word": "Texas",
+     "sfx": null
+    }
+   ]
+  },
+  {
+   "id": "finale",
+   "mode": "satellite",
+   "transition": "fire_burn",
+   "tail_s": 0.6,
+   "narration": "And it worked. Erosion dropped, the rains came back, and many of those trees still stand today, a living wall guarding America's breadbasket.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -98.6,
+      38.9
+     ],
+     "zoom": 8.2,
+     "pitch": 24,
+     "bearing": 0
+    },
+    {
+     "at_word": "America's",
+     "center": [
+      -98.8,
+      40.8
+     ],
+     "zoom": 4.6,
+     "pitch": 14,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "shelterbelt",
+     "style": "highlight",
+     "color": "#3DBE5A",
+     "t": 0,
+     "width": 5
+    },
+    {
+     "feature": "united_states",
+     "style": "tint",
+     "at_word": "America's"
+    }
+   ],
+   "elements": [
+    {
+     "type": "NationHealthBar",
+     "y_pct": 16,
+     "width": 650,
+     "at_word": "Erosion",
+     "until_word": "many",
+     "bars": [
+      {
+       "country": "united_states",
+       "label": "Great Plains Topsoil",
+       "value": 22,
+       "to": 85,
+       "at_word": "Erosion",
+       "duration_s": 1.6
+      }
+     ]
+    },
+    {
+     "type": "HookBigStat",
+     "value": 90,
+     "suffix": "+",
+     "text": "years standing",
+     "at_word": "still",
+     "y_pct": 14,
+     "size": 200,
+     "count_s": 0.85
+    },
+    {
+     "type": "MoralePulse",
+     "color": "#3DBE5A",
+     "at": [
+      -98.6,
+      38.9
+     ],
+     "text": "+Soil",
+     "at_word": "worked",
+     "rings": 3,
+     "popups": 3
+    },
+    {
+     "type": "Label",
+     "at": [
+      -98.8,
+      37.2
+     ],
+     "text": "Breadbasket",
+     "size": 50,
+     "at_word": "breadbasket",
+     "sfx": "chime_reveal"
+    }
+   ]
+  }
+ ]
+}
