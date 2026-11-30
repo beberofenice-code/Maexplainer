@@ -1,0 +1,1166 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "strait-of-messina-bridge",
+    "title": "Why NO Bridge Between Sicily and Italy? The Strait of Messina",
+    "story_style": "modern-geography",
+    "style_overrides": {
+      "music": {
+        "enabled": true
+      }
+    },
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 11,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.4,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": true,
+      "bed": "curious_marimba",
+      "bpm": 112,
+      "bed_db": -25,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 78
+    },
+    "colors": {
+      "priority": [
+        "italy"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "ITA",
+      "FRA",
+      "CHE",
+      "AUT",
+      "SVN",
+      "HRV",
+      "BIH",
+      "MNE",
+      "ALB",
+      "GRC",
+      "TUN",
+      "DZA",
+      "LBY",
+      "MLT",
+      "SMR",
+      "VAT",
+      "MCO"
+    ],
+    "features": [
+      {
+        "id": "italy",
+        "source": "natural_earth",
+        "adm0_a3": "ITA",
+        "label": [
+          16.3,
+          39.3
+        ]
+      },
+      {
+        "id": "sicily",
+        "source": "osm",
+        "osm": "R39152",
+        "nominatim": "Sicilia, Italia",
+        "country": "italy",
+        "name": "Sicily",
+        "label": [
+          14.2,
+          37.5
+        ]
+      },
+      {
+        "id": "calabria",
+        "source": "osm",
+        "osm": "R1783980",
+        "nominatim": "Calabria, Italia",
+        "country": "italy",
+        "name": "Calabria",
+        "label": [
+          16.35,
+          39.0
+        ]
+      },
+      {
+        "id": "bridge_line",
+        "source": "inline",
+        "name": "Planned bridge",
+        "color": "highlight",
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.6495,
+            38.2655
+          ],
+          [
+            15.6608,
+            38.2365
+          ]
+        ]
+      },
+      {
+        "id": "fault_line",
+        "source": "inline",
+        "name": "Messina fault",
+        "color": "#FF3B3B",
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.5,
+            38.02
+          ],
+          [
+            15.58,
+            38.14
+          ],
+          [
+            15.64,
+            38.24
+          ],
+          [
+            15.72,
+            38.33
+          ],
+          [
+            15.8,
+            38.42
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "tail_s": 0.2,
+      "transition_sfx": null,
+      "narration": "Almost five million people live on Sicily, and just three kilometers of sea separate it from mainland Italy. So why is there still no bridge?",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            13.6,
+            39.6
+          ],
+          "zoom": 5.55,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "three",
+          "center": [
+            15.3,
+            38.45
+          ],
+          "zoom": 7.4,
+          "pitch": 14,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "why",
+          "center": [
+            15.645,
+            38.245
+          ],
+          "zoom": 11.3,
+          "pitch": 26,
+          "bearing": -8,
+          "easing": "easeInOutQuart"
+        },
+        {
+          "t": 12,
+          "center": [
+            15.645,
+            38.245
+          ],
+          "zoom": 11.5,
+          "pitch": 28,
+          "bearing": -10,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "sicily",
+          "style": "highlight",
+          "at_word": "Sicily",
+          "width": 4
+        },
+        {
+          "feature": "italy",
+          "style": "tint",
+          "at_word": "mainland"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "Sicily ⇄ Italy",
+          "text": "No Bridge?!",
+          "y_pct": 13,
+          "size": 82,
+          "until_word": "three"
+        },
+        {
+          "type": "StatBadge",
+          "value": 4.8,
+          "decimals": 1,
+          "suffix": " million",
+          "label": "people on Sicily",
+          "at_pct": [
+            50,
+            15
+          ],
+          "size": 64,
+          "at_word": "million",
+          "until_word": "three"
+        },
+        {
+          "type": "Label",
+          "at": [
+            14.1,
+            37.55
+          ],
+          "text": "Sicily",
+          "size": 60,
+          "at_word": "Sicily",
+          "until_word": "three",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            16.25,
+            39.1
+          ],
+          "text": "Mainland Italy",
+          "size": 52,
+          "at_word": "mainland",
+          "until_word": "why",
+          "sfx": null
+        },
+        {
+          "type": "DistanceRuler",
+          "from": [
+            15.6512,
+            38.2645
+          ],
+          "to": [
+            15.6603,
+            38.2373
+          ],
+          "label": "3 km (2 mi)",
+          "label_offset": 110,
+          "at_word": "kilometers",
+          "until_word": "why"
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            15.63,
+            38.225
+          ],
+          "count": 3,
+          "radius": 150,
+          "size": 110,
+          "at_word": "bridge",
+          "sfx": "pop_marimba"
+        },
+        {
+          "type": "HookTitle",
+          "accent": "Strait of Messina",
+          "text": "Why No Bridge?",
+          "y_pct": 13,
+          "size": 80,
+          "at_word": "why"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.0,
+          "gain_db": -2
+        }
+      ]
+    },
+    {
+      "id": "ferry",
+      "mode": "satellite",
+      "narration": "Instead, everyone takes the ferry. Even trains are split into pieces, rolled onto ships, and rebuilt on the other side.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            15.6,
+            38.205
+          ],
+          "zoom": 11.7,
+          "pitch": 18,
+          "bearing": 0
+        },
+        {
+          "at_word": "rebuilt",
+          "center": [
+            15.585,
+            38.2
+          ],
+          "zoom": 11.95,
+          "pitch": 28,
+          "bearing": 6,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at": [
+            15.638,
+            38.2196
+          ],
+          "label": "Villa S. Giovanni",
+          "size": 0.78,
+          "label_size": 38,
+          "label_dy": -120,
+          "t": 0.15,
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            15.5547,
+            38.1938
+          ],
+          "label": "Messina",
+          "size": 0.78,
+          "label_size": 42,
+          "t": 0.35
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            15.638,
+            38.2196
+          ],
+          "to": [
+            15.5547,
+            38.1938
+          ],
+          "height": 0.12,
+          "draw_s": 1.0,
+          "color": "highlight",
+          "at_word": "ferry"
+        },
+        {
+          "type": "StatBadge",
+          "text": "⛴ ~20 min",
+          "label": "ferry crossing",
+          "at_pct": [
+            50,
+            15
+          ],
+          "size": 64,
+          "at_word": "ferry",
+          "until_word": "trains"
+        },
+        {
+          "type": "StatBadge",
+          "text": "🚆 ✂ 🚃🚃",
+          "label": "trains cut in pieces",
+          "at_pct": [
+            50,
+            15
+          ],
+          "size": 64,
+          "at_word": "split",
+          "until_word": "rebuilt"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            15.645,
+            38.212
+          ],
+          "to": [
+            15.562,
+            38.188
+          ],
+          "height": -0.1,
+          "side": -1,
+          "draw_s": 1.0,
+          "color": "#35D0FF",
+          "at_word": "rolled",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "text": "🚃🚃 ✔",
+          "label": "rebuilt in Sicily",
+          "at_pct": [
+            50,
+            15
+          ],
+          "size": 64,
+          "at_word": "rebuilt"
+        }
+      ]
+    },
+    {
+      "id": "myth",
+      "mode": "parchment",
+      "mode_at": [
+        {
+          "at_word": "real",
+          "mode": "satellite"
+        }
+      ],
+      "narration": "Ancient Greek sailors feared this strait, home to two monsters, Scylla and Charybdis. The real monsters? Wild currents and whirlpools that still swirl today.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            15.66,
+            38.24
+          ],
+          "zoom": 10.4,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Scylla",
+          "center": [
+            15.68,
+            38.255
+          ],
+          "zoom": 10.9,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "real",
+          "center": [
+            15.648,
+            38.262
+          ],
+          "zoom": 11.8,
+          "pitch": 24,
+          "bearing": -6,
+          "easing": "easeOutQuart"
+        },
+        {
+          "t": 12,
+          "center": [
+            15.648,
+            38.262
+          ],
+          "zoom": 12.0,
+          "pitch": 28,
+          "bearing": -12,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "sicily",
+          "style": "parchment",
+          "t": 0,
+          "until_word": "real"
+        },
+        {
+          "feature": "calabria",
+          "style": "parchment",
+          "t": 0,
+          "until_word": "real"
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "~800 BC",
+          "t": 0.08,
+          "y_pct": 13,
+          "until_word": "monsters"
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "Two Monsters",
+          "date": "Greek Myth",
+          "tone": "ink",
+          "at_word": "monsters",
+          "until_word": "real",
+          "size": 58,
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            15.7167,
+            38.2522
+          ],
+          "text": "Scylla",
+          "date": "6 heads",
+          "pin": true,
+          "at_word": "Scylla",
+          "until_word": "real",
+          "size": 54
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            15.648,
+            38.272
+          ],
+          "text": "Charybdis",
+          "date": "whirlpool",
+          "pin": true,
+          "at_word": "Charybdis",
+          "until_word": "real",
+          "size": 54
+        },
+        {
+          "type": "StatBadge",
+          "text": "🌀 Real currents",
+          "label": "up to ~3 m/s, flipping with the tide",
+          "at_pct": [
+            50,
+            15
+          ],
+          "size": 60,
+          "at_word": "currents"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            15.62,
+            38.215
+          ],
+          "to": [
+            15.7,
+            38.3
+          ],
+          "height": 0.08,
+          "draw_s": 0.8,
+          "color": "#35D0FF",
+          "at_word": "currents",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            15.69,
+            38.3
+          ],
+          "to": [
+            15.61,
+            38.22
+          ],
+          "height": 0.08,
+          "side": -1,
+          "draw_s": 0.8,
+          "color": "highlight",
+          "at_word": "whirlpools"
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            15.648,
+            38.272
+          ],
+          "count": 3,
+          "radius": 110,
+          "size": 80,
+          "at_word": "swirl",
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "quake",
+      "mode": "dark_cutaway",
+      "narration": "Then there's the ground itself. In nineteen-oh-eight, a massive earthquake and tsunami flattened Messina and Reggio, killing around eighty thousand people.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            15.7,
+            38.35
+          ],
+          "zoom": 8.1,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Messina",
+          "center": [
+            15.6,
+            38.16
+          ],
+          "zoom": 9.3,
+          "pitch": 12,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "sicily",
+          "style": "hatch",
+          "t": 0
+        },
+        {
+          "feature": "calabria",
+          "style": "hatch",
+          "t": 0.2
+        },
+        {
+          "feature": "fault_line",
+          "style": "line",
+          "at_word": "ground",
+          "width": 7
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at": [
+            15.15,
+            38.0
+          ],
+          "text": "Sicily",
+          "size": 50,
+          "t": 0.15,
+          "until_word": "nineteen",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            16.15,
+            38.65
+          ],
+          "text": "Calabria",
+          "size": 50,
+          "t": 0.3,
+          "until_word": "nineteen",
+          "sfx": null
+        },
+        {
+          "type": "AlertBanner",
+          "tag": "⚠ FAULT ZONE",
+          "text": "One of Europe's most active",
+          "color": "#FF3B3B",
+          "y_pct": 10,
+          "at_word": "ground",
+          "until_word": "nineteen"
+        },
+        {
+          "type": "DateStamp",
+          "text": "1908",
+          "at_word": "nineteen",
+          "y_pct": 13,
+          "until_word": "flattened",
+          "sfx": "chime_reveal"
+        },
+        {
+          "type": "AlertBanner",
+          "tag": "⚠ M7.1",
+          "text": "Earthquake + Tsunami",
+          "color": "#FF3B3B",
+          "y_pct": 10,
+          "at_word": "earthquake"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            15.5547,
+            38.1938
+          ],
+          "label": "Messina",
+          "size": 0.8,
+          "label_size": 42,
+          "label_dx": -170,
+          "label_dy": -20,
+          "at_word": "Messina"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            15.6474,
+            38.1105
+          ],
+          "label": "Reggio",
+          "size": 0.8,
+          "label_size": 42,
+          "label_dx": 160,
+          "label_dy": -20,
+          "at_word": "Reggio",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "value": 80000,
+          "prefix": "~",
+          "label": "lives lost",
+          "at_pct": [
+            50,
+            22
+          ],
+          "size": 76,
+          "color": "#FF3B3B",
+          "at_word": "eighty"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "mode": "satellite",
+      "transition": "dip",
+      "narration": "So engineers drew a giant: one single span, three point three kilometers long. Longer than any bridge on Earth, with towers taller than the Eiffel Tower.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            15.646,
+            38.25
+          ],
+          "zoom": 11.7,
+          "pitch": 20,
+          "bearing": -30
+        },
+        {
+          "at_word": "Longer",
+          "center": [
+            15.646,
+            38.25
+          ],
+          "zoom": 11.95,
+          "pitch": 32,
+          "bearing": -55,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 12,
+          "center": [
+            15.646,
+            38.25
+          ],
+          "zoom": 12.05,
+          "pitch": 32,
+          "bearing": -62,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "bridge_line",
+          "style": "line",
+          "at_word": "span",
+          "width": 9
+        }
+      ],
+      "elements": [
+        {
+          "type": "GlowingBorderBar",
+          "feature": "bridge_line",
+          "at_word": "giant",
+          "width": 11,
+          "draw_s": 1.2,
+          "color": "highlight"
+        },
+        {
+          "type": "StatBadge",
+          "value": 3300,
+          "suffix": " m",
+          "label": "one single span",
+          "at_pct": [
+            50,
+            14
+          ],
+          "size": 76,
+          "at_word": "single",
+          "until_word": "Longer"
+        },
+        {
+          "type": "StatBadge",
+          "text": "#1 on Earth",
+          "label": "record today: 2,023 m (Türkiye)",
+          "at_pct": [
+            50,
+            14
+          ],
+          "size": 70,
+          "at_word": "Longer",
+          "until_word": "towers"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            15.6495,
+            38.2655
+          ],
+          "label": "399 m tower",
+          "size": 0.75,
+          "label_size": 38,
+          "label_dx": -150,
+          "at_word": "towers",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            15.6608,
+            38.2365
+          ],
+          "label": "399 m tower",
+          "size": 0.75,
+          "label_size": 38,
+          "label_dx": 150,
+          "at_word": "towers",
+          "offset": 0.15
+        },
+        {
+          "type": "StatBadge",
+          "text": "399 m  >  330 m",
+          "label": "towers vs Eiffel Tower",
+          "at_pct": [
+            50,
+            14
+          ],
+          "size": 66,
+          "at_word": "towers"
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "mode": "cutaway",
+      "transition": "whip_pan",
+      "narration": "But the biggest fault line is in Rome. For over fifty years, governments have shouted: Build it! Cancel it! Build it again!",
+      "dialogue": [
+        {
+          "text": "Build it!",
+          "speaker": "pol_a",
+          "country": "italy",
+          "pitch": 3
+        },
+        {
+          "text": "Cancel it!",
+          "speaker": "pol_b",
+          "country": "italy",
+          "pitch": -3
+        },
+        {
+          "text": "Build it again!",
+          "speaker": "pol_a",
+          "country": "italy",
+          "pitch": 4
+        }
+      ],
+      "cutaway": {
+        "backdrop": "parliament",
+        "panels": 2,
+        "start_panel": 0,
+        "drift": 3,
+        "pans": [
+          {
+            "at_word": "Cancel",
+            "panel": 1,
+            "duration_s": 0.3
+          },
+          {
+            "at_word": "again",
+            "panel": 0,
+            "duration_s": 0.3
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            12.5,
+            41.9
+          ],
+          "zoom": 6,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "HookBigStat",
+          "value": 57,
+          "suffix": "+",
+          "text": "years of debate",
+          "t": 0.1,
+          "y_pct": 16,
+          "size": 190,
+          "count_s": 0.9,
+          "until_word": "Build",
+          "sfx": "chime_reveal"
+        },
+        {
+          "type": "CharacterPuppet",
+          "speaker": "pol_a",
+          "country": "italy",
+          "panel": 0,
+          "at_pct": [
+            50,
+            72
+          ],
+          "scale": 1.5,
+          "headwear": "modern_suit",
+          "hair": "short",
+          "expression": "determined",
+          "pose": "point",
+          "bubble": "Build it!",
+          "at_word": "Build",
+          "enter": "pop"
+        },
+        {
+          "type": "CharacterPuppet",
+          "speaker": "pol_b",
+          "country": "italy",
+          "panel": 1,
+          "at_pct": [
+            50,
+            72
+          ],
+          "scale": 1.5,
+          "facing": "left",
+          "headwear": "modern_suit",
+          "hair": "short",
+          "beard": true,
+          "expression": "angry",
+          "pose": "cross",
+          "bubble": "Cancel it!",
+          "at_word": "Cancel",
+          "enter": "pop"
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Build. Cancel. Repeat.",
+          "date": "since 1969",
+          "tone": "white",
+          "at_word": "again",
+          "size": 48,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "latest",
+      "mode": "satellite",
+      "transition": "dip",
+      "narration": "In twenty twenty-five, Italy finally approved a thirteen and a half billion euro plan. Then the national auditors refused to sign it off.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            15.646,
+            38.25
+          ],
+          "zoom": 11.2,
+          "pitch": 18,
+          "bearing": 0
+        },
+        {
+          "at_word": "auditors",
+          "center": [
+            15.646,
+            38.25
+          ],
+          "zoom": 11.7,
+          "pitch": 26,
+          "bearing": -10,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "sicily",
+          "style": "tint",
+          "t": 0
+        },
+        {
+          "feature": "calabria",
+          "style": "tint",
+          "t": 0
+        },
+        {
+          "feature": "bridge_line",
+          "style": "line",
+          "at_word": "approved",
+          "until_word": "refused",
+          "width": 9
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "2025",
+          "t": 0.1,
+          "y_pct": 13,
+          "until_word": "approved"
+        },
+        {
+          "type": "NotificationToast",
+          "country": "italy",
+          "title": "PROJECT APPROVED",
+          "text": "Messina bridge gets the green light",
+          "at_word": "approved",
+          "until_word": "thirteen",
+          "y_pct": 12,
+          "width": 860
+        },
+        {
+          "type": "StatBadge",
+          "value": 13.5,
+          "decimals": 1,
+          "prefix": "€",
+          "suffix": " billion",
+          "label": "estimated cost",
+          "at_pct": [
+            50,
+            15
+          ],
+          "size": 76,
+          "at_word": "thirteen",
+          "until_word": "auditors"
+        },
+        {
+          "type": "NotificationToast",
+          "country": "italy",
+          "title": "BLOCKED",
+          "text": "Court of Auditors refuses to sign off",
+          "tone": "bad",
+          "at_word": "auditors",
+          "y_pct": 12,
+          "width": 860
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            15.646,
+            38.25
+          ],
+          "count": 3,
+          "radius": 130,
+          "size": 95,
+          "at_word": "refused",
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "mode": "satellite",
+      "transition": "dip",
+      "tail_s": 0.6,
+      "narration": "So for now, Italy's shortest sea crossing still takes a ferry, and the world's longest bridge exists only on paper.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            15.62,
+            38.22
+          ],
+          "zoom": 11.0,
+          "pitch": 22,
+          "bearing": 0
+        },
+        {
+          "at_word": "longest",
+          "center": [
+            14.6,
+            38.9
+          ],
+          "zoom": 6.9,
+          "pitch": 10,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "sicily",
+          "style": "highlight",
+          "t": 0,
+          "width": 4
+        },
+        {
+          "feature": "italy",
+          "style": "tint",
+          "t": 0.2
+        }
+      ],
+      "elements": [
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            15.638,
+            38.2196
+          ],
+          "to": [
+            15.5547,
+            38.1938
+          ],
+          "height": 0.12,
+          "draw_s": 0.9,
+          "color": "highlight",
+          "at_word": "ferry"
+        },
+        {
+          "type": "HookBigStat",
+          "value": 0,
+          "text": "bridges built",
+          "at_word": "longest",
+          "y_pct": 15,
+          "size": 210,
+          "count_s": 0.5
+        },
+        {
+          "type": "HookTitle",
+          "accent": "World's Longest Bridge",
+          "text": "Only on Paper 📜",
+          "y_pct": 32,
+          "size": 70,
+          "at_word": "paper"
+        }
+      ]
+    }
+  ]
+}

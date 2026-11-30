@@ -1,0 +1,1492 @@
+{
+ "fps": 30,
+ "total_s": 74.535,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 9.38,
+   "vo_start": 0.3,
+   "vo_end": 9.22
+  },
+  {
+   "id": "ferry",
+   "start": 9.38,
+   "end": 17.34,
+   "vo_start": 9.5,
+   "vo_end": 17.34
+  },
+  {
+   "id": "myth",
+   "start": 17.34,
+   "end": 28.58,
+   "vo_start": 17.46,
+   "vo_end": 28.62
+  },
+  {
+   "id": "quake",
+   "start": 28.58,
+   "end": 38.34,
+   "vo_start": 28.7,
+   "vo_end": 38.38
+  },
+  {
+   "id": "design",
+   "start": 38.34,
+   "end": 49.14,
+   "vo_start": 38.46,
+   "vo_end": 48.98
+  },
+  {
+   "id": "politics",
+   "start": 49.14,
+   "end": 57.94,
+   "vo_start": 49.26,
+   "vo_end": 57.58
+  },
+  {
+   "id": "latest",
+   "start": 57.94,
+   "end": 66.5,
+   "vo_start": 58.06,
+   "vo_end": 66.34
+  },
+  {
+   "id": "finale",
+   "start": 66.5,
+   "end": 74.535,
+   "vo_start": 66.62,
+   "vo_end": 74.14
+  }
+ ],
+ "words": [
+  {
+   "word": "Almost",
+   "start": 0.3,
+   "end": 0.667,
+   "scene": "hook"
+  },
+  {
+   "word": "five",
+   "start": 0.7,
+   "end": 1.04,
+   "scene": "hook"
+  },
+  {
+   "word": "million",
+   "start": 1.1,
+   "end": 1.5,
+   "scene": "hook"
+  },
+  {
+   "word": "people",
+   "start": 1.58,
+   "end": 1.9,
+   "scene": "hook"
+  },
+  {
+   "word": "live",
+   "start": 1.98,
+   "end": 2.06,
+   "scene": "hook"
+  },
+  {
+   "word": "on",
+   "start": 2.14,
+   "end": 2.22,
+   "scene": "hook"
+  },
+  {
+   "word": "Sicily,",
+   "start": 2.3,
+   "end": 3.1,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 3.18,
+   "end": 3.26,
+   "scene": "hook"
+  },
+  {
+   "word": "just",
+   "start": 3.34,
+   "end": 3.58,
+   "scene": "hook"
+  },
+  {
+   "word": "three",
+   "start": 3.7,
+   "end": 3.82,
+   "scene": "hook"
+  },
+  {
+   "word": "kilometers",
+   "start": 3.9,
+   "end": 4.46,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 4.5,
+   "end": 4.54,
+   "scene": "hook"
+  },
+  {
+   "word": "sea",
+   "start": 4.7,
+   "end": 5.02,
+   "scene": "hook"
+  },
+  {
+   "word": "separate",
+   "start": 5.26,
+   "end": 5.66,
+   "scene": "hook"
+  },
+  {
+   "word": "it",
+   "start": 5.74,
+   "end": 5.82,
+   "scene": "hook"
+  },
+  {
+   "word": "from",
+   "start": 5.9,
+   "end": 5.98,
+   "scene": "hook"
+  },
+  {
+   "word": "mainland",
+   "start": 6.1,
+   "end": 6.38,
+   "scene": "hook"
+  },
+  {
+   "word": "Italy.",
+   "start": 6.54,
+   "end": 7.26,
+   "scene": "hook"
+  },
+  {
+   "word": "So",
+   "start": 7.34,
+   "end": 7.5,
+   "scene": "hook"
+  },
+  {
+   "word": "why",
+   "start": 7.58,
+   "end": 7.74,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 7.82,
+   "end": 7.9,
+   "scene": "hook"
+  },
+  {
+   "word": "there",
+   "start": 7.98,
+   "end": 8.06,
+   "scene": "hook"
+  },
+  {
+   "word": "still",
+   "start": 8.18,
+   "end": 8.3,
+   "scene": "hook"
+  },
+  {
+   "word": "no",
+   "start": 8.38,
+   "end": 8.46,
+   "scene": "hook"
+  },
+  {
+   "word": "bridge?",
+   "start": 8.54,
+   "end": 9.22,
+   "scene": "hook"
+  },
+  {
+   "word": "Instead,",
+   "start": 9.5,
+   "end": 10.3,
+   "scene": "ferry"
+  },
+  {
+   "word": "everyone",
+   "start": 10.38,
+   "end": 10.78,
+   "scene": "ferry"
+  },
+  {
+   "word": "takes",
+   "start": 10.9,
+   "end": 11.02,
+   "scene": "ferry"
+  },
+  {
+   "word": "the",
+   "start": 11.1,
+   "end": 11.18,
+   "scene": "ferry"
+  },
+  {
+   "word": "ferry.",
+   "start": 11.26,
+   "end": 12.14,
+   "scene": "ferry"
+  },
+  {
+   "word": "Even",
+   "start": 12.3,
+   "end": 12.46,
+   "scene": "ferry"
+  },
+  {
+   "word": "trains",
+   "start": 12.54,
+   "end": 12.86,
+   "scene": "ferry"
+  },
+  {
+   "word": "are",
+   "start": 12.94,
+   "end": 13.02,
+   "scene": "ferry"
+  },
+  {
+   "word": "split",
+   "start": 13.14,
+   "end": 13.26,
+   "scene": "ferry"
+  },
+  {
+   "word": "into",
+   "start": 13.38,
+   "end": 13.5,
+   "scene": "ferry"
+  },
+  {
+   "word": "pieces,",
+   "start": 13.74,
+   "end": 14.22,
+   "scene": "ferry"
+  },
+  {
+   "word": "rolled",
+   "start": 14.3,
+   "end": 14.54,
+   "scene": "ferry"
+  },
+  {
+   "word": "onto",
+   "start": 14.7,
+   "end": 14.86,
+   "scene": "ferry"
+  },
+  {
+   "word": "ships,",
+   "start": 15.06,
+   "end": 15.42,
+   "scene": "ferry"
+  },
+  {
+   "word": "and",
+   "start": 15.5,
+   "end": 15.58,
+   "scene": "ferry"
+  },
+  {
+   "word": "rebuilt",
+   "start": 15.7,
+   "end": 16.06,
+   "scene": "ferry"
+  },
+  {
+   "word": "on",
+   "start": 16.1,
+   "end": 16.14,
+   "scene": "ferry"
+  },
+  {
+   "word": "the",
+   "start": 16.18,
+   "end": 16.22,
+   "scene": "ferry"
+  },
+  {
+   "word": "other",
+   "start": 16.34,
+   "end": 16.46,
+   "scene": "ferry"
+  },
+  {
+   "word": "side.",
+   "start": 16.62,
+   "end": 17.34,
+   "scene": "ferry"
+  },
+  {
+   "word": "Ancient",
+   "start": 17.46,
+   "end": 17.74,
+   "scene": "myth"
+  },
+  {
+   "word": "Greek",
+   "start": 17.82,
+   "end": 18.06,
+   "scene": "myth"
+  },
+  {
+   "word": "sailors",
+   "start": 18.14,
+   "end": 18.62,
+   "scene": "myth"
+  },
+  {
+   "word": "feared",
+   "start": 18.7,
+   "end": 18.94,
+   "scene": "myth"
+  },
+  {
+   "word": "this",
+   "start": 19.02,
+   "end": 19.1,
+   "scene": "myth"
+  },
+  {
+   "word": "strait,",
+   "start": 19.18,
+   "end": 19.82,
+   "scene": "myth"
+  },
+  {
+   "word": "home",
+   "start": 19.9,
+   "end": 20.14,
+   "scene": "myth"
+  },
+  {
+   "word": "to",
+   "start": 20.26,
+   "end": 20.38,
+   "scene": "myth"
+  },
+  {
+   "word": "two",
+   "start": 20.46,
+   "end": 20.54,
+   "scene": "myth"
+  },
+  {
+   "word": "monsters,",
+   "start": 20.7,
+   "end": 21.66,
+   "scene": "myth"
+  },
+  {
+   "word": "Scylla",
+   "start": 21.74,
+   "end": 22.22,
+   "scene": "myth"
+  },
+  {
+   "word": "and",
+   "start": 22.3,
+   "end": 22.38,
+   "scene": "myth"
+  },
+  {
+   "word": "Charybdis.",
+   "start": 22.46,
+   "end": 23.58,
+   "scene": "myth"
+  },
+  {
+   "word": "The",
+   "start": 23.62,
+   "end": 23.66,
+   "scene": "myth"
+  },
+  {
+   "word": "real",
+   "start": 23.74,
+   "end": 23.9,
+   "scene": "myth"
+  },
+  {
+   "word": "monsters?",
+   "start": 23.98,
+   "end": 24.94,
+   "scene": "myth"
+  },
+  {
+   "word": "Wild",
+   "start": 25.02,
+   "end": 25.34,
+   "scene": "myth"
+  },
+  {
+   "word": "currents",
+   "start": 25.42,
+   "end": 25.82,
+   "scene": "myth"
+  },
+  {
+   "word": "and",
+   "start": 25.86,
+   "end": 25.9,
+   "scene": "myth"
+  },
+  {
+   "word": "whirlpools",
+   "start": 26.06,
+   "end": 26.62,
+   "scene": "myth"
+  },
+  {
+   "word": "that",
+   "start": 26.7,
+   "end": 26.78,
+   "scene": "myth"
+  },
+  {
+   "word": "still",
+   "start": 26.94,
+   "end": 27.18,
+   "scene": "myth"
+  },
+  {
+   "word": "swirl",
+   "start": 27.26,
+   "end": 27.58,
+   "scene": "myth"
+  },
+  {
+   "word": "today.",
+   "start": 27.78,
+   "end": 28.62,
+   "scene": "myth"
+  },
+  {
+   "word": "Then",
+   "start": 28.7,
+   "end": 28.86,
+   "scene": "quake"
+  },
+  {
+   "word": "there's",
+   "start": 28.9,
+   "end": 29.02,
+   "scene": "quake"
+  },
+  {
+   "word": "the",
+   "start": 29.1,
+   "end": 29.14,
+   "scene": "quake"
+  },
+  {
+   "word": "ground",
+   "start": 29.18,
+   "end": 29.42,
+   "scene": "quake"
+  },
+  {
+   "word": "itself.",
+   "start": 29.54,
+   "end": 30.54,
+   "scene": "quake"
+  },
+  {
+   "word": "In",
+   "start": 30.62,
+   "end": 30.7,
+   "scene": "quake"
+  },
+  {
+   "word": "nineteen-oh-eight,",
+   "start": 30.78,
+   "end": 31.74,
+   "scene": "quake"
+  },
+  {
+   "word": "a",
+   "start": 31.86,
+   "end": 31.98,
+   "scene": "quake"
+  },
+  {
+   "word": "massive",
+   "start": 32.14,
+   "end": 32.38,
+   "scene": "quake"
+  },
+  {
+   "word": "earthquake",
+   "start": 32.46,
+   "end": 32.94,
+   "scene": "quake"
+  },
+  {
+   "word": "and",
+   "start": 33.02,
+   "end": 33.1,
+   "scene": "quake"
+  },
+  {
+   "word": "tsunami",
+   "start": 33.18,
+   "end": 33.74,
+   "scene": "quake"
+  },
+  {
+   "word": "flattened",
+   "start": 33.9,
+   "end": 34.3,
+   "scene": "quake"
+  },
+  {
+   "word": "Messina",
+   "start": 34.42,
+   "end": 34.86,
+   "scene": "quake"
+  },
+  {
+   "word": "and",
+   "start": 34.94,
+   "end": 35.02,
+   "scene": "quake"
+  },
+  {
+   "word": "Reggio,",
+   "start": 35.1,
+   "end": 35.98,
+   "scene": "quake"
+  },
+  {
+   "word": "killing",
+   "start": 36.06,
+   "end": 36.3,
+   "scene": "quake"
+  },
+  {
+   "word": "around",
+   "start": 36.5,
+   "end": 36.7,
+   "scene": "quake"
+  },
+  {
+   "word": "eighty",
+   "start": 36.78,
+   "end": 37.02,
+   "scene": "quake"
+  },
+  {
+   "word": "thousand",
+   "start": 37.1,
+   "end": 37.34,
+   "scene": "quake"
+  },
+  {
+   "word": "people.",
+   "start": 37.42,
+   "end": 38.38,
+   "scene": "quake"
+  },
+  {
+   "word": "So",
+   "start": 38.46,
+   "end": 38.54,
+   "scene": "design"
+  },
+  {
+   "word": "engineers",
+   "start": 38.62,
+   "end": 39.18,
+   "scene": "design"
+  },
+  {
+   "word": "drew",
+   "start": 39.26,
+   "end": 39.42,
+   "scene": "design"
+  },
+  {
+   "word": "a",
+   "start": 39.46,
+   "end": 39.5,
+   "scene": "design"
+  },
+  {
+   "word": "giant:",
+   "start": 39.66,
+   "end": 40.54,
+   "scene": "design"
+  },
+  {
+   "word": "one",
+   "start": 40.62,
+   "end": 40.86,
+   "scene": "design"
+  },
+  {
+   "word": "single",
+   "start": 41.02,
+   "end": 41.26,
+   "scene": "design"
+  },
+  {
+   "word": "span,",
+   "start": 41.42,
+   "end": 42.3,
+   "scene": "design"
+  },
+  {
+   "word": "three",
+   "start": 42.42,
+   "end": 42.54,
+   "scene": "design"
+  },
+  {
+   "word": "point",
+   "start": 42.7,
+   "end": 42.94,
+   "scene": "design"
+  },
+  {
+   "word": "three",
+   "start": 43.02,
+   "end": 43.1,
+   "scene": "design"
+  },
+  {
+   "word": "kilometers",
+   "start": 43.26,
+   "end": 43.74,
+   "scene": "design"
+  },
+  {
+   "word": "long.",
+   "start": 43.82,
+   "end": 44.22,
+   "scene": "design"
+  },
+  {
+   "word": "Longer",
+   "start": 44.7,
+   "end": 45.02,
+   "scene": "design"
+  },
+  {
+   "word": "than",
+   "start": 45.1,
+   "end": 45.34,
+   "scene": "design"
+  },
+  {
+   "word": "any",
+   "start": 45.42,
+   "end": 45.5,
+   "scene": "design"
+  },
+  {
+   "word": "bridge",
+   "start": 45.58,
+   "end": 45.82,
+   "scene": "design"
+  },
+  {
+   "word": "on",
+   "start": 45.9,
+   "end": 45.98,
+   "scene": "design"
+  },
+  {
+   "word": "Earth,",
+   "start": 46.14,
+   "end": 46.62,
+   "scene": "design"
+  },
+  {
+   "word": "with",
+   "start": 46.74,
+   "end": 46.86,
+   "scene": "design"
+  },
+  {
+   "word": "towers",
+   "start": 46.94,
+   "end": 47.34,
+   "scene": "design"
+  },
+  {
+   "word": "taller",
+   "start": 47.42,
+   "end": 47.82,
+   "scene": "design"
+  },
+  {
+   "word": "than",
+   "start": 47.9,
+   "end": 47.98,
+   "scene": "design"
+  },
+  {
+   "word": "the",
+   "start": 48.02,
+   "end": 48.06,
+   "scene": "design"
+  },
+  {
+   "word": "Eiffel",
+   "start": 48.1,
+   "end": 48.34,
+   "scene": "design"
+  },
+  {
+   "word": "Tower.",
+   "start": 48.38,
+   "end": 48.98,
+   "scene": "design"
+  },
+  {
+   "word": "But",
+   "start": 49.26,
+   "end": 49.34,
+   "scene": "politics"
+  },
+  {
+   "word": "the",
+   "start": 49.42,
+   "end": 49.5,
+   "scene": "politics"
+  },
+  {
+   "word": "biggest",
+   "start": 49.58,
+   "end": 49.9,
+   "scene": "politics"
+  },
+  {
+   "word": "fault",
+   "start": 49.98,
+   "end": 50.14,
+   "scene": "politics"
+  },
+  {
+   "word": "line",
+   "start": 50.22,
+   "end": 50.46,
+   "scene": "politics"
+  },
+  {
+   "word": "is",
+   "start": 50.5,
+   "end": 50.54,
+   "scene": "politics"
+  },
+  {
+   "word": "in",
+   "start": 50.62,
+   "end": 50.7,
+   "scene": "politics"
+  },
+  {
+   "word": "Rome.",
+   "start": 50.78,
+   "end": 51.18,
+   "scene": "politics"
+  },
+  {
+   "word": "For",
+   "start": 51.66,
+   "end": 51.82,
+   "scene": "politics"
+  },
+  {
+   "word": "over",
+   "start": 51.9,
+   "end": 52.14,
+   "scene": "politics"
+  },
+  {
+   "word": "fifty",
+   "start": 52.22,
+   "end": 52.54,
+   "scene": "politics"
+  },
+  {
+   "word": "years,",
+   "start": 52.62,
+   "end": 53.18,
+   "scene": "politics"
+  },
+  {
+   "word": "governments",
+   "start": 53.22,
+   "end": 53.66,
+   "scene": "politics"
+  },
+  {
+   "word": "have",
+   "start": 53.74,
+   "end": 53.82,
+   "scene": "politics"
+  },
+  {
+   "word": "shouted:",
+   "start": 53.9,
+   "end": 54.3,
+   "scene": "politics"
+  },
+  {
+   "word": "Build",
+   "start": 54.7,
+   "end": 54.94,
+   "scene": "politics",
+   "style": "line",
+   "speaker": "pol_a",
+   "speaker_country": "italy",
+   "pitch": 3
+  },
+  {
+   "word": "it!",
+   "start": 55.02,
+   "end": 55.26,
+   "scene": "politics",
+   "style": "line",
+   "speaker": "pol_a",
+   "speaker_country": "italy",
+   "pitch": 3
+  },
+  {
+   "word": "Cancel",
+   "start": 55.66,
+   "end": 56.06,
+   "scene": "politics",
+   "style": "line",
+   "speaker": "pol_b",
+   "speaker_country": "italy",
+   "pitch": -3
+  },
+  {
+   "word": "it!",
+   "start": 56.14,
+   "end": 56.38,
+   "scene": "politics",
+   "style": "line",
+   "speaker": "pol_b",
+   "speaker_country": "italy",
+   "pitch": -3
+  },
+  {
+   "word": "Build",
+   "start": 56.7,
+   "end": 56.86,
+   "scene": "politics",
+   "style": "line",
+   "speaker": "pol_a",
+   "speaker_country": "italy",
+   "pitch": 4
+  },
+  {
+   "word": "it",
+   "start": 56.94,
+   "end": 56.98,
+   "scene": "politics",
+   "style": "line",
+   "speaker": "pol_a",
+   "speaker_country": "italy",
+   "pitch": 4
+  },
+  {
+   "word": "again!",
+   "start": 57.02,
+   "end": 57.58,
+   "scene": "politics",
+   "style": "line",
+   "speaker": "pol_a",
+   "speaker_country": "italy",
+   "pitch": 4
+  },
+  {
+   "word": "In",
+   "start": 58.06,
+   "end": 58.22,
+   "scene": "latest"
+  },
+  {
+   "word": "twenty",
+   "start": 58.3,
+   "end": 58.46,
+   "scene": "latest"
+  },
+  {
+   "word": "twenty-five,",
+   "start": 58.62,
+   "end": 59.42,
+   "scene": "latest"
+  },
+  {
+   "word": "Italy",
+   "start": 59.58,
+   "end": 59.74,
+   "scene": "latest"
+  },
+  {
+   "word": "finally",
+   "start": 59.9,
+   "end": 60.22,
+   "scene": "latest"
+  },
+  {
+   "word": "approved",
+   "start": 60.42,
+   "end": 60.62,
+   "scene": "latest"
+  },
+  {
+   "word": "a",
+   "start": 60.7,
+   "end": 60.78,
+   "scene": "latest"
+  },
+  {
+   "word": "thirteen",
+   "start": 60.86,
+   "end": 61.26,
+   "scene": "latest"
+  },
+  {
+   "word": "and",
+   "start": 61.34,
+   "end": 61.42,
+   "scene": "latest"
+  },
+  {
+   "word": "a",
+   "start": 61.46,
+   "end": 61.5,
+   "scene": "latest"
+  },
+  {
+   "word": "half",
+   "start": 61.62,
+   "end": 61.74,
+   "scene": "latest"
+  },
+  {
+   "word": "billion",
+   "start": 61.9,
+   "end": 62.22,
+   "scene": "latest"
+  },
+  {
+   "word": "euro",
+   "start": 62.3,
+   "end": 62.46,
+   "scene": "latest"
+  },
+  {
+   "word": "plan.",
+   "start": 62.54,
+   "end": 63.26,
+   "scene": "latest"
+  },
+  {
+   "word": "Then",
+   "start": 63.58,
+   "end": 63.74,
+   "scene": "latest"
+  },
+  {
+   "word": "the",
+   "start": 63.78,
+   "end": 63.82,
+   "scene": "latest"
+  },
+  {
+   "word": "national",
+   "start": 63.9,
+   "end": 64.3,
+   "scene": "latest"
+  },
+  {
+   "word": "auditors",
+   "start": 64.38,
+   "end": 64.86,
+   "scene": "latest"
+  },
+  {
+   "word": "refused",
+   "start": 64.98,
+   "end": 65.26,
+   "scene": "latest"
+  },
+  {
+   "word": "to",
+   "start": 65.34,
+   "end": 65.38,
+   "scene": "latest"
+  },
+  {
+   "word": "sign",
+   "start": 65.42,
+   "end": 65.58,
+   "scene": "latest"
+  },
+  {
+   "word": "it",
+   "start": 65.66,
+   "end": 65.74,
+   "scene": "latest"
+  },
+  {
+   "word": "off.",
+   "start": 65.82,
+   "end": 66.34,
+   "scene": "latest"
+  },
+  {
+   "word": "So",
+   "start": 66.62,
+   "end": 66.78,
+   "scene": "finale"
+  },
+  {
+   "word": "for",
+   "start": 66.86,
+   "end": 66.94,
+   "scene": "finale"
+  },
+  {
+   "word": "now,",
+   "start": 67.02,
+   "end": 67.58,
+   "scene": "finale"
+  },
+  {
+   "word": "Italy's",
+   "start": 67.66,
+   "end": 68.06,
+   "scene": "finale"
+  },
+  {
+   "word": "shortest",
+   "start": 68.14,
+   "end": 68.46,
+   "scene": "finale"
+  },
+  {
+   "word": "sea",
+   "start": 68.54,
+   "end": 68.7,
+   "scene": "finale"
+  },
+  {
+   "word": "crossing",
+   "start": 68.86,
+   "end": 69.18,
+   "scene": "finale"
+  },
+  {
+   "word": "still",
+   "start": 69.34,
+   "end": 69.58,
+   "scene": "finale"
+  },
+  {
+   "word": "takes",
+   "start": 69.66,
+   "end": 69.82,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 69.86,
+   "end": 69.9,
+   "scene": "finale"
+  },
+  {
+   "word": "ferry,",
+   "start": 69.98,
+   "end": 70.78,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 70.82,
+   "end": 70.86,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 70.94,
+   "end": 71.02,
+   "scene": "finale"
+  },
+  {
+   "word": "world's",
+   "start": 71.1,
+   "end": 71.42,
+   "scene": "finale"
+  },
+  {
+   "word": "longest",
+   "start": 71.5,
+   "end": 71.9,
+   "scene": "finale"
+  },
+  {
+   "word": "bridge",
+   "start": 71.98,
+   "end": 72.3,
+   "scene": "finale"
+  },
+  {
+   "word": "exists",
+   "start": 72.46,
+   "end": 72.94,
+   "scene": "finale"
+  },
+  {
+   "word": "only",
+   "start": 73.02,
+   "end": 73.26,
+   "scene": "finale"
+  },
+  {
+   "word": "on",
+   "start": 73.34,
+   "end": 73.42,
+   "scene": "finale"
+  },
+  {
+   "word": "paper.",
+   "start": 73.5,
+   "end": 74.14,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 1.1,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "paper_slide",
+   "t": 3.9,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 8.54,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 9.38,
+   "gain_db": -4.0,
+   "scene": "ferry",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 9.73,
+   "gain_db": -6.0,
+   "scene": "ferry",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 11.26,
+   "gain_db": -6.0,
+   "scene": "ferry",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 11.26,
+   "gain_db": -6.0,
+   "scene": "ferry",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 13.14,
+   "gain_db": -6.0,
+   "scene": "ferry",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 15.7,
+   "gain_db": -6.0,
+   "scene": "ferry",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 17.34,
+   "gain_db": -4.0,
+   "scene": "myth",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 17.42,
+   "gain_db": -6.0,
+   "scene": "myth",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 21.74,
+   "gain_db": -6.0,
+   "scene": "myth",
+   "source": "EraLabel"
+  },
+  {
+   "name": "paper_slide",
+   "t": 22.46,
+   "gain_db": -6.0,
+   "scene": "myth",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 23.74,
+   "gain_db": -5.0,
+   "scene": "myth",
+   "source": "mode_cut"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 25.42,
+   "gain_db": -6.0,
+   "scene": "myth",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 26.06,
+   "gain_db": -6.0,
+   "scene": "myth",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 28.58,
+   "gain_db": -4.0,
+   "scene": "quake",
+   "source": "transition"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 29.18,
+   "gain_db": -6.0,
+   "scene": "quake",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 30.78,
+   "gain_db": -6.0,
+   "scene": "quake",
+   "source": "DateStamp"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 32.46,
+   "gain_db": -6.0,
+   "scene": "quake",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 34.42,
+   "gain_db": -6.0,
+   "scene": "quake",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 36.78,
+   "gain_db": -6.0,
+   "scene": "quake",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 38.34,
+   "gain_db": -4.0,
+   "scene": "design",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 39.66,
+   "gain_db": -6.0,
+   "scene": "design",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 41.02,
+   "gain_db": -6.0,
+   "scene": "design",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 44.7,
+   "gain_db": -6.0,
+   "scene": "design",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 46.94,
+   "gain_db": -6.0,
+   "scene": "design",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 47.09,
+   "gain_db": -6.0,
+   "scene": "design",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whip_pan",
+   "t": 49.14,
+   "gain_db": -4.0,
+   "scene": "politics",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 49.24,
+   "gain_db": -6.0,
+   "scene": "politics",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 54.7,
+   "gain_db": -6.0,
+   "scene": "politics",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 55.66,
+   "gain_db": -4.0,
+   "scene": "politics",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 55.66,
+   "gain_db": -6.0,
+   "scene": "politics",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 57.02,
+   "gain_db": -4.0,
+   "scene": "politics",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 57.94,
+   "gain_db": -4.0,
+   "scene": "latest",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 58.04,
+   "gain_db": -6.0,
+   "scene": "latest",
+   "source": "DateStamp"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 60.42,
+   "gain_db": -6.0,
+   "scene": "latest",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 60.86,
+   "gain_db": -6.0,
+   "scene": "latest",
+   "source": "StatBadge"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 64.38,
+   "gain_db": -6.0,
+   "scene": "latest",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 66.5,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 69.98,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 71.5,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": "curious_marimba"
+ }
+}
