@@ -1,0 +1,1274 @@
+{
+ "fps": 30,
+ "total_s": 62.78,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 10.5,
+   "vo_start": 0.3,
+   "vo_end": 10.54
+  },
+  {
+   "id": "bulge",
+   "start": 10.5,
+   "end": 20.66,
+   "vo_start": 10.62,
+   "vo_end": 20.7
+  },
+  {
+   "id": "chimborazo",
+   "start": 20.66,
+   "end": 32.58,
+   "vo_start": 20.78,
+   "vo_end": 32.54
+  },
+  {
+   "id": "measure",
+   "start": 32.58,
+   "end": 45.18,
+   "vo_start": 32.7,
+   "vo_end": 45.26
+  },
+  {
+   "id": "answer",
+   "start": 45.18,
+   "end": 52.26,
+   "vo_start": 45.3,
+   "vo_end": 52.34
+  },
+  {
+   "id": "finale",
+   "start": 52.26,
+   "end": 62.78,
+   "vo_start": 52.38,
+   "vo_end": 62.06
+  }
+ ],
+ "words": [
+  {
+   "word": "Mount",
+   "start": 0.3,
+   "end": 0.62,
+   "scene": "hook"
+  },
+  {
+   "word": "Everest",
+   "start": 0.7,
+   "end": 1.1,
+   "scene": "hook"
+  },
+  {
+   "word": "towers",
+   "start": 1.14,
+   "end": 1.58,
+   "scene": "hook"
+  },
+  {
+   "word": "eight",
+   "start": 1.66,
+   "end": 1.74,
+   "scene": "hook"
+  },
+  {
+   "word": "thousand",
+   "start": 1.9,
+   "end": 2.22,
+   "scene": "hook"
+  },
+  {
+   "word": "eight",
+   "start": 2.46,
+   "end": 2.54,
+   "scene": "hook"
+  },
+  {
+   "word": "hundred",
+   "start": 2.62,
+   "end": 2.86,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 2.94,
+   "end": 3.1,
+   "scene": "hook"
+  },
+  {
+   "word": "forty",
+   "start": 3.22,
+   "end": 3.38,
+   "scene": "hook"
+  },
+  {
+   "word": "nine",
+   "start": 3.42,
+   "end": 3.5,
+   "scene": "hook"
+  },
+  {
+   "word": "meters",
+   "start": 3.66,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "above",
+   "start": 4.1,
+   "end": 4.22,
+   "scene": "hook"
+  },
+  {
+   "word": "sea",
+   "start": 4.3,
+   "end": 4.46,
+   "scene": "hook"
+  },
+  {
+   "word": "level.",
+   "start": 4.54,
+   "end": 5.26,
+   "scene": "hook"
+  },
+  {
+   "word": "So",
+   "start": 5.34,
+   "end": 5.5,
+   "scene": "hook"
+  },
+  {
+   "word": "Nepal",
+   "start": 5.66,
+   "end": 6.06,
+   "scene": "hook"
+  },
+  {
+   "word": "must",
+   "start": 6.14,
+   "end": 6.3,
+   "scene": "hook"
+  },
+  {
+   "word": "be",
+   "start": 6.34,
+   "end": 6.38,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 6.46,
+   "end": 6.54,
+   "scene": "hook"
+  },
+  {
+   "word": "country",
+   "start": 6.7,
+   "end": 6.86,
+   "scene": "hook"
+  },
+  {
+   "word": "closest",
+   "start": 6.94,
+   "end": 7.34,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 7.42,
+   "end": 7.5,
+   "scene": "hook"
+  },
+  {
+   "word": "space,",
+   "start": 7.74,
+   "end": 8.06,
+   "scene": "hook"
+  },
+  {
+   "word": "right?",
+   "start": 8.14,
+   "end": 8.94,
+   "scene": "hook"
+  },
+  {
+   "word": "Not",
+   "start": 9.1,
+   "end": 9.26,
+   "scene": "hook"
+  },
+  {
+   "word": "even",
+   "start": 9.34,
+   "end": 9.58,
+   "scene": "hook"
+  },
+  {
+   "word": "close.",
+   "start": 9.82,
+   "end": 10.54,
+   "scene": "hook"
+  },
+  {
+   "word": "Here's",
+   "start": 10.62,
+   "end": 10.78,
+   "scene": "bulge"
+  },
+  {
+   "word": "the",
+   "start": 10.86,
+   "end": 10.94,
+   "scene": "bulge"
+  },
+  {
+   "word": "twist.",
+   "start": 11.02,
+   "end": 11.82,
+   "scene": "bulge"
+  },
+  {
+   "word": "Earth",
+   "start": 11.9,
+   "end": 12.14,
+   "scene": "bulge"
+  },
+  {
+   "word": "isn't",
+   "start": 12.22,
+   "end": 12.46,
+   "scene": "bulge"
+  },
+  {
+   "word": "a",
+   "start": 12.5,
+   "end": 12.54,
+   "scene": "bulge"
+  },
+  {
+   "word": "perfect",
+   "start": 12.62,
+   "end": 12.94,
+   "scene": "bulge"
+  },
+  {
+   "word": "ball.",
+   "start": 13.1,
+   "end": 13.66,
+   "scene": "bulge"
+  },
+  {
+   "word": "It",
+   "start": 13.74,
+   "end": 13.82,
+   "scene": "bulge"
+  },
+  {
+   "word": "spins",
+   "start": 13.9,
+   "end": 14.3,
+   "scene": "bulge"
+  },
+  {
+   "word": "so",
+   "start": 14.46,
+   "end": 14.62,
+   "scene": "bulge"
+  },
+  {
+   "word": "fast",
+   "start": 14.82,
+   "end": 15.02,
+   "scene": "bulge"
+  },
+  {
+   "word": "that",
+   "start": 15.06,
+   "end": 15.1,
+   "scene": "bulge"
+  },
+  {
+   "word": "it",
+   "start": 15.18,
+   "end": 15.34,
+   "scene": "bulge"
+  },
+  {
+   "word": "bulges",
+   "start": 15.42,
+   "end": 15.74,
+   "scene": "bulge"
+  },
+  {
+   "word": "at",
+   "start": 15.78,
+   "end": 15.82,
+   "scene": "bulge"
+  },
+  {
+   "word": "the",
+   "start": 15.9,
+   "end": 15.98,
+   "scene": "bulge"
+  },
+  {
+   "word": "equator,",
+   "start": 16.1,
+   "end": 16.86,
+   "scene": "bulge"
+  },
+  {
+   "word": "making",
+   "start": 16.94,
+   "end": 17.18,
+   "scene": "bulge"
+  },
+  {
+   "word": "it",
+   "start": 17.26,
+   "end": 17.3,
+   "scene": "bulge"
+  },
+  {
+   "word": "about",
+   "start": 17.34,
+   "end": 17.66,
+   "scene": "bulge"
+  },
+  {
+   "word": "twenty",
+   "start": 17.82,
+   "end": 17.98,
+   "scene": "bulge"
+  },
+  {
+   "word": "one",
+   "start": 18.06,
+   "end": 18.14,
+   "scene": "bulge"
+  },
+  {
+   "word": "kilometers",
+   "start": 18.22,
+   "end": 18.78,
+   "scene": "bulge"
+  },
+  {
+   "word": "fatter",
+   "start": 18.94,
+   "end": 19.18,
+   "scene": "bulge"
+  },
+  {
+   "word": "around",
+   "start": 19.26,
+   "end": 19.5,
+   "scene": "bulge"
+  },
+  {
+   "word": "the",
+   "start": 19.54,
+   "end": 19.58,
+   "scene": "bulge"
+  },
+  {
+   "word": "middle.",
+   "start": 19.66,
+   "end": 20.7,
+   "scene": "bulge"
+  },
+  {
+   "word": "Now",
+   "start": 20.78,
+   "end": 21.02,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "meet",
+   "start": 21.1,
+   "end": 21.26,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "Chimborazo,",
+   "start": 21.34,
+   "end": 22.3,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "a",
+   "start": 22.38,
+   "end": 22.46,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "volcano",
+   "start": 22.58,
+   "end": 22.94,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "in",
+   "start": 23.02,
+   "end": 23.1,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "Ecuador.",
+   "start": 23.14,
+   "end": 24.06,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "It's",
+   "start": 24.1,
+   "end": 24.22,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "only",
+   "start": 24.38,
+   "end": 24.54,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "six",
+   "start": 24.62,
+   "end": 24.78,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "thousand",
+   "start": 24.86,
+   "end": 25.26,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "two",
+   "start": 25.34,
+   "end": 25.42,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "hundred",
+   "start": 25.5,
+   "end": 25.74,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "and",
+   "start": 25.82,
+   "end": 25.9,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "sixty",
+   "start": 25.98,
+   "end": 26.22,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "three",
+   "start": 26.3,
+   "end": 26.38,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "meters",
+   "start": 26.46,
+   "end": 26.78,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "tall,",
+   "start": 26.86,
+   "end": 27.58,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "but",
+   "start": 27.66,
+   "end": 27.74,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "it",
+   "start": 27.82,
+   "end": 27.9,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "sits",
+   "start": 27.98,
+   "end": 28.22,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "just",
+   "start": 28.3,
+   "end": 28.62,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "one",
+   "start": 28.7,
+   "end": 28.78,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "degree",
+   "start": 28.86,
+   "end": 29.26,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "south",
+   "start": 29.38,
+   "end": 29.5,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "of",
+   "start": 29.54,
+   "end": 29.58,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "the",
+   "start": 29.66,
+   "end": 29.74,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "equator,",
+   "start": 29.86,
+   "end": 30.58,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "right",
+   "start": 30.62,
+   "end": 30.78,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "on",
+   "start": 30.86,
+   "end": 30.94,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "top",
+   "start": 31.06,
+   "end": 31.18,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "of",
+   "start": 31.22,
+   "end": 31.26,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "that",
+   "start": 31.34,
+   "end": 31.42,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "bulge.",
+   "start": 31.5,
+   "end": 32.54,
+   "scene": "chimborazo"
+  },
+  {
+   "word": "Measure",
+   "start": 32.7,
+   "end": 32.86,
+   "scene": "measure"
+  },
+  {
+   "word": "from",
+   "start": 32.94,
+   "end": 33.02,
+   "scene": "measure"
+  },
+  {
+   "word": "the",
+   "start": 33.1,
+   "end": 33.18,
+   "scene": "measure"
+  },
+  {
+   "word": "center",
+   "start": 33.26,
+   "end": 33.5,
+   "scene": "measure"
+  },
+  {
+   "word": "of",
+   "start": 33.54,
+   "end": 33.58,
+   "scene": "measure"
+  },
+  {
+   "word": "the",
+   "start": 33.62,
+   "end": 33.66,
+   "scene": "measure"
+  },
+  {
+   "word": "Earth",
+   "start": 33.74,
+   "end": 33.9,
+   "scene": "measure"
+  },
+  {
+   "word": "instead,",
+   "start": 34.34,
+   "end": 34.82,
+   "scene": "measure"
+  },
+  {
+   "word": "and",
+   "start": 34.86,
+   "end": 35.02,
+   "scene": "measure"
+  },
+  {
+   "word": "Everest's",
+   "start": 35.1,
+   "end": 35.46,
+   "scene": "measure"
+  },
+  {
+   "word": "summit",
+   "start": 35.5,
+   "end": 35.82,
+   "scene": "measure"
+  },
+  {
+   "word": "is",
+   "start": 35.9,
+   "end": 36.06,
+   "scene": "measure"
+  },
+  {
+   "word": "six",
+   "start": 36.14,
+   "end": 36.3,
+   "scene": "measure"
+  },
+  {
+   "word": "thousand",
+   "start": 36.38,
+   "end": 36.86,
+   "scene": "measure"
+  },
+  {
+   "word": "three",
+   "start": 36.94,
+   "end": 37.02,
+   "scene": "measure"
+  },
+  {
+   "word": "hundred",
+   "start": 37.1,
+   "end": 37.34,
+   "scene": "measure"
+  },
+  {
+   "word": "and",
+   "start": 37.42,
+   "end": 37.5,
+   "scene": "measure"
+  },
+  {
+   "word": "eighty",
+   "start": 37.58,
+   "end": 37.82,
+   "scene": "measure"
+  },
+  {
+   "word": "two",
+   "start": 37.86,
+   "end": 37.9,
+   "scene": "measure"
+  },
+  {
+   "word": "kilometers",
+   "start": 38.06,
+   "end": 38.54,
+   "scene": "measure"
+  },
+  {
+   "word": "out.",
+   "start": 38.62,
+   "end": 39.447,
+   "scene": "measure"
+  },
+  {
+   "word": "Chimborazo?",
+   "start": 39.473,
+   "end": 40.7,
+   "scene": "measure"
+  },
+  {
+   "word": "Six",
+   "start": 40.78,
+   "end": 40.94,
+   "scene": "measure"
+  },
+  {
+   "word": "thousand",
+   "start": 41.02,
+   "end": 41.5,
+   "scene": "measure"
+  },
+  {
+   "word": "three",
+   "start": 41.58,
+   "end": 41.66,
+   "scene": "measure"
+  },
+  {
+   "word": "hundred",
+   "start": 41.74,
+   "end": 41.98,
+   "scene": "measure"
+  },
+  {
+   "word": "and",
+   "start": 42.06,
+   "end": 42.14,
+   "scene": "measure"
+  },
+  {
+   "word": "eighty",
+   "start": 42.22,
+   "end": 42.38,
+   "scene": "measure"
+  },
+  {
+   "word": "four.",
+   "start": 42.46,
+   "end": 43.313,
+   "scene": "measure"
+  },
+  {
+   "word": "Two",
+   "start": 43.367,
+   "end": 43.42,
+   "scene": "measure"
+  },
+  {
+   "word": "kilometers",
+   "start": 43.58,
+   "end": 44.14,
+   "scene": "measure"
+  },
+  {
+   "word": "farther!",
+   "start": 44.22,
+   "end": 45.26,
+   "scene": "measure"
+  },
+  {
+   "word": "So",
+   "start": 45.3,
+   "end": 45.34,
+   "scene": "answer"
+  },
+  {
+   "word": "the",
+   "start": 45.42,
+   "end": 45.5,
+   "scene": "answer"
+  },
+  {
+   "word": "country",
+   "start": 45.58,
+   "end": 45.98,
+   "scene": "answer"
+  },
+  {
+   "word": "closest",
+   "start": 46.18,
+   "end": 46.38,
+   "scene": "answer"
+  },
+  {
+   "word": "to",
+   "start": 46.46,
+   "end": 46.54,
+   "scene": "answer"
+  },
+  {
+   "word": "space",
+   "start": 46.62,
+   "end": 47.02,
+   "scene": "answer"
+  },
+  {
+   "word": "is",
+   "start": 47.1,
+   "end": 47.26,
+   "scene": "answer"
+  },
+  {
+   "word": "actually",
+   "start": 47.42,
+   "end": 47.82,
+   "scene": "answer"
+  },
+  {
+   "word": "Ecuador.",
+   "start": 47.9,
+   "end": 48.9,
+   "scene": "answer"
+  },
+  {
+   "word": "And",
+   "start": 48.94,
+   "end": 49.1,
+   "scene": "answer"
+  },
+  {
+   "word": "fittingly,",
+   "start": 49.18,
+   "end": 49.86,
+   "scene": "answer"
+  },
+  {
+   "word": "its",
+   "start": 49.9,
+   "end": 50.06,
+   "scene": "answer"
+  },
+  {
+   "word": "name",
+   "start": 50.14,
+   "end": 50.46,
+   "scene": "answer"
+  },
+  {
+   "word": "literally",
+   "start": 50.54,
+   "end": 50.94,
+   "scene": "answer"
+  },
+  {
+   "word": "means",
+   "start": 51.06,
+   "end": 51.18,
+   "scene": "answer"
+  },
+  {
+   "word": "equator.",
+   "start": 51.3,
+   "end": 52.34,
+   "scene": "answer"
+  },
+  {
+   "word": "Everest",
+   "start": 52.38,
+   "end": 52.78,
+   "scene": "finale"
+  },
+  {
+   "word": "wins",
+   "start": 52.86,
+   "end": 53.1,
+   "scene": "finale"
+  },
+  {
+   "word": "from",
+   "start": 53.22,
+   "end": 53.34,
+   "scene": "finale"
+  },
+  {
+   "word": "sea",
+   "start": 53.42,
+   "end": 53.5,
+   "scene": "finale"
+  },
+  {
+   "word": "level.",
+   "start": 53.58,
+   "end": 54.26,
+   "scene": "finale"
+  },
+  {
+   "word": "Chimborazo",
+   "start": 54.3,
+   "end": 55.02,
+   "scene": "finale"
+  },
+  {
+   "word": "wins",
+   "start": 55.1,
+   "end": 55.26,
+   "scene": "finale"
+  },
+  {
+   "word": "from",
+   "start": 55.34,
+   "end": 55.42,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 55.46,
+   "end": 55.5,
+   "scene": "finale"
+  },
+  {
+   "word": "planet's",
+   "start": 55.58,
+   "end": 55.9,
+   "scene": "finale"
+  },
+  {
+   "word": "core.",
+   "start": 55.98,
+   "end": 56.9,
+   "scene": "finale"
+  },
+  {
+   "word": "Stand",
+   "start": 56.94,
+   "end": 57.26,
+   "scene": "finale"
+  },
+  {
+   "word": "on",
+   "start": 57.3,
+   "end": 57.34,
+   "scene": "finale"
+  },
+  {
+   "word": "its",
+   "start": 57.42,
+   "end": 57.58,
+   "scene": "finale"
+  },
+  {
+   "word": "summit,",
+   "start": 57.66,
+   "end": 58.193,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 58.247,
+   "end": 58.3,
+   "scene": "finale"
+  },
+  {
+   "word": "you're",
+   "start": 58.327,
+   "end": 58.38,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 58.46,
+   "end": 58.62,
+   "scene": "finale"
+  },
+  {
+   "word": "farthest",
+   "start": 58.7,
+   "end": 59.18,
+   "scene": "finale"
+  },
+  {
+   "word": "any",
+   "start": 59.26,
+   "end": 59.5,
+   "scene": "finale"
+  },
+  {
+   "word": "person",
+   "start": 59.66,
+   "end": 59.82,
+   "scene": "finale"
+  },
+  {
+   "word": "on",
+   "start": 59.9,
+   "end": 59.98,
+   "scene": "finale"
+  },
+  {
+   "word": "land",
+   "start": 60.06,
+   "end": 60.38,
+   "scene": "finale"
+  },
+  {
+   "word": "can",
+   "start": 60.46,
+   "end": 60.54,
+   "scene": "finale"
+  },
+  {
+   "word": "get",
+   "start": 60.62,
+   "end": 60.7,
+   "scene": "finale"
+  },
+  {
+   "word": "from",
+   "start": 60.78,
+   "end": 60.86,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 60.94,
+   "end": 61.02,
+   "scene": "finale"
+  },
+  {
+   "word": "center",
+   "start": 61.1,
+   "end": 61.26,
+   "scene": "finale"
+  },
+  {
+   "word": "of",
+   "start": 61.34,
+   "end": 61.42,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 61.46,
+   "end": 61.5,
+   "scene": "finale"
+  },
+  {
+   "word": "Earth.",
+   "start": 61.58,
+   "end": 62.06,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "pop_marimba",
+   "t": 0.7,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 1.66,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "Counter.step"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 6.94,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 9.1,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 10.5,
+   "gain_db": -4.0,
+   "scene": "bulge",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 12.62,
+   "gain_db": -6.0,
+   "scene": "bulge",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 15.42,
+   "gain_db": -6.0,
+   "scene": "bulge",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 17.82,
+   "gain_db": -6.0,
+   "scene": "bulge",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 20.66,
+   "gain_db": -4.0,
+   "scene": "chimborazo",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 21.34,
+   "gain_db": -6.0,
+   "scene": "chimborazo",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 24.62,
+   "gain_db": -6.0,
+   "scene": "chimborazo",
+   "source": "Counter.step"
+  },
+  {
+   "name": "paper_slide",
+   "t": 28.7,
+   "gain_db": -6.0,
+   "scene": "chimborazo",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 28.86,
+   "gain_db": -6.0,
+   "scene": "chimborazo",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 31.5,
+   "gain_db": -6.0,
+   "scene": "chimborazo",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 32.58,
+   "gain_db": -4.0,
+   "scene": "measure",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 32.68,
+   "gain_db": -6.0,
+   "scene": "measure",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 36.14,
+   "gain_db": -6.0,
+   "scene": "measure",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 39.473,
+   "gain_db": -6.0,
+   "scene": "measure",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 40.78,
+   "gain_db": -6.0,
+   "scene": "measure",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 43.367,
+   "gain_db": -6.0,
+   "scene": "measure",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 45.18,
+   "gain_db": -4.0,
+   "scene": "answer",
+   "source": "transition"
+  },
+  {
+   "name": "morale_chime",
+   "t": 47.9,
+   "gain_db": -6.0,
+   "scene": "answer",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 50.14,
+   "gain_db": -6.0,
+   "scene": "answer",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 51.3,
+   "gain_db": -6.0,
+   "scene": "answer",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 52.26,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 52.38,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 54.3,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 57.66,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 58.7,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

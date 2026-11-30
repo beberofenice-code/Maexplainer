@@ -1,0 +1,899 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "closest-to-space",
+    "title": "Which Country Is Closest to Space? Can Everest Answer",
+    "story_style": "modern-geography",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 15,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.35,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 78
+    },
+    "colors": {
+      "priority": [
+        "ecuador",
+        "china",
+        "nepal"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "NPL",
+      "CHN",
+      "IND",
+      "BTN",
+      "BGD",
+      "PAK",
+      "MMR",
+      "ECU",
+      "COL",
+      "PER",
+      "BRA",
+      "VEN",
+      "BOL",
+      "CHL",
+      "ARG",
+      "GUY",
+      "SUR",
+      "PRY",
+      "URY",
+      "PAN",
+      "CRI",
+      "NIC",
+      "HND",
+      "SLV",
+      "GTM",
+      "BLZ",
+      "MEX",
+      "CUB",
+      "HTI",
+      "DOM",
+      "JAM",
+      "GAB",
+      "COG",
+      "CMR",
+      "GNQ",
+      "LBR",
+      "CIV",
+      "GHA",
+      "NGA",
+      "COD",
+      "SEN",
+      "GIN",
+      "SLE",
+      "MLI",
+      "BFA",
+      "TGO",
+      "BEN",
+      "NER",
+      "TCD",
+      "CAF",
+      "AGO",
+      "GNB",
+      "GMB",
+      "MRT",
+      "MAR",
+      "DZA",
+      "ESH",
+      "LBY",
+      "SDN",
+      "SSD",
+      "UGA",
+      "KEN",
+      "RWA",
+      "BDI",
+      "TZA",
+      "ETH",
+      "ZMB",
+      "NAM",
+      "STP",
+      "CPV",
+      "TTO",
+      "PRI",
+      "BHS",
+      "USA"
+    ],
+    "context_simplify_deg": 0.01,
+    "features": [
+      {
+        "id": "nepal",
+        "source": "natural_earth",
+        "adm0_a3": "NPL"
+      },
+      {
+        "id": "china",
+        "source": "natural_earth",
+        "adm0_a3": "CHN",
+        "label": [
+          88.5,
+          31.0
+        ]
+      },
+      {
+        "id": "ecuador",
+        "source": "natural_earth",
+        "adm0_a3": "ECU",
+        "label": [
+          -78.3,
+          -1.9
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "Mount Everest towers eight thousand eight hundred and forty nine meters above sea level. So Nepal must be the country closest to space, right? Not even close.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            85.6,
+            28.6
+          ],
+          "zoom": 5.6,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "towers",
+          "center": [
+            86.925,
+            27.988
+          ],
+          "zoom": 10.2,
+          "pitch": 30,
+          "bearing": -8,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "Nepal",
+          "center": [
+            85.2,
+            28.4
+          ],
+          "zoom": 6.3,
+          "pitch": 14,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "Not",
+          "center": [
+            85.2,
+            28.2
+          ],
+          "zoom": 6.5,
+          "pitch": 16,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "nepal",
+          "style": "tint",
+          "at_word": "Nepal"
+        },
+        {
+          "feature": "china",
+          "style": "tint",
+          "at_word": "Nepal",
+          "offset": 0.3
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "Which Country Is",
+          "text": "Closest to Space?",
+          "y_pct": 14,
+          "size": 78,
+          "until_word": "eight"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            86.925,
+            27.988
+          ],
+          "label": "Mount Everest",
+          "size": 0.85,
+          "label_size": 46,
+          "at_word": "Everest",
+          "until_word": "Nepal"
+        },
+        {
+          "type": "Counter",
+          "steps": [
+            {
+              "at_word": "eight",
+              "value": "8,849 m"
+            }
+          ],
+          "label": "above sea level",
+          "y_pct": 15,
+          "size": 170,
+          "until_word": "Nepal"
+        },
+        {
+          "type": "Label",
+          "at": [
+            84.2,
+            28.3
+          ],
+          "text": "Nepal",
+          "size": 56,
+          "at_word": "Nepal",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            87.5,
+            30.6
+          ],
+          "text": "China",
+          "size": 52,
+          "at_word": "Nepal",
+          "offset": 0.3,
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            86.925,
+            27.988
+          ],
+          "label": "Everest",
+          "size": 0.7,
+          "label_size": 38,
+          "at_word": "Nepal",
+          "sfx": null,
+          "label_dy": -10,
+          "label_dx": 120
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Closest to space?",
+          "label": "Nepal & China",
+          "size": 60,
+          "at_word": "closest",
+          "until_word": "Not"
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            84.3,
+            28.2
+          ],
+          "count": 3,
+          "radius": 140,
+          "size": 110,
+          "at_word": "Not",
+          "sfx": "pop_marimba"
+        }
+      ]
+    },
+    {
+      "id": "bulge",
+      "mode": "dark_cutaway",
+      "narration": "Here's the twist. Earth isn't a perfect ball. It spins so fast that it bulges at the equator, making it about twenty one kilometers fatter around the middle.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -30,
+            4
+          ],
+          "zoom": 2.55,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "twenty",
+          "center": [
+            -30,
+            2
+          ],
+          "zoom": 2.8,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "ecuador",
+          "style": "hatch",
+          "at_word": "equator",
+          "lift": 8
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "Plot",
+          "text": "Twist",
+          "y_pct": 14,
+          "size": 90,
+          "until_word": "perfect"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Not a perfect sphere",
+          "label": "Earth is a squashed ball",
+          "size": 58,
+          "at_word": "perfect",
+          "until_word": "twenty"
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            -30,
+            22
+          ],
+          "count": 2,
+          "radius": 120,
+          "size": 90,
+          "at_word": "spins",
+          "until_word": "equator",
+          "sfx": null
+        },
+        {
+          "type": "GlowingBorderBar",
+          "coordinates": [
+            [
+              -130,
+              0
+            ],
+            [
+              70,
+              0
+            ]
+          ],
+          "width": 10,
+          "draw_s": 1.2,
+          "color": "highlight",
+          "at_word": "bulges"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -28,
+            3.5
+          ],
+          "text": "Equator",
+          "size": 52,
+          "at_word": "equator",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "value": 21,
+          "prefix": "+",
+          "suffix": " km",
+          "label": "equatorial bulge (radius)",
+          "size": 72,
+          "at_word": "twenty"
+        }
+      ]
+    },
+    {
+      "id": "chimborazo",
+      "mode": "satellite",
+      "narration": "Now meet Chimborazo, a volcano in Ecuador. It's only six thousand two hundred and sixty three meters tall, but it sits just one degree south of the equator, right on top of that bulge.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -78.6,
+            -1.4
+          ],
+          "zoom": 6.0,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "volcano",
+          "center": [
+            -78.817,
+            -1.469
+          ],
+          "zoom": 11.0,
+          "pitch": 30,
+          "bearing": 12,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "degree",
+          "center": [
+            -78.6,
+            -0.6
+          ],
+          "zoom": 6.8,
+          "pitch": 10,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "bulge",
+          "center": [
+            -78.6,
+            -0.7
+          ],
+          "zoom": 7.0,
+          "pitch": 12,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "ecuador",
+          "style": "tint",
+          "at_word": "Ecuador",
+          "until_word": "volcano",
+          "until_offset": 0.6
+        },
+        {
+          "feature": "ecuador",
+          "style": "tint",
+          "at_word": "degree"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at": [
+            -78.817,
+            -1.469
+          ],
+          "label": "Chimborazo",
+          "size": 0.85,
+          "label_size": 46,
+          "at_word": "Chimborazo",
+          "until_word": "degree"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -78.3,
+            -1.9
+          ],
+          "text": "Ecuador",
+          "size": 56,
+          "at_word": "Ecuador",
+          "until_word": "volcano",
+          "until_offset": 0.6,
+          "sfx": null
+        },
+        {
+          "type": "Counter",
+          "steps": [
+            {
+              "at_word": "six",
+              "value": "6,263 m"
+            }
+          ],
+          "label": "above sea level",
+          "y_pct": 15,
+          "size": 170,
+          "until_word": "degree"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            32
+          ],
+          "text": "586 m shorter than Everest",
+          "size": 44,
+          "at_word": "tall",
+          "until_word": "degree",
+          "sfx": null
+        },
+        {
+          "type": "GlowingBorderBar",
+          "coordinates": [
+            [
+              -84,
+              0
+            ],
+            [
+              -72,
+              0
+            ]
+          ],
+          "width": 10,
+          "draw_s": 0.8,
+          "color": "highlight",
+          "at_word": "degree"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -80.2,
+            0.4
+          ],
+          "text": "Equator",
+          "size": 48,
+          "at_word": "equator",
+          "sfx": null
+        },
+        {
+          "type": "DistanceRuler",
+          "from": [
+            -78.817,
+            -1.469
+          ],
+          "to": [
+            -78.817,
+            0.0
+          ],
+          "label": "1° south",
+          "label_offset": 120,
+          "at_word": "one"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -78.817,
+            -1.469
+          ],
+          "label": "Chimborazo",
+          "size": 0.75,
+          "label_size": 40,
+          "at_word": "degree",
+          "sfx": null,
+          "label_dx": -170,
+          "label_dy": 40
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "On top of the bulge",
+          "label": "Ecuador",
+          "size": 60,
+          "at_word": "bulge"
+        }
+      ]
+    },
+    {
+      "id": "measure",
+      "mode": "dark_cutaway",
+      "narration": "Measure from the center of the Earth instead, and Everest's summit is six thousand three hundred and eighty two kilometers out. Chimborazo? Six thousand three hundred and eighty four. Two kilometers farther!",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -78,
+            6.5
+          ],
+          "zoom": 4.2,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Two",
+          "occurrence": 2,
+          "center": [
+            -78,
+            5.5
+          ],
+          "zoom": 4.5,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "ecuador",
+          "style": "hatch",
+          "t": 0.15,
+          "lift": 10
+        }
+      ],
+      "elements": [
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "From Earth's center",
+          "label": "not from sea level",
+          "size": 60,
+          "t": 0.1,
+          "until_word": "Everest's"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            14
+          ],
+          "value": 6382,
+          "suffix": " km",
+          "label": "Everest summit",
+          "size": 76,
+          "color": "#9FB4C8",
+          "at_word": "six"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            28
+          ],
+          "value": 6384,
+          "suffix": " km",
+          "label": "Chimborazo summit",
+          "size": 76,
+          "at_word": "Six",
+          "occurrence": 2
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -78.817,
+            -1.469
+          ],
+          "label": "Chimborazo",
+          "size": 0.8,
+          "label_size": 42,
+          "at_word": "Chimborazo",
+          "label_dx": -60,
+          "label_dy": 70
+        },
+        {
+          "type": "HookBigStat",
+          "value": 2,
+          "prefix": "+",
+          "suffix": " km",
+          "text": "farther into space",
+          "at_word": "Two",
+          "occurrence": 2,
+          "y_pct": 45,
+          "size": 190,
+          "count_s": 0.5
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "mode": "satellite",
+      "narration": "So the country closest to space is actually Ecuador. And fittingly, its name literally means equator.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -78.4,
+            -3.2
+          ],
+          "zoom": 5.2,
+          "pitch": 10,
+          "bearing": 0
+        },
+        {
+          "at_word": "Ecuador",
+          "center": [
+            -78.4,
+            -3.4
+          ],
+          "zoom": 5.9,
+          "pitch": 20,
+          "bearing": -4,
+          "easing": "easeOutQuart"
+        },
+        {
+          "t": 7.0,
+          "center": [
+            -78.4,
+            -3.5
+          ],
+          "zoom": 6.1,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "ecuador",
+          "style": "highlight",
+          "at_word": "Ecuador",
+          "width": 5
+        }
+      ],
+      "elements": [
+        {
+          "type": "QuestionMarks",
+          "at": [
+            -78.3,
+            -1.9
+          ],
+          "count": 3,
+          "radius": 130,
+          "size": 95,
+          "t": 0.1,
+          "until_word": "Ecuador",
+          "sfx": null
+        },
+        {
+          "type": "HookTitle",
+          "at_word": "Ecuador",
+          "accent": "Ecuador",
+          "text": "Closest to Space",
+          "y_pct": 14,
+          "size": 84,
+          "until_word": "fittingly"
+        },
+        {
+          "type": "MoralePulse",
+          "country": "ecuador",
+          "at": [
+            -78.817,
+            -1.469
+          ],
+          "text": "#1",
+          "at_word": "Ecuador",
+          "rings": 3,
+          "popups": 2
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Ecuador = Equator",
+          "label": "in Spanish",
+          "size": 70,
+          "at_word": "name"
+        },
+        {
+          "type": "GlowingBorderBar",
+          "coordinates": [
+            [
+              -84,
+              0
+            ],
+            [
+              -72,
+              0
+            ]
+          ],
+          "width": 9,
+          "draw_s": 0.7,
+          "color": "highlight",
+          "at_word": "equator"
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "mode": "satellite",
+      "narration": "Everest wins from sea level. Chimborazo wins from the planet's core. Stand on its summit, and you're the farthest any person on land can get from the center of the Earth.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -78.817,
+            -1.469
+          ],
+          "zoom": 10.4,
+          "pitch": 24,
+          "bearing": -10
+        },
+        {
+          "at_word": "Stand",
+          "center": [
+            -78.817,
+            -1.469
+          ],
+          "zoom": 12.0,
+          "pitch": 32,
+          "bearing": 14,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 10.5,
+          "center": [
+            -78.817,
+            -1.469
+          ],
+          "zoom": 12.4,
+          "pitch": 32,
+          "bearing": 22,
+          "easing": "linear"
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "Everest",
+          "label": "highest above sea level",
+          "size": 64,
+          "color": "#9FB4C8",
+          "at_word": "Everest",
+          "until_word": "Stand"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            27
+          ],
+          "text": "Chimborazo",
+          "label": "farthest from Earth's center",
+          "size": 64,
+          "at_word": "Chimborazo",
+          "until_word": "Stand"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -78.817,
+            -1.469
+          ],
+          "label": "Summit 6,263 m",
+          "size": 0.85,
+          "label_size": 42,
+          "at_word": "summit"
+        },
+        {
+          "type": "HookBigStat",
+          "value": 6384,
+          "suffix": " km",
+          "text": "from Earth's center",
+          "at_word": "farthest",
+          "y_pct": 17,
+          "size": 150,
+          "from": 6300,
+          "count_s": 0.9
+        }
+      ]
+    }
+  ]
+}
