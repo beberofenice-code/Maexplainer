@@ -1,0 +1,1373 @@
+{
+ "fps": 30,
+ "total_s": 65.669,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 10.5,
+   "vo_start": 0.3,
+   "vo_end": 10.54
+  },
+  {
+   "id": "longest",
+   "start": 10.5,
+   "end": 20.34,
+   "vo_start": 10.62,
+   "vo_end": 20.42
+  },
+  {
+   "id": "onboard",
+   "start": 20.34,
+   "end": 29.9,
+   "vo_start": 20.46,
+   "vo_end": 29.9
+  },
+  {
+   "id": "shortest",
+   "start": 29.9,
+   "end": 40.26,
+   "vo_start": 30.02,
+   "vo_end": 40.34
+  },
+  {
+   "id": "seconds",
+   "start": 40.26,
+   "end": 48.78,
+   "vo_start": 40.38,
+   "vo_end": 48.78
+  },
+  {
+   "id": "compare",
+   "start": 48.78,
+   "end": 56.1,
+   "vo_start": 48.9,
+   "vo_end": 56.18
+  },
+  {
+   "id": "finale",
+   "start": 56.1,
+   "end": 65.669,
+   "vo_start": 56.22,
+   "vo_end": 65.26
+  }
+ ],
+ "words": [
+  {
+   "word": "One",
+   "start": 0.3,
+   "end": 0.54,
+   "scene": "hook"
+  },
+  {
+   "word": "plane",
+   "start": 0.62,
+   "end": 0.94,
+   "scene": "hook"
+  },
+  {
+   "word": "stays",
+   "start": 1.02,
+   "end": 1.26,
+   "scene": "hook"
+  },
+  {
+   "word": "in",
+   "start": 1.3,
+   "end": 1.34,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 1.42,
+   "end": 1.5,
+   "scene": "hook"
+  },
+  {
+   "word": "air",
+   "start": 1.58,
+   "end": 1.74,
+   "scene": "hook"
+  },
+  {
+   "word": "for",
+   "start": 1.82,
+   "end": 1.9,
+   "scene": "hook"
+  },
+  {
+   "word": "almost",
+   "start": 2.1,
+   "end": 2.3,
+   "scene": "hook"
+  },
+  {
+   "word": "nineteen",
+   "start": 2.38,
+   "end": 2.86,
+   "scene": "hook"
+  },
+  {
+   "word": "hours",
+   "start": 3.02,
+   "end": 3.42,
+   "scene": "hook"
+  },
+  {
+   "word": "without",
+   "start": 3.58,
+   "end": 3.74,
+   "scene": "hook"
+  },
+  {
+   "word": "stopping.",
+   "start": 3.82,
+   "end": 4.78,
+   "scene": "hook"
+  },
+  {
+   "word": "Another",
+   "start": 4.98,
+   "end": 5.18,
+   "scene": "hook"
+  },
+  {
+   "word": "lands",
+   "start": 5.34,
+   "end": 5.5,
+   "scene": "hook"
+  },
+  {
+   "word": "before",
+   "start": 5.62,
+   "end": 5.74,
+   "scene": "hook"
+  },
+  {
+   "word": "you",
+   "start": 5.82,
+   "end": 5.86,
+   "scene": "hook"
+  },
+  {
+   "word": "can",
+   "start": 5.9,
+   "end": 6.06,
+   "scene": "hook"
+  },
+  {
+   "word": "finish",
+   "start": 6.18,
+   "end": 6.3,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 6.38,
+   "end": 6.46,
+   "scene": "hook"
+  },
+  {
+   "word": "snack.",
+   "start": 6.54,
+   "end": 7.42,
+   "scene": "hook"
+  },
+  {
+   "word": "These",
+   "start": 7.5,
+   "end": 7.66,
+   "scene": "hook"
+  },
+  {
+   "word": "are",
+   "start": 7.74,
+   "end": 7.82,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 7.9,
+   "end": 7.98,
+   "scene": "hook"
+  },
+  {
+   "word": "longest",
+   "start": 8.06,
+   "end": 8.54,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 8.66,
+   "end": 8.78,
+   "scene": "hook"
+  },
+  {
+   "word": "shortest",
+   "start": 8.9,
+   "end": 9.18,
+   "scene": "hook"
+  },
+  {
+   "word": "flights",
+   "start": 9.22,
+   "end": 9.5,
+   "scene": "hook"
+  },
+  {
+   "word": "on",
+   "start": 9.58,
+   "end": 9.66,
+   "scene": "hook"
+  },
+  {
+   "word": "Earth.",
+   "start": 9.82,
+   "end": 10.54,
+   "scene": "hook"
+  },
+  {
+   "word": "The",
+   "start": 10.62,
+   "end": 10.7,
+   "scene": "longest"
+  },
+  {
+   "word": "champion",
+   "start": 10.78,
+   "end": 11.26,
+   "scene": "longest"
+  },
+  {
+   "word": "is",
+   "start": 11.34,
+   "end": 11.5,
+   "scene": "longest"
+  },
+  {
+   "word": "Singapore",
+   "start": 11.58,
+   "end": 12.06,
+   "scene": "longest"
+  },
+  {
+   "word": "Airlines",
+   "start": 12.1,
+   "end": 12.54,
+   "scene": "longest"
+  },
+  {
+   "word": "flight",
+   "start": 12.62,
+   "end": 12.86,
+   "scene": "longest"
+  },
+  {
+   "word": "twenty",
+   "start": 12.94,
+   "end": 13.18,
+   "scene": "longest"
+  },
+  {
+   "word": "three,",
+   "start": 13.5,
+   "end": 13.86,
+   "scene": "longest"
+  },
+  {
+   "word": "from",
+   "start": 13.9,
+   "end": 14.14,
+   "scene": "longest"
+  },
+  {
+   "word": "Singapore",
+   "start": 14.46,
+   "end": 14.78,
+   "scene": "longest"
+  },
+  {
+   "word": "all",
+   "start": 14.86,
+   "end": 15.02,
+   "scene": "longest"
+  },
+  {
+   "word": "the",
+   "start": 15.1,
+   "end": 15.18,
+   "scene": "longest"
+  },
+  {
+   "word": "way",
+   "start": 15.22,
+   "end": 15.26,
+   "scene": "longest"
+  },
+  {
+   "word": "to",
+   "start": 15.34,
+   "end": 15.42,
+   "scene": "longest"
+  },
+  {
+   "word": "New",
+   "start": 15.5,
+   "end": 15.58,
+   "scene": "longest"
+  },
+  {
+   "word": "York.",
+   "start": 15.98,
+   "end": 16.433,
+   "scene": "longest"
+  },
+  {
+   "word": "That",
+   "start": 16.487,
+   "end": 16.54,
+   "scene": "longest"
+  },
+  {
+   "word": "is",
+   "start": 16.62,
+   "end": 16.7,
+   "scene": "longest"
+  },
+  {
+   "word": "over",
+   "start": 16.9,
+   "end": 17.1,
+   "scene": "longest"
+  },
+  {
+   "word": "fifteen",
+   "start": 17.14,
+   "end": 17.58,
+   "scene": "longest"
+  },
+  {
+   "word": "thousand",
+   "start": 17.82,
+   "end": 18.22,
+   "scene": "longest"
+  },
+  {
+   "word": "kilometers,",
+   "start": 18.3,
+   "end": 19.1,
+   "scene": "longest"
+  },
+  {
+   "word": "nonstop.",
+   "start": 19.18,
+   "end": 20.42,
+   "scene": "longest"
+  },
+  {
+   "word": "Eighteen",
+   "start": 20.46,
+   "end": 20.86,
+   "scene": "onboard"
+  },
+  {
+   "word": "hours",
+   "start": 21.02,
+   "end": 21.18,
+   "scene": "onboard"
+  },
+  {
+   "word": "and",
+   "start": 21.26,
+   "end": 21.42,
+   "scene": "onboard"
+  },
+  {
+   "word": "forty",
+   "start": 21.54,
+   "end": 21.7,
+   "scene": "onboard"
+  },
+  {
+   "word": "minutes",
+   "start": 21.74,
+   "end": 21.98,
+   "scene": "onboard"
+  },
+  {
+   "word": "in",
+   "start": 22.06,
+   "end": 22.22,
+   "scene": "onboard"
+  },
+  {
+   "word": "one",
+   "start": 22.3,
+   "end": 22.46,
+   "scene": "onboard"
+  },
+  {
+   "word": "seat.",
+   "start": 22.54,
+   "end": 23.473,
+   "scene": "onboard"
+  },
+  {
+   "word": "That",
+   "start": 23.527,
+   "end": 23.58,
+   "scene": "onboard"
+  },
+  {
+   "word": "is",
+   "start": 23.62,
+   "end": 23.66,
+   "scene": "onboard"
+  },
+  {
+   "word": "enough",
+   "start": 23.74,
+   "end": 24.06,
+   "scene": "onboard"
+  },
+  {
+   "word": "time",
+   "start": 24.14,
+   "end": 24.38,
+   "scene": "onboard"
+  },
+  {
+   "word": "for",
+   "start": 24.5,
+   "end": 24.62,
+   "scene": "onboard"
+  },
+  {
+   "word": "nine",
+   "start": 24.78,
+   "end": 24.94,
+   "scene": "onboard"
+  },
+  {
+   "word": "movies,",
+   "start": 25.3,
+   "end": 25.7,
+   "scene": "onboard"
+  },
+  {
+   "word": "two",
+   "start": 25.74,
+   "end": 25.98,
+   "scene": "onboard"
+  },
+  {
+   "word": "full",
+   "start": 26.1,
+   "end": 26.22,
+   "scene": "onboard"
+  },
+  {
+   "word": "meals,",
+   "start": 26.26,
+   "end": 26.967,
+   "scene": "onboard"
+  },
+  {
+   "word": "and",
+   "start": 26.993,
+   "end": 27.02,
+   "scene": "onboard"
+  },
+  {
+   "word": "a",
+   "start": 27.1,
+   "end": 27.26,
+   "scene": "onboard"
+  },
+  {
+   "word": "thirteen",
+   "start": 27.3,
+   "end": 27.66,
+   "scene": "onboard"
+  },
+  {
+   "word": "hour",
+   "start": 27.74,
+   "end": 27.98,
+   "scene": "onboard"
+  },
+  {
+   "word": "time",
+   "start": 28.1,
+   "end": 28.22,
+   "scene": "onboard"
+  },
+  {
+   "word": "difference",
+   "start": 28.3,
+   "end": 28.62,
+   "scene": "onboard"
+  },
+  {
+   "word": "when",
+   "start": 28.66,
+   "end": 28.7,
+   "scene": "onboard"
+  },
+  {
+   "word": "you",
+   "start": 28.78,
+   "end": 28.86,
+   "scene": "onboard"
+  },
+  {
+   "word": "land.",
+   "start": 29.34,
+   "end": 29.9,
+   "scene": "onboard"
+  },
+  {
+   "word": "Now",
+   "start": 30.02,
+   "end": 30.14,
+   "scene": "shortest"
+  },
+  {
+   "word": "the",
+   "start": 30.22,
+   "end": 30.3,
+   "scene": "shortest"
+  },
+  {
+   "word": "opposite",
+   "start": 30.38,
+   "end": 30.7,
+   "scene": "shortest"
+  },
+  {
+   "word": "extreme.",
+   "start": 30.82,
+   "end": 31.78,
+   "scene": "shortest"
+  },
+  {
+   "word": "In",
+   "start": 31.82,
+   "end": 31.98,
+   "scene": "shortest"
+  },
+  {
+   "word": "Scotland's",
+   "start": 32.22,
+   "end": 32.62,
+   "scene": "shortest"
+  },
+  {
+   "word": "Orkney",
+   "start": 32.7,
+   "end": 33.02,
+   "scene": "shortest"
+  },
+  {
+   "word": "Islands,",
+   "start": 33.1,
+   "end": 33.78,
+   "scene": "shortest"
+  },
+  {
+   "word": "Loganair",
+   "start": 33.82,
+   "end": 34.3,
+   "scene": "shortest"
+  },
+  {
+   "word": "flies",
+   "start": 34.46,
+   "end": 34.62,
+   "scene": "shortest"
+  },
+  {
+   "word": "from",
+   "start": 34.7,
+   "end": 34.86,
+   "scene": "shortest"
+  },
+  {
+   "word": "Westray",
+   "start": 34.94,
+   "end": 35.42,
+   "scene": "shortest"
+  },
+  {
+   "word": "to",
+   "start": 35.5,
+   "end": 35.58,
+   "scene": "shortest"
+  },
+  {
+   "word": "Papa",
+   "start": 35.66,
+   "end": 35.9,
+   "scene": "shortest"
+  },
+  {
+   "word": "Westray.",
+   "start": 35.98,
+   "end": 36.9,
+   "scene": "shortest"
+  },
+  {
+   "word": "The",
+   "start": 36.94,
+   "end": 37.02,
+   "scene": "shortest"
+  },
+  {
+   "word": "distance?",
+   "start": 37.5,
+   "end": 38.02,
+   "scene": "shortest"
+  },
+  {
+   "word": "Just",
+   "start": 38.06,
+   "end": 38.3,
+   "scene": "shortest"
+  },
+  {
+   "word": "two",
+   "start": 38.38,
+   "end": 38.46,
+   "scene": "shortest"
+  },
+  {
+   "word": "point",
+   "start": 38.62,
+   "end": 38.86,
+   "scene": "shortest"
+  },
+  {
+   "word": "seven",
+   "start": 38.98,
+   "end": 39.1,
+   "scene": "shortest"
+  },
+  {
+   "word": "kilometers.",
+   "start": 39.18,
+   "end": 40.34,
+   "scene": "shortest"
+  },
+  {
+   "word": "The",
+   "start": 40.38,
+   "end": 40.46,
+   "scene": "seconds"
+  },
+  {
+   "word": "trip",
+   "start": 40.58,
+   "end": 40.7,
+   "scene": "seconds"
+  },
+  {
+   "word": "is",
+   "start": 40.74,
+   "end": 40.78,
+   "scene": "seconds"
+  },
+  {
+   "word": "scheduled",
+   "start": 40.86,
+   "end": 41.26,
+   "scene": "seconds"
+  },
+  {
+   "word": "for",
+   "start": 41.38,
+   "end": 41.5,
+   "scene": "seconds"
+  },
+  {
+   "word": "ninety",
+   "start": 41.58,
+   "end": 41.9,
+   "scene": "seconds"
+  },
+  {
+   "word": "seconds,",
+   "start": 42.3,
+   "end": 42.74,
+   "scene": "seconds"
+  },
+  {
+   "word": "and",
+   "start": 42.78,
+   "end": 42.86,
+   "scene": "seconds"
+  },
+  {
+   "word": "with",
+   "start": 42.9,
+   "end": 42.94,
+   "scene": "seconds"
+  },
+  {
+   "word": "a",
+   "start": 43.1,
+   "end": 43.18,
+   "scene": "seconds"
+  },
+  {
+   "word": "good",
+   "start": 43.26,
+   "end": 43.34,
+   "scene": "seconds"
+  },
+  {
+   "word": "tailwind",
+   "start": 43.5,
+   "end": 44.06,
+   "scene": "seconds"
+  },
+  {
+   "word": "it",
+   "start": 44.14,
+   "end": 44.22,
+   "scene": "seconds"
+  },
+  {
+   "word": "takes",
+   "start": 44.34,
+   "end": 44.46,
+   "scene": "seconds"
+  },
+  {
+   "word": "under",
+   "start": 44.54,
+   "end": 44.7,
+   "scene": "seconds"
+  },
+  {
+   "word": "a",
+   "start": 44.86,
+   "end": 45.127,
+   "scene": "seconds"
+  },
+  {
+   "word": "minute.",
+   "start": 45.393,
+   "end": 45.74,
+   "scene": "seconds"
+  },
+  {
+   "word": "The",
+   "start": 45.82,
+   "end": 45.9,
+   "scene": "seconds"
+  },
+  {
+   "word": "safety",
+   "start": 45.94,
+   "end": 46.3,
+   "scene": "seconds"
+  },
+  {
+   "word": "briefing",
+   "start": 46.42,
+   "end": 46.62,
+   "scene": "seconds"
+  },
+  {
+   "word": "can",
+   "start": 46.7,
+   "end": 46.78,
+   "scene": "seconds"
+  },
+  {
+   "word": "last",
+   "start": 46.86,
+   "end": 47.1,
+   "scene": "seconds"
+  },
+  {
+   "word": "longer",
+   "start": 47.22,
+   "end": 47.38,
+   "scene": "seconds"
+  },
+  {
+   "word": "than",
+   "start": 47.42,
+   "end": 47.5,
+   "scene": "seconds"
+  },
+  {
+   "word": "the",
+   "start": 47.58,
+   "end": 47.66,
+   "scene": "seconds"
+  },
+  {
+   "word": "flight!",
+   "start": 48.14,
+   "end": 48.78,
+   "scene": "seconds"
+  },
+  {
+   "word": "Side",
+   "start": 48.9,
+   "end": 49.02,
+   "scene": "compare"
+  },
+  {
+   "word": "by",
+   "start": 49.1,
+   "end": 49.34,
+   "scene": "compare"
+  },
+  {
+   "word": "side,",
+   "start": 49.62,
+   "end": 49.94,
+   "scene": "compare"
+  },
+  {
+   "word": "the",
+   "start": 49.98,
+   "end": 50.06,
+   "scene": "compare"
+  },
+  {
+   "word": "longest",
+   "start": 50.14,
+   "end": 50.54,
+   "scene": "compare"
+  },
+  {
+   "word": "flight",
+   "start": 50.66,
+   "end": 50.78,
+   "scene": "compare"
+  },
+  {
+   "word": "goes",
+   "start": 50.86,
+   "end": 51.02,
+   "scene": "compare"
+  },
+  {
+   "word": "over",
+   "start": 51.18,
+   "end": 51.34,
+   "scene": "compare"
+  },
+  {
+   "word": "five",
+   "start": 51.46,
+   "end": 51.58,
+   "scene": "compare"
+  },
+  {
+   "word": "thousand",
+   "start": 51.66,
+   "end": 51.98,
+   "scene": "compare"
+  },
+  {
+   "word": "times",
+   "start": 52.06,
+   "end": 52.38,
+   "scene": "compare"
+  },
+  {
+   "word": "farther,",
+   "start": 52.5,
+   "end": 53.153,
+   "scene": "compare"
+  },
+  {
+   "word": "and",
+   "start": 53.207,
+   "end": 53.26,
+   "scene": "compare"
+  },
+  {
+   "word": "stays",
+   "start": 53.34,
+   "end": 53.58,
+   "scene": "compare"
+  },
+  {
+   "word": "up",
+   "start": 53.66,
+   "end": 53.82,
+   "scene": "compare"
+  },
+  {
+   "word": "more",
+   "start": 53.9,
+   "end": 53.98,
+   "scene": "compare"
+  },
+  {
+   "word": "than",
+   "start": 54.1,
+   "end": 54.22,
+   "scene": "compare"
+  },
+  {
+   "word": "seven",
+   "start": 54.3,
+   "end": 54.54,
+   "scene": "compare"
+  },
+  {
+   "word": "hundred",
+   "start": 54.62,
+   "end": 54.86,
+   "scene": "compare"
+  },
+  {
+   "word": "times",
+   "start": 55.02,
+   "end": 55.18,
+   "scene": "compare"
+  },
+  {
+   "word": "longer.",
+   "start": 55.26,
+   "end": 56.18,
+   "scene": "compare"
+  },
+  {
+   "word": "But",
+   "start": 56.22,
+   "end": 56.3,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 56.38,
+   "end": 56.46,
+   "scene": "finale"
+  },
+  {
+   "word": "record",
+   "start": 56.54,
+   "end": 56.86,
+   "scene": "finale"
+  },
+  {
+   "word": "may",
+   "start": 56.98,
+   "end": 57.1,
+   "scene": "finale"
+  },
+  {
+   "word": "soon",
+   "start": 57.22,
+   "end": 57.34,
+   "scene": "finale"
+  },
+  {
+   "word": "fall.",
+   "start": 57.42,
+   "end": 58.26,
+   "scene": "finale"
+  },
+  {
+   "word": "Qantas",
+   "start": 58.3,
+   "end": 58.78,
+   "scene": "finale"
+  },
+  {
+   "word": "plans",
+   "start": 58.86,
+   "end": 59.18,
+   "scene": "finale"
+  },
+  {
+   "word": "nonstop",
+   "start": 59.26,
+   "end": 59.82,
+   "scene": "finale"
+  },
+  {
+   "word": "flights",
+   "start": 59.9,
+   "end": 60.14,
+   "scene": "finale"
+  },
+  {
+   "word": "from",
+   "start": 60.22,
+   "end": 60.46,
+   "scene": "finale"
+  },
+  {
+   "word": "Sydney",
+   "start": 60.5,
+   "end": 60.78,
+   "scene": "finale"
+  },
+  {
+   "word": "to",
+   "start": 60.86,
+   "end": 60.94,
+   "scene": "finale"
+  },
+  {
+   "word": "London,",
+   "start": 61.3,
+   "end": 61.7,
+   "scene": "finale"
+  },
+  {
+   "word": "about",
+   "start": 61.74,
+   "end": 62.06,
+   "scene": "finale"
+  },
+  {
+   "word": "twenty",
+   "start": 62.22,
+   "end": 62.38,
+   "scene": "finale"
+  },
+  {
+   "word": "two",
+   "start": 62.46,
+   "end": 62.54,
+   "scene": "finale"
+  },
+  {
+   "word": "hours",
+   "start": 62.62,
+   "end": 62.86,
+   "scene": "finale"
+  },
+  {
+   "word": "in",
+   "start": 62.94,
+   "end": 62.98,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 63.02,
+   "end": 63.1,
+   "scene": "finale"
+  },
+  {
+   "word": "air.",
+   "start": 63.18,
+   "end": 63.98,
+   "scene": "finale"
+  },
+  {
+   "word": "Would",
+   "start": 64.06,
+   "end": 64.14,
+   "scene": "finale"
+  },
+  {
+   "word": "you",
+   "start": 64.22,
+   "end": 64.3,
+   "scene": "finale"
+  },
+  {
+   "word": "take",
+   "start": 64.38,
+   "end": 64.46,
+   "scene": "finale"
+  },
+  {
+   "word": "that",
+   "start": 64.54,
+   "end": 64.7,
+   "scene": "finale"
+  },
+  {
+   "word": "seat?",
+   "start": 64.78,
+   "end": 65.26,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 0.62,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 2.38,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 2.38,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 4.98,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 6.54,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 7.5,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 10.5,
+   "gain_db": -4.0,
+   "scene": "longest",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 14.46,
+   "gain_db": -6.0,
+   "scene": "longest",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 15.98,
+   "gain_db": -6.0,
+   "scene": "longest",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 17.14,
+   "gain_db": -6.0,
+   "scene": "longest",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 20.34,
+   "gain_db": -4.0,
+   "scene": "onboard",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 20.44,
+   "gain_db": -6.0,
+   "scene": "onboard",
+   "source": "Counter.step"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 21.54,
+   "gain_db": -6.0,
+   "scene": "onboard",
+   "source": "Counter.step"
+  },
+  {
+   "name": "paper_slide",
+   "t": 23.74,
+   "gain_db": -6.0,
+   "scene": "onboard",
+   "source": "RpgStatCard"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 24.09,
+   "gain_db": -8.0,
+   "scene": "onboard",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 24.64,
+   "gain_db": -8.0,
+   "scene": "onboard",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 25.19,
+   "gain_db": -8.0,
+   "scene": "onboard",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 29.9,
+   "gain_db": -4.0,
+   "scene": "shortest",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 32.7,
+   "gain_db": -6.0,
+   "scene": "shortest",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 34.94,
+   "gain_db": -6.0,
+   "scene": "shortest",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "paper_slide",
+   "t": 38.38,
+   "gain_db": -6.0,
+   "scene": "shortest",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 40.26,
+   "gain_db": -4.0,
+   "scene": "seconds",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 40.58,
+   "gain_db": -6.0,
+   "scene": "seconds",
+   "source": "Counter.step"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 40.86,
+   "gain_db": -6.0,
+   "scene": "seconds",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 41.58,
+   "gain_db": -6.0,
+   "scene": "seconds",
+   "source": "Counter.step"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 43.5,
+   "gain_db": -6.0,
+   "scene": "seconds",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 46.42,
+   "gain_db": -6.0,
+   "scene": "seconds",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 48.78,
+   "gain_db": -4.0,
+   "scene": "compare",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 50.14,
+   "gain_db": -6.0,
+   "scene": "compare",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 51.46,
+   "gain_db": -6.0,
+   "scene": "compare",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 54.3,
+   "gain_db": -6.0,
+   "scene": "compare",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 56.1,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 60.5,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 61.3,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 62.22,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 64.06,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "QuestionMarks"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

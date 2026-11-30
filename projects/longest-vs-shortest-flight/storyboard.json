@@ -1,0 +1,1025 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "longest-vs-shortest-flight",
+  "title": "Longest Flight in the World vs Shortest Flight",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 15,
+  "voice": {
+   "provider": "auto",
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.4,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%",
+   "continuous": true
+  },
+  "music": {
+   "enabled": false,
+   "bpm": 112,
+   "bed_db": -25,
+   "duck_db": -9
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 76
+  },
+  "story_style": "modern-geography",
+  "colors": {
+   "priority": [
+    "singapore",
+    "united_states",
+    "united_kingdom",
+    "australia"
+   ],
+   "overrides": {
+    "united_kingdom": "secondary",
+    "australia": "secondary"
+   }
+  }
+ },
+ "geo": {
+  "context": [
+   "SGP",
+   "USA",
+   "CAN",
+   "MEX",
+   "GBR",
+   "IRL",
+   "AUS",
+   "NZL",
+   "MYS",
+   "IDN",
+   "CHN",
+   "JPN",
+   "RUS",
+   "IND",
+   "FRA",
+   "NOR",
+   "ISL",
+   "DNK"
+  ],
+  "features": [
+   {
+    "id": "singapore",
+    "source": "natural_earth",
+    "adm0_a3": "SGP",
+    "label": [
+     103.82,
+     1.35
+    ]
+   },
+   {
+    "id": "united_states",
+    "source": "natural_earth",
+    "adm0_a3": "USA",
+    "label": [
+     -99,
+     39
+    ]
+   },
+   {
+    "id": "united_kingdom",
+    "source": "natural_earth",
+    "adm0_a3": "GBR",
+    "label": [
+     -1.6,
+     52.6
+    ]
+   },
+   {
+    "id": "australia",
+    "source": "natural_earth",
+    "adm0_a3": "AUS",
+    "label": [
+     134,
+     -25
+    ]
+   },
+   {
+    "id": "westray",
+    "source": "osm",
+    "osm": "R3148465",
+    "nominatim": "Westray, Orkney Islands",
+    "parent": "united_kingdom",
+    "name": "Westray",
+    "label": [
+     -2.99,
+     59.3
+    ]
+   },
+   {
+    "id": "papa_westray",
+    "source": "osm",
+    "osm": "W4569530",
+    "nominatim": "Papa Westray, Orkney Islands",
+    "parent": "united_kingdom",
+    "name": "Papa Westray",
+    "label": [
+     -2.893,
+     59.36
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "tail_s": 0.3,
+   "transition_sfx": null,
+   "narration": "One plane stays in the air for almost nineteen hours without stopping. Another lands before you can finish a snack. These are the longest and shortest flights on Earth.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      15,
+      8
+     ],
+     "zoom": 1.75,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Another",
+     "center": [
+      12,
+      10
+     ],
+     "zoom": 1.9,
+     "pitch": 10,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 11,
+     "center": [
+      12,
+      10
+     ],
+     "zoom": 1.97,
+     "pitch": 12,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "singapore",
+     "style": "highlight",
+     "at_word": "plane",
+     "width": 5
+    },
+    {
+     "feature": "united_states",
+     "style": "tint",
+     "at_word": "nineteen"
+    },
+    {
+     "feature": "united_kingdom",
+     "style": "tint",
+     "at_word": "Another"
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.1,
+     "accent": "Longest vs Shortest",
+     "text": "Flight ✈️",
+     "y_pct": 13,
+     "size": 78,
+     "until_word": "These"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      103.99,
+      1.36
+     ],
+     "label": "Singapore",
+     "size": 0.75,
+     "label_size": 40,
+     "label_dy": 75,
+     "at_word": "plane",
+     "until_word": "These",
+     "label_dx": -90
+    },
+    {
+     "type": "TravelArc",
+     "from": [
+      103.99,
+      1.36
+     ],
+     "to": [
+      -73.78,
+      40.64
+     ],
+     "height": 0.3,
+     "draw_s": 1.2,
+     "color": "highlight",
+     "at_word": "nineteen",
+     "until_word": "These"
+    },
+    {
+     "type": "StatBadge",
+     "text": "18h 40m",
+     "label": "nonstop",
+     "at_pct": [
+      50,
+      62
+     ],
+     "size": 64,
+     "at_word": "nineteen",
+     "until_word": "Another"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -2.92,
+      59.35
+     ],
+     "label": "Orkney",
+     "size": 0.75,
+     "label_size": 40,
+     "label_dx": -120,
+     "label_dy": 55,
+     "at_word": "Another",
+     "until_word": "These"
+    },
+    {
+     "type": "StatBadge",
+     "text": "90 sec",
+     "label": "the whole flight",
+     "at_pct": [
+      50,
+      62
+     ],
+     "size": 64,
+     "at_word": "snack",
+     "until_word": "These"
+    },
+    {
+     "type": "HookBigStat",
+     "big": "VS",
+     "text": "longest • shortest",
+     "y_pct": 40,
+     "size": 220,
+     "at_word": "These"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "t": 0.0,
+     "gain_db": -2
+    }
+   ]
+  },
+  {
+   "id": "longest",
+   "mode": "satellite",
+   "narration": "The champion is Singapore Airlines flight twenty three, from Singapore all the way to New York. That is over fifteen thousand kilometers, nonstop.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      103.85,
+      1.33
+     ],
+     "zoom": 9.2,
+     "pitch": 20,
+     "bearing": 0
+    },
+    {
+     "at_word": "all",
+     "center": [
+      103.85,
+      1.33
+     ],
+     "zoom": 8.4,
+     "pitch": 20,
+     "bearing": 0,
+     "easing": "linear"
+    },
+    {
+     "at_word": "York",
+     "center": [
+      195,
+      8
+     ],
+     "zoom": 1.95,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 10,
+     "center": [
+      195,
+      9
+     ],
+     "zoom": 2.0,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "singapore",
+     "style": "highlight",
+     "t": 0.1,
+     "width": 5
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "Flight SQ23 🥇",
+     "size": 66,
+     "at_word": "champion",
+     "until_word": "York"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      103.99,
+      1.36
+     ],
+     "label": "Singapore",
+     "size": 0.85,
+     "label_size": 44,
+     "label_dy": -80,
+     "at_word": "Singapore",
+     "occurrence": 2,
+     "label_dx": 110
+    },
+    {
+     "type": "TravelArc",
+     "from": [
+      103.99,
+      1.36
+     ],
+     "to": [
+      286.22,
+      40.64
+     ],
+     "height": 0.28,
+     "draw_s": 1.6,
+     "color": "highlight",
+     "at_word": "York"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      286.22,
+      40.64
+     ],
+     "label": "New York",
+     "size": 0.85,
+     "label_size": 44,
+     "label_dx": -110,
+     "label_dy": -80,
+     "at_word": "York",
+     "offset": 1.2,
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "value": 15349,
+     "suffix": " km",
+     "label": "nonstop",
+     "at_pct": [
+      50,
+      66
+     ],
+     "size": 76,
+     "at_word": "fifteen"
+    }
+   ]
+  },
+  {
+   "id": "onboard",
+   "mode": "satellite",
+   "narration": "Eighteen hours and forty minutes in one seat. That is enough time for nine movies, two full meals, and a thirteen hour time difference when you land.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      195,
+      9
+     ],
+     "zoom": 2.0,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 10,
+     "center": [
+      195,
+      10
+     ],
+     "zoom": 2.08,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "singapore",
+     "style": "highlight",
+     "t": 0,
+     "width": 5
+    }
+   ],
+   "elements": [
+    {
+     "type": "TravelArc",
+     "from": [
+      103.99,
+      1.36
+     ],
+     "to": [
+      286.22,
+      40.64
+     ],
+     "height": 0.28,
+     "draw_s": 0.01,
+     "color": "highlight",
+     "t": 0.05,
+     "sfx": null
+    },
+    {
+     "type": "Counter",
+     "label": "hours in the air",
+     "y_pct": 14,
+     "t": 0.1,
+     "until_word": "enough",
+     "steps": [
+      {
+       "t": 0.1,
+       "value": 0
+      },
+      {
+       "at_word": "Eighteen",
+       "value": 18
+      },
+      {
+       "at_word": "forty",
+       "value": 18.7
+      }
+     ]
+    },
+    {
+     "type": "RpgStatCard",
+     "title": "FLIGHT SQ23",
+     "subtitle": "Singapore → New York",
+     "country": "singapore",
+     "at_pct": [
+      50,
+      24
+     ],
+     "width": 860,
+     "at_word": "enough",
+     "stats": [
+      {
+       "icon": "star",
+       "label": "Movies",
+       "value": 9,
+       "suffix": ""
+      },
+      {
+       "icon": "heart",
+       "label": "Meals",
+       "value": 2,
+       "suffix": ""
+      },
+      {
+       "icon": "coin",
+       "label": "Time shift",
+       "value": 13,
+       "suffix": " h"
+      }
+     ],
+     "stat_step_s": 0.55
+    }
+   ],
+   "transition": "cut",
+   "transition_sfx": null
+  },
+  {
+   "id": "shortest",
+   "mode": "satellite",
+   "narration": "Now the opposite extreme. In Scotland's Orkney Islands, Loganair flies from Westray to Papa Westray. The distance? Just two point seven kilometers.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -3.2,
+      56.2
+     ],
+     "zoom": 4.9,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "Orkney",
+     "center": [
+      -2.95,
+      59.1
+     ],
+     "zoom": 8.2,
+     "pitch": 18,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "Westray",
+     "center": [
+      -2.93,
+      59.34
+     ],
+     "zoom": 11.3,
+     "pitch": 24,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "distance",
+     "center": [
+      -2.924,
+      59.351
+     ],
+     "zoom": 12.6,
+     "pitch": 28,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "united_kingdom",
+     "style": "tint",
+     "t": 0.1,
+     "until_word": "Westray"
+    },
+    {
+     "feature": "westray",
+     "style": "highlight",
+     "at_word": "Westray",
+     "width": 4
+    },
+    {
+     "feature": "papa_westray",
+     "style": "highlight",
+     "at_word": "Papa",
+     "width": 4
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at": [
+      -3.9,
+      57.0
+     ],
+     "text": "Scotland",
+     "size": 54,
+     "at_word": "Scotland",
+     "until_word": "Loganair",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -2.95,
+      59.0
+     ],
+     "label": "Orkney",
+     "size": 0.8,
+     "label_size": 42,
+     "at_word": "Orkney",
+     "until_word": "Westray"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -2.9491,
+      59.3508
+     ],
+     "label": "Westray",
+     "size": 0.8,
+     "label_size": 40,
+     "label_dx": -130,
+     "label_dy": 60,
+     "at_word": "Westray"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -2.8987,
+      59.3512
+     ],
+     "label": "Papa Westray",
+     "size": 0.8,
+     "label_size": 40,
+     "label_dx": 110,
+     "label_dy": -70,
+     "at_word": "Papa",
+     "sfx": null
+    },
+    {
+     "type": "DistanceRuler",
+     "from": [
+      -2.9491,
+      59.3508
+     ],
+     "to": [
+      -2.8987,
+      59.3512
+     ],
+     "label": "2.7 km (1.7 mi)",
+     "label_offset": 120,
+     "at_word": "two"
+    }
+   ]
+  },
+  {
+   "id": "seconds",
+   "mode": "satellite",
+   "narration": "The trip is scheduled for ninety seconds, and with a good tailwind it takes under a minute. The safety briefing can last longer than the flight!",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -2.924,
+      59.351
+     ],
+     "zoom": 12.6,
+     "pitch": 28,
+     "bearing": 0
+    },
+    {
+     "at_word": "tailwind",
+     "center": [
+      -2.924,
+      59.352
+     ],
+     "zoom": 13.1,
+     "pitch": 30,
+     "bearing": -6,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 9,
+     "center": [
+      -2.924,
+      59.352
+     ],
+     "zoom": 13.3,
+     "pitch": 30,
+     "bearing": -3,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "westray",
+     "style": "highlight",
+     "t": 0,
+     "width": 4
+    },
+    {
+     "feature": "papa_westray",
+     "style": "highlight",
+     "t": 0,
+     "width": 4
+    }
+   ],
+   "elements": [
+    {
+     "type": "TravelArc",
+     "from": [
+      -2.9491,
+      59.3508
+     ],
+     "to": [
+      -2.8987,
+      59.3512
+     ],
+     "height": 0.35,
+     "draw_s": 1.5,
+     "color": "highlight",
+     "at_word": "scheduled"
+    },
+    {
+     "type": "Counter",
+     "label": "seconds",
+     "y_pct": 14,
+     "at_word": "trip",
+     "until_word": "tailwind",
+     "steps": [
+      {
+       "at_word": "trip",
+       "value": 0
+      },
+      {
+       "at_word": "ninety",
+       "value": 90
+      }
+     ]
+    },
+    {
+     "type": "StatBadge",
+     "text": "< 1 min",
+     "label": "with a tailwind",
+     "at_pct": [
+      50,
+      16
+     ],
+     "size": 76,
+     "at_word": "tailwind",
+     "until_word": "safety"
+    },
+    {
+     "type": "QuestionMarks",
+     "at": [
+      -2.924,
+      59.352
+     ],
+     "at_word": "briefing",
+     "count": 3,
+     "radius": 140,
+     "size": 100,
+     "sfx": "pop_marimba"
+    },
+    {
+     "type": "Label",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "Briefing > Flight 😂",
+     "size": 62,
+     "at_word": "briefing"
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "mode": "dark_cutaway",
+   "narration": "Side by side, the longest flight goes over five thousand times farther, and stays up more than seven hundred times longer.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      15,
+      8
+     ],
+     "zoom": 1.8,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 8,
+     "center": [
+      15,
+      9
+     ],
+     "zoom": 1.86,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "singapore",
+     "style": "hatch",
+     "t": 0.1,
+     "lift": 10
+    },
+    {
+     "feature": "united_states",
+     "style": "hatch",
+     "t": 0.2,
+     "lift": 10
+    },
+    {
+     "feature": "united_kingdom",
+     "style": "hatch",
+     "t": 0.3,
+     "lift": 10
+    }
+   ],
+   "elements": [
+    {
+     "type": "TravelArc",
+     "from": [
+      103.99,
+      1.36
+     ],
+     "to": [
+      -73.78,
+      40.64
+     ],
+     "height": 0.25,
+     "draw_s": 0.9,
+     "color": "highlight",
+     "t": 0.15,
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "text": "15,349 km",
+     "label": "longest",
+     "at_pct": [
+      30,
+      14
+     ],
+     "size": 54,
+     "at_word": "longest"
+    },
+    {
+     "type": "StatBadge",
+     "text": "2.7 km",
+     "label": "shortest",
+     "at_pct": [
+      72,
+      14
+     ],
+     "size": 54,
+     "at_word": "longest",
+     "offset": 0.3,
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "value": 5000,
+     "prefix": "×",
+     "suffix": "+",
+     "label": "farther",
+     "at_pct": [
+      50,
+      58
+     ],
+     "size": 84,
+     "at_word": "five",
+     "until_word": "stays"
+    },
+    {
+     "type": "StatBadge",
+     "value": 700,
+     "prefix": "×",
+     "suffix": "+",
+     "label": "longer in the air",
+     "at_pct": [
+      50,
+      58
+     ],
+     "size": 84,
+     "at_word": "seven"
+    }
+   ]
+  },
+  {
+   "id": "finale",
+   "mode": "satellite",
+   "tail_s": 0.6,
+   "narration": "But the record may soon fall. Qantas plans nonstop flights from Sydney to London, about twenty two hours in the air. Would you take that seat?",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      75,
+      8
+     ],
+     "zoom": 1.8,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "London",
+     "center": [
+      75,
+      10
+     ],
+     "zoom": 1.9,
+     "pitch": 10,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 10,
+     "center": [
+      75,
+      10
+     ],
+     "zoom": 1.97,
+     "pitch": 12,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "australia",
+     "style": "tint",
+     "at_word": "Sydney"
+    },
+    {
+     "feature": "united_kingdom",
+     "style": "tint",
+     "at_word": "London"
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "Project Sunrise 🌅",
+     "size": 66,
+     "at_word": "Qantas",
+     "until_word": "twenty"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      151.18,
+      -33.94
+     ],
+     "label": "Sydney",
+     "size": 0.8,
+     "label_size": 42,
+     "label_dy": 80,
+     "at_word": "Sydney"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      -0.45,
+      51.47
+     ],
+     "label": "London",
+     "size": 0.8,
+     "label_size": 42,
+     "label_dy": -90,
+     "at_word": "London",
+     "sfx": null
+    },
+    {
+     "type": "TravelArc",
+     "from": [
+      151.18,
+      -33.94
+     ],
+     "to": [
+      -0.45,
+      51.47
+     ],
+     "height": 0.3,
+     "draw_s": 1.4,
+     "color": "highlight",
+     "label": "~17,000 km",
+     "at_word": "London"
+    },
+    {
+     "type": "HookBigStat",
+     "value": 22,
+     "suffix": "h",
+     "text": "nonstop?!",
+     "at_word": "twenty",
+     "y_pct": 13,
+     "size": 190,
+     "count_s": 0.8
+    },
+    {
+     "type": "QuestionMarks",
+     "at": [
+      75,
+      20
+     ],
+     "at_word": "Would",
+     "count": 3,
+     "radius": 150,
+     "size": 105,
+     "sfx": "pop_marimba"
+    }
+   ]
+  }
+ ]
+}
