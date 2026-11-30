@@ -1,0 +1,116 @@
+{
+ "video": "/home/user/Maexplainer/projects/why-chile-is-so-long/out/why-chile-is-so-long.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "72.43s (timeline 0.00->72.43s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.1 LUFS (target -15), true peak -1.2 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.2 dBFS"
+  },
+  {
+   "check": "color hook/chile (tint over imagery)",
+   "ok": true,
+   "detail": "#CC6B4C hue Δ10° vs locked #D52B1E (probe 3)"
+  },
+  {
+   "check": "color hook/argentina (tint over imagery)",
+   "ok": true,
+   "detail": "#75888F hue Δ12° vs locked #74ACDF (probe 3)"
+  },
+  {
+   "check": "color walls/chile (tint over imagery)",
+   "ok": true,
+   "detail": "#C85D46 hue Δ6° vs locked #D52B1E (probe 0)"
+  },
+  {
+   "check": "color spain_1541/colonial_chile (fill over parchment)",
+   "ok": true,
+   "detail": "#E8BC1B hue Δ0° vs locked #F1BF00 (probe 3)"
+  },
+  {
+   "check": "color spain_1541/wallmapu (fill over parchment)",
+   "ok": true,
+   "detail": "#4D76AD hue Δ0° vs locked #1F5FB4 (probe 3)"
+  },
+  {
+   "check": "color war_pacific/chile (game)",
+   "ok": true,
+   "detail": "got #C2281D vs locked #D52B1E (ΔRGB 19, probe 3)"
+  },
+  {
+   "check": "color war_pacific/bolivia (game)",
+   "ok": true,
+   "detail": "got #047735 vs locked #007934 (ΔRGB 5, probe 0)"
+  },
+  {
+   "check": "color war_pacific/peru (game)",
+   "ok": true,
+   "detail": "got #C7C7C4 vs locked #D7D7D7 (ΔRGB 30, probe 1)"
+  },
+  {
+   "check": "color war_pacific/bolivian_litoral",
+   "ok": true,
+   "detail": "skipped: intentionally covered by TerritoryConquestWipe"
+  },
+  {
+   "check": "color war_pacific/peru_tarapaca",
+   "ok": true,
+   "detail": "skipped: intentionally covered by TerritoryConquestWipe"
+  },
+  {
+   "check": "scene bolivia",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "color patagonia_1881/patagonia_claim",
+   "ok": true,
+   "detail": "skipped: intentionally covered by TerritoryConquestWipe"
+  },
+  {
+   "check": "color finale/chile (tint over imagery)",
+   "ok": true,
+   "detail": "#D28F54 hue Δ24° vs locked #D52B1E (probe 3)"
+  },
+  {
+   "check": "color finale/argentina (tint over imagery)",
+   "ok": true,
+   "detail": "#6D8282 hue Δ29° vs locked #74ACDF (probe 0)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [76, 84, 141, 80, 59, 127, 67]"
+  }
+ ]
+}
