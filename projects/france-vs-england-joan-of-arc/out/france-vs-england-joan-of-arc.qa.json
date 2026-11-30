@@ -1,0 +1,126 @@
+{
+ "video": "/home/user/Maexplainer/projects/france-vs-england-joan-of-arc/out/france-vs-england-joan-of-arc.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "69.27s (timeline 0.00->69.27s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.1 LUFS (target -15), true peak -1.4 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.4 dBFS"
+  },
+  {
+   "check": "color hook/england_realm (tint over imagery)",
+   "ok": true,
+   "detail": "#95342C hue Δ11° vs locked #CE1124 (probe 4)"
+  },
+  {
+   "check": "color hook/france_1337 (tint over imagery)",
+   "ok": true,
+   "detail": "#3F516B hue Δ7° vs locked #1C3F94 (probe 0)"
+  },
+  {
+   "check": "scene claim_1337",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "scene battlefield",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "color strategy_1428/france_1337 (game)",
+   "ok": true,
+   "detail": "got #204090 vs locked #1C3F94 (ΔRGB 6, probe 0)"
+  },
+  {
+   "check": "color strategy_1428/english_france_1429 (game)",
+   "ok": true,
+   "detail": "got #C31227 vs locked #CE1124 (ΔRGB 11, probe 0)"
+  },
+  {
+   "check": "color strategy_1428/gascony (game)",
+   "ok": true,
+   "detail": "got #C31227 vs locked #CE1124 (ΔRGB 11, probe 0)"
+  },
+  {
+   "check": "color strategy_1428/burgundian_lands (game)",
+   "ok": true,
+   "detail": "got #D5AA35 vs locked #E0B030 (ΔRGB 13, probe 0)"
+  },
+  {
+   "check": "scene joan",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "color loire/france_1337 (fill over parchment)",
+   "ok": true,
+   "detail": "#314471 hue Δ0° vs locked #1C3F94 (probe 0)"
+  },
+  {
+   "check": "color loire/english_france_1429 (fill over parchment)",
+   "ok": true,
+   "detail": "#901626 hue Δ2° vs locked #CE1124 (probe 2)"
+  },
+  {
+   "check": "color trial/france_1337 (fill over parchment)",
+   "ok": true,
+   "detail": "#39518C hue Δ0° vs locked #1C3F94 (probe 1)"
+  },
+  {
+   "check": "color trial/english_france_1429 (fill over parchment)",
+   "ok": true,
+   "detail": "#B01A37 hue Δ6° vs locked #CE1124 (probe 0)"
+  },
+  {
+   "check": "color finale/france_1337 (fill over parchment)",
+   "ok": true,
+   "detail": "#3B5493 hue Δ0° vs locked #1C3F94 (probe 0)"
+  },
+  {
+   "check": "color finale/england_realm (fill over parchment)",
+   "ok": true,
+   "detail": "#C92E39 hue Δ2° vs locked #CE1124 (probe 3)"
+  },
+  {
+   "check": "color finale/pale_of_calais (parchment)",
+   "ok": true,
+   "detail": "skipped: only 21px on screen"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [86, 58, 102, 59, 126, 81, 117, 132]"
+  }
+ ]
+}

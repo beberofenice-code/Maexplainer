@@ -125,6 +125,6 @@ Every element accepts `color` (palette key), `sfx` (name or `null`), `sfx_gain_d
 | `StrategyHud` | `player`, `date: [y,m,d]`, `days_per_s`, `resources: {gold, men, prestige}`, `minimap: {center, zoom}` |
 | `NationHealthBar` | `bars: [{country, label, value, to, at_word/t, duration_s}]`, `y_pct`, `width` |
 | `NotificationToast` | `country`, `title`, `text`, `tone` (bad), `y_pct`, `width` |
-| `StrategyChat` | `messages: [{from, country, text, at_word}]`, `zoom_at_word` / `zoom_t`, `zoom_offset` |
+| `StrategyChat` | `messages: [{from, country, text, at_word}]`, `zoom_at_word` / `zoom_t`, `zoom_offset`, `zoom_y_pct` (top of the zoomed box, default 36) |
 | `AlertBanner` | `tag`, `text`, `color`, `y_pct` |
 | `TravelArc` | + `variant`: `travel` / `trade` (marching dashes) / `military` (arrowhead) |

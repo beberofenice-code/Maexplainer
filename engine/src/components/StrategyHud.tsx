@@ -182,7 +182,7 @@ export const NotificationToast: React.FC<ElementProps> = ({ spec, ctx, startF, e
 
 /**
  * Multiplayer chat gag. messages: [{ from: "ENGLAND", country: "england", text: "gg ez", at_word }],
- * `zoom_at_word` punches the box to screen center at ~1.7x.
+ * `zoom_at_word` punches the box to screen center at ~1.6x (`zoom_y_pct` sets its top, default 36).
  */
 export const StrategyChat: React.FC<ElementProps> = ({ spec, ctx, startF, endF }) => {
   const p = presence(ctx.frame, startF, endF, 6, 8);
@@ -194,7 +194,7 @@ export const StrategyChat: React.FC<ElementProps> = ({ spec, ctx, startF, endF }
   const zoom = 1 - Math.pow(1 - zk, 3);
   const W0 = 620;
   const x = lerp(30, (ctx.vp.W - W0 * 1.6) / 2, zoom);
-  const y = lerp(ctx.vp.H * 0.6, ctx.vp.H * 0.36, zoom);
+  const y = lerp(ctx.vp.H * 0.6, ctx.vp.H * (((spec.zoom_y_pct as number) ?? 36) / 100), zoom);
   const sc = lerp(1, 1.6, zoom);
   return (
     <div style={{ position: "absolute", left: x, top: y, width: W0, transform: `scale(${sc})`, transformOrigin: "0 0", opacity: p }}>
