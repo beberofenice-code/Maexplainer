@@ -374,3 +374,118 @@ export const FlagChip: React.FC<{ nation: string; colors: string[]; w?: number }
     <rect width="60" height="40" fill="none" stroke="#111" strokeWidth="3" />
   </svg>
 );
+
+/**
+ * Cartoon coin toss with a best-of scoreboard (e.g. the 1845 Portland/Boston penny).
+ *   { "type": "CoinToss", "at_pct": [50, 52], "size": 120, "air_s": 0.9, "height": 520,
+ *     "sides": { "heads": { "label": "PORTLAND", "letter": "P", "color": "#..." }, "tails": { "label": "BOSTON", "letter": "B" } },
+ *     "title": "BEST 2 OUT OF 3", "score_y_pct": 14,
+ *     "flips": [{ "at_word": "first", "result": "heads" }, ...] }
+ * Timing mirrored by sound_engine.py: coin_flip at each flip start, coin_land at start + air_s.
+ */
+export const COIN_AIR_S = 0.9;
+export const CoinToss: React.FC<ElementProps> = ({ spec, ctx, startF, endF }) => {
+  const p = presence(ctx.frame, startF, endF, 8, 8);
+  if (p <= 0) return null;
+  const f = fonts(ctx);
+  const fps = ctx.fps;
+  const airF = Math.round(((spec.air_s as number) ?? COIN_AIR_S) * fps);
+  const R = (spec.size as number) ?? 120;
+  const H = (spec.height as number) ?? 520;
+  const rest = point(spec, ctx) ?? [ctx.vp.W / 2, ctx.vp.H * 0.52];
+  const sides = (spec.sides as any) ?? { heads: { label: "HEADS", letter: "H" }, tails: { label: "TAILS", letter: "T" } };
+  const accent = ctx.assets.style.accent ?? "#FFE600";
+  const sideColor = (k: string) => (sides[k]?.color as string) ?? (k === "heads" ? accent : "#FFFFFF");
+  const flips = ((spec.flips as any[]) ?? []).map((fl) => ({ f: Math.round(ctx.clock.at(fl) * fps), result: (fl.result as string) ?? "heads" }));
+  // current flip state
+  const started = flips.filter((fl) => fl.f <= ctx.frame);
+  const cur = started[started.length - 1];
+  const landed = flips.filter((fl) => fl.f + airF <= ctx.frame);
+  const score: Record<string, number> = { heads: 0, tails: 0 };
+  for (const fl of landed) score[fl.result] = (score[fl.result] ?? 0) + 1;
+  let y = rest[1];
+  let squash = 1; // vertical scale of the face (edge-on spin)
+  let face = cur ? cur.result : "heads";
+  let tilt = 0;
+  let sinceLand = -1;
+  if (cur) {
+    const u = (ctx.frame - cur.f) / airF;
+    if (u < 1) {
+      y = rest[1] - H * 4 * u * (1 - u);
+      const spins = 5.5;
+      const ph = u * spins * Math.PI * 2 + (cur.result === "heads" ? 0 : Math.PI);
+      squash = Math.cos(ph);
+      face = squash >= 0 ? "heads" : "tails";
+      squash = Math.max(0.06, Math.abs(squash));
+      tilt = Math.sin(u * Math.PI * 3) * 10;
+    } else {
+      sinceLand = ctx.frame - (cur.f + airF);
+      const b = Math.max(0, 1 - sinceLand / 10);
+      y = rest[1] - Math.abs(Math.sin(sinceLand * 0.6)) * 26 * b;
+      squash = 1 - 0.12 * Math.sin(Math.min(sinceLand, 6) / 6 * Math.PI);
+    }
+  }
+  const fc = sideColor(face);
+  const letter = (sides[face]?.letter as string) ?? face[0].toUpperCase();
+  const shadowS = 1 - Math.min(0.7, (rest[1] - y) / H);
+  const scoreY = ((spec.score_y_pct as number) ?? 14) / 100 * ctx.vp.H;
+  const pill = (k: string) => {
+    const n = score[k] ?? 0;
+    const bump = landed.length && landed[landed.length - 1].result === k ? pop(ctx.frame, landed[landed.length - 1].f + airF, 10) : 1;
+    return (
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", minWidth: 330 }}>
+        <div style={{ fontFamily: f.title, fontWeight: 900, fontSize: 58, color: sideColor(k), textShadow: TEXT_SHADOW, letterSpacing: 1 }}>{sides[k]?.label ?? k}</div>
+        <div style={{ fontFamily: f.title, fontWeight: 900, fontSize: 132, lineHeight: 1, color: "#FFFFFF", textShadow: TEXT_SHADOW, transform: `scale(${bump})` }}>{n}</div>
+      </div>
+    );
+  };
+  const winLabel = sinceLand >= 0 && cur ? sides[cur.result]?.label ?? cur.result : null;
+  const winS = sinceLand >= 0 ? pop(ctx.frame, (cur?.f ?? 0) + airF + 2, 12) : 0;
+  return (
+    <AbsoluteFill style={{ opacity: p, pointerEvents: "none" }}>
+      {spec.scoreboard === false ? null : <div style={{ position: "absolute", left: 0, right: 0, top: scoreY, display: "flex", flexDirection: "column", alignItems: "center", transform: "translateY(-30%)" }}>
+        {spec.title ? (
+          <div style={{ fontFamily: f.title, fontWeight: 900, fontSize: 50, color: "#111", background: accent, padding: "8px 28px", borderRadius: 14, border: "5px solid #111", marginBottom: 14, boxShadow: "0 8px 0 rgba(0,0,0,0.55)" }}>
+            {spec.title as string}
+          </div>
+        ) : null}
+        <div style={{ display: "flex", alignItems: "center", gap: 10, background: "rgba(10,12,16,0.72)", border: "5px solid #111", borderRadius: 30, padding: "14px 18px", boxShadow: "0 10px 0 rgba(0,0,0,0.5)" }}>
+          {pill("heads")}
+          <div style={{ fontFamily: f.title, fontWeight: 900, fontSize: 90, color: "#FFFFFF", opacity: 0.7 }}>–</div>
+          {pill("tails")}
+        </div>
+      </div>}
+      <svg width={ctx.vp.W} height={ctx.vp.H} style={{ position: "absolute", left: 0, top: 0 }}>
+        <defs>
+          <radialGradient id="coin-copper" cx="38%" cy="32%" r="75%">
+            <stop offset="0%" stopColor="#F2B27A" />
+            <stop offset="55%" stopColor="#C27A3E" />
+            <stop offset="100%" stopColor="#7A4A1F" />
+          </radialGradient>
+        </defs>
+        <ellipse cx={rest[0]} cy={rest[1] + R + 26} rx={R * 0.95 * shadowS} ry={R * 0.18 * shadowS} fill="rgba(0,0,0,0.45)" />
+        <g transform={`translate(${rest[0]},${y}) rotate(${tilt}) scale(1,${squash})`}>
+          <circle r={R + 10} fill="#5A3414" />
+          <circle r={R} fill="url(#coin-copper)" stroke="#111" strokeWidth={7} />
+          <circle r={R * 0.8} fill="none" stroke="#8C5424" strokeWidth={6} strokeDasharray="3 9" />
+          <text y={R * 0.33} textAnchor="middle" fontFamily={f.title} fontWeight={900} fontSize={R * 1.05} fill={squash > 0.35 ? fc : "#8C5424"} stroke="#111" strokeWidth={6} paintOrder="stroke">
+            {letter}
+          </text>
+          <path d={`M${-R * 0.62},${-R * 0.5} A${R * 0.8},${R * 0.8} 0 0 1 ${R * 0.2},${-R * 0.78}`} stroke="rgba(255,255,255,0.55)" strokeWidth={8} fill="none" strokeLinecap="round" />
+        </g>
+        {sinceLand >= 0 && sinceLand < 14
+          ? Array.from({ length: 10 }, (_, i) => {
+              const a = (i / 10) * Math.PI * 2;
+              const r0 = R * 1.15 + sinceLand * 9;
+              return <line key={i} x1={rest[0] + Math.cos(a) * r0} y1={rest[1] + Math.sin(a) * r0} x2={rest[0] + Math.cos(a) * (r0 + 34)} y2={rest[1] + Math.sin(a) * (r0 + 34)} stroke={accent} strokeWidth={8} strokeLinecap="round" opacity={1 - sinceLand / 14} />;
+            })
+          : null}
+      </svg>
+      {winLabel ? (
+        <div style={{ position: "absolute", left: 0, right: 0, top: rest[1] + R + 60, textAlign: "center", transform: `scale(${winS})` }}>
+          <span style={{ fontFamily: f.title, fontWeight: 900, fontSize: 76, color: sideColor(cur!.result), textShadow: TEXT_SHADOW, WebkitTextStroke: "3px #111", paintOrder: "stroke fill" }}>{winLabel}!</span>
+        </div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};

@@ -54,6 +54,7 @@ SR = 48000
 SFX_NAMES = [
     "whoosh_deep", "whip_pan", "pop_marimba", "paper_slide", "sword_clash", "bow_release", "ui_alert_ping",
     "chat_pop", "morale_chime", "fire_crackle", "tug_stretch", "border_flip", "chime_reveal",
+    "coin_flip", "coin_land",
 ]
 RNG = np.random.default_rng(1729)  # deterministic synthesis
 
@@ -457,7 +458,34 @@ def sfx_fire_crackle():
     return fade(norm_peak(st, -1), 0.005, 0.3)
 
 
+def sfx_coin_flip():
+    """Thumb flick: bright metallic ting + whirring shimmer as the coin spins up."""
+    n = int(0.9 * SR)
+    t = np.arange(n) / SR
+    ting = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t / d) for f, a, d in [(3520, 1.0, 0.18), (5280, 0.5, 0.11), (7920, 0.25, 0.06)])
+    ting *= np.clip(t / 0.001, 0, 1)
+    whirr = svf_bandpass(RNG.standard_normal(n), 6000 + 1500 * np.sin(2 * np.pi * 22 * t), q=5) * (0.5 + 0.5 * np.sin(2 * np.pi * 22 * t)) * np.clip((t - 0.05) / 0.1, 0, 1) * np.exp(-t / 0.35)
+    st = pan(norm_peak(ting, -2), 0.1) + pan(norm_peak(whirr, -14), np.sin(t * 20) * 0.4)
+    return fade(norm_peak(st, -1), 0.0005, 0.1)
+
+
+def sfx_coin_land():
+    """Coin slaps down and clatters (three quick decaying clinks)."""
+    n = int(0.7 * SR)
+    out = np.zeros(n)
+    for k, (d, a) in enumerate([(0.0, 1.0), (0.09, 0.55), (0.15, 0.3), (0.19, 0.18)]):
+        i = int(d * SR)
+        tt = np.arange(n - i) / SR
+        out[i:] += a * sum(b * np.sin(2 * np.pi * f * (1 + 0.03 * k) * tt) * np.exp(-tt / dd) for f, b, dd in [(2950, 1.0, 0.08), (4620, 0.6, 0.05), (6900, 0.3, 0.03)])
+    thud = np.sin(2 * np.pi * np.cumsum(180 - 80 * np.arange(n) / n) / SR) * env_exp(n, 0.05, 0.001)
+    x = norm_peak(out, -2) + norm_peak(thud, -8)
+    st = np.stack([x, np.concatenate([np.zeros(28), x[:-28]])], axis=1)
+    return fade(norm_peak(st, -1), 0.0005, 0.1)
+
+
 SFX_BUILDERS = {
+    "coin_flip": sfx_coin_flip,
+    "coin_land": sfx_coin_land,
     "whoosh_deep": sfx_whoosh_deep,
     "whip_pan": sfx_whip_pan,
     "sword_clash": sfx_sword_clash,
@@ -765,6 +793,7 @@ def build_timeline(sb, vo_clips):
 
 FIRE_DEFAULT_S = 1.3  # engine storyfx.FIRE_DEFAULT_S
 APPROACH_S = 0.4  # engine FlagFighter.APPROACH_S
+COIN_AIR_S = 0.9  # engine storyfx.COIN_AIR_S
 
 
 def resolve_cues(sb, ts):
@@ -823,6 +852,11 @@ def resolve_cues(sb, ts):
                 add(name, start, g, "RpgStatCard")
                 for k in range(min(3, len(el.get("stats", [])))):
                     add("pop_marimba", start + 0.35 + k * el.get("stat_step_s", 0.45), -8.0, "RpgStatCard.stat")
+            elif ty == "CoinToss":
+                air = el.get("air_s", COIN_AIR_S)
+                for fl in el.get("flips", []):
+                    add(name, clock.at(fl), g, "CoinToss.flip")
+                    add("coin_land", clock.at(fl) + air, -4.0, "CoinToss.land")
             elif ty == "StrategyChat":
                 for m in el.get("messages", []):
                     add(name, clock.at(m), g, "StrategyChat.msg")

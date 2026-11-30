@@ -1,0 +1,1178 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "two-portlands",
+    "title": "Why Are There 2 Portlands in the USA 🇺🇸 Oregon vs Maine 🤯",
+    "story_style": "history-comedy",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 14,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.4,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": true,
+      "bed": "epic_playful_history",
+      "bpm": 104,
+      "bed_db": -24,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 80
+    },
+    "colors": {
+      "priority": [
+        "united_states",
+        "united_kingdom",
+        "canada"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "USA",
+      "CAN",
+      "MEX",
+      "GBR",
+      "IRL",
+      "FRA",
+      "ESP",
+      "PRT",
+      "ISL",
+      "GRL",
+      "CUB",
+      "BHS",
+      "GTM",
+      "BLZ",
+      "HND",
+      "BEL",
+      "NLD"
+    ],
+    "features": [
+      {
+        "id": "united_states",
+        "source": "natural_earth",
+        "adm0_a3": "USA",
+        "label": [
+          -98.5,
+          39.5
+        ]
+      },
+      {
+        "id": "united_kingdom",
+        "source": "natural_earth",
+        "adm0_a3": "GBR",
+        "label": [
+          -1.5,
+          52.5
+        ]
+      },
+      {
+        "id": "oregon",
+        "source": "osm",
+        "osm": "R165476",
+        "nominatim": "Oregon, United States",
+        "country": "united_states",
+        "clip_to": [
+          "USA"
+        ],
+        "name": "Oregon",
+        "label": [
+          -120.5,
+          44.0
+        ],
+        "fallback_coordinates": [
+          [
+            [
+              -124.6,
+              46.25
+            ],
+            [
+              -123.2,
+              46.18
+            ],
+            [
+              -122.9,
+              46.1
+            ],
+            [
+              -122.76,
+              45.65
+            ],
+            [
+              -122.25,
+              45.55
+            ],
+            [
+              -121.2,
+              45.6
+            ],
+            [
+              -120.5,
+              45.7
+            ],
+            [
+              -119.6,
+              45.92
+            ],
+            [
+              -119.0,
+              46.0
+            ],
+            [
+              -116.92,
+              46.0
+            ],
+            [
+              -116.47,
+              45.6
+            ],
+            [
+              -116.7,
+              45.2
+            ],
+            [
+              -116.9,
+              44.8
+            ],
+            [
+              -117.2,
+              44.3
+            ],
+            [
+              -117.03,
+              44.0
+            ],
+            [
+              -117.03,
+              42.0
+            ],
+            [
+              -124.6,
+              42.0
+            ],
+            [
+              -124.6,
+              46.25
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "maine",
+        "source": "osm",
+        "osm": "R63512",
+        "nominatim": "Maine, United States",
+        "country": "united_states",
+        "clip_to": [
+          "USA"
+        ],
+        "name": "Maine",
+        "label": [
+          -69.2,
+          45.3
+        ],
+        "fallback_coordinates": [
+          [
+            [
+              -70.7,
+              43.06
+            ],
+            [
+              -71.08,
+              45.31
+            ],
+            [
+              -71.08,
+              48.0
+            ],
+            [
+              -66.0,
+              48.0
+            ],
+            [
+              -66.0,
+              43.0
+            ],
+            [
+              -70.7,
+              43.06
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "transition_sfx": null,
+      "tail_s": 0.3,
+      "narration": "America has two Portlands, on opposite coasts, more than two thousand five hundred miles apart. And one of them only exists because of a coin toss.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -97,
+            40.5
+          ],
+          "zoom": 2.85,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "opposite",
+          "center": [
+            -96.5,
+            41.5
+          ],
+          "zoom": 3.08,
+          "pitch": 10,
+          "bearing": 0,
+          "easing": "easeOutQuart"
+        },
+        {
+          "at_word": "coin",
+          "center": [
+            -96.5,
+            41.8
+          ],
+          "zoom": 3.16,
+          "pitch": 14,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_states",
+          "style": "tint",
+          "t": 0.2
+        },
+        {
+          "feature": "oregon",
+          "style": "highlight",
+          "at_word": "two",
+          "occurrence": 1,
+          "width": 4
+        },
+        {
+          "feature": "maine",
+          "style": "highlight",
+          "at_word": "Portlands",
+          "width": 4
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "Why 2 Portlands?",
+          "text": "Oregon vs Maine",
+          "y_pct": 13,
+          "size": 82,
+          "until_word": "thousand"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -122.6784,
+            45.5152
+          ],
+          "label": "Portland, OR",
+          "size": 0.8,
+          "label_size": 40,
+          "label_dx": 90,
+          "label_dy": 95,
+          "at_word": "two",
+          "occurrence": 1
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -70.2568,
+            43.6591
+          ],
+          "label": "Portland, ME",
+          "size": 0.8,
+          "label_size": 40,
+          "label_dx": -90,
+          "label_dy": 95,
+          "at_word": "Portlands",
+          "offset": 0.25
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            -122.6784,
+            45.5152
+          ],
+          "to": [
+            -70.2568,
+            43.6591
+          ],
+          "label": "auto",
+          "height": 0.3,
+          "draw_s": 1.2,
+          "color": "highlight",
+          "at_word": "opposite",
+          "until_word": "coin"
+        },
+        {
+          "type": "HookBigStat",
+          "big": "COIN TOSS?!",
+          "text": "seriously",
+          "y_pct": 28,
+          "size": 130,
+          "at_word": "coin"
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            -96.5,
+            44.0
+          ],
+          "count": 3,
+          "radius": 140,
+          "size": 90,
+          "at_word": "toss"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.0,
+          "gain_db": -2
+        }
+      ]
+    },
+    {
+      "id": "maine_1786",
+      "mode": "satellite",
+      "mode_at": [
+        {
+          "at_word": "seventeen",
+          "mode": "parchment"
+        }
+      ],
+      "narration": "The original is Portland, Maine, a busy port on the Atlantic coast. In seventeen eighty-six, it was named after the Isle of Portland, back in England.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -69.4,
+            44.9
+          ],
+          "zoom": 6.1,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "busy",
+          "center": [
+            -70.1,
+            44.0
+          ],
+          "zoom": 7.6,
+          "pitch": 24,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "seventeen",
+          "offset": -0.04,
+          "center": [
+            -70.05,
+            44.05
+          ],
+          "zoom": 7.7,
+          "pitch": 24,
+          "bearing": 0,
+          "easing": "linear"
+        },
+        {
+          "at_word": "seventeen",
+          "offset": 0.0,
+          "center": [
+            -70.0,
+            44.1
+          ],
+          "zoom": 7.0,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        },
+        {
+          "at_word": "Isle",
+          "center": [
+            -36.5,
+            47.0
+          ],
+          "zoom": 2.6,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "maine",
+          "style": "tint",
+          "t": 0
+        },
+        {
+          "feature": "united_kingdom",
+          "at_word": "England",
+          "offset": -0.6
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at": [
+            -69.0,
+            45.6
+          ],
+          "text": "Maine",
+          "size": 60,
+          "t": 0.2,
+          "until_word": "Atlantic",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -70.2568,
+            43.6591
+          ],
+          "label": "Portland",
+          "size": 0.9,
+          "label_size": 46,
+          "label_dx": 20,
+          "label_dy": -90,
+          "at_word": "Portland",
+          "until_word": "seventeen"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -69.6,
+            43.1
+          ],
+          "text": "Atlantic Ocean",
+          "size": 44,
+          "at_word": "Atlantic",
+          "until_word": "seventeen",
+          "sfx": null
+        },
+        {
+          "type": "DateStamp",
+          "text": "1786",
+          "at_word": "seventeen",
+          "y_pct": 13,
+          "until_word": "Isle"
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -70.2568,
+            43.6591
+          ],
+          "text": "Portland",
+          "date": "1786",
+          "pin": true,
+          "size": 48,
+          "at_word": "eighty",
+          "until_t": 99
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            -2.44,
+            50.55
+          ],
+          "to": [
+            -70.2568,
+            43.6591
+          ],
+          "color": "united_kingdom",
+          "height": 0.22,
+          "draw_s": 1.1,
+          "at_word": "named"
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -2.44,
+            50.55
+          ],
+          "text": "Portland",
+          "date": "England",
+          "pin": true,
+          "size": 46,
+          "at_word": "Isle"
+        }
+      ]
+    },
+    {
+      "id": "oregon_1843",
+      "mode": "parchment",
+      "narration": "Fast forward to eighteen forty-three. Two New Englanders head west to Oregon: Asa Lovejoy from Massachusetts, and Francis Pettygrove from Maine.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -96.5,
+            41.0
+          ],
+          "zoom": 3.0,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Francis",
+          "center": [
+            -96.5,
+            41.3
+          ],
+          "zoom": 3.08,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_states",
+          "t": 0
+        },
+        {
+          "feature": "oregon",
+          "style": "parchment",
+          "color": "highlight",
+          "at_word": "Oregon"
+        },
+        {
+          "feature": "maine",
+          "style": "parchment",
+          "color": "highlight",
+          "at_word": "Maine",
+          "occurrence": 1
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1843",
+          "t": 0.08,
+          "y_pct": 13,
+          "until_word": "Asa"
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -110.5,
+            47.8
+          ],
+          "text": "Oregon",
+          "date": "1843",
+          "pin": false,
+          "size": 46,
+          "at_word": "Oregon"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "travel",
+          "from": [
+            -71.0589,
+            42.3601
+          ],
+          "to": [
+            -122.6784,
+            45.5152
+          ],
+          "color": "highlight",
+          "height": 0.26,
+          "draw_s": 1.0,
+          "at_word": "Lovejoy"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -82,
+            35.0
+          ],
+          "text": "Lovejoy · Boston",
+          "size": 46,
+          "at_word": "Lovejoy",
+          "color": "highlight",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "travel",
+          "from": [
+            -70.2568,
+            43.6591
+          ],
+          "to": [
+            -122.6784,
+            45.5152
+          ],
+          "color": "#FFFFFF",
+          "height": 0.4,
+          "draw_s": 1.0,
+          "at_word": "Pettygrove"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -82,
+            50.5
+          ],
+          "text": "Pettygrove · Maine",
+          "size": 46,
+          "at_word": "Pettygrove",
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "argument",
+      "mode": "cutaway",
+      "cutaway": {
+        "backdrop": "village",
+        "panels": 2,
+        "start_panel": 0,
+        "time_of_day": "day",
+        "drift": 6,
+        "pans": [
+          {
+            "at_word": "Pettygrove",
+            "panel": 1,
+            "duration_s": 0.32
+          }
+        ]
+      },
+      "narration": "They found a new town, but they can't agree on its name. Lovejoy wants Boston. Boston, obviously! Pettygrove wants Portland. Absolutely not. Portland!",
+      "dialogue": [
+        {
+          "text": "Boston, obviously!",
+          "speaker": "lovejoy",
+          "country": "united_states",
+          "pitch": -2
+        },
+        {
+          "text": "Absolutely not. Portland!",
+          "speaker": "pettygrove",
+          "country": "united_states",
+          "pitch": 3
+        }
+      ],
+      "elements": [
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "New Town",
+          "date": "1845",
+          "tone": "white",
+          "t": 0.1,
+          "until_word": "Lovejoy",
+          "size": 56
+        },
+        {
+          "type": "QuestionMarks",
+          "at_pct": [
+            50,
+            40
+          ],
+          "count": 3,
+          "radius": 120,
+          "size": 90,
+          "at_word": "agree",
+          "until_word": "Lovejoy"
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "lovejoy",
+          "speaker": "lovejoy",
+          "country": "united_states",
+          "panel": 0,
+          "at_pct": [
+            45,
+            75
+          ],
+          "scale": 1.5,
+          "headwear": "none",
+          "hair": "short",
+          "hair_color": "#3B2A1A",
+          "beard": true,
+          "expression": "smug",
+          "pose": "point",
+          "emblem": "stripe",
+          "bubble": "BOSTON",
+          "at_word": "They"
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "Asa Lovejoy",
+          "date": "Team Boston",
+          "tone": "white",
+          "at_word": "Lovejoy",
+          "size": 62,
+          "sfx": null,
+          "until_word": "Pettygrove"
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "pettygrove",
+          "speaker": "pettygrove",
+          "country": "united_states",
+          "panel": 1,
+          "at_pct": [
+            55,
+            75
+          ],
+          "scale": 1.5,
+          "facing": "left",
+          "headwear": "modern_suit",
+          "hair": "short",
+          "hair_color": "#8A6A44",
+          "expression": "determined",
+          "pose": "cross",
+          "bubble": "PORTLAND",
+          "at_word": "Pettygrove",
+          "offset": -0.1
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "Francis Pettygrove",
+          "date": "Team Portland",
+          "tone": "white",
+          "at_word": "Pettygrove",
+          "size": 62,
+          "sfx": null
+        }
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -122.68,
+            45.52
+          ],
+          "zoom": 8,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ]
+    },
+    {
+      "id": "coin_toss",
+      "mode": "cutaway",
+      "cutaway": {
+        "backdrop": "village",
+        "panels": 1,
+        "start_panel": 0,
+        "time_of_day": "day",
+        "drift": 4
+      },
+      "narration": "So in eighteen forty-five, they settle it with a penny. Best two out of three. Flip one: Portland. Flip two: Portland again! Pettygrove wins.",
+      "elements": [
+        {
+          "type": "CharacterPuppet",
+          "country": "united_states",
+          "panel": 0,
+          "at_pct": [
+            19,
+            74
+          ],
+          "scale": 0.95,
+          "headwear": "none",
+          "hair": "short",
+          "hair_color": "#3B2A1A",
+          "beard": true,
+          "expression": "worried",
+          "pose": "idle",
+          "emblem": "stripe",
+          "t": 0.1,
+          "until_word": "wins",
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "united_states",
+          "panel": 0,
+          "at_pct": [
+            19,
+            74
+          ],
+          "scale": 0.95,
+          "headwear": "none",
+          "hair": "short",
+          "hair_color": "#3B2A1A",
+          "beard": true,
+          "expression": "shocked",
+          "pose": "shrug",
+          "emblem": "stripe",
+          "at_word": "wins",
+          "enter": "none",
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "united_states",
+          "panel": 0,
+          "at_pct": [
+            81,
+            74
+          ],
+          "scale": 0.95,
+          "facing": "left",
+          "headwear": "modern_suit",
+          "hair": "short",
+          "hair_color": "#8A6A44",
+          "expression": "determined",
+          "pose": "hold",
+          "t": 0.1,
+          "until_word": "again",
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "united_states",
+          "panel": 0,
+          "at_pct": [
+            81,
+            74
+          ],
+          "scale": 0.95,
+          "facing": "left",
+          "headwear": "modern_suit",
+          "hair": "short",
+          "hair_color": "#8A6A44",
+          "expression": "happy",
+          "pose": "raise",
+          "at_word": "again",
+          "enter": "none"
+        },
+        {
+          "type": "DateStamp",
+          "text": "1845",
+          "t": 0.08,
+          "y_pct": 13,
+          "until_word": "Best"
+        },
+        {
+          "type": "CoinToss",
+          "at_pct": [
+            50,
+            50
+          ],
+          "size": 120,
+          "height": 360,
+          "score_y_pct": 14,
+          "title": "BEST 2 OUT OF 3",
+          "sides": {
+            "heads": {
+              "label": "PORTLAND",
+              "letter": "P",
+              "color": "#FFE600"
+            },
+            "tails": {
+              "label": "BOSTON",
+              "letter": "B",
+              "color": "#FFFFFF"
+            }
+          },
+          "flips": [
+            {
+              "at_word": "Flip",
+              "occurrence": 1,
+              "offset": 0.2,
+              "result": "heads"
+            },
+            {
+              "at_word": "Flip",
+              "occurrence": 2,
+              "offset": 0.2,
+              "result": "heads"
+            }
+          ],
+          "at_word": "Best"
+        },
+        {
+          "type": "MoralePulse",
+          "at_pct": [
+            78,
+            60
+          ],
+          "country": "united_states",
+          "text": "WIN!",
+          "at_word": "wins"
+        }
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -122.68,
+            45.52
+          ],
+          "zoom": 8,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "mode": "dark_cutaway",
+      "narration": "So the town became Portland, Oregon. Today it has over six hundred thousand people, almost ten times bigger than the Portland it was named after.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -96.5,
+            41.0
+          ],
+          "zoom": 3.05,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "ten",
+          "center": [
+            -96.5,
+            40.8
+          ],
+          "zoom": 3.12,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_states",
+          "style": "silhouette",
+          "t": 0
+        },
+        {
+          "feature": "oregon",
+          "style": "hatch",
+          "t": 0.2
+        },
+        {
+          "feature": "maine",
+          "style": "hatch",
+          "at_word": "named",
+          "offset": -1.2
+        }
+      ],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at": [
+            -122.6784,
+            45.5152
+          ],
+          "label": "Portland, OR",
+          "size": 0.8,
+          "label_size": 40,
+          "label_dx": 110,
+          "label_dy": -85,
+          "at_word": "Portland",
+          "occurrence": 1
+        },
+        {
+          "type": "StatBadge",
+          "value": 652503,
+          "label": "Portland, Oregon",
+          "at_pct": [
+            50,
+            15
+          ],
+          "size": 80,
+          "at_word": "six"
+        },
+        {
+          "type": "StatBadge",
+          "value": 68408,
+          "label": "Portland, Maine",
+          "at_pct": [
+            50,
+            63
+          ],
+          "size": 64,
+          "at_word": "bigger",
+          "color": "#FFFFFF"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -70.2568,
+            43.6591
+          ],
+          "label": "Portland, ME",
+          "size": 0.7,
+          "label_size": 38,
+          "label_dx": -110,
+          "label_dy": -85,
+          "at_word": "bigger",
+          "sfx": null
+        },
+        {
+          "type": "HookBigStat",
+          "big": "≈10×",
+          "y_pct": 29,
+          "size": 170,
+          "at_word": "ten"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "mode": "satellite",
+      "narration": "One flip the other way, and it would be called Boston, Oregon. And that lucky penny? It's still on display in Portland today.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -122.68,
+            45.52
+          ],
+          "zoom": 9.6,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Boston",
+          "center": [
+            -122.68,
+            45.52
+          ],
+          "zoom": 11.2,
+          "pitch": 22,
+          "bearing": -8,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "display",
+          "center": [
+            -122.683,
+            45.517
+          ],
+          "zoom": 13.2,
+          "pitch": 30,
+          "bearing": -12,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "oregon",
+          "style": "tint",
+          "t": 0,
+          "until_word": "penny"
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at": [
+            -122.68,
+            45.6
+          ],
+          "text": "Portland, Oregon",
+          "size": 58,
+          "t": 0.1,
+          "until_word": "Boston",
+          "sfx": null
+        },
+        {
+          "type": "HookBigStat",
+          "big": "BOSTON,",
+          "text": "Oregon?!",
+          "y_pct": 24,
+          "size": 150,
+          "text_color": "#FFFFFF",
+          "at_word": "Boston",
+          "until_word": "lucky"
+        },
+        {
+          "type": "CoinToss",
+          "at_pct": [
+            50,
+            64
+          ],
+          "size": 95,
+          "height": 0,
+          "sides": {
+            "heads": {
+              "label": "PORTLAND",
+              "letter": "P",
+              "color": "#FFE600"
+            },
+            "tails": {
+              "label": "BOSTON",
+              "letter": "B"
+            }
+          },
+          "flips": [],
+          "at_word": "penny",
+          "sfx": null,
+          "scoreboard": false
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "Portland Penny",
+          "date": "1835",
+          "tone": "gold",
+          "at_word": "penny",
+          "size": 58
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -122.6831,
+            45.5171
+          ],
+          "label": "Oregon Historical Society",
+          "size": 0.8,
+          "label_size": 38,
+          "label_dx": 0,
+          "label_dy": -170,
+          "at_word": "display"
+        }
+      ]
+    }
+  ]
+}

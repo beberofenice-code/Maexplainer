@@ -49,6 +49,7 @@ AUTO_SFX = {
     "EraLabel": "paper_slide",
     "DateStamp": "paper_slide",
     "AlertBanner": "ui_alert_ping",
+    "CoinToss": "coin_flip",
 }
 
 

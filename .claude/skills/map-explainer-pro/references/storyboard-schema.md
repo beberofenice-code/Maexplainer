@@ -128,3 +128,4 @@ Every element accepts `color` (palette key), `sfx` (name or `null`), `sfx_gain_d
 | `StrategyChat` | `messages: [{from, country, text, at_word}]`, `zoom_at_word` / `zoom_t`, `zoom_offset` |
 | `AlertBanner` | `tag`, `text`, `color`, `y_pct` |
 | `TravelArc` | + `variant`: `travel` / `trade` (marching dashes) / `military` (arrowhead) |
+| `CoinToss` | `flips: [{at_word/t, result: heads|tails}]`, `sides: {heads: {label, letter, color}, tails: {…}}`, `at_pct`, `size`, `height`, `air_s` (0.9), `title`, `score_y_pct`, `scoreboard` (false hides it); SFX `coin_flip` + `coin_land` per flip |
