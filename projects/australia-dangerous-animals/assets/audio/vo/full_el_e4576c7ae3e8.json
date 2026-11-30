@@ -1,0 +1,787 @@
+[
+ {
+  "word": "Australia",
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "word": "has",
+  "start": 0.72,
+  "end": 0.8
+ },
+ {
+  "word": "a",
+  "start": 0.88,
+  "end": 1.04
+ },
+ {
+  "word": "scary",
+  "start": 1.16,
+  "end": 1.52
+ },
+ {
+  "word": "reputation.",
+  "start": 1.6,
+  "end": 2.64
+ },
+ {
+  "word": "Snakes,",
+  "start": 2.72,
+  "end": 3.52
+ },
+ {
+  "word": "spiders,",
+  "start": 3.6,
+  "end": 4.4
+ },
+ {
+  "word": "sharks",
+  "start": 4.48,
+  "end": 4.8
+ },
+ {
+  "word": "and",
+  "start": 4.88,
+  "end": 4.96
+ },
+ {
+  "word": "crocodiles,",
+  "start": 5.08,
+  "end": 6.08
+ },
+ {
+  "word": "all",
+  "start": 6.24,
+  "end": 6.4
+ },
+ {
+  "word": "waiting",
+  "start": 6.56,
+  "end": 6.72
+ },
+ {
+  "word": "to",
+  "start": 6.8,
+  "end": 6.88
+ },
+ {
+  "word": "get",
+  "start": 7.0,
+  "end": 7.12
+ },
+ {
+  "word": "you.",
+  "start": 7.2,
+  "end": 7.84
+ },
+ {
+  "word": "But",
+  "start": 7.92,
+  "end": 8.0
+ },
+ {
+  "word": "is",
+  "start": 8.04,
+  "end": 8.08
+ },
+ {
+  "word": "it",
+  "start": 8.16,
+  "end": 8.32
+ },
+ {
+  "word": "really",
+  "start": 8.48,
+  "end": 8.64
+ },
+ {
+  "word": "that",
+  "start": 8.72,
+  "end": 8.8
+ },
+ {
+  "word": "dangerous?",
+  "start": 8.88,
+  "end": 9.76
+ },
+ {
+  "word": "Let's",
+  "start": 9.84,
+  "end": 10.0
+ },
+ {
+  "word": "check",
+  "start": 10.08,
+  "end": 10.16
+ },
+ {
+  "word": "the",
+  "start": 10.24,
+  "end": 10.32
+ },
+ {
+  "word": "numbers.",
+  "start": 10.52,
+  "end": 11.28
+ },
+ {
+  "word": "First,",
+  "start": 11.36,
+  "end": 12.0
+ },
+ {
+  "word": "snakes.",
+  "start": 12.08,
+  "end": 13.04
+ },
+ {
+  "word": "About",
+  "start": 13.12,
+  "end": 13.44
+ },
+ {
+  "word": "twenty",
+  "start": 13.6,
+  "end": 13.76
+ },
+ {
+  "word": "of",
+  "start": 13.84,
+  "end": 13.92
+ },
+ {
+  "word": "the",
+  "start": 13.96,
+  "end": 14.0
+ },
+ {
+  "word": "world's",
+  "start": 14.08,
+  "end": 14.4
+ },
+ {
+  "word": "twenty-five",
+  "start": 14.56,
+  "end": 15.04
+ },
+ {
+  "word": "most",
+  "start": 15.2,
+  "end": 15.36
+ },
+ {
+  "word": "venomous",
+  "start": 15.44,
+  "end": 15.76
+ },
+ {
+  "word": "snakes",
+  "start": 15.84,
+  "end": 16.08
+ },
+ {
+  "word": "live",
+  "start": 16.16,
+  "end": 16.32
+ },
+ {
+  "word": "here,",
+  "start": 16.6,
+  "end": 16.92
+ },
+ {
+  "word": "including",
+  "start": 16.96,
+  "end": 17.44
+ },
+ {
+  "word": "the",
+  "start": 17.52,
+  "end": 17.6
+ },
+ {
+  "word": "inland",
+  "start": 17.68,
+  "end": 17.92
+ },
+ {
+  "word": "taipan.",
+  "start": 18.0,
+  "end": 19.12
+ },
+ {
+  "word": "One",
+  "start": 19.24,
+  "end": 19.36
+ },
+ {
+  "word": "bite",
+  "start": 19.44,
+  "end": 19.68
+ },
+ {
+  "word": "carries",
+  "start": 19.76,
+  "end": 20.08
+ },
+ {
+  "word": "enough",
+  "start": 20.2,
+  "end": 20.48
+ },
+ {
+  "word": "venom",
+  "start": 20.56,
+  "end": 20.8
+ },
+ {
+  "word": "to",
+  "start": 20.88,
+  "end": 20.96
+ },
+ {
+  "word": "kill",
+  "start": 21.04,
+  "end": 21.12
+ },
+ {
+  "word": "a",
+  "start": 21.28,
+  "end": 21.307
+ },
+ {
+  "word": "hundred",
+  "start": 21.333,
+  "end": 21.6
+ },
+ {
+  "word": "people.",
+  "start": 21.68,
+  "end": 22.56
+ },
+ {
+  "word": "And",
+  "start": 22.64,
+  "end": 22.72
+ },
+ {
+  "word": "yet,",
+  "start": 22.96,
+  "end": 23.24
+ },
+ {
+  "word": "snakes",
+  "start": 23.28,
+  "end": 23.6
+ },
+ {
+  "word": "kill",
+  "start": 23.68,
+  "end": 23.84
+ },
+ {
+  "word": "only",
+  "start": 23.92,
+  "end": 24.08
+ },
+ {
+  "word": "about",
+  "start": 24.16,
+  "end": 24.48
+ },
+ {
+  "word": "two",
+  "start": 24.56,
+  "end": 24.64
+ },
+ {
+  "word": "Australians",
+  "start": 24.72,
+  "end": 25.2
+ },
+ {
+  "word": "a",
+  "start": 25.28,
+  "end": 25.36
+ },
+ {
+  "word": "year.",
+  "start": 25.44,
+  "end": 26.32
+ },
+ {
+  "word": "Spiders?",
+  "start": 26.4,
+  "end": 27.4
+ },
+ {
+  "word": "Almost",
+  "start": 27.44,
+  "end": 27.84
+ },
+ {
+  "word": "nobody",
+  "start": 27.92,
+  "end": 28.32
+ },
+ {
+  "word": "in",
+  "start": 28.44,
+  "end": 28.56
+ },
+ {
+  "word": "forty",
+  "start": 28.68,
+  "end": 28.84
+ },
+ {
+  "word": "years,",
+  "start": 28.88,
+  "end": 29.56
+ },
+ {
+  "word": "thanks",
+  "start": 29.6,
+  "end": 29.76
+ },
+ {
+  "word": "to",
+  "start": 29.84,
+  "end": 29.92
+ },
+ {
+  "word": "antivenom.",
+  "start": 30.0,
+  "end": 31.16
+ },
+ {
+  "word": "In",
+  "start": 31.2,
+  "end": 31.28
+ },
+ {
+  "word": "the",
+  "start": 31.36,
+  "end": 31.44
+ },
+ {
+  "word": "water,",
+  "start": 31.76,
+  "end": 32.16
+ },
+ {
+  "word": "crocodiles",
+  "start": 32.24,
+  "end": 32.64
+ },
+ {
+  "word": "and",
+  "start": 32.72,
+  "end": 32.88
+ },
+ {
+  "word": "sharks",
+  "start": 32.96,
+  "end": 33.36
+ },
+ {
+  "word": "each",
+  "start": 33.44,
+  "end": 33.6
+ },
+ {
+  "word": "take",
+  "start": 33.68,
+  "end": 33.84
+ },
+ {
+  "word": "only",
+  "start": 33.92,
+  "end": 34.24
+ },
+ {
+  "word": "one",
+  "start": 34.32,
+  "end": 34.36
+ },
+ {
+  "word": "or",
+  "start": 34.4,
+  "end": 34.56
+ },
+ {
+  "word": "two",
+  "start": 34.64,
+  "end": 34.72
+ },
+ {
+  "word": "lives",
+  "start": 34.76,
+  "end": 34.96
+ },
+ {
+  "word": "a",
+  "start": 35.04,
+  "end": 35.12
+ },
+ {
+  "word": "year,",
+  "start": 35.48,
+  "end": 35.88
+ },
+ {
+  "word": "mostly",
+  "start": 35.92,
+  "end": 36.24
+ },
+ {
+  "word": "in",
+  "start": 36.28,
+  "end": 36.32
+ },
+ {
+  "word": "the",
+  "start": 36.4,
+  "end": 36.48
+ },
+ {
+  "word": "tropical",
+  "start": 36.52,
+  "end": 36.96
+ },
+ {
+  "word": "north",
+  "start": 37.12,
+  "end": 37.28
+ },
+ {
+  "word": "and",
+  "start": 37.32,
+  "end": 37.36
+ },
+ {
+  "word": "off",
+  "start": 37.44,
+  "end": 37.52
+ },
+ {
+  "word": "the",
+  "start": 37.56,
+  "end": 37.6
+ },
+ {
+  "word": "coast.",
+  "start": 37.68,
+  "end": 38.72
+ },
+ {
+  "word": "So",
+  "start": 38.8,
+  "end": 38.88
+ },
+ {
+  "word": "which",
+  "start": 38.96,
+  "end": 39.12
+ },
+ {
+  "word": "animal",
+  "start": 39.2,
+  "end": 39.44
+ },
+ {
+  "word": "is",
+  "start": 39.52,
+  "end": 39.76
+ },
+ {
+  "word": "really",
+  "start": 39.88,
+  "end": 40.0
+ },
+ {
+  "word": "the",
+  "start": 40.08,
+  "end": 40.16
+ },
+ {
+  "word": "deadliest?",
+  "start": 40.24,
+  "end": 41.24
+ },
+ {
+  "word": "Not",
+  "start": 41.28,
+  "end": 41.44
+ },
+ {
+  "word": "a",
+  "start": 41.48,
+  "end": 41.52
+ },
+ {
+  "word": "snake.",
+  "start": 41.6,
+  "end": 42.36
+ },
+ {
+  "word": "It's",
+  "start": 42.4,
+  "end": 42.56
+ },
+ {
+  "word": "the",
+  "start": 42.64,
+  "end": 42.72
+ },
+ {
+  "word": "horse!",
+  "start": 42.8,
+  "end": 43.72
+ },
+ {
+  "word": "Horses",
+  "start": 43.76,
+  "end": 44.16
+ },
+ {
+  "word": "kill",
+  "start": 44.24,
+  "end": 44.32
+ },
+ {
+  "word": "about",
+  "start": 44.4,
+  "end": 44.72
+ },
+ {
+  "word": "six",
+  "start": 44.8,
+  "end": 44.96
+ },
+ {
+  "word": "Australians",
+  "start": 45.04,
+  "end": 45.68
+ },
+ {
+  "word": "every",
+  "start": 45.76,
+  "end": 46.0
+ },
+ {
+  "word": "year,",
+  "start": 46.08,
+  "end": 46.68
+ },
+ {
+  "word": "and",
+  "start": 46.72,
+  "end": 46.88
+ },
+ {
+  "word": "cows",
+  "start": 46.92,
+  "end": 47.2
+ },
+ {
+  "word": "are",
+  "start": 47.24,
+  "end": 47.28
+ },
+ {
+  "word": "close",
+  "start": 47.36,
+  "end": 47.6
+ },
+ {
+  "word": "behind.",
+  "start": 47.72,
+  "end": 48.6
+ },
+ {
+  "word": "Add",
+  "start": 48.64,
+  "end": 48.8
+ },
+ {
+  "word": "it",
+  "start": 48.84,
+  "end": 48.88
+ },
+ {
+  "word": "all",
+  "start": 48.96,
+  "end": 49.12
+ },
+ {
+  "word": "up,",
+  "start": 49.2,
+  "end": 49.573
+ },
+ {
+  "word": "and",
+  "start": 49.627,
+  "end": 49.68
+ },
+ {
+  "word": "animals",
+  "start": 49.76,
+  "end": 50.16
+ },
+ {
+  "word": "kill",
+  "start": 50.24,
+  "end": 50.32
+ },
+ {
+  "word": "about",
+  "start": 50.48,
+  "end": 50.64
+ },
+ {
+  "word": "thirty",
+  "start": 50.72,
+  "end": 50.96
+ },
+ {
+  "word": "people",
+  "start": 51.04,
+  "end": 51.28
+ },
+ {
+  "word": "a",
+  "start": 51.32,
+  "end": 51.36
+ },
+ {
+  "word": "year",
+  "start": 51.44,
+  "end": 51.6
+ },
+ {
+  "word": "in",
+  "start": 51.64,
+  "end": 51.68
+ },
+ {
+  "word": "Australia.",
+  "start": 51.76,
+  "end": 52.84
+ },
+ {
+  "word": "Cars?",
+  "start": 52.88,
+  "end": 53.867
+ },
+ {
+  "word": "Over",
+  "start": 53.973,
+  "end": 54.08
+ },
+ {
+  "word": "twelve",
+  "start": 54.2,
+  "end": 54.48
+ },
+ {
+  "word": "hundred.",
+  "start": 54.56,
+  "end": 55.48
+ },
+ {
+  "word": "So",
+  "start": 55.52,
+  "end": 55.68
+ },
+ {
+  "word": "yes,",
+  "start": 55.76,
+  "end": 56.28
+ },
+ {
+  "word": "Australia's",
+  "start": 56.32,
+  "end": 56.96
+ },
+ {
+  "word": "wildlife",
+  "start": 57.12,
+  "end": 57.52
+ },
+ {
+  "word": "looks",
+  "start": 57.64,
+  "end": 57.76
+ },
+ {
+  "word": "terrifying,",
+  "start": 57.84,
+  "end": 58.92
+ },
+ {
+  "word": "but",
+  "start": 58.96,
+  "end": 59.04
+ },
+ {
+  "word": "the",
+  "start": 59.12,
+  "end": 59.2
+ },
+ {
+  "word": "most",
+  "start": 59.28,
+  "end": 59.52
+ },
+ {
+  "word": "dangerous",
+  "start": 59.68,
+  "end": 60.0
+ },
+ {
+  "word": "part",
+  "start": 60.08,
+  "end": 60.32
+ },
+ {
+  "word": "is",
+  "start": 60.36,
+  "end": 60.4
+ },
+ {
+  "word": "the",
+  "start": 60.48,
+  "end": 60.56
+ },
+ {
+  "word": "drive",
+  "start": 60.64,
+  "end": 60.88
+ },
+ {
+  "word": "to",
+  "start": 60.96,
+  "end": 61.04
+ },
+ {
+  "word": "go",
+  "start": 61.12,
+  "end": 61.2
+ },
+ {
+  "word": "and",
+  "start": 61.28,
+  "end": 61.36
+ },
+ {
+  "word": "see",
+  "start": 61.44,
+  "end": 61.6
+ },
+ {
+  "word": "it.",
+  "start": 61.8,
+  "end": 62.08
+ }
+]

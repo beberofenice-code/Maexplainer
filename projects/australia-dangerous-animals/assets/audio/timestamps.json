@@ -1,0 +1,1264 @@
+{
+ "fps": 30,
+ "total_s": 62.704,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 11.54,
+   "vo_start": 0.3,
+   "vo_end": 11.58
+  },
+  {
+   "id": "venom",
+   "start": 11.54,
+   "end": 22.82,
+   "vo_start": 11.66,
+   "vo_end": 22.86
+  },
+  {
+   "id": "reality",
+   "start": 22.82,
+   "end": 31.38,
+   "vo_start": 22.94,
+   "vo_end": 31.46
+  },
+  {
+   "id": "water",
+   "start": 31.38,
+   "end": 38.98,
+   "vo_start": 31.5,
+   "vo_end": 39.02
+  },
+  {
+   "id": "horse",
+   "start": 38.98,
+   "end": 48.82,
+   "vo_start": 39.1,
+   "vo_end": 48.9
+  },
+  {
+   "id": "leaderboard",
+   "start": 48.82,
+   "end": 55.7,
+   "vo_start": 48.94,
+   "vo_end": 55.78
+  },
+  {
+   "id": "finale",
+   "start": 55.7,
+   "end": 62.704,
+   "vo_start": 55.82,
+   "vo_end": 62.38
+  }
+ ],
+ "words": [
+  {
+   "word": "Australia",
+   "start": 0.3,
+   "end": 0.94,
+   "scene": "hook"
+  },
+  {
+   "word": "has",
+   "start": 1.02,
+   "end": 1.1,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 1.18,
+   "end": 1.34,
+   "scene": "hook"
+  },
+  {
+   "word": "scary",
+   "start": 1.46,
+   "end": 1.82,
+   "scene": "hook"
+  },
+  {
+   "word": "reputation.",
+   "start": 1.9,
+   "end": 2.94,
+   "scene": "hook"
+  },
+  {
+   "word": "Snakes,",
+   "start": 3.02,
+   "end": 3.82,
+   "scene": "hook"
+  },
+  {
+   "word": "spiders,",
+   "start": 3.9,
+   "end": 4.7,
+   "scene": "hook"
+  },
+  {
+   "word": "sharks",
+   "start": 4.78,
+   "end": 5.1,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 5.18,
+   "end": 5.26,
+   "scene": "hook"
+  },
+  {
+   "word": "crocodiles,",
+   "start": 5.38,
+   "end": 6.38,
+   "scene": "hook"
+  },
+  {
+   "word": "all",
+   "start": 6.54,
+   "end": 6.7,
+   "scene": "hook"
+  },
+  {
+   "word": "waiting",
+   "start": 6.86,
+   "end": 7.02,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 7.1,
+   "end": 7.18,
+   "scene": "hook"
+  },
+  {
+   "word": "get",
+   "start": 7.3,
+   "end": 7.42,
+   "scene": "hook"
+  },
+  {
+   "word": "you.",
+   "start": 7.5,
+   "end": 8.14,
+   "scene": "hook"
+  },
+  {
+   "word": "But",
+   "start": 8.22,
+   "end": 8.3,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 8.34,
+   "end": 8.38,
+   "scene": "hook"
+  },
+  {
+   "word": "it",
+   "start": 8.46,
+   "end": 8.62,
+   "scene": "hook"
+  },
+  {
+   "word": "really",
+   "start": 8.78,
+   "end": 8.94,
+   "scene": "hook"
+  },
+  {
+   "word": "that",
+   "start": 9.02,
+   "end": 9.1,
+   "scene": "hook"
+  },
+  {
+   "word": "dangerous?",
+   "start": 9.18,
+   "end": 10.06,
+   "scene": "hook"
+  },
+  {
+   "word": "Let's",
+   "start": 10.14,
+   "end": 10.3,
+   "scene": "hook"
+  },
+  {
+   "word": "check",
+   "start": 10.38,
+   "end": 10.46,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 10.54,
+   "end": 10.62,
+   "scene": "hook"
+  },
+  {
+   "word": "numbers.",
+   "start": 10.82,
+   "end": 11.58,
+   "scene": "hook"
+  },
+  {
+   "word": "First,",
+   "start": 11.66,
+   "end": 12.3,
+   "scene": "venom"
+  },
+  {
+   "word": "snakes.",
+   "start": 12.38,
+   "end": 13.34,
+   "scene": "venom"
+  },
+  {
+   "word": "About",
+   "start": 13.42,
+   "end": 13.74,
+   "scene": "venom"
+  },
+  {
+   "word": "twenty",
+   "start": 13.9,
+   "end": 14.06,
+   "scene": "venom"
+  },
+  {
+   "word": "of",
+   "start": 14.14,
+   "end": 14.22,
+   "scene": "venom"
+  },
+  {
+   "word": "the",
+   "start": 14.26,
+   "end": 14.3,
+   "scene": "venom"
+  },
+  {
+   "word": "world's",
+   "start": 14.38,
+   "end": 14.7,
+   "scene": "venom"
+  },
+  {
+   "word": "twenty-five",
+   "start": 14.86,
+   "end": 15.34,
+   "scene": "venom"
+  },
+  {
+   "word": "most",
+   "start": 15.5,
+   "end": 15.66,
+   "scene": "venom"
+  },
+  {
+   "word": "venomous",
+   "start": 15.74,
+   "end": 16.06,
+   "scene": "venom"
+  },
+  {
+   "word": "snakes",
+   "start": 16.14,
+   "end": 16.38,
+   "scene": "venom"
+  },
+  {
+   "word": "live",
+   "start": 16.46,
+   "end": 16.62,
+   "scene": "venom"
+  },
+  {
+   "word": "here,",
+   "start": 16.9,
+   "end": 17.22,
+   "scene": "venom"
+  },
+  {
+   "word": "including",
+   "start": 17.26,
+   "end": 17.74,
+   "scene": "venom"
+  },
+  {
+   "word": "the",
+   "start": 17.82,
+   "end": 17.9,
+   "scene": "venom"
+  },
+  {
+   "word": "inland",
+   "start": 17.98,
+   "end": 18.22,
+   "scene": "venom"
+  },
+  {
+   "word": "taipan.",
+   "start": 18.3,
+   "end": 19.42,
+   "scene": "venom"
+  },
+  {
+   "word": "One",
+   "start": 19.54,
+   "end": 19.66,
+   "scene": "venom"
+  },
+  {
+   "word": "bite",
+   "start": 19.74,
+   "end": 19.98,
+   "scene": "venom"
+  },
+  {
+   "word": "carries",
+   "start": 20.06,
+   "end": 20.38,
+   "scene": "venom"
+  },
+  {
+   "word": "enough",
+   "start": 20.5,
+   "end": 20.78,
+   "scene": "venom"
+  },
+  {
+   "word": "venom",
+   "start": 20.86,
+   "end": 21.1,
+   "scene": "venom"
+  },
+  {
+   "word": "to",
+   "start": 21.18,
+   "end": 21.26,
+   "scene": "venom"
+  },
+  {
+   "word": "kill",
+   "start": 21.34,
+   "end": 21.42,
+   "scene": "venom"
+  },
+  {
+   "word": "a",
+   "start": 21.58,
+   "end": 21.607,
+   "scene": "venom"
+  },
+  {
+   "word": "hundred",
+   "start": 21.633,
+   "end": 21.9,
+   "scene": "venom"
+  },
+  {
+   "word": "people.",
+   "start": 21.98,
+   "end": 22.86,
+   "scene": "venom"
+  },
+  {
+   "word": "And",
+   "start": 22.94,
+   "end": 23.02,
+   "scene": "reality"
+  },
+  {
+   "word": "yet,",
+   "start": 23.26,
+   "end": 23.54,
+   "scene": "reality"
+  },
+  {
+   "word": "snakes",
+   "start": 23.58,
+   "end": 23.9,
+   "scene": "reality"
+  },
+  {
+   "word": "kill",
+   "start": 23.98,
+   "end": 24.14,
+   "scene": "reality"
+  },
+  {
+   "word": "only",
+   "start": 24.22,
+   "end": 24.38,
+   "scene": "reality"
+  },
+  {
+   "word": "about",
+   "start": 24.46,
+   "end": 24.78,
+   "scene": "reality"
+  },
+  {
+   "word": "two",
+   "start": 24.86,
+   "end": 24.94,
+   "scene": "reality"
+  },
+  {
+   "word": "Australians",
+   "start": 25.02,
+   "end": 25.5,
+   "scene": "reality"
+  },
+  {
+   "word": "a",
+   "start": 25.58,
+   "end": 25.66,
+   "scene": "reality"
+  },
+  {
+   "word": "year.",
+   "start": 25.74,
+   "end": 26.62,
+   "scene": "reality"
+  },
+  {
+   "word": "Spiders?",
+   "start": 26.7,
+   "end": 27.7,
+   "scene": "reality"
+  },
+  {
+   "word": "Almost",
+   "start": 27.74,
+   "end": 28.14,
+   "scene": "reality"
+  },
+  {
+   "word": "nobody",
+   "start": 28.22,
+   "end": 28.62,
+   "scene": "reality"
+  },
+  {
+   "word": "in",
+   "start": 28.74,
+   "end": 28.86,
+   "scene": "reality"
+  },
+  {
+   "word": "forty",
+   "start": 28.98,
+   "end": 29.14,
+   "scene": "reality"
+  },
+  {
+   "word": "years,",
+   "start": 29.18,
+   "end": 29.86,
+   "scene": "reality"
+  },
+  {
+   "word": "thanks",
+   "start": 29.9,
+   "end": 30.06,
+   "scene": "reality"
+  },
+  {
+   "word": "to",
+   "start": 30.14,
+   "end": 30.22,
+   "scene": "reality"
+  },
+  {
+   "word": "antivenom.",
+   "start": 30.3,
+   "end": 31.46,
+   "scene": "reality"
+  },
+  {
+   "word": "In",
+   "start": 31.5,
+   "end": 31.58,
+   "scene": "water"
+  },
+  {
+   "word": "the",
+   "start": 31.66,
+   "end": 31.74,
+   "scene": "water"
+  },
+  {
+   "word": "water,",
+   "start": 32.06,
+   "end": 32.46,
+   "scene": "water"
+  },
+  {
+   "word": "crocodiles",
+   "start": 32.54,
+   "end": 32.94,
+   "scene": "water"
+  },
+  {
+   "word": "and",
+   "start": 33.02,
+   "end": 33.18,
+   "scene": "water"
+  },
+  {
+   "word": "sharks",
+   "start": 33.26,
+   "end": 33.66,
+   "scene": "water"
+  },
+  {
+   "word": "each",
+   "start": 33.74,
+   "end": 33.9,
+   "scene": "water"
+  },
+  {
+   "word": "take",
+   "start": 33.98,
+   "end": 34.14,
+   "scene": "water"
+  },
+  {
+   "word": "only",
+   "start": 34.22,
+   "end": 34.54,
+   "scene": "water"
+  },
+  {
+   "word": "one",
+   "start": 34.62,
+   "end": 34.66,
+   "scene": "water"
+  },
+  {
+   "word": "or",
+   "start": 34.7,
+   "end": 34.86,
+   "scene": "water"
+  },
+  {
+   "word": "two",
+   "start": 34.94,
+   "end": 35.02,
+   "scene": "water"
+  },
+  {
+   "word": "lives",
+   "start": 35.06,
+   "end": 35.26,
+   "scene": "water"
+  },
+  {
+   "word": "a",
+   "start": 35.34,
+   "end": 35.42,
+   "scene": "water"
+  },
+  {
+   "word": "year,",
+   "start": 35.78,
+   "end": 36.18,
+   "scene": "water"
+  },
+  {
+   "word": "mostly",
+   "start": 36.22,
+   "end": 36.54,
+   "scene": "water"
+  },
+  {
+   "word": "in",
+   "start": 36.58,
+   "end": 36.62,
+   "scene": "water"
+  },
+  {
+   "word": "the",
+   "start": 36.7,
+   "end": 36.78,
+   "scene": "water"
+  },
+  {
+   "word": "tropical",
+   "start": 36.82,
+   "end": 37.26,
+   "scene": "water"
+  },
+  {
+   "word": "north",
+   "start": 37.42,
+   "end": 37.58,
+   "scene": "water"
+  },
+  {
+   "word": "and",
+   "start": 37.62,
+   "end": 37.66,
+   "scene": "water"
+  },
+  {
+   "word": "off",
+   "start": 37.74,
+   "end": 37.82,
+   "scene": "water"
+  },
+  {
+   "word": "the",
+   "start": 37.86,
+   "end": 37.9,
+   "scene": "water"
+  },
+  {
+   "word": "coast.",
+   "start": 37.98,
+   "end": 39.02,
+   "scene": "water"
+  },
+  {
+   "word": "So",
+   "start": 39.1,
+   "end": 39.18,
+   "scene": "horse"
+  },
+  {
+   "word": "which",
+   "start": 39.26,
+   "end": 39.42,
+   "scene": "horse"
+  },
+  {
+   "word": "animal",
+   "start": 39.5,
+   "end": 39.74,
+   "scene": "horse"
+  },
+  {
+   "word": "is",
+   "start": 39.82,
+   "end": 40.06,
+   "scene": "horse"
+  },
+  {
+   "word": "really",
+   "start": 40.18,
+   "end": 40.3,
+   "scene": "horse"
+  },
+  {
+   "word": "the",
+   "start": 40.38,
+   "end": 40.46,
+   "scene": "horse"
+  },
+  {
+   "word": "deadliest?",
+   "start": 40.54,
+   "end": 41.54,
+   "scene": "horse"
+  },
+  {
+   "word": "Not",
+   "start": 41.58,
+   "end": 41.74,
+   "scene": "horse"
+  },
+  {
+   "word": "a",
+   "start": 41.78,
+   "end": 41.82,
+   "scene": "horse"
+  },
+  {
+   "word": "snake.",
+   "start": 41.9,
+   "end": 42.66,
+   "scene": "horse"
+  },
+  {
+   "word": "It's",
+   "start": 42.7,
+   "end": 42.86,
+   "scene": "horse"
+  },
+  {
+   "word": "the",
+   "start": 42.94,
+   "end": 43.02,
+   "scene": "horse"
+  },
+  {
+   "word": "horse!",
+   "start": 43.1,
+   "end": 44.02,
+   "scene": "horse"
+  },
+  {
+   "word": "Horses",
+   "start": 44.06,
+   "end": 44.46,
+   "scene": "horse"
+  },
+  {
+   "word": "kill",
+   "start": 44.54,
+   "end": 44.62,
+   "scene": "horse"
+  },
+  {
+   "word": "about",
+   "start": 44.7,
+   "end": 45.02,
+   "scene": "horse"
+  },
+  {
+   "word": "six",
+   "start": 45.1,
+   "end": 45.26,
+   "scene": "horse"
+  },
+  {
+   "word": "Australians",
+   "start": 45.34,
+   "end": 45.98,
+   "scene": "horse"
+  },
+  {
+   "word": "every",
+   "start": 46.06,
+   "end": 46.3,
+   "scene": "horse"
+  },
+  {
+   "word": "year,",
+   "start": 46.38,
+   "end": 46.98,
+   "scene": "horse"
+  },
+  {
+   "word": "and",
+   "start": 47.02,
+   "end": 47.18,
+   "scene": "horse"
+  },
+  {
+   "word": "cows",
+   "start": 47.22,
+   "end": 47.5,
+   "scene": "horse"
+  },
+  {
+   "word": "are",
+   "start": 47.54,
+   "end": 47.58,
+   "scene": "horse"
+  },
+  {
+   "word": "close",
+   "start": 47.66,
+   "end": 47.9,
+   "scene": "horse"
+  },
+  {
+   "word": "behind.",
+   "start": 48.02,
+   "end": 48.9,
+   "scene": "horse"
+  },
+  {
+   "word": "Add",
+   "start": 48.94,
+   "end": 49.1,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "it",
+   "start": 49.14,
+   "end": 49.18,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "all",
+   "start": 49.26,
+   "end": 49.42,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "up,",
+   "start": 49.5,
+   "end": 49.873,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "and",
+   "start": 49.927,
+   "end": 49.98,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "animals",
+   "start": 50.06,
+   "end": 50.46,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "kill",
+   "start": 50.54,
+   "end": 50.62,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "about",
+   "start": 50.78,
+   "end": 50.94,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "thirty",
+   "start": 51.02,
+   "end": 51.26,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "people",
+   "start": 51.34,
+   "end": 51.58,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "a",
+   "start": 51.62,
+   "end": 51.66,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "year",
+   "start": 51.74,
+   "end": 51.9,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "in",
+   "start": 51.94,
+   "end": 51.98,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "Australia.",
+   "start": 52.06,
+   "end": 53.14,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "Cars?",
+   "start": 53.18,
+   "end": 54.167,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "Over",
+   "start": 54.273,
+   "end": 54.38,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "twelve",
+   "start": 54.5,
+   "end": 54.78,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "hundred.",
+   "start": 54.86,
+   "end": 55.78,
+   "scene": "leaderboard"
+  },
+  {
+   "word": "So",
+   "start": 55.82,
+   "end": 55.98,
+   "scene": "finale"
+  },
+  {
+   "word": "yes,",
+   "start": 56.06,
+   "end": 56.58,
+   "scene": "finale"
+  },
+  {
+   "word": "Australia's",
+   "start": 56.62,
+   "end": 57.26,
+   "scene": "finale"
+  },
+  {
+   "word": "wildlife",
+   "start": 57.42,
+   "end": 57.82,
+   "scene": "finale"
+  },
+  {
+   "word": "looks",
+   "start": 57.94,
+   "end": 58.06,
+   "scene": "finale"
+  },
+  {
+   "word": "terrifying,",
+   "start": 58.14,
+   "end": 59.22,
+   "scene": "finale"
+  },
+  {
+   "word": "but",
+   "start": 59.26,
+   "end": 59.34,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 59.42,
+   "end": 59.5,
+   "scene": "finale"
+  },
+  {
+   "word": "most",
+   "start": 59.58,
+   "end": 59.82,
+   "scene": "finale"
+  },
+  {
+   "word": "dangerous",
+   "start": 59.98,
+   "end": 60.3,
+   "scene": "finale"
+  },
+  {
+   "word": "part",
+   "start": 60.38,
+   "end": 60.62,
+   "scene": "finale"
+  },
+  {
+   "word": "is",
+   "start": 60.66,
+   "end": 60.7,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 60.78,
+   "end": 60.86,
+   "scene": "finale"
+  },
+  {
+   "word": "drive",
+   "start": 60.94,
+   "end": 61.18,
+   "scene": "finale"
+  },
+  {
+   "word": "to",
+   "start": 61.26,
+   "end": 61.34,
+   "scene": "finale"
+  },
+  {
+   "word": "go",
+   "start": 61.42,
+   "end": 61.5,
+   "scene": "finale"
+  },
+  {
+   "word": "and",
+   "start": 61.58,
+   "end": 61.66,
+   "scene": "finale"
+  },
+  {
+   "word": "see",
+   "start": 61.74,
+   "end": 61.9,
+   "scene": "finale"
+  },
+  {
+   "word": "it.",
+   "start": 62.1,
+   "end": 62.38,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 3.02,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 3.9,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 4.78,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 5.38,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 8.78,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 11.54,
+   "gain_db": -4.0,
+   "scene": "venom",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 17.98,
+   "gain_db": -6.0,
+   "scene": "venom",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 21.633,
+   "gain_db": -6.0,
+   "scene": "venom",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 22.82,
+   "gain_db": -4.0,
+   "scene": "reality",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 24.86,
+   "gain_db": -6.0,
+   "scene": "reality",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 26.7,
+   "gain_db": -6.0,
+   "scene": "reality",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 28.22,
+   "gain_db": -6.0,
+   "scene": "reality",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 30.3,
+   "gain_db": -6.0,
+   "scene": "reality",
+   "source": "Label"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 31.38,
+   "gain_db": -4.0,
+   "scene": "water",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 32.54,
+   "gain_db": -6.0,
+   "scene": "water",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 33.26,
+   "gain_db": -6.0,
+   "scene": "water",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 34.62,
+   "gain_db": -6.0,
+   "scene": "water",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 38.98,
+   "gain_db": -4.0,
+   "scene": "horse",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 39.08,
+   "gain_db": -6.0,
+   "scene": "horse",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "border_flip",
+   "t": 41.58,
+   "gain_db": -6.0,
+   "scene": "horse",
+   "source": "Label"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 43.1,
+   "gain_db": -6.0,
+   "scene": "horse",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 45.1,
+   "gain_db": -6.0,
+   "scene": "horse",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 47.22,
+   "gain_db": -6.0,
+   "scene": "horse",
+   "source": "Label"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 48.82,
+   "gain_db": -4.0,
+   "scene": "leaderboard",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 48.92,
+   "gain_db": -6.0,
+   "scene": "leaderboard",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 49.27,
+   "gain_db": -6.0,
+   "scene": "leaderboard",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 49.62,
+   "gain_db": -6.0,
+   "scene": "leaderboard",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 49.97,
+   "gain_db": -6.0,
+   "scene": "leaderboard",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 50.32,
+   "gain_db": -6.0,
+   "scene": "leaderboard",
+   "source": "Label"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 51.02,
+   "gain_db": -6.0,
+   "scene": "leaderboard",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 53.18,
+   "gain_db": -6.0,
+   "scene": "leaderboard",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 54.5,
+   "gain_db": -6.0,
+   "scene": "leaderboard",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 55.7,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 57.42,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "Label"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 60.94,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "TravelArc"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.4,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

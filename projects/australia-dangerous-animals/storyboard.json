@@ -1,0 +1,822 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "slug": "australia-dangerous-animals",
+  "title": "Is Australia Really SO Dangerous? 🐍😱 Animal Statistics 🦘🇦🇺",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 18,
+  "voice": {
+   "provider": "auto",
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%",
+   "continuous": true
+  },
+  "music": {
+   "enabled": false,
+   "bpm": 112,
+   "bed_db": -25,
+   "duck_db": -9
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 78
+  },
+  "story_style": "modern-geography",
+  "schema_version": 2,
+  "colors": {
+   "overrides": {
+    "australia": "secondary"
+   }
+  }
+ },
+ "geo": {
+  "context": [
+   "AUS",
+   "PNG",
+   "IDN",
+   "NZL",
+   "TLS",
+   "SLB",
+   "NCL",
+   "VUT"
+  ],
+  "context_simplify_deg": 0.004,
+  "features": [
+   {
+    "id": "australia",
+    "source": "natural_earth",
+    "adm0_a3": "AUS",
+    "label": [
+     134.0,
+     -29.5
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "transition_sfx": null,
+   "tail_s": 0.3,
+   "narration": "Australia has a scary reputation. Snakes, spiders, sharks and crocodiles, all waiting to get you. But is it really that dangerous? Let's check the numbers.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      134,
+      -24
+     ],
+     "zoom": 3.2,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "reputation",
+     "center": [
+      134,
+      -27
+     ],
+     "zoom": 3.85,
+     "pitch": 16,
+     "bearing": -3,
+     "easing": "easeOutQuart"
+    },
+    {
+     "at_word": "numbers",
+     "center": [
+      134,
+      -27.5
+     ],
+     "zoom": 4.0,
+     "pitch": 20,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "australia",
+     "style": "tint",
+     "at_word": "Australia"
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.1,
+     "accent": "Is Australia",
+     "text": "Really SO Dangerous?",
+     "y_pct": 14,
+     "size": 76,
+     "until_word": "Snakes"
+    },
+    {
+     "type": "Label",
+     "text": "🐍 Snakes",
+     "size": 58,
+     "uppercase": false,
+     "at_word": "Snakes",
+     "until_word": "really",
+     "sfx": "pop_marimba",
+     "at": [
+      140.5,
+      -25.0
+     ]
+    },
+    {
+     "type": "Label",
+     "text": "🕷️ Spiders",
+     "size": 58,
+     "uppercase": false,
+     "at_word": "spiders",
+     "until_word": "really",
+     "sfx": "pop_marimba",
+     "at": [
+      148.5,
+      -32.5
+     ]
+    },
+    {
+     "type": "Label",
+     "text": "🦈 Sharks",
+     "size": 58,
+     "uppercase": false,
+     "at_word": "sharks",
+     "until_word": "really",
+     "sfx": "pop_marimba",
+     "at": [
+      118.0,
+      -33.5
+     ]
+    },
+    {
+     "type": "Label",
+     "text": "🐊 Crocs",
+     "size": 58,
+     "uppercase": false,
+     "at_word": "crocodiles",
+     "until_word": "really",
+     "sfx": "pop_marimba",
+     "at": [
+      132.5,
+      -15.5
+     ]
+    },
+    {
+     "type": "QuestionMarks",
+     "at": [
+      134,
+      -26.5
+     ],
+     "at_word": "really",
+     "count": 3,
+     "radius": 150,
+     "size": 110,
+     "until_word": "Let's"
+    },
+    {
+     "type": "HookTitle",
+     "at_word": "Let's",
+     "accent": "By the",
+     "text": "numbers",
+     "y_pct": 14,
+     "size": 80
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "t": 0.0,
+     "gain_db": -2
+    }
+   ]
+  },
+  {
+   "id": "venom",
+   "mode": "dark_cutaway",
+   "narration": "First, snakes. About twenty of the world's twenty-five most venomous snakes live here, including the inland taipan. One bite carries enough venom to kill a hundred people.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      134.0,
+      -26.5
+     ],
+     "zoom": 3.9,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "inland",
+     "center": [
+      138.5,
+      -27.0
+     ],
+     "zoom": 4.45,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 12,
+     "center": [
+      138.6,
+      -27.0
+     ],
+     "zoom": 4.55,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "australia",
+     "style": "hatch",
+     "t": 0,
+     "lift": 12
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "text": "🐍 SNAKES",
+     "size": 72,
+     "uppercase": false,
+     "t": 0.05,
+     "until_word": "About",
+     "sfx": null,
+     "at_pct": [
+      50,
+      14
+     ]
+    },
+    {
+     "type": "Counter",
+     "label": "of the 25 most venomous snakes",
+     "y_pct": 15,
+     "at_word": "twenty",
+     "size": 150,
+     "steps": [
+      {
+       "at_word": "twenty",
+       "value": 20
+      }
+     ],
+     "until_word": "inland",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      140.5,
+      -25.8
+     ],
+     "label": "🐍 Inland Taipan",
+     "size": 0.9,
+     "label_size": 46,
+     "at_word": "inland"
+    },
+    {
+     "type": "StatBadge",
+     "at_pct": [
+      50,
+      18
+     ],
+     "value": 100,
+     "suffix": " people",
+     "label": "could die from one bite",
+     "color": "#FF3B3B",
+     "size": 72,
+     "at_word": "hundred"
+    }
+   ]
+  },
+  {
+   "id": "reality",
+   "mode": "dark_cutaway",
+   "narration": "And yet, snakes kill only about two Australians a year. Spiders? Almost nobody in forty years, thanks to antivenom.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      134,
+      -27.5
+     ],
+     "zoom": 3.95,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "Spiders",
+     "center": [
+      145.5,
+      -30.5
+     ],
+     "zoom": 4.55,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "australia",
+     "style": "hatch",
+     "t": 0,
+     "lift": 12
+    }
+   ],
+   "elements": [
+    {
+     "type": "StatBadge",
+     "at_pct": [
+      50,
+      17
+     ],
+     "value": 2,
+     "suffix": " / year",
+     "label": "🐍 snakebite deaths",
+     "color": "highlight",
+     "size": 84,
+     "at_word": "two",
+     "until_word": "Spiders"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      151.21,
+      -33.87
+     ],
+     "label": "🕷️ Sydney funnel-web",
+     "size": 0.85,
+     "label_size": 42,
+     "label_dx": -120,
+     "label_dy": -70,
+     "at_word": "Spiders"
+    },
+    {
+     "type": "StatBadge",
+     "at_pct": [
+      50,
+      17
+     ],
+     "value": 1,
+     "prefix": "~",
+     "label": "🕷️ spider death in 40 years",
+     "color": "highlight",
+     "size": 84,
+     "at_word": "nobody"
+    },
+    {
+     "type": "Label",
+     "text": "💉 antivenom",
+     "size": 56,
+     "uppercase": false,
+     "at_word": "antivenom",
+     "sfx": "chime_reveal",
+     "at_pct": [
+      50,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "mode": "satellite",
+   "narration": "In the water, crocodiles and sharks each take only one or two lives a year, mostly in the tropical north and off the coast.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      134,
+      -18
+     ],
+     "zoom": 4.4,
+     "pitch": 14,
+     "bearing": 0
+    },
+    {
+     "at_word": "sharks",
+     "center": [
+      134,
+      -25
+     ],
+     "zoom": 3.85,
+     "pitch": 18,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "t": 9,
+     "center": [
+      134,
+      -25.5
+     ],
+     "zoom": 3.95,
+     "pitch": 20,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "australia",
+     "style": "tint",
+     "t": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "HotspotPin",
+     "at": [
+      130.84,
+      -12.46
+     ],
+     "label": "🐊 Darwin",
+     "size": 0.8,
+     "label_size": 40,
+     "at_word": "crocodiles"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      145.77,
+      -16.92
+     ],
+     "label": "🐊 Cairns",
+     "size": 0.8,
+     "label_size": 40,
+     "at_word": "crocodiles",
+     "offset": 0.3,
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      115.86,
+      -31.95
+     ],
+     "label": "🦈 Perth",
+     "size": 0.8,
+     "label_size": 40,
+     "at_word": "sharks"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      153.4,
+      -28.6
+     ],
+     "label": "🦈 NSW coast",
+     "size": 0.8,
+     "label_size": 40,
+     "label_dx": -150,
+     "at_word": "sharks",
+     "offset": 0.3,
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "1–2",
+     "label": "🐊 / 🦈 deaths per year, each",
+     "color": "highlight",
+     "size": 96,
+     "at_word": "one"
+    }
+   ]
+  },
+  {
+   "id": "horse",
+   "mode": "dark_cutaway",
+   "narration": "So which animal is really the deadliest? Not a snake. It's the horse! Horses kill about six Australians every year, and cows are close behind.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      134.0,
+      -26.5
+     ],
+     "zoom": 3.9,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 10,
+     "center": [
+      134,
+      -27
+     ],
+     "zoom": 4.05,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "australia",
+     "style": "silhouette",
+     "t": 0,
+     "until_word": "horse"
+    },
+    {
+     "feature": "australia",
+     "style": "hatch",
+     "at_word": "horse",
+     "lift": 12
+    }
+   ],
+   "elements": [
+    {
+     "type": "QuestionMarks",
+     "at": [
+      134.0,
+      -26.5
+     ],
+     "t": 0.1,
+     "count": 3,
+     "radius": 160,
+     "size": 110,
+     "until_word": "horse"
+    },
+    {
+     "type": "Label",
+     "text": "🐍 ❌",
+     "size": 120,
+     "uppercase": false,
+     "at_word": "Not",
+     "until_word": "horse",
+     "sfx": "border_flip",
+     "at_pct": [
+      50,
+      24
+     ]
+    },
+    {
+     "type": "HookBigStat",
+     "big": "🐴",
+     "text": "the horse",
+     "at_word": "horse",
+     "until_word": "every",
+     "y_pct": 40,
+     "size": 260
+    },
+    {
+     "type": "StatBadge",
+     "at_pct": [
+      50,
+      16
+     ],
+     "value": 6,
+     "suffix": " / year",
+     "label": "🐴 horse-related deaths",
+     "color": "highlight",
+     "size": 90,
+     "at_word": "six"
+    },
+    {
+     "type": "Label",
+     "text": "🐄 cows: close behind",
+     "size": 58,
+     "uppercase": false,
+     "at_word": "cows",
+     "sfx": "pop_marimba",
+     "at_pct": [
+      50,
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leaderboard",
+   "mode": "dark_cutaway",
+   "narration": "Add it all up, and animals kill about thirty people a year in Australia. Cars? Over twelve hundred.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      134,
+      -27
+     ],
+     "zoom": 4.05,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 8,
+     "center": [
+      134,
+      -27
+     ],
+     "zoom": 3.8,
+     "pitch": 0,
+     "bearing": 0,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "australia",
+     "style": "hatch",
+     "t": 0,
+     "lift": 12
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "text": "🐴 Horses   ~6",
+     "size": 56,
+     "uppercase": false,
+     "t": 0.1,
+     "until_word": "Cars",
+     "sfx": "pop_marimba",
+     "at_pct": [
+      50,
+      30
+     ]
+    },
+    {
+     "type": "Label",
+     "text": "🐝 Bees     ~2",
+     "size": 56,
+     "uppercase": false,
+     "t": 0.45,
+     "until_word": "Cars",
+     "sfx": "pop_marimba",
+     "at_pct": [
+      50,
+      37
+     ]
+    },
+    {
+     "type": "Label",
+     "text": "🐍 Snakes   ~2",
+     "size": 56,
+     "uppercase": false,
+     "t": 0.8,
+     "until_word": "Cars",
+     "sfx": "pop_marimba",
+     "at_pct": [
+      50,
+      44
+     ]
+    },
+    {
+     "type": "Label",
+     "text": "🦈 Sharks   ~1–2",
+     "size": 56,
+     "uppercase": false,
+     "t": 1.15,
+     "until_word": "Cars",
+     "sfx": "pop_marimba",
+     "at_pct": [
+      50,
+      51
+     ]
+    },
+    {
+     "type": "Label",
+     "text": "🕷️ Spiders  ~0",
+     "size": 56,
+     "uppercase": false,
+     "t": 1.5,
+     "until_word": "Cars",
+     "sfx": "pop_marimba",
+     "at_pct": [
+      50,
+      58
+     ]
+    },
+    {
+     "type": "StatBadge",
+     "at_pct": [
+      50,
+      15
+     ],
+     "value": 30,
+     "prefix": "~",
+     "suffix": " / year",
+     "label": "all animal deaths",
+     "color": "highlight",
+     "size": 84,
+     "at_word": "thirty",
+     "until_word": "Cars"
+    },
+    {
+     "type": "StatBadge",
+     "at_pct": [
+      50,
+      15
+     ],
+     "value": 1200,
+     "suffix": "+ / year",
+     "label": "🚗 road deaths",
+     "color": "#FF3B3B",
+     "size": 96,
+     "at_word": "twelve"
+    },
+    {
+     "type": "HookBigStat",
+     "big": "🚗",
+     "text": "40× deadlier",
+     "at_word": "Cars",
+     "y_pct": 31,
+     "size": 200,
+     "text_color": "#FF3B3B"
+    }
+   ]
+  },
+  {
+   "id": "finale",
+   "mode": "satellite",
+   "tail_s": 0.6,
+   "narration": "So yes, Australia's wildlife looks terrifying, but the most dangerous part is the drive to go and see it.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      134,
+      -27
+     ],
+     "zoom": 3.9,
+     "pitch": 18,
+     "bearing": 0
+    },
+    {
+     "at_word": "drive",
+     "center": [
+      146.5,
+      -31.5
+     ],
+     "zoom": 5.2,
+     "pitch": 28,
+     "bearing": -6,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "australia",
+     "style": "tint",
+     "t": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "text": "🐍🕷️🦈🐊",
+     "size": 110,
+     "uppercase": false,
+     "at_word": "wildlife",
+     "until_word": "drive",
+     "sfx": "pop_marimba",
+     "at_pct": [
+      50,
+      22
+     ]
+    },
+    {
+     "type": "TravelArc",
+     "from": [
+      151.21,
+      -33.87
+     ],
+     "to": [
+      141.0,
+      -25.5
+     ],
+     "height": 0.2,
+     "draw_s": 1.2,
+     "color": "highlight",
+     "label": "🚗 the real danger",
+     "at_word": "drive"
+    },
+    {
+     "type": "HookTitle",
+     "at_word": "drive",
+     "accent": "Drive",
+     "text": "safe, mate 🦘",
+     "y_pct": 15,
+     "size": 80
+    }
+   ]
+  }
+ ]
+}
