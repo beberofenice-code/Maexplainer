@@ -2804,10 +2804,10 @@
   "united_arab_emirates": {
    "name": "United Arab Emirates",
    "adm0_a3": "ARE",
-   "fill": "#00732F",
-   "tint": "rgba(0, 115, 47, 0.55)",
+   "fill": "#14A84B",
+   "tint": "rgba(20, 168, 75, 0.55)",
    "border": "#FFFFFF",
-   "glow": "rgba(115, 178, 141, 0.9)",
+   "glow": "rgba(126, 207, 156, 0.9)",
    "stroke": "#00431B",
    "flag": [
     "#00732F",
@@ -2815,7 +2815,7 @@
     "#000000",
     "#00431B"
    ],
-   "slot": "primary"
+   "slot": "override"
   },
   "united_kingdom": {
    "name": "United Kingdom",
@@ -3951,22 +3951,6 @@
    "slot": "override",
    "custom": true
   },
-  "ras_al_khaimah": {
-   "name": "Ras al-Khaimah",
-   "fill": "#F07A2B",
-   "tint": "rgba(240, 122, 43, 0.55)",
-   "border": "#FFFFFF",
-   "glow": "rgba(247, 182, 138, 0.9)",
-   "stroke": "#F07A2B",
-   "flag": [
-    "#F07A2B",
-    "#FFFFFF",
-    "#F07A2B",
-    "#F07A2B"
-   ],
-   "slot": "override",
-   "custom": true
-  },
   "sharjah": {
    "name": "Sharjah",
    "fill": "#2FB25B",
@@ -3983,22 +3967,6 @@
    "slot": "override",
    "custom": true
   },
-  "ajman": {
-   "name": "Ajman",
-   "fill": "#9B6BE8",
-   "tint": "rgba(155, 107, 232, 0.55)",
-   "border": "#FFFFFF",
-   "glow": "rgba(200, 174, 242, 0.9)",
-   "stroke": "#9B6BE8",
-   "flag": [
-    "#9B6BE8",
-    "#FFFFFF",
-    "#9B6BE8",
-    "#9B6BE8"
-   ],
-   "slot": "override",
-   "custom": true
-  },
   "umm_al_quwain": {
    "name": "Umm al-Quwain",
    "fill": "#22C3D8",
@@ -4011,6 +3979,38 @@
     "#FFFFFF",
     "#22C3D8",
     "#22C3D8"
+   ],
+   "slot": "override",
+   "custom": true
+  },
+  "ras_al_khaimah": {
+   "name": "Ras al-Khaimah",
+   "fill": "#F07A2B",
+   "tint": "rgba(240, 122, 43, 0.55)",
+   "border": "#FFFFFF",
+   "glow": "rgba(247, 182, 138, 0.9)",
+   "stroke": "#F07A2B",
+   "flag": [
+    "#F07A2B",
+    "#FFFFFF",
+    "#F07A2B",
+    "#F07A2B"
+   ],
+   "slot": "override",
+   "custom": true
+  },
+  "ajman": {
+   "name": "Ajman",
+   "fill": "#9B6BE8",
+   "tint": "rgba(155, 107, 232, 0.55)",
+   "border": "#FFFFFF",
+   "glow": "rgba(200, 174, 242, 0.9)",
+   "stroke": "#9B6BE8",
+   "flag": [
+    "#9B6BE8",
+    "#FFFFFF",
+    "#9B6BE8",
+    "#9B6BE8"
    ],
    "slot": "override",
    "custom": true
@@ -4940,9 +4940,8 @@
   "legacy_locked": false,
   "assigned": {
    "united_arab_emirates": {
-    "fill": "#00732F",
-    "slot": "primary",
-    "avoided": []
+    "fill": "#14A84B",
+    "slot": "override"
    },
    "abu_dhabi": {
     "fill": "#E5484D",
