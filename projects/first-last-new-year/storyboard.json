@@ -1,0 +1,1123 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "first-last-new-year",
+  "title": "First & Last Places to Celebrate New Year 😱🌎 International Date Line",
+  "story_style": "modern-geography",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 13,
+  "lng_wrap": 0,
+  "voice": {
+   "provider": "auto",
+   "continuous": true,
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%"
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 78
+  },
+  "colors": {
+   "priority": [
+    "kiribati",
+    "samoa",
+    "new_zealand"
+   ],
+   "overrides": {
+    "american_samoa": "#4FA3FF"
+   }
+  }
+ },
+ "geo": {
+  "context": [
+   "AUS",
+   "NZL",
+   "FJI",
+   "TON",
+   "WSM",
+   "ASM",
+   "KIR",
+   "PNG",
+   "SLB",
+   "VUT",
+   "NCL",
+   "PYF",
+   "COK",
+   "NIU",
+   "TUV",
+   "TKL",
+   "WLF",
+   "MHL",
+   "FSM",
+   "PLW",
+   "NRU",
+   "IDN",
+   "PHL",
+   "JPN",
+   "RUS",
+   "USA",
+   "CAN",
+   "UMI",
+   "GUM",
+   "MNP",
+   "PRK",
+   "KOR",
+   "CHN",
+   "MEX",
+   "TWN"
+  ],
+  "context_simplify_deg": 0.01,
+  "features": [
+   {
+    "id": "kiribati",
+    "source": "natural_earth",
+    "adm0_a3": "KIR",
+    "label": [
+     202.62,
+     1.7
+    ]
+   },
+   {
+    "id": "samoa",
+    "source": "natural_earth",
+    "adm0_a3": "WSM",
+    "label": [
+     187.6,
+     -13.6
+    ]
+   },
+   {
+    "id": "american_samoa",
+    "source": "natural_earth",
+    "adm0_a3": "ASM",
+    "label": [
+     189.32,
+     -14.3
+    ]
+   },
+   {
+    "id": "date_line",
+    "source": "inline",
+    "type": "LineString",
+    "coordinates": [
+     [
+      180,
+      72
+     ],
+     [
+      191,
+      68.24
+     ],
+     [
+      191,
+      65.5
+     ],
+     [
+      170,
+      52.5
+     ],
+     [
+      180,
+      47.8
+     ],
+     [
+      180,
+      -1
+     ],
+     [
+      198.5,
+      -1
+     ],
+     [
+      198.5,
+      5.3
+     ],
+     [
+      210.5,
+      5.3
+     ],
+     [
+      210.5,
+      -12
+     ],
+     [
+      206.5,
+      -12
+     ],
+     [
+      206.5,
+      -7.5
+     ],
+     [
+      190.5,
+      -7.5
+     ],
+     [
+      190.5,
+      -10.3
+     ],
+     [
+      188.75,
+      -10.3
+     ],
+     [
+      188.75,
+      -15.5
+     ],
+     [
+      187.5,
+      -45
+     ],
+     [
+      180,
+      -51.2
+     ],
+     [
+      180,
+      -62
+     ]
+    ],
+    "color": "highlight"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "tail_s": 0.3,
+   "narration": "Every New Year's Eve, midnight takes twenty-six hours to circle the planet. And the first and last places to celebrate are almost neighbors!",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      175,
+      8
+     ],
+     "zoom": 2.55,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "first",
+     "easing": "easeInOutCubic",
+     "center": [
+      193,
+      1.2
+     ],
+     "zoom": 4.35,
+     "pitch": 14,
+     "bearing": 0
+    },
+    {
+     "t": 9.5,
+     "easing": "linear",
+     "center": [
+      193,
+      1.0
+     ],
+     "zoom": 4.5,
+     "pitch": 16,
+     "bearing": 0
+    }
+   ],
+   "layers": [
+    {
+     "feature": "date_line",
+     "style": "line",
+     "at_word": "midnight",
+     "width": 4
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.1,
+     "accent": "First & Last",
+     "text": "New Year on Earth",
+     "y_pct": 13,
+     "size": 82,
+     "until_word": "twenty-six"
+    },
+    {
+     "type": "HookBigStat",
+     "value": 26,
+     "text": "hours of new year",
+     "at_word": "twenty-six",
+     "until_word": "first",
+     "y_pct": 13,
+     "size": 210,
+     "count_s": 0.8
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      202.55,
+      1.87
+     ],
+     "label": "FIRST 🎉",
+     "size": 0.85,
+     "label_size": 48,
+     "at_word": "first",
+     "label_dy": -150
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      183.523,
+      0.195
+     ],
+     "label": "LAST",
+     "size": 0.85,
+     "label_size": 48,
+     "at_word": "last",
+     "label_dy": -150
+    },
+    {
+     "type": "QuestionMarks",
+     "at": [
+      193,
+      8
+     ],
+     "count": 3,
+     "radius": 140,
+     "size": 100,
+     "at_word": "neighbors",
+     "sfx": "pop_marimba"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "t": 0.0,
+     "gain_db": -2
+    }
+   ],
+   "transition_sfx": null
+  },
+  {
+   "id": "dateline",
+   "mode": "dark_cutaway",
+   "narration": "Blame the International Date Line. Cross it heading west, and you jump straight into tomorrow. But it's not straight at all. No treaty controls it, so every country just picks its own side.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      186,
+      8
+     ],
+     "zoom": 2.75,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "straight",
+     "occurrence": 2,
+     "easing": "easeInOutCubic",
+     "center": [
+      190,
+      -4
+     ],
+     "zoom": 3.35,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 12,
+     "easing": "linear",
+     "center": [
+      190,
+      -5
+     ],
+     "zoom": 3.45,
+     "pitch": 0,
+     "bearing": 0
+    }
+   ],
+   "layers": [
+    {
+     "feature": "date_line",
+     "style": "line",
+     "t": 0,
+     "width": 3,
+     "opacity": 0.35
+    }
+   ],
+   "elements": [
+    {
+     "type": "GlowingBorderBar",
+     "feature": "date_line",
+     "at_word": "International",
+     "draw_s": 1.4,
+     "width": 7
+    },
+    {
+     "type": "Label",
+     "at": [
+      180.5,
+      52
+     ],
+     "text": "180°",
+     "size": 44,
+     "t": 0.6,
+     "until_word": "Cross"
+    },
+    {
+     "type": "TravelArc",
+     "variant": "military",
+     "from": [
+      205,
+      22
+     ],
+     "to": [
+      166,
+      22
+     ],
+     "height": 0.12,
+     "draw_s": 0.9,
+     "color": "highlight",
+     "at_word": "west"
+    },
+    {
+     "type": "Label",
+     "at_pct": [
+      20,
+      20
+     ],
+     "text": "TOMORROW",
+     "size": 54,
+     "at_word": "tomorrow",
+     "sfx": "pop_marimba"
+    },
+    {
+     "type": "Label",
+     "at_pct": [
+      78,
+      20
+     ],
+     "text": "TODAY",
+     "size": 54,
+     "at_word": "heading",
+     "sfx": null
+    },
+    {
+     "type": "CalloutArrow",
+     "from_pct": [
+      78,
+      28
+     ],
+     "to": [
+      204,
+      -3
+     ],
+     "curve": 0.3,
+     "label": "zig-zags!",
+     "at_word": "straight",
+     "occurrence": 2
+    },
+    {
+     "type": "StatBadge",
+     "text": "No treaty",
+     "label": "each country chooses",
+     "at_pct": [
+      50,
+      15
+     ],
+     "size": 60,
+     "at_word": "treaty"
+    }
+   ]
+  },
+  {
+   "id": "kiribati",
+   "mode": "satellite",
+   "narration": "In nineteen ninety-five, Kiribati shoved the line over three thousand kilometers east, so its whole country could share one date. That bulge makes Kiritimati, Christmas Island, the first place on Earth to hit midnight.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      190,
+      0
+     ],
+     "zoom": 3.85,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "bulge",
+     "easing": "easeInOutCubic",
+     "center": [
+      196,
+      1.5
+     ],
+     "zoom": 4.6,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "Christmas",
+     "easing": "easeInOutCubic",
+     "center": [
+      202.55,
+      1.85
+     ],
+     "zoom": 9.0,
+     "pitch": 26,
+     "bearing": -4
+    },
+    {
+     "t": 14,
+     "easing": "linear",
+     "center": [
+      202.55,
+      1.85
+     ],
+     "zoom": 9.3,
+     "pitch": 28,
+     "bearing": -6
+    }
+   ],
+   "layers": [
+    {
+     "feature": "kiribati",
+     "style": "tint",
+     "at_word": "Kiribati"
+    },
+    {
+     "feature": "date_line",
+     "style": "line",
+     "at_word": "shoved",
+     "width": 4
+    }
+   ],
+   "elements": [
+    {
+     "type": "DateStamp",
+     "text": "1995",
+     "y_pct": 11,
+     "t": 0.1,
+     "until_word": "Kiribati",
+     "sfx": null
+    },
+    {
+     "type": "GlowingBorderBar",
+     "coordinates": [
+      [
+       180,
+       14
+      ],
+      [
+       180,
+       -14
+      ]
+     ],
+     "color": "#FFFFFF",
+     "width": 5,
+     "t": 0.2,
+     "until_word": "east",
+     "draw_s": 0.6,
+     "sfx": null
+    },
+    {
+     "type": "TravelArc",
+     "variant": "military",
+     "from": [
+      180.5,
+      8
+     ],
+     "to": [
+      209,
+      8
+     ],
+     "height": 0.08,
+     "draw_s": 1.0,
+     "label": "+3,300 km",
+     "color": "highlight",
+     "at_word": "three",
+     "until_word": "bulge"
+    },
+    {
+     "type": "Label",
+     "at": [
+      173,
+      4.5
+     ],
+     "text": "Kiribati",
+     "size": 56,
+     "at_word": "Kiribati",
+     "until_word": "bulge",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "text": "1 country, 1 date",
+     "at_pct": [
+      50,
+      13
+     ],
+     "size": 58,
+     "at_word": "whole",
+     "until_word": "Kiritimati"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      202.55,
+      1.95
+     ],
+     "label": "Kiritimati",
+     "size": 0.85,
+     "label_size": 46,
+     "at_word": "Kiritimati",
+     "label_dy": -160
+    },
+    {
+     "type": "StatBadge",
+     "text": "UTC +14",
+     "label": "first to midnight",
+     "at_pct": [
+      50,
+      14
+     ],
+     "size": 76,
+     "at_word": "first",
+     "color": "highlight"
+    }
+   ]
+  },
+  {
+   "id": "samoa",
+   "mode": "satellite",
+   "narration": "Samoa went even wilder. In twenty eleven, it hopped across the line to match Australia, and deleted a whole day. Friday, December thirtieth simply never happened there.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      188.6,
+      -13.9
+     ],
+     "zoom": 6.6,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "hopped",
+     "easing": "easeInOutCubic",
+     "center": [
+      188.6,
+      -13.95
+     ],
+     "zoom": 7.6,
+     "pitch": 18,
+     "bearing": 0
+    },
+    {
+     "t": 12,
+     "easing": "linear",
+     "center": [
+      188.5,
+      -13.9
+     ],
+     "zoom": 7.85,
+     "pitch": 22,
+     "bearing": 3
+    }
+   ],
+   "layers": [
+    {
+     "feature": "samoa",
+     "style": "tint",
+     "at_word": "Samoa"
+    },
+    {
+     "feature": "date_line",
+     "style": "line",
+     "t": 0,
+     "width": 4
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at": [
+      188.2,
+      -13.25
+     ],
+     "text": "Samoa",
+     "size": 56,
+     "at_word": "Samoa",
+     "sfx": null,
+     "until_word": "Friday"
+    },
+    {
+     "type": "DateStamp",
+     "text": "2011",
+     "y_pct": 11,
+     "at_word": "twenty",
+     "until_word": "Australia",
+     "sfx": null
+    },
+    {
+     "type": "TravelArc",
+     "variant": "military",
+     "from": [
+      189.4,
+      -12.6
+     ],
+     "to": [
+      187.0,
+      -12.6
+     ],
+     "height": 0.15,
+     "draw_s": 0.8,
+     "color": "highlight",
+     "at_word": "hopped",
+     "until_word": "Friday"
+    },
+    {
+     "type": "CalloutArrow",
+     "from_pct": [
+      50,
+      24
+     ],
+     "to_pct": [
+      8,
+      30
+     ],
+     "curve": -0.2,
+     "label": "Australia →",
+     "at_word": "Australia",
+     "until_word": "deleted"
+    },
+    {
+     "type": "Counter",
+     "label": "December 2011",
+     "y_pct": 12,
+     "steps": [
+      {
+       "at_word": "deleted",
+       "value": 29
+      },
+      {
+       "at_word": "never",
+       "value": 31
+      }
+     ]
+    },
+    {
+     "type": "StatBadge",
+     "text": "Fri Dec 30 ✖",
+     "label": "never happened",
+     "at_pct": [
+      50,
+      62
+     ],
+     "size": 64,
+     "at_word": "Friday",
+     "color": "#FF3B30"
+    }
+   ]
+  },
+  {
+   "id": "twice",
+   "mode": "satellite",
+   "narration": "Now its neighbor, American Samoa, is just a hundred and twenty-five kilometers away, but a full day behind. Hop on a short flight, and you can celebrate New Year twice!",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      188.75,
+      -14.05
+     ],
+     "zoom": 7.85,
+     "pitch": 22,
+     "bearing": 0
+    },
+    {
+     "at_word": "Hop",
+     "easing": "easeInOutCubic",
+     "center": [
+      188.8,
+      -14.1
+     ],
+     "zoom": 7.65,
+     "pitch": 26,
+     "bearing": -3
+    },
+    {
+     "t": 12,
+     "easing": "linear",
+     "center": [
+      188.8,
+      -14.1
+     ],
+     "zoom": 7.75,
+     "pitch": 28,
+     "bearing": -4
+    }
+   ],
+   "layers": [
+    {
+     "feature": "samoa",
+     "style": "tint",
+     "t": 0
+    },
+    {
+     "feature": "american_samoa",
+     "style": "tint",
+     "at_word": "American"
+    },
+    {
+     "feature": "date_line",
+     "style": "line",
+     "t": 0,
+     "width": 4
+    }
+   ],
+   "elements": [
+    {
+     "type": "HotspotPin",
+     "at": [
+      188.24,
+      -13.833
+     ],
+     "label": "Apia",
+     "size": 0.7,
+     "label_size": 40,
+     "t": 0.2,
+     "label_dy": -130,
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      189.3,
+      -14.279
+     ],
+     "label": "Pago Pago",
+     "size": 0.7,
+     "label_size": 40,
+     "at_word": "American",
+     "label_dy": 130
+    },
+    {
+     "type": "DistanceRuler",
+     "from": [
+      188.24,
+      -13.833
+     ],
+     "to": [
+      189.3,
+      -14.279
+     ],
+     "label": "125 km (78 mi)",
+     "label_offset": 110,
+     "at_word": "hundred",
+     "until_word": "Hop"
+    },
+    {
+     "type": "StatBadge",
+     "text": "UTC +13",
+     "at_pct": [
+      27,
+      22
+     ],
+     "size": 56,
+     "at_word": "away",
+     "color": "#CE1126"
+    },
+    {
+     "type": "StatBadge",
+     "text": "UTC −11",
+     "at_pct": [
+      73,
+      22
+     ],
+     "size": 56,
+     "at_word": "behind",
+     "color": "#4FA3FF"
+    },
+    {
+     "type": "TravelArc",
+     "variant": "travel",
+     "from": [
+      188.24,
+      -13.833
+     ],
+     "to": [
+      189.3,
+      -14.279
+     ],
+     "height": 0.3,
+     "draw_s": 1.0,
+     "color": "highlight",
+     "at_word": "flight"
+    },
+    {
+     "type": "HookBigStat",
+     "big": "2×",
+     "text": "new year!",
+     "at_word": "twice",
+     "y_pct": 58,
+     "size": 200
+    }
+   ]
+  },
+  {
+   "id": "last",
+   "mode": "satellite",
+   "narration": "And the very last? Baker and Howland Islands, at UTC minus twelve. They sit only two thousand kilometers from Kiritimati, yet hit midnight twenty-six hours later.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      183.523,
+      0.5
+     ],
+     "zoom": 9.4,
+     "pitch": 20,
+     "bearing": 0
+    },
+    {
+     "at_word": "minus",
+     "easing": "easeInOutCubic",
+     "center": [
+      183.523,
+      0.5
+     ],
+     "zoom": 8.0,
+     "pitch": 16,
+     "bearing": 0
+    },
+    {
+     "at_word": "Kiritimati",
+     "easing": "easeInOutCubic",
+     "center": [
+      192.5,
+      1.0
+     ],
+     "zoom": 4.75,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "t": 12,
+     "easing": "linear",
+     "center": [
+      192.5,
+      1.0
+     ],
+     "zoom": 4.85,
+     "pitch": 12,
+     "bearing": 0
+    }
+   ],
+   "layers": [
+    {
+     "feature": "date_line",
+     "style": "line",
+     "t": 0,
+     "width": 4
+    }
+   ],
+   "elements": [
+    {
+     "type": "HotspotPin",
+     "at": [
+      183.523,
+      0.195
+     ],
+     "label": "Baker Is.",
+     "size": 0.75,
+     "label_size": 42,
+     "at_word": "Baker",
+     "label_dy": 140
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      183.384,
+      0.807
+     ],
+     "label": "Howland Island",
+     "size": 0.75,
+     "label_size": 42,
+     "at_word": "Howland",
+     "label_dy": -140,
+     "until_word": "Kiritimati"
+    },
+    {
+     "type": "StatBadge",
+     "text": "UTC −12",
+     "label": "last to midnight",
+     "at_pct": [
+      50,
+      14
+     ],
+     "size": 76,
+     "at_word": "minus",
+     "until_word": "twenty-six",
+     "color": "#FF3B30"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      202.55,
+      1.87
+     ],
+     "label": "Kiritimati",
+     "size": 0.75,
+     "label_size": 42,
+     "at_word": "Kiritimati",
+     "label_dy": -140,
+     "sfx": null
+    },
+    {
+     "type": "DistanceRuler",
+     "from": [
+      183.523,
+      0.195
+     ],
+     "to": [
+      202.55,
+      1.87
+     ],
+     "label_offset": 120,
+     "at_word": "thousand"
+    },
+    {
+     "type": "HookBigStat",
+     "value": 26,
+     "text": "hours later",
+     "at_word": "twenty-six",
+     "y_pct": 14,
+     "size": 190,
+     "count_s": 0.7
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "mode": "dark_cutaway",
+   "tail_s": 0.8,
+   "narration": "But nobody lives there, so the last real party is in American Samoa. So, first or last: where would you celebrate?",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      194,
+      -5
+     ],
+     "zoom": 4.2,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "at_word": "first",
+     "easing": "easeInOutCubic",
+     "center": [
+      195,
+      -5
+     ],
+     "zoom": 3.9,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 8,
+     "easing": "linear",
+     "center": [
+      195,
+      -5
+     ],
+     "zoom": 3.85,
+     "pitch": 0,
+     "bearing": 0
+    }
+   ],
+   "layers": [
+    {
+     "feature": "date_line",
+     "style": "line",
+     "t": 0,
+     "width": 4
+    }
+   ],
+   "elements": [
+    {
+     "type": "GlowingBorderBar",
+     "feature": "date_line",
+     "t": 0,
+     "draw_s": 0.8,
+     "width": 6,
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      183.523,
+      0.195
+     ],
+     "label": "nobody home",
+     "size": 0.7,
+     "label_size": 38,
+     "t": 0.2,
+     "label_dy": -120,
+     "until_word": "party"
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      189.3,
+      -14.279
+     ],
+     "label": "Last party 🥳",
+     "size": 0.8,
+     "label_size": 44,
+     "at_word": "American",
+     "label_dy": 130
+    },
+    {
+     "type": "HotspotPin",
+     "at": [
+      202.55,
+      1.87
+     ],
+     "label": "First 🎉",
+     "size": 0.8,
+     "label_size": 44,
+     "at_word": "first",
+     "label_dy": -130
+    },
+    {
+     "type": "QuestionMarks",
+     "at": [
+      185,
+      12
+     ],
+     "count": 3,
+     "radius": 150,
+     "size": 110,
+     "at_word": "where",
+     "sfx": "pop_marimba"
+    },
+    {
+     "type": "HookTitle",
+     "accent": "First or Last?",
+     "text": "Comment below",
+     "y_pct": 13,
+     "size": 76,
+     "at_word": "where"
+    }
+   ]
+  }
+ ]
+}

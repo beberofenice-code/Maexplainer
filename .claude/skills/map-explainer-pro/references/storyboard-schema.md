@@ -128,3 +128,10 @@ Every element accepts `color` (palette key), `sfx` (name or `null`), `sfx_gain_d
 | `StrategyChat` | `messages: [{from, country, text, at_word}]`, `zoom_at_word` / `zoom_t`, `zoom_offset` |
 | `AlertBanner` | `tag`, `text`, `color`, `y_pct` |
 | `TravelArc` | + `variant`: `travel` / `trade` (marching dashes) / `military` (arrowhead) |
+
+## Antimeridian / Pacific videos (`meta.lng_wrap`)
+Set `"lng_wrap": 0` to add +360 to every geometry longitude west of 0 at fetch time, so countries split at
+±180 (Kiribati, Fiji, Russia, the Date Line) join up. Write **all storyboard coordinates in the same
+continuous range** (camera centers, `at`, `from`/`to`, inline coords): e.g. Kiritimati -157.4 → `202.6`.
+Tiles wrap automatically; the engine projects with plain Mercator math (no d3 longitude wrapping).
+

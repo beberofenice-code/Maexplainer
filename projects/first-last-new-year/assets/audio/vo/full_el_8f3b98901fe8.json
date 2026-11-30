@@ -1,0 +1,972 @@
+[
+ {
+  "word": "Every",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "New",
+  "start": 0.4,
+  "end": 0.48
+ },
+ {
+  "word": "Year's",
+  "start": 0.56,
+  "end": 0.8
+ },
+ {
+  "word": "Eve,",
+  "start": 0.88,
+  "end": 1.44
+ },
+ {
+  "word": "midnight",
+  "start": 1.6,
+  "end": 2.0
+ },
+ {
+  "word": "takes",
+  "start": 2.16,
+  "end": 2.32
+ },
+ {
+  "word": "twenty-six",
+  "start": 2.48,
+  "end": 2.96
+ },
+ {
+  "word": "hours",
+  "start": 3.16,
+  "end": 3.36
+ },
+ {
+  "word": "to",
+  "start": 3.44,
+  "end": 3.52
+ },
+ {
+  "word": "circle",
+  "start": 3.64,
+  "end": 3.76
+ },
+ {
+  "word": "the",
+  "start": 3.8,
+  "end": 3.84
+ },
+ {
+  "word": "planet.",
+  "start": 3.92,
+  "end": 4.72
+ },
+ {
+  "word": "And",
+  "start": 4.8,
+  "end": 4.88
+ },
+ {
+  "word": "the",
+  "start": 4.96,
+  "end": 5.04
+ },
+ {
+  "word": "first",
+  "start": 5.12,
+  "end": 5.36
+ },
+ {
+  "word": "and",
+  "start": 5.44,
+  "end": 5.52
+ },
+ {
+  "word": "last",
+  "start": 5.68,
+  "end": 5.84
+ },
+ {
+  "word": "places",
+  "start": 6.04,
+  "end": 6.24
+ },
+ {
+  "word": "to",
+  "start": 6.32,
+  "end": 6.4
+ },
+ {
+  "word": "celebrate",
+  "start": 6.52,
+  "end": 7.04
+ },
+ {
+  "word": "are",
+  "start": 7.12,
+  "end": 7.2
+ },
+ {
+  "word": "almost",
+  "start": 7.28,
+  "end": 7.6
+ },
+ {
+  "word": "neighbors!",
+  "start": 7.68,
+  "end": 8.64
+ },
+ {
+  "word": "Blame",
+  "start": 8.72,
+  "end": 8.96
+ },
+ {
+  "word": "the",
+  "start": 9.04,
+  "end": 9.12
+ },
+ {
+  "word": "International",
+  "start": 9.2,
+  "end": 9.76
+ },
+ {
+  "word": "Date",
+  "start": 9.84,
+  "end": 10.0
+ },
+ {
+  "word": "Line.",
+  "start": 10.08,
+  "end": 10.8
+ },
+ {
+  "word": "Cross",
+  "start": 10.88,
+  "end": 11.12
+ },
+ {
+  "word": "it",
+  "start": 11.2,
+  "end": 11.28
+ },
+ {
+  "word": "heading",
+  "start": 11.44,
+  "end": 11.6
+ },
+ {
+  "word": "west,",
+  "start": 11.76,
+  "end": 12.08
+ },
+ {
+  "word": "and",
+  "start": 12.16,
+  "end": 12.24
+ },
+ {
+  "word": "you",
+  "start": 12.32,
+  "end": 12.4
+ },
+ {
+  "word": "jump",
+  "start": 12.52,
+  "end": 12.64
+ },
+ {
+  "word": "straight",
+  "start": 12.72,
+  "end": 13.04
+ },
+ {
+  "word": "into",
+  "start": 13.2,
+  "end": 13.36
+ },
+ {
+  "word": "tomorrow.",
+  "start": 13.48,
+  "end": 14.32
+ },
+ {
+  "word": "But",
+  "start": 14.4,
+  "end": 14.48
+ },
+ {
+  "word": "it's",
+  "start": 14.56,
+  "end": 14.72
+ },
+ {
+  "word": "not",
+  "start": 14.84,
+  "end": 14.96
+ },
+ {
+  "word": "straight",
+  "start": 15.04,
+  "end": 15.2
+ },
+ {
+  "word": "at",
+  "start": 15.28,
+  "end": 15.36
+ },
+ {
+  "word": "all.",
+  "start": 15.44,
+  "end": 16.12
+ },
+ {
+  "word": "No",
+  "start": 16.16,
+  "end": 16.4
+ },
+ {
+  "word": "treaty",
+  "start": 16.44,
+  "end": 16.72
+ },
+ {
+  "word": "controls",
+  "start": 16.96,
+  "end": 17.2
+ },
+ {
+  "word": "it,",
+  "start": 17.28,
+  "end": 17.6
+ },
+ {
+  "word": "so",
+  "start": 17.68,
+  "end": 17.76
+ },
+ {
+  "word": "every",
+  "start": 17.84,
+  "end": 18.08
+ },
+ {
+  "word": "country",
+  "start": 18.28,
+  "end": 18.48
+ },
+ {
+  "word": "just",
+  "start": 18.56,
+  "end": 18.72
+ },
+ {
+  "word": "picks",
+  "start": 18.773,
+  "end": 18.88
+ },
+ {
+  "word": "its",
+  "start": 18.96,
+  "end": 19.04
+ },
+ {
+  "word": "own",
+  "start": 19.12,
+  "end": 19.28
+ },
+ {
+  "word": "side.",
+  "start": 19.72,
+  "end": 20.2
+ },
+ {
+  "word": "In",
+  "start": 20.24,
+  "end": 20.32
+ },
+ {
+  "word": "nineteen",
+  "start": 20.4,
+  "end": 20.8
+ },
+ {
+  "word": "ninety-five,",
+  "start": 20.84,
+  "end": 21.72
+ },
+ {
+  "word": "Kiribati",
+  "start": 21.76,
+  "end": 22.4
+ },
+ {
+  "word": "shoved",
+  "start": 22.44,
+  "end": 22.64
+ },
+ {
+  "word": "the",
+  "start": 22.68,
+  "end": 22.72
+ },
+ {
+  "word": "line",
+  "start": 22.88,
+  "end": 23.04
+ },
+ {
+  "word": "over",
+  "start": 23.12,
+  "end": 23.36
+ },
+ {
+  "word": "three",
+  "start": 23.44,
+  "end": 23.52
+ },
+ {
+  "word": "thousand",
+  "start": 23.68,
+  "end": 24.0
+ },
+ {
+  "word": "kilometers",
+  "start": 24.08,
+  "end": 24.64
+ },
+ {
+  "word": "east,",
+  "start": 24.72,
+  "end": 25.4
+ },
+ {
+  "word": "so",
+  "start": 25.44,
+  "end": 25.52
+ },
+ {
+  "word": "its",
+  "start": 25.64,
+  "end": 25.76
+ },
+ {
+  "word": "whole",
+  "start": 25.88,
+  "end": 26.0
+ },
+ {
+  "word": "country",
+  "start": 26.08,
+  "end": 26.4
+ },
+ {
+  "word": "could",
+  "start": 26.48,
+  "end": 26.64
+ },
+ {
+  "word": "share",
+  "start": 26.76,
+  "end": 26.88
+ },
+ {
+  "word": "one",
+  "start": 26.96,
+  "end": 27.12
+ },
+ {
+  "word": "date.",
+  "start": 27.48,
+  "end": 27.92
+ },
+ {
+  "word": "That",
+  "start": 28.04,
+  "end": 28.16
+ },
+ {
+  "word": "bulge",
+  "start": 28.24,
+  "end": 28.56
+ },
+ {
+  "word": "makes",
+  "start": 28.64,
+  "end": 28.88
+ },
+ {
+  "word": "Kiritimati,",
+  "start": 28.92,
+  "end": 30.053
+ },
+ {
+  "word": "Christmas",
+  "start": 30.187,
+  "end": 30.32
+ },
+ {
+  "word": "Island,",
+  "start": 30.4,
+  "end": 31.093
+ },
+ {
+  "word": "the",
+  "start": 31.147,
+  "end": 31.2
+ },
+ {
+  "word": "first",
+  "start": 31.28,
+  "end": 31.52
+ },
+ {
+  "word": "place",
+  "start": 31.64,
+  "end": 31.76
+ },
+ {
+  "word": "on",
+  "start": 31.84,
+  "end": 32.0
+ },
+ {
+  "word": "Earth",
+  "start": 32.08,
+  "end": 32.24
+ },
+ {
+  "word": "to",
+  "start": 32.32,
+  "end": 32.4
+ },
+ {
+  "word": "hit",
+  "start": 32.48,
+  "end": 32.56
+ },
+ {
+  "word": "midnight.",
+  "start": 32.64,
+  "end": 33.6
+ },
+ {
+  "word": "Samoa",
+  "start": 33.68,
+  "end": 34.16
+ },
+ {
+  "word": "went",
+  "start": 34.24,
+  "end": 34.32
+ },
+ {
+  "word": "even",
+  "start": 34.48,
+  "end": 34.64
+ },
+ {
+  "word": "wilder.",
+  "start": 34.68,
+  "end": 35.56
+ },
+ {
+  "word": "In",
+  "start": 35.6,
+  "end": 35.68
+ },
+ {
+  "word": "twenty",
+  "start": 35.76,
+  "end": 36.0
+ },
+ {
+  "word": "eleven,",
+  "start": 36.16,
+  "end": 36.64
+ },
+ {
+  "word": "it",
+  "start": 36.72,
+  "end": 36.8
+ },
+ {
+  "word": "hopped",
+  "start": 36.88,
+  "end": 37.04
+ },
+ {
+  "word": "across",
+  "start": 37.2,
+  "end": 37.44
+ },
+ {
+  "word": "the",
+  "start": 37.52,
+  "end": 37.6
+ },
+ {
+  "word": "line",
+  "start": 37.72,
+  "end": 37.84
+ },
+ {
+  "word": "to",
+  "start": 37.92,
+  "end": 38.0
+ },
+ {
+  "word": "match",
+  "start": 38.08,
+  "end": 38.24
+ },
+ {
+  "word": "Australia,",
+  "start": 38.32,
+  "end": 39.253
+ },
+ {
+  "word": "and",
+  "start": 39.307,
+  "end": 39.36
+ },
+ {
+  "word": "deleted",
+  "start": 39.56,
+  "end": 39.76
+ },
+ {
+  "word": "a",
+  "start": 39.92,
+  "end": 39.96
+ },
+ {
+  "word": "whole",
+  "start": 40.0,
+  "end": 40.24
+ },
+ {
+  "word": "day.",
+  "start": 40.6,
+  "end": 41.12
+ },
+ {
+  "word": "Friday,",
+  "start": 41.36,
+  "end": 41.64
+ },
+ {
+  "word": "December",
+  "start": 41.68,
+  "end": 42.08
+ },
+ {
+  "word": "thirtieth",
+  "start": 42.16,
+  "end": 42.72
+ },
+ {
+  "word": "simply",
+  "start": 42.8,
+  "end": 43.2
+ },
+ {
+  "word": "never",
+  "start": 43.32,
+  "end": 43.44
+ },
+ {
+  "word": "happened",
+  "start": 43.6,
+  "end": 43.84
+ },
+ {
+  "word": "there.",
+  "start": 44.24,
+  "end": 44.68
+ },
+ {
+  "word": "Now",
+  "start": 44.72,
+  "end": 44.88
+ },
+ {
+  "word": "its",
+  "start": 44.96,
+  "end": 45.04
+ },
+ {
+  "word": "neighbor,",
+  "start": 45.12,
+  "end": 45.56
+ },
+ {
+  "word": "American",
+  "start": 45.6,
+  "end": 46.08
+ },
+ {
+  "word": "Samoa,",
+  "start": 46.2,
+  "end": 46.76
+ },
+ {
+  "word": "is",
+  "start": 46.8,
+  "end": 46.88
+ },
+ {
+  "word": "just",
+  "start": 46.96,
+  "end": 47.12
+ },
+ {
+  "word": "a",
+  "start": 47.28,
+  "end": 47.307
+ },
+ {
+  "word": "hundred",
+  "start": 47.333,
+  "end": 47.52
+ },
+ {
+  "word": "and",
+  "start": 47.6,
+  "end": 47.68
+ },
+ {
+  "word": "twenty-five",
+  "start": 47.84,
+  "end": 48.08
+ },
+ {
+  "word": "kilometers",
+  "start": 48.24,
+  "end": 48.72
+ },
+ {
+  "word": "away,",
+  "start": 48.8,
+  "end": 49.48
+ },
+ {
+  "word": "but",
+  "start": 49.52,
+  "end": 49.6
+ },
+ {
+  "word": "a",
+  "start": 49.76,
+  "end": 49.8
+ },
+ {
+  "word": "full",
+  "start": 49.84,
+  "end": 50.0
+ },
+ {
+  "word": "day",
+  "start": 50.08,
+  "end": 50.24
+ },
+ {
+  "word": "behind.",
+  "start": 50.36,
+  "end": 51.24
+ },
+ {
+  "word": "Hop",
+  "start": 51.28,
+  "end": 51.44
+ },
+ {
+  "word": "on",
+  "start": 51.52,
+  "end": 51.56
+ },
+ {
+  "word": "a",
+  "start": 51.6,
+  "end": 51.68
+ },
+ {
+  "word": "short",
+  "start": 51.76,
+  "end": 52.0
+ },
+ {
+  "word": "flight,",
+  "start": 52.24,
+  "end": 52.533
+ },
+ {
+  "word": "and",
+  "start": 52.587,
+  "end": 52.64
+ },
+ {
+  "word": "you",
+  "start": 52.68,
+  "end": 52.72
+ },
+ {
+  "word": "can",
+  "start": 52.8,
+  "end": 52.96
+ },
+ {
+  "word": "celebrate",
+  "start": 53.08,
+  "end": 53.44
+ },
+ {
+  "word": "New",
+  "start": 53.52,
+  "end": 53.6
+ },
+ {
+  "word": "Year",
+  "start": 53.72,
+  "end": 53.84
+ },
+ {
+  "word": "twice!",
+  "start": 53.96,
+  "end": 54.84
+ },
+ {
+  "word": "And",
+  "start": 54.88,
+  "end": 54.96
+ },
+ {
+  "word": "the",
+  "start": 55.04,
+  "end": 55.12
+ },
+ {
+  "word": "very",
+  "start": 55.24,
+  "end": 55.36
+ },
+ {
+  "word": "last?",
+  "start": 55.8,
+  "end": 56.28
+ },
+ {
+  "word": "Baker",
+  "start": 56.32,
+  "end": 56.64
+ },
+ {
+  "word": "and",
+  "start": 56.72,
+  "end": 56.8
+ },
+ {
+  "word": "Howland",
+  "start": 56.88,
+  "end": 57.12
+ },
+ {
+  "word": "Islands,",
+  "start": 57.2,
+  "end": 57.8
+ },
+ {
+  "word": "at",
+  "start": 57.84,
+  "end": 58.0
+ },
+ {
+  "word": "UTC",
+  "start": 58.08,
+  "end": 58.64
+ },
+ {
+  "word": "minus",
+  "start": 58.72,
+  "end": 59.04
+ },
+ {
+  "word": "twelve.",
+  "start": 59.12,
+  "end": 60.04
+ },
+ {
+  "word": "They",
+  "start": 60.08,
+  "end": 60.24
+ },
+ {
+  "word": "sit",
+  "start": 60.32,
+  "end": 60.4
+ },
+ {
+  "word": "only",
+  "start": 60.48,
+  "end": 60.8
+ },
+ {
+  "word": "two",
+  "start": 60.92,
+  "end": 61.04
+ },
+ {
+  "word": "thousand",
+  "start": 61.08,
+  "end": 61.44
+ },
+ {
+  "word": "kilometers",
+  "start": 61.56,
+  "end": 62.0
+ },
+ {
+  "word": "from",
+  "start": 62.08,
+  "end": 62.24
+ },
+ {
+  "word": "Kiritimati,",
+  "start": 62.347,
+  "end": 63.4
+ },
+ {
+  "word": "yet",
+  "start": 63.44,
+  "end": 63.6
+ },
+ {
+  "word": "hit",
+  "start": 63.72,
+  "end": 63.84
+ },
+ {
+  "word": "midnight",
+  "start": 63.92,
+  "end": 64.4
+ },
+ {
+  "word": "twenty-six",
+  "start": 64.48,
+  "end": 64.96
+ },
+ {
+  "word": "hours",
+  "start": 65.04,
+  "end": 65.28
+ },
+ {
+  "word": "later.",
+  "start": 65.36,
+  "end": 66.2
+ },
+ {
+  "word": "But",
+  "start": 66.24,
+  "end": 66.4
+ },
+ {
+  "word": "nobody",
+  "start": 66.44,
+  "end": 66.8
+ },
+ {
+  "word": "lives",
+  "start": 66.84,
+  "end": 67.04
+ },
+ {
+  "word": "there,",
+  "start": 67.28,
+  "end": 67.56
+ },
+ {
+  "word": "so",
+  "start": 67.6,
+  "end": 67.68
+ },
+ {
+  "word": "the",
+  "start": 67.76,
+  "end": 67.84
+ },
+ {
+  "word": "last",
+  "start": 67.92,
+  "end": 68.24
+ },
+ {
+  "word": "real",
+  "start": 68.36,
+  "end": 68.48
+ },
+ {
+  "word": "party",
+  "start": 68.68,
+  "end": 68.88
+ },
+ {
+  "word": "is",
+  "start": 68.92,
+  "end": 68.96
+ },
+ {
+  "word": "in",
+  "start": 69.04,
+  "end": 69.12
+ },
+ {
+  "word": "American",
+  "start": 69.2,
+  "end": 69.6
+ },
+ {
+  "word": "Samoa.",
+  "start": 69.72,
+  "end": 70.6
+ },
+ {
+  "word": "So,",
+  "start": 70.64,
+  "end": 71.16
+ },
+ {
+  "word": "first",
+  "start": 71.2,
+  "end": 71.44
+ },
+ {
+  "word": "or",
+  "start": 71.48,
+  "end": 71.52
+ },
+ {
+  "word": "last:",
+  "start": 71.6,
+  "end": 72.36
+ },
+ {
+  "word": "where",
+  "start": 72.4,
+  "end": 72.56
+ },
+ {
+  "word": "would",
+  "start": 72.64,
+  "end": 72.72
+ },
+ {
+  "word": "you",
+  "start": 72.8,
+  "end": 72.88
+ },
+ {
+  "word": "celebrate?",
+  "start": 73.0,
+  "end": 73.6
+ }
+]

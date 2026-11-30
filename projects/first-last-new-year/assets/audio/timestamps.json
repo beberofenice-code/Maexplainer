@@ -1,0 +1,1514 @@
+{
+ "fps": 30,
+ "total_s": 74.508,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 8.9,
+   "vo_start": 0.3,
+   "vo_end": 8.94
+  },
+  {
+   "id": "dateline",
+   "start": 8.9,
+   "end": 20.42,
+   "vo_start": 9.02,
+   "vo_end": 20.5
+  },
+  {
+   "id": "kiribati",
+   "start": 20.42,
+   "end": 33.86,
+   "vo_start": 20.54,
+   "vo_end": 33.9
+  },
+  {
+   "id": "samoa",
+   "start": 33.86,
+   "end": 44.9,
+   "vo_start": 33.98,
+   "vo_end": 44.98
+  },
+  {
+   "id": "twice",
+   "start": 44.9,
+   "end": 55.06,
+   "vo_start": 45.02,
+   "vo_end": 55.14
+  },
+  {
+   "id": "last",
+   "start": 55.06,
+   "end": 66.42,
+   "vo_start": 55.18,
+   "vo_end": 66.5
+  },
+  {
+   "id": "outro",
+   "start": 66.42,
+   "end": 74.508,
+   "vo_start": 66.54,
+   "vo_end": 73.9
+  }
+ ],
+ "words": [
+  {
+   "word": "Every",
+   "start": 0.3,
+   "end": 0.62,
+   "scene": "hook"
+  },
+  {
+   "word": "New",
+   "start": 0.7,
+   "end": 0.78,
+   "scene": "hook"
+  },
+  {
+   "word": "Year's",
+   "start": 0.86,
+   "end": 1.1,
+   "scene": "hook"
+  },
+  {
+   "word": "Eve,",
+   "start": 1.18,
+   "end": 1.74,
+   "scene": "hook"
+  },
+  {
+   "word": "midnight",
+   "start": 1.9,
+   "end": 2.3,
+   "scene": "hook"
+  },
+  {
+   "word": "takes",
+   "start": 2.46,
+   "end": 2.62,
+   "scene": "hook"
+  },
+  {
+   "word": "twenty-six",
+   "start": 2.78,
+   "end": 3.26,
+   "scene": "hook"
+  },
+  {
+   "word": "hours",
+   "start": 3.46,
+   "end": 3.66,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 3.74,
+   "end": 3.82,
+   "scene": "hook"
+  },
+  {
+   "word": "circle",
+   "start": 3.94,
+   "end": 4.06,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 4.1,
+   "end": 4.14,
+   "scene": "hook"
+  },
+  {
+   "word": "planet.",
+   "start": 4.22,
+   "end": 5.02,
+   "scene": "hook"
+  },
+  {
+   "word": "And",
+   "start": 5.1,
+   "end": 5.18,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 5.26,
+   "end": 5.34,
+   "scene": "hook"
+  },
+  {
+   "word": "first",
+   "start": 5.42,
+   "end": 5.66,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 5.74,
+   "end": 5.82,
+   "scene": "hook"
+  },
+  {
+   "word": "last",
+   "start": 5.98,
+   "end": 6.14,
+   "scene": "hook"
+  },
+  {
+   "word": "places",
+   "start": 6.34,
+   "end": 6.54,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 6.62,
+   "end": 6.7,
+   "scene": "hook"
+  },
+  {
+   "word": "celebrate",
+   "start": 6.82,
+   "end": 7.34,
+   "scene": "hook"
+  },
+  {
+   "word": "are",
+   "start": 7.42,
+   "end": 7.5,
+   "scene": "hook"
+  },
+  {
+   "word": "almost",
+   "start": 7.58,
+   "end": 7.9,
+   "scene": "hook"
+  },
+  {
+   "word": "neighbors!",
+   "start": 7.98,
+   "end": 8.94,
+   "scene": "hook"
+  },
+  {
+   "word": "Blame",
+   "start": 9.02,
+   "end": 9.26,
+   "scene": "dateline"
+  },
+  {
+   "word": "the",
+   "start": 9.34,
+   "end": 9.42,
+   "scene": "dateline"
+  },
+  {
+   "word": "International",
+   "start": 9.5,
+   "end": 10.06,
+   "scene": "dateline"
+  },
+  {
+   "word": "Date",
+   "start": 10.14,
+   "end": 10.3,
+   "scene": "dateline"
+  },
+  {
+   "word": "Line.",
+   "start": 10.38,
+   "end": 11.1,
+   "scene": "dateline"
+  },
+  {
+   "word": "Cross",
+   "start": 11.18,
+   "end": 11.42,
+   "scene": "dateline"
+  },
+  {
+   "word": "it",
+   "start": 11.5,
+   "end": 11.58,
+   "scene": "dateline"
+  },
+  {
+   "word": "heading",
+   "start": 11.74,
+   "end": 11.9,
+   "scene": "dateline"
+  },
+  {
+   "word": "west,",
+   "start": 12.06,
+   "end": 12.38,
+   "scene": "dateline"
+  },
+  {
+   "word": "and",
+   "start": 12.46,
+   "end": 12.54,
+   "scene": "dateline"
+  },
+  {
+   "word": "you",
+   "start": 12.62,
+   "end": 12.7,
+   "scene": "dateline"
+  },
+  {
+   "word": "jump",
+   "start": 12.82,
+   "end": 12.94,
+   "scene": "dateline"
+  },
+  {
+   "word": "straight",
+   "start": 13.02,
+   "end": 13.34,
+   "scene": "dateline"
+  },
+  {
+   "word": "into",
+   "start": 13.5,
+   "end": 13.66,
+   "scene": "dateline"
+  },
+  {
+   "word": "tomorrow.",
+   "start": 13.78,
+   "end": 14.62,
+   "scene": "dateline"
+  },
+  {
+   "word": "But",
+   "start": 14.7,
+   "end": 14.78,
+   "scene": "dateline"
+  },
+  {
+   "word": "it's",
+   "start": 14.86,
+   "end": 15.02,
+   "scene": "dateline"
+  },
+  {
+   "word": "not",
+   "start": 15.14,
+   "end": 15.26,
+   "scene": "dateline"
+  },
+  {
+   "word": "straight",
+   "start": 15.34,
+   "end": 15.5,
+   "scene": "dateline"
+  },
+  {
+   "word": "at",
+   "start": 15.58,
+   "end": 15.66,
+   "scene": "dateline"
+  },
+  {
+   "word": "all.",
+   "start": 15.74,
+   "end": 16.42,
+   "scene": "dateline"
+  },
+  {
+   "word": "No",
+   "start": 16.46,
+   "end": 16.7,
+   "scene": "dateline"
+  },
+  {
+   "word": "treaty",
+   "start": 16.74,
+   "end": 17.02,
+   "scene": "dateline"
+  },
+  {
+   "word": "controls",
+   "start": 17.26,
+   "end": 17.5,
+   "scene": "dateline"
+  },
+  {
+   "word": "it,",
+   "start": 17.58,
+   "end": 17.9,
+   "scene": "dateline"
+  },
+  {
+   "word": "so",
+   "start": 17.98,
+   "end": 18.06,
+   "scene": "dateline"
+  },
+  {
+   "word": "every",
+   "start": 18.14,
+   "end": 18.38,
+   "scene": "dateline"
+  },
+  {
+   "word": "country",
+   "start": 18.58,
+   "end": 18.78,
+   "scene": "dateline"
+  },
+  {
+   "word": "just",
+   "start": 18.86,
+   "end": 19.02,
+   "scene": "dateline"
+  },
+  {
+   "word": "picks",
+   "start": 19.073,
+   "end": 19.18,
+   "scene": "dateline"
+  },
+  {
+   "word": "its",
+   "start": 19.26,
+   "end": 19.34,
+   "scene": "dateline"
+  },
+  {
+   "word": "own",
+   "start": 19.42,
+   "end": 19.58,
+   "scene": "dateline"
+  },
+  {
+   "word": "side.",
+   "start": 20.02,
+   "end": 20.5,
+   "scene": "dateline"
+  },
+  {
+   "word": "In",
+   "start": 20.54,
+   "end": 20.62,
+   "scene": "kiribati"
+  },
+  {
+   "word": "nineteen",
+   "start": 20.7,
+   "end": 21.1,
+   "scene": "kiribati"
+  },
+  {
+   "word": "ninety-five,",
+   "start": 21.14,
+   "end": 22.02,
+   "scene": "kiribati"
+  },
+  {
+   "word": "Kiribati",
+   "start": 22.06,
+   "end": 22.7,
+   "scene": "kiribati"
+  },
+  {
+   "word": "shoved",
+   "start": 22.74,
+   "end": 22.94,
+   "scene": "kiribati"
+  },
+  {
+   "word": "the",
+   "start": 22.98,
+   "end": 23.02,
+   "scene": "kiribati"
+  },
+  {
+   "word": "line",
+   "start": 23.18,
+   "end": 23.34,
+   "scene": "kiribati"
+  },
+  {
+   "word": "over",
+   "start": 23.42,
+   "end": 23.66,
+   "scene": "kiribati"
+  },
+  {
+   "word": "three",
+   "start": 23.74,
+   "end": 23.82,
+   "scene": "kiribati"
+  },
+  {
+   "word": "thousand",
+   "start": 23.98,
+   "end": 24.3,
+   "scene": "kiribati"
+  },
+  {
+   "word": "kilometers",
+   "start": 24.38,
+   "end": 24.94,
+   "scene": "kiribati"
+  },
+  {
+   "word": "east,",
+   "start": 25.02,
+   "end": 25.7,
+   "scene": "kiribati"
+  },
+  {
+   "word": "so",
+   "start": 25.74,
+   "end": 25.82,
+   "scene": "kiribati"
+  },
+  {
+   "word": "its",
+   "start": 25.94,
+   "end": 26.06,
+   "scene": "kiribati"
+  },
+  {
+   "word": "whole",
+   "start": 26.18,
+   "end": 26.3,
+   "scene": "kiribati"
+  },
+  {
+   "word": "country",
+   "start": 26.38,
+   "end": 26.7,
+   "scene": "kiribati"
+  },
+  {
+   "word": "could",
+   "start": 26.78,
+   "end": 26.94,
+   "scene": "kiribati"
+  },
+  {
+   "word": "share",
+   "start": 27.06,
+   "end": 27.18,
+   "scene": "kiribati"
+  },
+  {
+   "word": "one",
+   "start": 27.26,
+   "end": 27.42,
+   "scene": "kiribati"
+  },
+  {
+   "word": "date.",
+   "start": 27.78,
+   "end": 28.22,
+   "scene": "kiribati"
+  },
+  {
+   "word": "That",
+   "start": 28.34,
+   "end": 28.46,
+   "scene": "kiribati"
+  },
+  {
+   "word": "bulge",
+   "start": 28.54,
+   "end": 28.86,
+   "scene": "kiribati"
+  },
+  {
+   "word": "makes",
+   "start": 28.94,
+   "end": 29.18,
+   "scene": "kiribati"
+  },
+  {
+   "word": "Kiritimati,",
+   "start": 29.22,
+   "end": 30.353,
+   "scene": "kiribati"
+  },
+  {
+   "word": "Christmas",
+   "start": 30.487,
+   "end": 30.62,
+   "scene": "kiribati"
+  },
+  {
+   "word": "Island,",
+   "start": 30.7,
+   "end": 31.393,
+   "scene": "kiribati"
+  },
+  {
+   "word": "the",
+   "start": 31.447,
+   "end": 31.5,
+   "scene": "kiribati"
+  },
+  {
+   "word": "first",
+   "start": 31.58,
+   "end": 31.82,
+   "scene": "kiribati"
+  },
+  {
+   "word": "place",
+   "start": 31.94,
+   "end": 32.06,
+   "scene": "kiribati"
+  },
+  {
+   "word": "on",
+   "start": 32.14,
+   "end": 32.3,
+   "scene": "kiribati"
+  },
+  {
+   "word": "Earth",
+   "start": 32.38,
+   "end": 32.54,
+   "scene": "kiribati"
+  },
+  {
+   "word": "to",
+   "start": 32.62,
+   "end": 32.7,
+   "scene": "kiribati"
+  },
+  {
+   "word": "hit",
+   "start": 32.78,
+   "end": 32.86,
+   "scene": "kiribati"
+  },
+  {
+   "word": "midnight.",
+   "start": 32.94,
+   "end": 33.9,
+   "scene": "kiribati"
+  },
+  {
+   "word": "Samoa",
+   "start": 33.98,
+   "end": 34.46,
+   "scene": "samoa"
+  },
+  {
+   "word": "went",
+   "start": 34.54,
+   "end": 34.62,
+   "scene": "samoa"
+  },
+  {
+   "word": "even",
+   "start": 34.78,
+   "end": 34.94,
+   "scene": "samoa"
+  },
+  {
+   "word": "wilder.",
+   "start": 34.98,
+   "end": 35.86,
+   "scene": "samoa"
+  },
+  {
+   "word": "In",
+   "start": 35.9,
+   "end": 35.98,
+   "scene": "samoa"
+  },
+  {
+   "word": "twenty",
+   "start": 36.06,
+   "end": 36.3,
+   "scene": "samoa"
+  },
+  {
+   "word": "eleven,",
+   "start": 36.46,
+   "end": 36.94,
+   "scene": "samoa"
+  },
+  {
+   "word": "it",
+   "start": 37.02,
+   "end": 37.1,
+   "scene": "samoa"
+  },
+  {
+   "word": "hopped",
+   "start": 37.18,
+   "end": 37.34,
+   "scene": "samoa"
+  },
+  {
+   "word": "across",
+   "start": 37.5,
+   "end": 37.74,
+   "scene": "samoa"
+  },
+  {
+   "word": "the",
+   "start": 37.82,
+   "end": 37.9,
+   "scene": "samoa"
+  },
+  {
+   "word": "line",
+   "start": 38.02,
+   "end": 38.14,
+   "scene": "samoa"
+  },
+  {
+   "word": "to",
+   "start": 38.22,
+   "end": 38.3,
+   "scene": "samoa"
+  },
+  {
+   "word": "match",
+   "start": 38.38,
+   "end": 38.54,
+   "scene": "samoa"
+  },
+  {
+   "word": "Australia,",
+   "start": 38.62,
+   "end": 39.553,
+   "scene": "samoa"
+  },
+  {
+   "word": "and",
+   "start": 39.607,
+   "end": 39.66,
+   "scene": "samoa"
+  },
+  {
+   "word": "deleted",
+   "start": 39.86,
+   "end": 40.06,
+   "scene": "samoa"
+  },
+  {
+   "word": "a",
+   "start": 40.22,
+   "end": 40.26,
+   "scene": "samoa"
+  },
+  {
+   "word": "whole",
+   "start": 40.3,
+   "end": 40.54,
+   "scene": "samoa"
+  },
+  {
+   "word": "day.",
+   "start": 40.9,
+   "end": 41.42,
+   "scene": "samoa"
+  },
+  {
+   "word": "Friday,",
+   "start": 41.66,
+   "end": 41.94,
+   "scene": "samoa"
+  },
+  {
+   "word": "December",
+   "start": 41.98,
+   "end": 42.38,
+   "scene": "samoa"
+  },
+  {
+   "word": "thirtieth",
+   "start": 42.46,
+   "end": 43.02,
+   "scene": "samoa"
+  },
+  {
+   "word": "simply",
+   "start": 43.1,
+   "end": 43.5,
+   "scene": "samoa"
+  },
+  {
+   "word": "never",
+   "start": 43.62,
+   "end": 43.74,
+   "scene": "samoa"
+  },
+  {
+   "word": "happened",
+   "start": 43.9,
+   "end": 44.14,
+   "scene": "samoa"
+  },
+  {
+   "word": "there.",
+   "start": 44.54,
+   "end": 44.98,
+   "scene": "samoa"
+  },
+  {
+   "word": "Now",
+   "start": 45.02,
+   "end": 45.18,
+   "scene": "twice"
+  },
+  {
+   "word": "its",
+   "start": 45.26,
+   "end": 45.34,
+   "scene": "twice"
+  },
+  {
+   "word": "neighbor,",
+   "start": 45.42,
+   "end": 45.86,
+   "scene": "twice"
+  },
+  {
+   "word": "American",
+   "start": 45.9,
+   "end": 46.38,
+   "scene": "twice"
+  },
+  {
+   "word": "Samoa,",
+   "start": 46.5,
+   "end": 47.06,
+   "scene": "twice"
+  },
+  {
+   "word": "is",
+   "start": 47.1,
+   "end": 47.18,
+   "scene": "twice"
+  },
+  {
+   "word": "just",
+   "start": 47.26,
+   "end": 47.42,
+   "scene": "twice"
+  },
+  {
+   "word": "a",
+   "start": 47.58,
+   "end": 47.607,
+   "scene": "twice"
+  },
+  {
+   "word": "hundred",
+   "start": 47.633,
+   "end": 47.82,
+   "scene": "twice"
+  },
+  {
+   "word": "and",
+   "start": 47.9,
+   "end": 47.98,
+   "scene": "twice"
+  },
+  {
+   "word": "twenty-five",
+   "start": 48.14,
+   "end": 48.38,
+   "scene": "twice"
+  },
+  {
+   "word": "kilometers",
+   "start": 48.54,
+   "end": 49.02,
+   "scene": "twice"
+  },
+  {
+   "word": "away,",
+   "start": 49.1,
+   "end": 49.78,
+   "scene": "twice"
+  },
+  {
+   "word": "but",
+   "start": 49.82,
+   "end": 49.9,
+   "scene": "twice"
+  },
+  {
+   "word": "a",
+   "start": 50.06,
+   "end": 50.1,
+   "scene": "twice"
+  },
+  {
+   "word": "full",
+   "start": 50.14,
+   "end": 50.3,
+   "scene": "twice"
+  },
+  {
+   "word": "day",
+   "start": 50.38,
+   "end": 50.54,
+   "scene": "twice"
+  },
+  {
+   "word": "behind.",
+   "start": 50.66,
+   "end": 51.54,
+   "scene": "twice"
+  },
+  {
+   "word": "Hop",
+   "start": 51.58,
+   "end": 51.74,
+   "scene": "twice"
+  },
+  {
+   "word": "on",
+   "start": 51.82,
+   "end": 51.86,
+   "scene": "twice"
+  },
+  {
+   "word": "a",
+   "start": 51.9,
+   "end": 51.98,
+   "scene": "twice"
+  },
+  {
+   "word": "short",
+   "start": 52.06,
+   "end": 52.3,
+   "scene": "twice"
+  },
+  {
+   "word": "flight,",
+   "start": 52.54,
+   "end": 52.833,
+   "scene": "twice"
+  },
+  {
+   "word": "and",
+   "start": 52.887,
+   "end": 52.94,
+   "scene": "twice"
+  },
+  {
+   "word": "you",
+   "start": 52.98,
+   "end": 53.02,
+   "scene": "twice"
+  },
+  {
+   "word": "can",
+   "start": 53.1,
+   "end": 53.26,
+   "scene": "twice"
+  },
+  {
+   "word": "celebrate",
+   "start": 53.38,
+   "end": 53.74,
+   "scene": "twice"
+  },
+  {
+   "word": "New",
+   "start": 53.82,
+   "end": 53.9,
+   "scene": "twice"
+  },
+  {
+   "word": "Year",
+   "start": 54.02,
+   "end": 54.14,
+   "scene": "twice"
+  },
+  {
+   "word": "twice!",
+   "start": 54.26,
+   "end": 55.14,
+   "scene": "twice"
+  },
+  {
+   "word": "And",
+   "start": 55.18,
+   "end": 55.26,
+   "scene": "last"
+  },
+  {
+   "word": "the",
+   "start": 55.34,
+   "end": 55.42,
+   "scene": "last"
+  },
+  {
+   "word": "very",
+   "start": 55.54,
+   "end": 55.66,
+   "scene": "last"
+  },
+  {
+   "word": "last?",
+   "start": 56.1,
+   "end": 56.58,
+   "scene": "last"
+  },
+  {
+   "word": "Baker",
+   "start": 56.62,
+   "end": 56.94,
+   "scene": "last"
+  },
+  {
+   "word": "and",
+   "start": 57.02,
+   "end": 57.1,
+   "scene": "last"
+  },
+  {
+   "word": "Howland",
+   "start": 57.18,
+   "end": 57.42,
+   "scene": "last"
+  },
+  {
+   "word": "Islands,",
+   "start": 57.5,
+   "end": 58.1,
+   "scene": "last"
+  },
+  {
+   "word": "at",
+   "start": 58.14,
+   "end": 58.3,
+   "scene": "last"
+  },
+  {
+   "word": "UTC",
+   "start": 58.38,
+   "end": 58.94,
+   "scene": "last"
+  },
+  {
+   "word": "minus",
+   "start": 59.02,
+   "end": 59.34,
+   "scene": "last"
+  },
+  {
+   "word": "twelve.",
+   "start": 59.42,
+   "end": 60.34,
+   "scene": "last"
+  },
+  {
+   "word": "They",
+   "start": 60.38,
+   "end": 60.54,
+   "scene": "last"
+  },
+  {
+   "word": "sit",
+   "start": 60.62,
+   "end": 60.7,
+   "scene": "last"
+  },
+  {
+   "word": "only",
+   "start": 60.78,
+   "end": 61.1,
+   "scene": "last"
+  },
+  {
+   "word": "two",
+   "start": 61.22,
+   "end": 61.34,
+   "scene": "last"
+  },
+  {
+   "word": "thousand",
+   "start": 61.38,
+   "end": 61.74,
+   "scene": "last"
+  },
+  {
+   "word": "kilometers",
+   "start": 61.86,
+   "end": 62.3,
+   "scene": "last"
+  },
+  {
+   "word": "from",
+   "start": 62.38,
+   "end": 62.54,
+   "scene": "last"
+  },
+  {
+   "word": "Kiritimati,",
+   "start": 62.647,
+   "end": 63.7,
+   "scene": "last"
+  },
+  {
+   "word": "yet",
+   "start": 63.74,
+   "end": 63.9,
+   "scene": "last"
+  },
+  {
+   "word": "hit",
+   "start": 64.02,
+   "end": 64.14,
+   "scene": "last"
+  },
+  {
+   "word": "midnight",
+   "start": 64.22,
+   "end": 64.7,
+   "scene": "last"
+  },
+  {
+   "word": "twenty-six",
+   "start": 64.78,
+   "end": 65.26,
+   "scene": "last"
+  },
+  {
+   "word": "hours",
+   "start": 65.34,
+   "end": 65.58,
+   "scene": "last"
+  },
+  {
+   "word": "later.",
+   "start": 65.66,
+   "end": 66.5,
+   "scene": "last"
+  },
+  {
+   "word": "But",
+   "start": 66.54,
+   "end": 66.7,
+   "scene": "outro"
+  },
+  {
+   "word": "nobody",
+   "start": 66.74,
+   "end": 67.1,
+   "scene": "outro"
+  },
+  {
+   "word": "lives",
+   "start": 67.14,
+   "end": 67.34,
+   "scene": "outro"
+  },
+  {
+   "word": "there,",
+   "start": 67.58,
+   "end": 67.86,
+   "scene": "outro"
+  },
+  {
+   "word": "so",
+   "start": 67.9,
+   "end": 67.98,
+   "scene": "outro"
+  },
+  {
+   "word": "the",
+   "start": 68.06,
+   "end": 68.14,
+   "scene": "outro"
+  },
+  {
+   "word": "last",
+   "start": 68.22,
+   "end": 68.54,
+   "scene": "outro"
+  },
+  {
+   "word": "real",
+   "start": 68.66,
+   "end": 68.78,
+   "scene": "outro"
+  },
+  {
+   "word": "party",
+   "start": 68.98,
+   "end": 69.18,
+   "scene": "outro"
+  },
+  {
+   "word": "is",
+   "start": 69.22,
+   "end": 69.26,
+   "scene": "outro"
+  },
+  {
+   "word": "in",
+   "start": 69.34,
+   "end": 69.42,
+   "scene": "outro"
+  },
+  {
+   "word": "American",
+   "start": 69.5,
+   "end": 69.9,
+   "scene": "outro"
+  },
+  {
+   "word": "Samoa.",
+   "start": 70.02,
+   "end": 70.9,
+   "scene": "outro"
+  },
+  {
+   "word": "So,",
+   "start": 70.94,
+   "end": 71.46,
+   "scene": "outro"
+  },
+  {
+   "word": "first",
+   "start": 71.5,
+   "end": 71.74,
+   "scene": "outro"
+  },
+  {
+   "word": "or",
+   "start": 71.78,
+   "end": 71.82,
+   "scene": "outro"
+  },
+  {
+   "word": "last:",
+   "start": 71.9,
+   "end": 72.66,
+   "scene": "outro"
+  },
+  {
+   "word": "where",
+   "start": 72.7,
+   "end": 72.86,
+   "scene": "outro"
+  },
+  {
+   "word": "would",
+   "start": 72.94,
+   "end": 73.02,
+   "scene": "outro"
+  },
+  {
+   "word": "you",
+   "start": 73.1,
+   "end": 73.18,
+   "scene": "outro"
+  },
+  {
+   "word": "celebrate?",
+   "start": 73.3,
+   "end": 73.9,
+   "scene": "outro"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 2.78,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 5.42,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 5.98,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 7.98,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 8.9,
+   "gain_db": -4.0,
+   "scene": "dateline",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 9.5,
+   "gain_db": -6.0,
+   "scene": "dateline",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 12.06,
+   "gain_db": -6.0,
+   "scene": "dateline",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 13.78,
+   "gain_db": -6.0,
+   "scene": "dateline",
+   "source": "Label"
+  },
+  {
+   "name": "paper_slide",
+   "t": 15.34,
+   "gain_db": -6.0,
+   "scene": "dateline",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 16.74,
+   "gain_db": -6.0,
+   "scene": "dateline",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 20.42,
+   "gain_db": -4.0,
+   "scene": "kiribati",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 23.74,
+   "gain_db": -6.0,
+   "scene": "kiribati",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 26.18,
+   "gain_db": -6.0,
+   "scene": "kiribati",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 29.22,
+   "gain_db": -6.0,
+   "scene": "kiribati",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 31.58,
+   "gain_db": -6.0,
+   "scene": "kiribati",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 33.86,
+   "gain_db": -4.0,
+   "scene": "samoa",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 37.18,
+   "gain_db": -6.0,
+   "scene": "samoa",
+   "source": "TravelArc"
+  },
+  {
+   "name": "paper_slide",
+   "t": 38.62,
+   "gain_db": -6.0,
+   "scene": "samoa",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 39.86,
+   "gain_db": -6.0,
+   "scene": "samoa",
+   "source": "Counter.step"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 41.66,
+   "gain_db": -6.0,
+   "scene": "samoa",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 43.62,
+   "gain_db": -6.0,
+   "scene": "samoa",
+   "source": "Counter.step"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 44.9,
+   "gain_db": -4.0,
+   "scene": "twice",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 45.9,
+   "gain_db": -6.0,
+   "scene": "twice",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "paper_slide",
+   "t": 47.633,
+   "gain_db": -6.0,
+   "scene": "twice",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 49.1,
+   "gain_db": -6.0,
+   "scene": "twice",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 50.66,
+   "gain_db": -6.0,
+   "scene": "twice",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 52.54,
+   "gain_db": -6.0,
+   "scene": "twice",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 54.26,
+   "gain_db": -6.0,
+   "scene": "twice",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 55.06,
+   "gain_db": -4.0,
+   "scene": "last",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 56.62,
+   "gain_db": -6.0,
+   "scene": "last",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 57.18,
+   "gain_db": -6.0,
+   "scene": "last",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 59.02,
+   "gain_db": -6.0,
+   "scene": "last",
+   "source": "StatBadge"
+  },
+  {
+   "name": "paper_slide",
+   "t": 61.38,
+   "gain_db": -6.0,
+   "scene": "last",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 64.78,
+   "gain_db": -6.0,
+   "scene": "last",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 66.42,
+   "gain_db": -4.0,
+   "scene": "outro",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 66.62,
+   "gain_db": -6.0,
+   "scene": "outro",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 69.5,
+   "gain_db": -6.0,
+   "scene": "outro",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 71.5,
+   "gain_db": -6.0,
+   "scene": "outro",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 72.7,
+   "gain_db": -6.0,
+   "scene": "outro",
+   "source": "QuestionMarks"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.4,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

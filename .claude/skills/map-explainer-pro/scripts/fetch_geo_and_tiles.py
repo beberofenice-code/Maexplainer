@@ -410,6 +410,17 @@ def build_geo(sb, paths):
             "properties": {"id": f"ctx_{code}", "role": "context", "adm0_a3": code, "color_key": resolve_color_key({"id": f"ctx_{code}"}, f["properties"], colors), "name": f["properties"]["NAME"]},
             "geometry": g,
         })
+    wrap = sb["meta"].get("lng_wrap")
+    if wrap is not None:
+        # Pacific / antimeridian videos: every longitude west of `lng_wrap` gets +360 so shapes split at
+        # ±180 join up and the storyboard can use one continuous longitude range (e.g. -157 -> 203).
+        shift = lambda x: x + 360 if x < wrap else x
+        for f in feats:
+            f["geometry"] = map_rings(f["geometry"], lambda r: [[shift(x), y] for x, y in r])
+            if f["properties"].get("label"):
+                lx, ly = f["properties"]["label"]
+                f["properties"]["label"] = [shift(lx), ly]
+        log(f"  longitudes < {wrap} shifted +360 (meta.lng_wrap)")
     mx.save_json(paths["geo"] / "features.geojson", {"type": "FeatureCollection", "features": feats})
     for fid, how in report:
         log(f"  {fid:<18} {how}")

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { cancelRender, continueRender, delayRender, staticFile } from "remotion";
-import { geoMercator } from "d3-geo";
-import type { CountryColors, GeoFeature, StyleSpec } from "../types";
+import type { CountryColors, GeoFeature, LngLat, StyleSpec } from "../types";
+import { lngLatToNorm } from "./mercator";
 import { DEFAULT_STYLE } from "./style";
 
 /** A feature pre-projected to Web-Mercator normalized coordinates (0..1) via d3-geo. */
@@ -44,8 +44,9 @@ const loadStyleFonts = async (style: StyleSpec) => {
   );
 };
 
-// d3 Mercator scaled so that the whole world maps to the unit square (== Web Mercator / 512px tiles).
-const unitMercator = geoMercator().scale(1 / (2 * Math.PI)).translate([0.5, 0.5]).precision(0);
+// Web Mercator to the unit square (== 512px tiles). Plain math instead of d3.geoMercator so
+// longitudes beyond ±180 (meta.lng_wrap, Pacific / antimeridian videos) stay continuous.
+const unitMercator = (ll: [number, number]) => lngLatToNorm(ll as LngLat);
 
 const mapCoords = (c: any, depth: number): any =>
   depth === 0 ? unitMercator(c as [number, number]) : (c as any[]).map((x) => mapCoords(x, depth - 1));
