@@ -1,0 +1,76 @@
+{
+ "video": "/home/user/Maexplainer/projects/closest-to-space/out/closest-to-space.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "62.77s (timeline 0.00->62.77s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.0 LUFS (target -15), true peak -1.4 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.4 dBFS"
+  },
+  {
+   "check": "color hook/nepal (tint over imagery)",
+   "ok": true,
+   "detail": "#364D70 hue Δ1° vs locked #003893 (probe 4)"
+  },
+  {
+   "check": "color hook/china (tint over imagery)",
+   "ok": true,
+   "detail": "#BF4835 hue Δ11° vs locked #EE1C25 (probe 1)"
+  },
+  {
+   "check": "color bulge/ecuador (hatch)",
+   "ok": true,
+   "detail": "skipped: only 57px on screen"
+  },
+  {
+   "check": "color chimborazo/ecuador (tint over imagery)",
+   "ok": true,
+   "detail": "#987F01 hue Δ1° vs locked #FFD100 (probe 0)"
+  },
+  {
+   "check": "color measure/ecuador (hatch)",
+   "ok": true,
+   "detail": "got #FED000 vs locked #FFD100 (ΔRGB 1, probe 1)"
+  },
+  {
+   "check": "color answer/ecuador (tint over imagery)",
+   "ok": true,
+   "detail": "#9D8000 hue Δ0° vs locked #FFD100 (probe 4)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [95, 18, 67, 29, 56, 76]"
+  }
+ ]
+}
