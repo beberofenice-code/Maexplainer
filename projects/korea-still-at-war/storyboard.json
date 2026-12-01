@@ -1,0 +1,1203 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "korea-still-at-war",
+    "title": "Why North and South Korea Are Still at War 🇰🇷 Enemies After 70 Years 😱",
+    "story_style": "history-comedy",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 9,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.4,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": true,
+      "bed": "epic_playful_history",
+      "bpm": 104,
+      "bed_db": -24,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 80
+    },
+    "colors": {
+      "priority": [
+        "south_korea",
+        "north_korea",
+        "united_states",
+        "ussr",
+        "china",
+        "empire_of_japan",
+        "japan"
+      ],
+      "overrides": {
+        "japan": "#F7F7F7",
+        "empire_of_japan": "#F7F7F7"
+      }
+    }
+  },
+  "geo": {
+    "context": [
+      "KOR",
+      "PRK",
+      "CHN",
+      "JPN",
+      "RUS",
+      "MNG",
+      "TWN"
+    ],
+    "features": [
+      {
+        "id": "south_korea",
+        "source": "natural_earth",
+        "adm0_a3": "KOR",
+        "label": [
+          128.6,
+          35.75
+        ]
+      },
+      {
+        "id": "north_korea",
+        "source": "natural_earth",
+        "adm0_a3": "PRK",
+        "label": [
+          126.9,
+          40.1
+        ]
+      },
+      {
+        "id": "china",
+        "source": "natural_earth",
+        "adm0_a3": "CHN",
+        "label": [
+          116.0,
+          33.0
+        ]
+      },
+      {
+        "id": "japan",
+        "source": "natural_earth",
+        "adm0_a3": "JPN",
+        "label": [
+          138.4,
+          36.3
+        ]
+      },
+      {
+        "id": "dmz_line",
+        "source": "ne_boundary",
+        "between": [
+          "KOR",
+          "PRK"
+        ],
+        "color": "highlight"
+      },
+      {
+        "id": "parallel_38",
+        "source": "inline",
+        "color": "highlight",
+        "name": "38th Parallel",
+        "type": "LineString",
+        "coordinates": [
+          [
+            124.4,
+            38.0
+          ],
+          [
+            126.0,
+            38.0
+          ],
+          [
+            127.5,
+            38.0
+          ],
+          [
+            128.9,
+            38.0
+          ]
+        ]
+      },
+      {
+        "id": "korea_1945",
+        "source": "inline",
+        "country": "empire_of_japan",
+        "clip_to": [
+          "KOR",
+          "PRK"
+        ],
+        "label": [
+          127.9,
+          36.4
+        ],
+        "_note": "Korea under Japanese rule (1910-1945), clipped to the peninsula.",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              123.5,
+              32.8
+            ],
+            [
+              131.2,
+              32.8
+            ],
+            [
+              131.2,
+              43.2
+            ],
+            [
+              123.5,
+              43.2
+            ],
+            [
+              123.5,
+              32.8
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "Two countries share one small peninsula, and they've been at war for over seventy years. So why are North and South Korea still enemies?",
+      "tail_s": 0.3,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            126.0,
+            37.0
+          ],
+          "zoom": 4.4,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "peninsula",
+          "center": [
+            127.6,
+            38.0
+          ],
+          "zoom": 5.9,
+          "pitch": 18,
+          "bearing": -3,
+          "easing": "easeOutQuart"
+        },
+        {
+          "t": 9.5,
+          "center": [
+            127.6,
+            37.8
+          ],
+          "zoom": 6.05,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "north_korea",
+          "style": "tint",
+          "at_word": "Two"
+        },
+        {
+          "feature": "south_korea",
+          "style": "tint",
+          "at_word": "countries"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "Why Are the Koreas",
+          "text": "Still at War?",
+          "y_pct": 14,
+          "size": 80,
+          "until_word": "seventy"
+        },
+        {
+          "type": "Label",
+          "at": [
+            126.9,
+            40.3
+          ],
+          "text": "North Korea",
+          "size": 50,
+          "at_word": "Two",
+          "until_word": "So",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            128.0,
+            36.3
+          ],
+          "text": "South Korea",
+          "size": 50,
+          "at_word": "countries",
+          "until_word": "So",
+          "sfx": null
+        },
+        {
+          "type": "HookBigStat",
+          "value": 70,
+          "suffix": "+",
+          "text": "years at war",
+          "at_word": "seventy",
+          "until_word": "So",
+          "y_pct": 14,
+          "size": 190,
+          "count_s": 0.8
+        },
+        {
+          "type": "FlagFight",
+          "left": "south_korea",
+          "right": "north_korea",
+          "at_pct": [
+            50,
+            62
+          ],
+          "scale": 1.45,
+          "gap": 155,
+          "clashes": 3,
+          "clash_period_s": 0.32,
+          "brawl": true,
+          "at_word": "So"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.0,
+          "gain_db": -2
+        }
+      ],
+      "transition_sfx": null
+    },
+    {
+      "id": "split_1945",
+      "mode": "parchment",
+      "mode_at": [
+        {
+          "at_word": "Soviets",
+          "mode": "cutaway"
+        }
+      ],
+      "narration": "Rewind to 1945. After Japan lost World War Two, the winners cut its colony Korea in half at the thirty eighth parallel. Soviets north, Americans south. Stay up there! Fine by me.",
+      "dialogue": [
+        {
+          "text": "Stay up there!",
+          "speaker": "usa",
+          "country": "united_states",
+          "pitch": -2
+        },
+        {
+          "text": "Fine by me.",
+          "speaker": "soviet",
+          "country": "ussr",
+          "pitch": -4
+        }
+      ],
+      "cutaway": {
+        "backdrop": "battlefield",
+        "panels": 1,
+        "start_panel": 0,
+        "time_of_day": "day",
+        "drift": 4
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            131.5,
+            37.4
+          ],
+          "zoom": 5.05,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "colony",
+          "center": [
+            127.5,
+            38.1
+          ],
+          "zoom": 5.95,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "japan",
+          "t": 0
+        },
+        {
+          "feature": "korea_1945",
+          "at_word": "colony",
+          "until_word": "half"
+        },
+        {
+          "feature": "north_korea",
+          "at_word": "half"
+        },
+        {
+          "feature": "south_korea",
+          "at_word": "half"
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1945",
+          "t": 0.08,
+          "until_word": "Japan",
+          "y_pct": 13
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            137.8,
+            36.8
+          ],
+          "text": "Empire of Japan",
+          "date": "1945",
+          "pin": true,
+          "at_word": "Japan",
+          "until_word": "colony",
+          "size": 50
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            127.8,
+            39.4
+          ],
+          "text": "Korea",
+          "date": "1910–45",
+          "pin": true,
+          "at_word": "colony",
+          "until_word": "half",
+          "size": 52,
+          "sfx": null
+        },
+        {
+          "type": "GlowingBorderBar",
+          "feature": "parallel_38",
+          "at_word": "half",
+          "width": 9,
+          "color": "highlight",
+          "until_word": "Soviets"
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "38th Parallel",
+          "date": "1945",
+          "tone": "gold",
+          "at_word": "thirty",
+          "size": 58
+        },
+        {
+          "type": "Label",
+          "at": [
+            126.9,
+            40.4
+          ],
+          "text": "Soviet zone",
+          "size": 46,
+          "at_word": "parallel",
+          "until_word": "Soviets",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            128.0,
+            36.4
+          ],
+          "text": "US zone",
+          "size": 46,
+          "at_word": "parallel",
+          "until_word": "Soviets",
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "soviet",
+          "speaker": "soviet",
+          "country": "ussr",
+          "panel": 0,
+          "at_pct": [
+            69,
+            74
+          ],
+          "scale": 1.4,
+          "facing": "left",
+          "headwear": "modern_suit",
+          "hair": "short",
+          "beard": true,
+          "expression": "smug",
+          "pose": "cross",
+          "bubble": "Fine by me.",
+          "at_word": "Soviets"
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "usa",
+          "speaker": "usa",
+          "country": "united_states",
+          "panel": 0,
+          "at_pct": [
+            31,
+            74
+          ],
+          "scale": 1.4,
+          "headwear": "modern_suit",
+          "hair": "short",
+          "expression": "determined",
+          "pose": "point",
+          "bubble": "Stay up there!",
+          "enter": "slide",
+          "at_word": "Americans",
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "war_1950",
+      "mode": "strategy_hud",
+      "narration": "In 1950, the North invaded and nearly took the whole South. UN troops pushed them back to China, so China sent hundreds of thousands of soldiers. Three brutal years of back and forth.",
+      "dialogue": [],
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            127.4,
+            38.3
+          ],
+          "zoom": 5.75,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 11.0,
+          "center": [
+            127.2,
+            38.8
+          ],
+          "zoom": 5.9,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "north_korea",
+          "t": 0
+        },
+        {
+          "feature": "south_korea",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "StrategyHud",
+          "player": "north_korea",
+          "date": [
+            1950,
+            6,
+            25
+          ],
+          "days_per_s": 95,
+          "resources": {
+            "gold": 410,
+            "men": 135000,
+            "prestige": 40
+          },
+          "minimap": {
+            "center": [
+              127.5,
+              38.0
+            ],
+            "zoom": 3.6
+          },
+          "t": 0
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "south_korea",
+          "from": "south_korea",
+          "to": "north_korea",
+          "at_word": "invaded",
+          "delay_s": 0.1,
+          "duration_s": 1.6,
+          "direction_deg": 90,
+          "until_word": "pushed"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            129.04,
+            35.18
+          ],
+          "label": "Busan holds!",
+          "size": 0.72,
+          "label_size": 38,
+          "at_word": "nearly",
+          "until_word": "pushed",
+          "sfx": null
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "north_korea",
+          "from": "north_korea",
+          "to": "south_korea",
+          "at_word": "pushed",
+          "duration_s": 1.5,
+          "direction_deg": 270,
+          "until_word": "sent"
+        },
+        {
+          "type": "NotificationToast",
+          "country": "china",
+          "title": "CHINA ENTERS THE WAR",
+          "text": "Hundreds of thousands cross the Yalu",
+          "tone": "bad",
+          "at_word": "sent",
+          "until_word": "brutal",
+          "y_pct": 14
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            123.6,
+            41.9
+          ],
+          "to": [
+            126.4,
+            39.4
+          ],
+          "color": "china",
+          "height": 0.3,
+          "draw_s": 0.9,
+          "at_word": "sent",
+          "until_word": "brutal"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            125.1,
+            42.3
+          ],
+          "to": [
+            127.6,
+            39.0
+          ],
+          "color": "china",
+          "height": 0.25,
+          "draw_s": 0.9,
+          "at_word": "soldiers",
+          "until_word": "brutal",
+          "sfx": null
+        },
+        {
+          "type": "NationHealthBar",
+          "y_pct": 24,
+          "width": 680,
+          "at_word": "brutal",
+          "bars": [
+            {
+              "country": "north_korea",
+              "label": "North Korea",
+              "value": 100,
+              "to": 30,
+              "at_word": "brutal",
+              "duration_s": 1.4
+            },
+            {
+              "country": "south_korea",
+              "label": "South Korea",
+              "value": 100,
+              "to": 38,
+              "at_word": "back",
+              "occurrence": 2,
+              "duration_s": 1.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "armistice_1953",
+      "mode": "parchment",
+      "mode_at": [
+        {
+          "at_word": "armistice",
+          "mode": "cutaway"
+        }
+      ],
+      "narration": "In 1953 they finally stopped shooting, but only with an armistice. A ceasefire, not a peace treaty. So the war is over? Technically, no.",
+      "dialogue": [
+        {
+          "text": "So the war is over?",
+          "speaker": "south",
+          "country": "south_korea",
+          "pitch": 3
+        },
+        {
+          "text": "Technically, no.",
+          "speaker": "north",
+          "country": "north_korea",
+          "pitch": -3
+        }
+      ],
+      "cutaway": {
+        "backdrop": "parliament",
+        "panels": 2,
+        "start_panel": 0,
+        "drift": 2,
+        "pans": [
+          {
+            "at_word": "So",
+            "panel": 1,
+            "duration_s": 0.3
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            126.68,
+            37.96
+          ],
+          "zoom": 7.4,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "armistice",
+          "center": [
+            126.68,
+            37.96
+          ],
+          "zoom": 7.9,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "north_korea",
+          "t": 0
+        },
+        {
+          "feature": "south_korea",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1953",
+          "t": 0.08,
+          "until_word": "armistice",
+          "y_pct": 13
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            126.68,
+            37.96
+          ],
+          "text": "Panmunjom",
+          "date": "1953",
+          "pin": true,
+          "t": 0.3,
+          "until_word": "armistice",
+          "size": 56,
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Armistice Agreement",
+          "date": "1953",
+          "tone": "gold",
+          "at_word": "armistice",
+          "until_word": "So",
+          "size": 56
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "north_korea",
+          "panel": 0,
+          "at_pct": [
+            31,
+            76
+          ],
+          "scale": 1.4,
+          "headwear": "modern_suit",
+          "hair": "short",
+          "expression": "angry",
+          "pose": "hold",
+          "prop": "scroll",
+          "at_word": "armistice"
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "united_states",
+          "panel": 0,
+          "at_pct": [
+            69,
+            76
+          ],
+          "scale": 1.4,
+          "facing": "left",
+          "headwear": "modern_suit",
+          "hair": "short",
+          "expression": "worried",
+          "pose": "cross",
+          "at_word": "ceasefire",
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "No Peace Treaty",
+          "date": "Still none",
+          "tone": "white",
+          "at_word": "peace",
+          "until_word": "So",
+          "size": 54,
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "south",
+          "speaker": "south",
+          "country": "south_korea",
+          "panel": 1,
+          "at_pct": [
+            31,
+            72
+          ],
+          "scale": 1.32,
+          "headwear": "modern_suit",
+          "hair": "short",
+          "expression": "happy",
+          "pose": "raise",
+          "bubble": "So it's over?",
+          "at_word": "So"
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "north",
+          "speaker": "north",
+          "country": "north_korea",
+          "panel": 1,
+          "at_pct": [
+            69,
+            72
+          ],
+          "scale": 1.32,
+          "facing": "left",
+          "headwear": "modern_suit",
+          "hair": "short",
+          "expression": "smug",
+          "pose": "shrug",
+          "bubble": "Technically... no.",
+          "at_word": "So",
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "dmz",
+      "mode": "dark_tactical",
+      "narration": "That ceasefire line became the DMZ: four kilometers wide, two hundred fifty kilometers long, and one of the most heavily armed borders on Earth.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            127.35,
+            38.15
+          ],
+          "zoom": 7.35,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "heavily",
+          "center": [
+            127.3,
+            38.05
+          ],
+          "zoom": 7.75,
+          "pitch": 14,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "north_korea",
+          "style": "tactical",
+          "t": 0
+        },
+        {
+          "feature": "south_korea",
+          "style": "tactical",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "AlertBanner",
+          "tag": "⚠ DMZ",
+          "text": "Demilitarized Zone",
+          "color": "#35D0FF",
+          "y_pct": 9,
+          "at_word": "DMZ",
+          "until_word": "heavily"
+        },
+        {
+          "type": "GlowingBorderBar",
+          "feature": "dmz_line",
+          "at_word": "line",
+          "width": 10,
+          "color": "highlight",
+          "draw_s": 1.2
+        },
+        {
+          "type": "StatBadge",
+          "value": 4,
+          "suffix": " km wide",
+          "label": "No-man's land",
+          "at_pct": [
+            50,
+            20
+          ],
+          "size": 60,
+          "color": "#35D0FF",
+          "at_word": "four",
+          "until_word": "two"
+        },
+        {
+          "type": "StatBadge",
+          "value": 250,
+          "suffix": " km long",
+          "label": "Coast to coast",
+          "at_pct": [
+            50,
+            20
+          ],
+          "size": 60,
+          "color": "#35D0FF",
+          "at_word": "two",
+          "until_word": "heavily"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            126.98,
+            37.57
+          ],
+          "label": "Seoul",
+          "size": 0.75,
+          "label_size": 40,
+          "at_word": "long",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            125.75,
+            39.03
+          ],
+          "label": "Pyongyang",
+          "size": 0.75,
+          "label_size": 40,
+          "at_word": "long",
+          "offset": 0.3,
+          "label_dx": 150,
+          "label_dy": -10
+        },
+        {
+          "type": "AlertBanner",
+          "tag": "⚠ ALERT",
+          "text": "Most armed border on Earth",
+          "color": "#FF4D4D",
+          "y_pct": 9,
+          "at_word": "heavily"
+        }
+      ]
+    },
+    {
+      "id": "split_paths",
+      "mode": "satellite",
+      "transition": "fire_burn",
+      "narration": "Since then, they went opposite ways. The South became a rich tech giant. The North built nuclear weapons, and in twenty twenty four Kim Jong Un declared the South its main enemy.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            127.6,
+            37.9
+          ],
+          "zoom": 5.95,
+          "pitch": 14,
+          "bearing": 0
+        },
+        {
+          "at_word": "North",
+          "center": [
+            127.2,
+            39.4
+          ],
+          "zoom": 6.2,
+          "pitch": 20,
+          "bearing": -4,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 12.0,
+          "center": [
+            127.3,
+            39.2
+          ],
+          "zoom": 6.3,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "south_korea",
+          "style": "tint",
+          "at_word": "South"
+        },
+        {
+          "feature": "north_korea",
+          "style": "tint",
+          "at_word": "North"
+        }
+      ],
+      "elements": [
+        {
+          "type": "NationHealthBar",
+          "y_pct": 20,
+          "width": 700,
+          "at_word": "rich",
+          "until_word": "nuclear",
+          "bars": [
+            {
+              "country": "south_korea",
+              "label": "South Korea GDP",
+              "value": 0,
+              "to": 100,
+              "at_word": "rich",
+              "duration_s": 1.1
+            },
+            {
+              "country": "north_korea",
+              "label": "North Korea GDP",
+              "value": 0,
+              "to": 2,
+              "at_word": "North",
+              "duration_s": 0.8
+            }
+          ]
+        },
+        {
+          "type": "Label",
+          "at": [
+            128.0,
+            36.3
+          ],
+          "text": "$1.7 trillion",
+          "size": 48,
+          "at_word": "giant",
+          "until_word": "nuclear",
+          "sfx": null
+        },
+        {
+          "type": "AlertBanner",
+          "tag": "☢ NUCLEAR",
+          "text": "6 nuclear tests",
+          "color": "#FF4D4D",
+          "y_pct": 9,
+          "at_word": "nuclear",
+          "until_word": "twenty"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            129.08,
+            41.28
+          ],
+          "label": "Punggye-ri test site",
+          "size": 0.7,
+          "label_size": 36,
+          "at_word": "weapons",
+          "until_word": "twenty",
+          "sfx": null
+        },
+        {
+          "type": "NotificationToast",
+          "country": "north_korea",
+          "title": "2024: \"PRINCIPAL ENEMY\"",
+          "text": "Kim scraps the goal of reunification",
+          "tone": "bad",
+          "at_word": "twenty",
+          "y_pct": 14
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "mode": "satellite",
+      "transition": "dip",
+      "narration": "Same people, same language, millions of split families, and still no peace treaty after more than seventy years.",
+      "tail_s": 0.6,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            127.3,
+            38.1
+          ],
+          "zoom": 6.6,
+          "pitch": 22,
+          "bearing": 0
+        },
+        {
+          "at_word": "treaty",
+          "center": [
+            127.6,
+            37.9
+          ],
+          "zoom": 5.7,
+          "pitch": 12,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "north_korea",
+          "style": "tint",
+          "t": 0
+        },
+        {
+          "feature": "south_korea",
+          "style": "tint",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "GlowingBorderBar",
+          "feature": "dmz_line",
+          "t": 0.1,
+          "width": 9,
+          "color": "highlight",
+          "draw_s": 0.9
+        },
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            20
+          ],
+          "text": "Same people",
+          "size": 58,
+          "at_word": "Same",
+          "until_word": "language",
+          "sfx": "pop_marimba"
+        },
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            20
+          ],
+          "text": "Same language",
+          "size": 58,
+          "at_word": "language",
+          "until_word": "millions",
+          "sfx": "pop_marimba"
+        },
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            20
+          ],
+          "text": "Split families",
+          "size": 58,
+          "at_word": "millions",
+          "until_word": "still",
+          "sfx": "pop_marimba"
+        },
+        {
+          "type": "HookBigStat",
+          "value": 73,
+          "text": "years, no peace",
+          "at_word": "treaty",
+          "y_pct": 14,
+          "size": 200,
+          "count_s": 0.85
+        },
+        {
+          "type": "FlagFight",
+          "left": "south_korea",
+          "right": "north_korea",
+          "at_pct": [
+            50,
+            63
+          ],
+          "scale": 1.3,
+          "gap": 150,
+          "clashes": 2,
+          "clash_period_s": 0.34,
+          "at_word": "seventy"
+        }
+      ]
+    }
+  ]
+}

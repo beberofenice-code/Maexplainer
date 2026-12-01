@@ -1,0 +1,106 @@
+{
+ "video": "/home/user/Maexplainer/projects/korea-still-at-war/out/korea-still-at-war.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "74.69s (timeline 0.00->74.69s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.0 LUFS (target -15), true peak -1.2 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.2 dBFS"
+  },
+  {
+   "check": "color hook/north_korea (tint over imagery)",
+   "ok": true,
+   "detail": "#7C2D2C hue Δ4° vs locked #ED1C27 (probe 3)"
+  },
+  {
+   "check": "color hook/south_korea (tint over imagery)",
+   "ok": true,
+   "detail": "#8896AB hue Δ1° vs locked #06367A (probe 3)"
+  },
+  {
+   "check": "scene split_1945",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "color war_1950/north_korea (game)",
+   "ok": true,
+   "detail": "got #E41F26 vs locked #ED1C27 (ΔRGB 10, probe 0)"
+  },
+  {
+   "check": "color war_1950/south_korea (game)",
+   "ok": true,
+   "detail": "got #0B3778 vs locked #06367A (ΔRGB 5, probe 0)"
+  },
+  {
+   "check": "scene armistice_1953",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "color dmz/north_korea (tactical fill)",
+   "ok": true,
+   "detail": "#5B1725 hue Δ9° vs locked #ED1C27 (probe 4)"
+  },
+  {
+   "check": "color dmz/south_korea (tactical fill)",
+   "ok": true,
+   "detail": "#071933 hue Δ0° vs locked #06367A (probe 4)"
+  },
+  {
+   "check": "color split_paths/south_korea (tint over imagery)",
+   "ok": true,
+   "detail": "#193A4A hue Δ16° vs locked #06367A (probe 2)"
+  },
+  {
+   "check": "color split_paths/north_korea (tint over imagery)",
+   "ok": true,
+   "detail": "#982A1D hue Δ9° vs locked #ED1C27 (probe 0)"
+  },
+  {
+   "check": "color finale/north_korea (tint over imagery)",
+   "ok": true,
+   "detail": "#A6392E hue Δ9° vs locked #ED1C27 (probe 1)"
+  },
+  {
+   "check": "color finale/south_korea (tint over imagery)",
+   "ok": true,
+   "detail": "#1E394A hue Δ12° vs locked #06367A (probe 2)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [77, 153, 64, 56, 42, 66, 68]"
+  }
+ ]
+}

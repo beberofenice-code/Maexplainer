@@ -159,7 +159,55 @@ export const NationFlagArt: React.FC<{ nation: string; colors: string[] }> = ({ 
     case "united_states":
     case "usa":
       return <FlagArt code="US" />;
+    case "south_korea":
+    case "korea":
+      return (
+        <g>
+          <rect width="60" height="40" fill="#FFFFFF" />
+          <g transform="translate(30,20) rotate(33.7)">
+            <path d="M-10,0 A10,10 0 0 1 10,0 A5,5 0 0 1 0,0 A5,5 0 0 0 -10,0 Z" fill="#CD2E3A" />
+            <path d="M-10,0 A10,10 0 0 0 10,0 A5,5 0 0 1 0,0 A5,5 0 0 0 -10,0 Z" fill="#0047A0" />
+          </g>
+          {[[-1, -1], [1, 1], [1, -1], [-1, 1]].map(([dx, dy], i) => (
+            <g key={i} transform={`translate(${30 + dx * 19},${20 + dy * 12.5}) rotate(${dx * dy > 0 ? 56.3 : -56.3})`}>
+              {[-2.6, 0, 2.6].map((y) => (
+                <rect key={y} x="-4.5" y={y - 0.9} width="9" height="1.8" fill="#000000" />
+              ))}
+            </g>
+          ))}
+        </g>
+      );
+    case "north_korea":
+      return (
+        <g>
+          <rect width="60" height="40" fill="#024FA2" />
+          <rect y="6" width="60" height="28" fill="#FFFFFF" />
+          <rect y="7.5" width="60" height="25" fill="#ED1C27" />
+          <circle cx="21" cy="20" r="8" fill="#FFFFFF" />
+          <path d="M21,13 L22.9,18.3 L28.5,18.3 L24,21.6 L25.7,26.9 L21,23.7 L16.3,26.9 L18,21.6 L13.5,18.3 L19.1,18.3 Z" fill="#ED1C27" />
+        </g>
+      );
+    case "china":
+      return (
+        <g>
+          <rect width="60" height="40" fill="#EE1C25" />
+          <path d="M10,4 L12.4,11 L19.8,11 L13.8,15.3 L16.1,22.3 L10,18 L3.9,22.3 L6.2,15.3 L0.2,11 L7.6,11 Z" transform="translate(1,0) scale(0.95)" fill="#FFFF00" />
+          {[[20, 4], [24, 8], [24, 14], [20, 18]].map(([x, y], i) => (
+            <circle key={i} cx={x} cy={y} r="1.6" fill="#FFFF00" />
+          ))}
+        </g>
+      );
+    case "ussr":
+    case "soviet_union":
+      return (
+        <g>
+          <rect width="60" height="40" fill="#CC0000" />
+          <path d="M8,4 L9,7 L12,7 L9.6,8.8 L10.5,11.8 L8,10 L5.5,11.8 L6.4,8.8 L4,7 L7,7 Z" fill="none" stroke="#FFD700" strokeWidth="0.8" />
+          <path d="M5,20 L13,12 M6,13 C11,13 14,17 11,21" stroke="#FFD700" strokeWidth="1.6" fill="none" strokeLinecap="round" />
+        </g>
+      );
     case "japan":
+    case "empire_of_japan":
       return (
         <g>
           <rect width="60" height="40" fill="#FFFFFF" />
