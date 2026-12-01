@@ -1,0 +1,1252 @@
+{
+ "fps": 30,
+ "total_s": 63.705,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 13.22,
+   "vo_start": 0.3,
+   "vo_end": 13.26
+  },
+  {
+   "id": "london_north",
+   "start": 13.22,
+   "end": 21.74,
+   "vo_start": 13.34,
+   "vo_end": 21.74
+  },
+  {
+   "id": "gulf_stream",
+   "start": 21.74,
+   "end": 34.58,
+   "vo_start": 21.86,
+   "vo_end": 34.66
+  },
+  {
+   "id": "radiator",
+   "start": 34.58,
+   "end": 43.487,
+   "vo_start": 34.7,
+   "vo_end": 43.553
+  },
+  {
+   "id": "winds",
+   "start": 43.487,
+   "end": 54.98,
+   "vo_start": 43.607,
+   "vo_end": 55.02
+  },
+  {
+   "id": "finale",
+   "start": 54.98,
+   "end": 63.705,
+   "vo_start": 55.1,
+   "vo_end": 63.26
+  }
+ ],
+ "words": [
+  {
+   "word": "Montreal",
+   "start": 0.3,
+   "end": 0.86,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 0.94,
+   "end": 1.007,
+   "scene": "hook"
+  },
+  {
+   "word": "Bordeaux",
+   "start": 1.02,
+   "end": 1.58,
+   "scene": "hook"
+  },
+  {
+   "word": "sit",
+   "start": 1.66,
+   "end": 1.847,
+   "scene": "hook"
+  },
+  {
+   "word": "at",
+   "start": 1.9,
+   "end": 2.02,
+   "scene": "hook"
+  },
+  {
+   "word": "almost",
+   "start": 2.06,
+   "end": 2.46,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 2.54,
+   "end": 2.62,
+   "scene": "hook"
+  },
+  {
+   "word": "same",
+   "start": 2.7,
+   "end": 2.86,
+   "scene": "hook"
+  },
+  {
+   "word": "latitude.",
+   "start": 2.94,
+   "end": 3.9,
+   "scene": "hook"
+  },
+  {
+   "word": "But",
+   "start": 3.94,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "in",
+   "start": 4.06,
+   "end": 4.22,
+   "scene": "hook"
+  },
+  {
+   "word": "January,",
+   "start": 4.54,
+   "end": 5.1,
+   "scene": "hook"
+  },
+  {
+   "word": "Montreal",
+   "start": 5.18,
+   "end": 5.66,
+   "scene": "hook"
+  },
+  {
+   "word": "freezes",
+   "start": 5.74,
+   "end": 6.14,
+   "scene": "hook"
+  },
+  {
+   "word": "at",
+   "start": 6.26,
+   "end": 6.38,
+   "scene": "hook"
+  },
+  {
+   "word": "minus",
+   "start": 6.54,
+   "end": 6.7,
+   "scene": "hook"
+  },
+  {
+   "word": "ten",
+   "start": 6.78,
+   "end": 6.94,
+   "scene": "hook"
+  },
+  {
+   "word": "degrees,",
+   "start": 7.02,
+   "end": 7.82,
+   "scene": "hook"
+  },
+  {
+   "word": "while",
+   "start": 7.9,
+   "end": 8.06,
+   "scene": "hook"
+  },
+  {
+   "word": "Bordeaux",
+   "start": 8.14,
+   "end": 8.62,
+   "scene": "hook"
+  },
+  {
+   "word": "enjoys",
+   "start": 8.7,
+   "end": 9.1,
+   "scene": "hook"
+  },
+  {
+   "word": "plus",
+   "start": 9.22,
+   "end": 9.34,
+   "scene": "hook"
+  },
+  {
+   "word": "seven.",
+   "start": 9.42,
+   "end": 10.3,
+   "scene": "hook"
+  },
+  {
+   "word": "So",
+   "start": 10.42,
+   "end": 10.54,
+   "scene": "hook"
+  },
+  {
+   "word": "why",
+   "start": 10.62,
+   "end": 10.7,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 10.78,
+   "end": 10.86,
+   "scene": "hook"
+  },
+  {
+   "word": "America",
+   "start": 10.94,
+   "end": 11.5,
+   "scene": "hook"
+  },
+  {
+   "word": "so",
+   "start": 11.58,
+   "end": 11.66,
+   "scene": "hook"
+  },
+  {
+   "word": "much",
+   "start": 11.74,
+   "end": 11.9,
+   "scene": "hook"
+  },
+  {
+   "word": "colder",
+   "start": 11.98,
+   "end": 12.22,
+   "scene": "hook"
+  },
+  {
+   "word": "than",
+   "start": 12.3,
+   "end": 12.38,
+   "scene": "hook"
+  },
+  {
+   "word": "Europe?",
+   "start": 12.46,
+   "end": 13.26,
+   "scene": "hook"
+  },
+  {
+   "word": "It",
+   "start": 13.34,
+   "end": 13.42,
+   "scene": "london_north"
+  },
+  {
+   "word": "gets",
+   "start": 13.5,
+   "end": 13.74,
+   "scene": "london_north"
+  },
+  {
+   "word": "crazier.",
+   "start": 13.82,
+   "end": 15.02,
+   "scene": "london_north"
+  },
+  {
+   "word": "London",
+   "start": 15.18,
+   "end": 15.5,
+   "scene": "london_north"
+  },
+  {
+   "word": "lies",
+   "start": 15.66,
+   "end": 15.82,
+   "scene": "london_north"
+  },
+  {
+   "word": "further",
+   "start": 15.9,
+   "end": 16.3,
+   "scene": "london_north"
+  },
+  {
+   "word": "north",
+   "start": 16.42,
+   "end": 16.54,
+   "scene": "london_north"
+  },
+  {
+   "word": "than",
+   "start": 16.62,
+   "end": 16.86,
+   "scene": "london_north"
+  },
+  {
+   "word": "every",
+   "start": 16.94,
+   "end": 17.26,
+   "scene": "london_north"
+  },
+  {
+   "word": "city",
+   "start": 17.38,
+   "end": 17.5,
+   "scene": "london_north"
+  },
+  {
+   "word": "in",
+   "start": 17.54,
+   "end": 17.58,
+   "scene": "london_north"
+  },
+  {
+   "word": "the",
+   "start": 17.66,
+   "end": 17.74,
+   "scene": "london_north"
+  },
+  {
+   "word": "lower",
+   "start": 17.82,
+   "end": 17.9,
+   "scene": "london_north"
+  },
+  {
+   "word": "forty",
+   "start": 18.06,
+   "end": 18.26,
+   "scene": "london_north"
+  },
+  {
+   "word": "eight",
+   "start": 18.3,
+   "end": 18.46,
+   "scene": "london_north"
+  },
+  {
+   "word": "states,",
+   "start": 18.54,
+   "end": 19.34,
+   "scene": "london_north"
+  },
+  {
+   "word": "yet",
+   "start": 19.42,
+   "end": 19.5,
+   "scene": "london_north"
+  },
+  {
+   "word": "it",
+   "start": 19.58,
+   "end": 19.74,
+   "scene": "london_north"
+  },
+  {
+   "word": "barely",
+   "start": 19.86,
+   "end": 20.22,
+   "scene": "london_north"
+  },
+  {
+   "word": "ever",
+   "start": 20.38,
+   "end": 20.54,
+   "scene": "london_north"
+  },
+  {
+   "word": "sees",
+   "start": 20.58,
+   "end": 20.78,
+   "scene": "london_north"
+  },
+  {
+   "word": "snow.",
+   "start": 20.98,
+   "end": 21.74,
+   "scene": "london_north"
+  },
+  {
+   "word": "The",
+   "start": 21.86,
+   "end": 21.98,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "secret",
+   "start": 22.22,
+   "end": 22.46,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "is",
+   "start": 22.54,
+   "end": 22.62,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "the",
+   "start": 22.7,
+   "end": 22.78,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "Gulf",
+   "start": 22.86,
+   "end": 23.02,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "Stream,",
+   "start": 23.1,
+   "end": 23.74,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "a",
+   "start": 23.82,
+   "end": 23.98,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "giant",
+   "start": 24.06,
+   "end": 24.46,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "river",
+   "start": 24.58,
+   "end": 24.7,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "inside",
+   "start": 24.78,
+   "end": 25.1,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "the",
+   "start": 25.14,
+   "end": 25.18,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "ocean.",
+   "start": 25.26,
+   "end": 26.22,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "Warm",
+   "start": 26.3,
+   "end": 26.54,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "water",
+   "start": 26.62,
+   "end": 26.86,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "from",
+   "start": 26.94,
+   "end": 27.02,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "the",
+   "start": 27.1,
+   "end": 27.18,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "Gulf",
+   "start": 27.22,
+   "end": 27.42,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "of",
+   "start": 27.5,
+   "end": 27.58,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "Mexico",
+   "start": 27.66,
+   "end": 28.22,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "races",
+   "start": 28.3,
+   "end": 28.7,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "past",
+   "start": 28.82,
+   "end": 28.94,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "Florida",
+   "start": 29.02,
+   "end": 29.5,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "and",
+   "start": 29.54,
+   "end": 29.58,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "across",
+   "start": 29.66,
+   "end": 29.98,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "the",
+   "start": 30.06,
+   "end": 30.1,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "Atlantic,",
+   "start": 30.14,
+   "end": 31.06,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "carrying",
+   "start": 31.1,
+   "end": 31.58,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "more",
+   "start": 31.7,
+   "end": 31.82,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "water",
+   "start": 31.9,
+   "end": 32.14,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "than",
+   "start": 32.22,
+   "end": 32.46,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "all",
+   "start": 32.54,
+   "end": 32.7,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "the",
+   "start": 32.78,
+   "end": 32.86,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "world's",
+   "start": 32.98,
+   "end": 33.18,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "rivers",
+   "start": 33.22,
+   "end": 33.5,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "combined.",
+   "start": 34.06,
+   "end": 34.66,
+   "scene": "gulf_stream"
+  },
+  {
+   "word": "Near",
+   "start": 34.7,
+   "end": 34.94,
+   "scene": "radiator"
+  },
+  {
+   "word": "Europe,",
+   "start": 35.02,
+   "end": 35.54,
+   "scene": "radiator"
+  },
+  {
+   "word": "it",
+   "start": 35.58,
+   "end": 35.66,
+   "scene": "radiator"
+  },
+  {
+   "word": "releases",
+   "start": 35.74,
+   "end": 36.22,
+   "scene": "radiator"
+  },
+  {
+   "word": "its",
+   "start": 36.34,
+   "end": 36.46,
+   "scene": "radiator"
+  },
+  {
+   "word": "heat",
+   "start": 36.58,
+   "end": 36.7,
+   "scene": "radiator"
+  },
+  {
+   "word": "into",
+   "start": 36.78,
+   "end": 37.02,
+   "scene": "radiator"
+  },
+  {
+   "word": "the",
+   "start": 37.1,
+   "end": 37.18,
+   "scene": "radiator"
+  },
+  {
+   "word": "air",
+   "start": 37.26,
+   "end": 37.42,
+   "scene": "radiator"
+  },
+  {
+   "word": "like",
+   "start": 37.5,
+   "end": 37.58,
+   "scene": "radiator"
+  },
+  {
+   "word": "a",
+   "start": 37.74,
+   "end": 37.78,
+   "scene": "radiator"
+  },
+  {
+   "word": "giant",
+   "start": 37.82,
+   "end": 38.14,
+   "scene": "radiator"
+  },
+  {
+   "word": "radiator.",
+   "start": 38.18,
+   "end": 39.14,
+   "scene": "radiator"
+  },
+  {
+   "word": "That's",
+   "start": 39.18,
+   "end": 39.34,
+   "scene": "radiator"
+  },
+  {
+   "word": "why",
+   "start": 39.42,
+   "end": 39.58,
+   "scene": "radiator"
+  },
+  {
+   "word": "Norway's",
+   "start": 39.66,
+   "end": 40.14,
+   "scene": "radiator"
+  },
+  {
+   "word": "ports",
+   "start": 40.3,
+   "end": 40.46,
+   "scene": "radiator"
+  },
+  {
+   "word": "stay",
+   "start": 40.58,
+   "end": 40.7,
+   "scene": "radiator"
+  },
+  {
+   "word": "ice",
+   "start": 40.78,
+   "end": 41.02,
+   "scene": "radiator"
+  },
+  {
+   "word": "free,",
+   "start": 41.3,
+   "end": 41.62,
+   "scene": "radiator"
+  },
+  {
+   "word": "even",
+   "start": 41.66,
+   "end": 41.82,
+   "scene": "radiator"
+  },
+  {
+   "word": "above",
+   "start": 41.9,
+   "end": 42.14,
+   "scene": "radiator"
+  },
+  {
+   "word": "the",
+   "start": 42.18,
+   "end": 42.22,
+   "scene": "radiator"
+  },
+  {
+   "word": "Arctic",
+   "start": 42.26,
+   "end": 42.54,
+   "scene": "radiator"
+  },
+  {
+   "word": "Circle.",
+   "start": 42.62,
+   "end": 43.553,
+   "scene": "radiator"
+  },
+  {
+   "word": "But",
+   "start": 43.607,
+   "end": 43.66,
+   "scene": "winds"
+  },
+  {
+   "word": "here's",
+   "start": 43.74,
+   "end": 43.9,
+   "scene": "winds"
+  },
+  {
+   "word": "the",
+   "start": 43.98,
+   "end": 44.06,
+   "scene": "winds"
+  },
+  {
+   "word": "twist:",
+   "start": 44.14,
+   "end": 44.9,
+   "scene": "winds"
+  },
+  {
+   "word": "the",
+   "start": 44.94,
+   "end": 45.1,
+   "scene": "winds"
+  },
+  {
+   "word": "ocean",
+   "start": 45.18,
+   "end": 45.42,
+   "scene": "winds"
+  },
+  {
+   "word": "is",
+   "start": 45.5,
+   "end": 45.58,
+   "scene": "winds"
+  },
+  {
+   "word": "only",
+   "start": 45.74,
+   "end": 45.9,
+   "scene": "winds"
+  },
+  {
+   "word": "part",
+   "start": 45.98,
+   "end": 46.06,
+   "scene": "winds"
+  },
+  {
+   "word": "of",
+   "start": 46.14,
+   "end": 46.18,
+   "scene": "winds"
+  },
+  {
+   "word": "the",
+   "start": 46.22,
+   "end": 46.3,
+   "scene": "winds"
+  },
+  {
+   "word": "story.",
+   "start": 46.38,
+   "end": 47.38,
+   "scene": "winds"
+  },
+  {
+   "word": "Winds",
+   "start": 47.42,
+   "end": 47.66,
+   "scene": "winds"
+  },
+  {
+   "word": "blow",
+   "start": 47.74,
+   "end": 47.98,
+   "scene": "winds"
+  },
+  {
+   "word": "from",
+   "start": 48.06,
+   "end": 48.22,
+   "scene": "winds"
+  },
+  {
+   "word": "west",
+   "start": 48.34,
+   "end": 48.46,
+   "scene": "winds"
+  },
+  {
+   "word": "to",
+   "start": 48.54,
+   "end": 48.62,
+   "scene": "winds"
+  },
+  {
+   "word": "east,",
+   "start": 48.7,
+   "end": 49.3,
+   "scene": "winds"
+  },
+  {
+   "word": "so",
+   "start": 49.34,
+   "end": 49.5,
+   "scene": "winds"
+  },
+  {
+   "word": "Europe",
+   "start": 49.66,
+   "end": 49.82,
+   "scene": "winds"
+  },
+  {
+   "word": "breathes",
+   "start": 49.9,
+   "end": 50.22,
+   "scene": "winds"
+  },
+  {
+   "word": "mild",
+   "start": 50.3,
+   "end": 50.62,
+   "scene": "winds"
+  },
+  {
+   "word": "sea",
+   "start": 50.7,
+   "end": 50.86,
+   "scene": "winds"
+  },
+  {
+   "word": "air,",
+   "start": 50.94,
+   "end": 51.54,
+   "scene": "winds"
+  },
+  {
+   "word": "while",
+   "start": 51.58,
+   "end": 51.66,
+   "scene": "winds"
+  },
+  {
+   "word": "America",
+   "start": 51.74,
+   "end": 52.22,
+   "scene": "winds"
+  },
+  {
+   "word": "gets",
+   "start": 52.34,
+   "end": 52.46,
+   "scene": "winds"
+  },
+  {
+   "word": "frozen",
+   "start": 52.54,
+   "end": 52.94,
+   "scene": "winds"
+  },
+  {
+   "word": "blasts",
+   "start": 53.02,
+   "end": 53.34,
+   "scene": "winds"
+  },
+  {
+   "word": "straight",
+   "start": 53.42,
+   "end": 53.74,
+   "scene": "winds"
+  },
+  {
+   "word": "from",
+   "start": 53.82,
+   "end": 53.9,
+   "scene": "winds"
+  },
+  {
+   "word": "the",
+   "start": 53.94,
+   "end": 53.98,
+   "scene": "winds"
+  },
+  {
+   "word": "Arctic.",
+   "start": 54.06,
+   "end": 55.02,
+   "scene": "winds"
+  },
+  {
+   "word": "And",
+   "start": 55.1,
+   "end": 55.18,
+   "scene": "finale"
+  },
+  {
+   "word": "scientists",
+   "start": 55.38,
+   "end": 55.74,
+   "scene": "finale"
+  },
+  {
+   "word": "warn",
+   "start": 55.82,
+   "end": 56.06,
+   "scene": "finale"
+  },
+  {
+   "word": "this",
+   "start": 56.18,
+   "end": 56.3,
+   "scene": "finale"
+  },
+  {
+   "word": "ocean",
+   "start": 56.38,
+   "end": 56.7,
+   "scene": "finale"
+  },
+  {
+   "word": "conveyor",
+   "start": 56.82,
+   "end": 57.18,
+   "scene": "finale"
+  },
+  {
+   "word": "is",
+   "start": 57.26,
+   "end": 57.34,
+   "scene": "finale"
+  },
+  {
+   "word": "slowing",
+   "start": 57.42,
+   "end": 57.74,
+   "scene": "finale"
+  },
+  {
+   "word": "down.",
+   "start": 58.14,
+   "end": 58.58,
+   "scene": "finale"
+  },
+  {
+   "word": "If",
+   "start": 58.62,
+   "end": 58.7,
+   "scene": "finale"
+  },
+  {
+   "word": "it",
+   "start": 58.74,
+   "end": 58.78,
+   "scene": "finale"
+  },
+  {
+   "word": "ever",
+   "start": 58.86,
+   "end": 59.02,
+   "scene": "finale"
+  },
+  {
+   "word": "collapses,",
+   "start": 59.14,
+   "end": 60.06,
+   "scene": "finale"
+  },
+  {
+   "word": "Europe's",
+   "start": 60.14,
+   "end": 60.54,
+   "scene": "finale"
+  },
+  {
+   "word": "mild",
+   "start": 60.62,
+   "end": 60.94,
+   "scene": "finale"
+  },
+  {
+   "word": "winters",
+   "start": 61.02,
+   "end": 61.34,
+   "scene": "finale"
+  },
+  {
+   "word": "could",
+   "start": 61.42,
+   "end": 61.58,
+   "scene": "finale"
+  },
+  {
+   "word": "turn",
+   "start": 61.66,
+   "end": 61.82,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 61.9,
+   "end": 61.98,
+   "scene": "finale"
+  },
+  {
+   "word": "lot",
+   "start": 62.06,
+   "end": 62.3,
+   "scene": "finale"
+  },
+  {
+   "word": "more",
+   "start": 62.38,
+   "end": 62.46,
+   "scene": "finale"
+  },
+  {
+   "word": "Canadian.",
+   "start": 62.54,
+   "end": 63.26,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "pop_marimba",
+   "t": 0.3,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 1.02,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 2.94,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 6.54,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 9.22,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 10.94,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 10.94,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 13.22,
+   "gain_db": -4.0,
+   "scene": "london_north",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 15.18,
+   "gain_db": -6.0,
+   "scene": "london_north",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 15.9,
+   "gain_db": -6.0,
+   "scene": "london_north",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 19.86,
+   "gain_db": -6.0,
+   "scene": "london_north",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 21.74,
+   "gain_db": -4.0,
+   "scene": "gulf_stream",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 26.3,
+   "gain_db": -6.0,
+   "scene": "gulf_stream",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 31.1,
+   "gain_db": -6.0,
+   "scene": "gulf_stream",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 34.58,
+   "gain_db": -4.0,
+   "scene": "radiator",
+   "source": "transition"
+  },
+  {
+   "name": "morale_chime",
+   "t": 36.58,
+   "gain_db": -6.0,
+   "scene": "radiator",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 40.78,
+   "gain_db": -6.0,
+   "scene": "radiator",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 42.26,
+   "gain_db": -6.0,
+   "scene": "radiator",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 43.487,
+   "gain_db": -4.0,
+   "scene": "winds",
+   "source": "transition"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 44.14,
+   "gain_db": -6.0,
+   "scene": "winds",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 48.34,
+   "gain_db": -6.0,
+   "scene": "winds",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 52.54,
+   "gain_db": -6.0,
+   "scene": "winds",
+   "source": "TravelArc"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 54.98,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 57.42,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 61.17,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

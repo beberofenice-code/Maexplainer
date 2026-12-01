@@ -1,0 +1,1224 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "why-usa-colder-than-europe",
+    "title": "Why USA is Much Colder Than Europe - Gulf Stream",
+    "story_style": "modern-geography",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 8,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.35,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": false,
+      "bpm": 112,
+      "bed_db": -25,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 78
+    },
+    "colors": {
+      "priority": [
+        "canada",
+        "united_states",
+        "united_kingdom",
+        "france",
+        "norway"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "USA",
+      "CAN",
+      "MEX",
+      "CUB",
+      "BHS",
+      "GRL",
+      "ISL",
+      "GBR",
+      "IRL",
+      "FRA",
+      "ESP",
+      "PRT",
+      "BEL",
+      "NLD",
+      "DEU",
+      "CHE",
+      "ITA",
+      "AUT",
+      "DNK",
+      "NOR",
+      "SWE",
+      "FIN",
+      "POL",
+      "CZE",
+      "MAR",
+      "DZA",
+      "TUN",
+      "RUS",
+      "EST",
+      "LVA",
+      "LTU",
+      "BLR",
+      "UKR",
+      "GTM",
+      "BLZ",
+      "HND",
+      "NIC",
+      "HTI",
+      "DOM",
+      "JAM"
+    ],
+    "context_simplify_deg": 0.02,
+    "features": [
+      {
+        "id": "canada",
+        "source": "natural_earth",
+        "adm0_a3": "CAN",
+        "label": [
+          -75.5,
+          50.5
+        ]
+      },
+      {
+        "id": "united_states",
+        "source": "natural_earth",
+        "adm0_a3": "USA",
+        "label": [
+          -101.0,
+          36.0
+        ]
+      },
+      {
+        "id": "france",
+        "source": "natural_earth",
+        "adm0_a3": "FRA",
+        "label": [
+          2.4,
+          46.6
+        ]
+      },
+      {
+        "id": "united_kingdom",
+        "source": "natural_earth",
+        "adm0_a3": "GBR",
+        "label": [
+          -1.6,
+          52.6
+        ]
+      },
+      {
+        "id": "norway",
+        "source": "natural_earth",
+        "adm0_a3": "NOR",
+        "label": [
+          9.0,
+          61.5
+        ]
+      },
+      {
+        "id": "spain",
+        "source": "natural_earth",
+        "adm0_a3": "ESP",
+        "label": [
+          -3.7,
+          40.0
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "Montreal and Bordeaux sit at almost the same latitude. But in January, Montreal freezes at minus ten degrees, while Bordeaux enjoys plus seven. So why is America so much colder than Europe?",
+      "tail_s": 0.25,
+      "transition_sfx": null,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -37.0,
+            47.5
+          ],
+          "zoom": 2.45,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Montreal",
+          "occurrence": 2,
+          "center": [
+            -38.0,
+            46.5
+          ],
+          "zoom": 2.6,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "America",
+          "center": [
+            -62.0,
+            42.0
+          ],
+          "zoom": 2.5,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "canada",
+          "style": "tint",
+          "at_word": "Montreal"
+        },
+        {
+          "feature": "france",
+          "style": "tint",
+          "at_word": "Bordeaux"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "Why Is America",
+          "text": "So Cold?",
+          "y_pct": 13,
+          "size": 82,
+          "until_word": "January"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -73.57,
+            45.5
+          ],
+          "label": "Montreal",
+          "size": 0.8,
+          "label_size": 46,
+          "at_word": "Montreal",
+          "until_word": "America"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -0.58,
+            44.84
+          ],
+          "label": "Bordeaux",
+          "size": 0.8,
+          "label_size": 46,
+          "at_word": "Bordeaux",
+          "until_word": "America"
+        },
+        {
+          "type": "GlowingBorderBar",
+          "coordinates": [
+            [
+              -82.0,
+              45.2
+            ],
+            [
+              6.0,
+              45.2
+            ]
+          ],
+          "width": 6,
+          "draw_s": 1.0,
+          "color": "highlight",
+          "at_word": "latitude",
+          "until_word": "America"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -37.0,
+            43.4
+          ],
+          "text": "45°N",
+          "size": 52,
+          "at_word": "latitude",
+          "until_word": "America",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "text": "-10°C",
+          "label": "Montreal, January",
+          "at_pct": [
+            27,
+            22
+          ],
+          "size": 70,
+          "color": "#3FC1FF",
+          "at_word": "minus",
+          "until_word": "America"
+        },
+        {
+          "type": "StatBadge",
+          "text": "+7°C",
+          "label": "Bordeaux, January",
+          "at_pct": [
+            73,
+            22
+          ],
+          "size": 70,
+          "color": "#FF7A1A",
+          "at_word": "plus",
+          "until_word": "America"
+        },
+        {
+          "type": "HookBigStat",
+          "big": "17°C",
+          "text": "colder at the same latitude",
+          "y_pct": 15,
+          "size": 190,
+          "at_word": "America"
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            -97.0,
+            39.0
+          ],
+          "count": 3,
+          "radius": 110,
+          "size": 100,
+          "at_word": "America",
+          "sfx": "pop_marimba"
+        }
+      ]
+    },
+    {
+      "id": "london_north",
+      "mode": "dark_cutaway",
+      "narration": "It gets crazier. London lies further north than every city in the lower forty eight states, yet it barely ever sees snow.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -58.0,
+            46.0
+          ],
+          "zoom": 2.1999999999999997,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "snow",
+          "center": [
+            -58.0,
+            47.0
+          ],
+          "zoom": 2.3499999999999996,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_states",
+          "style": "hatch",
+          "t": 0.1
+        },
+        {
+          "feature": "united_kingdom",
+          "style": "hatch",
+          "at_word": "London"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at": [
+            -0.13,
+            51.51
+          ],
+          "label": "London",
+          "size": 0.8,
+          "label_size": 46,
+          "label_dx": -70,
+          "at_word": "London"
+        },
+        {
+          "type": "GlowingBorderBar",
+          "coordinates": [
+            [
+              3.0,
+              51.51
+            ],
+            [
+              -110.0,
+              51.51
+            ]
+          ],
+          "width": 6,
+          "draw_s": 1.1,
+          "color": "highlight",
+          "at_word": "further"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -55.0,
+            53.6
+          ],
+          "text": "51.5°N",
+          "size": 52,
+          "at_word": "further",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            -82.0,
+            31.0
+          ],
+          "text": "All below 49°N",
+          "size": 46,
+          "at_word": "lower",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "text": "+5°C",
+          "label": "London, January",
+          "at_pct": [
+            50,
+            20
+          ],
+          "size": 72,
+          "color": "#FF7A1A",
+          "at_word": "barely"
+        }
+      ]
+    },
+    {
+      "id": "gulf_stream",
+      "mode": "satellite",
+      "narration": "The secret is the Gulf Stream, a giant river inside the ocean. Warm water from the Gulf of Mexico races past Florida and across the Atlantic, carrying more water than all the world's rivers combined.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -81.0,
+            29.0
+          ],
+          "zoom": 4.1,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Florida",
+          "center": [
+            -80.0,
+            30.0
+          ],
+          "zoom": 4.25,
+          "pitch": 12,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "Atlantic",
+          "center": [
+            -42.0,
+            45.0
+          ],
+          "zoom": 2.85,
+          "pitch": 14,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "Label",
+          "at": [
+            -72.0,
+            33.0
+          ],
+          "text": "Gulf Stream",
+          "size": 60,
+          "text_color": "#FF9A3D",
+          "at_word": "Gulf",
+          "until_word": "Atlantic",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            -90.0,
+            25.0
+          ],
+          "text": "Gulf of Mexico",
+          "size": 46,
+          "at_word": "Mexico",
+          "until_word": "Atlantic",
+          "sfx": null
+        },
+        {
+          "type": "GlowingBorderBar",
+          "color": "#FF7A1A",
+          "width": 10,
+          "draw_s": 1.6,
+          "at_word": "Warm",
+          "coordinates": [
+            [
+              -93.5,
+              25.8
+            ],
+            [
+              -89.0,
+              26.8
+            ],
+            [
+              -85.5,
+              25.6
+            ],
+            [
+              -83.6,
+              24.3
+            ],
+            [
+              -81.0,
+              24.1
+            ],
+            [
+              -79.9,
+              25.4
+            ],
+            [
+              -79.8,
+              27.5
+            ],
+            [
+              -79.3,
+              30.0
+            ],
+            [
+              -77.5,
+              32.4
+            ],
+            [
+              -75.2,
+              35.2
+            ]
+          ]
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -81.4,
+            27.8
+          ],
+          "label": "Florida",
+          "size": 0.65,
+          "label_size": 40,
+          "label_dx": -160,
+          "label_dy": 0,
+          "at_word": "Florida",
+          "until_word": "Atlantic",
+          "sfx": null
+        },
+        {
+          "type": "GlowingBorderBar",
+          "color": "#FF7A1A",
+          "width": 10,
+          "draw_s": 2.2,
+          "at_word": "Atlantic",
+          "sfx": null,
+          "coordinates": [
+            [
+              -75.2,
+              35.2
+            ],
+            [
+              -72.0,
+              37.0
+            ],
+            [
+              -67.0,
+              38.8
+            ],
+            [
+              -60.0,
+              40.2
+            ],
+            [
+              -52.0,
+              41.6
+            ],
+            [
+              -46.0,
+              43.6
+            ],
+            [
+              -40.0,
+              46.5
+            ],
+            [
+              -30.0,
+              49.5
+            ],
+            [
+              -20.0,
+              52.5
+            ],
+            [
+              -12.0,
+              55.5
+            ],
+            [
+              -6.0,
+              58.6
+            ],
+            [
+              2.5,
+              62.0
+            ],
+            [
+              8.0,
+              65.0
+            ],
+            [
+              11.5,
+              68.3
+            ],
+            [
+              18.0,
+              71.0
+            ]
+          ]
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            -70.0,
+            38.0
+          ],
+          "to": [
+            -14.0,
+            54.0
+          ],
+          "height": 0.05,
+          "draw_s": 1.2,
+          "color": "#FFC46B",
+          "at_word": "across",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "text": "> All Rivers",
+          "label": "of the world, combined",
+          "at_pct": [
+            50,
+            20
+          ],
+          "size": 64,
+          "color": "#FF7A1A",
+          "at_word": "carrying"
+        }
+      ]
+    },
+    {
+      "id": "radiator",
+      "mode": "satellite",
+      "narration": "Near Europe, it releases its heat into the air like a giant radiator. That's why Norway's ports stay ice free, even above the Arctic Circle.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -12.0,
+            58.0
+          ],
+          "zoom": 3.5,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Norway",
+          "center": [
+            13.0,
+            67.0
+          ],
+          "zoom": 4.5,
+          "pitch": 18,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_kingdom",
+          "style": "tint",
+          "t": 0.1,
+          "until_word": "Norway"
+        },
+        {
+          "feature": "norway",
+          "style": "tint",
+          "at_word": "Norway"
+        }
+      ],
+      "elements": [
+        {
+          "type": "GlowingBorderBar",
+          "color": "#FF7A1A",
+          "width": 10,
+          "draw_s": 0.9,
+          "t": 0.05,
+          "sfx": null,
+          "coordinates": [
+            [
+              -30.0,
+              49.5
+            ],
+            [
+              -20.0,
+              52.5
+            ],
+            [
+              -12.0,
+              55.5
+            ],
+            [
+              -6.0,
+              58.6
+            ],
+            [
+              2.5,
+              62.0
+            ],
+            [
+              8.0,
+              65.0
+            ],
+            [
+              11.5,
+              68.3
+            ],
+            [
+              18.0,
+              71.0
+            ]
+          ]
+        },
+        {
+          "type": "MoralePulse",
+          "at": [
+            -14.0,
+            56.0
+          ],
+          "color": "#FF7A1A",
+          "text": "HEAT",
+          "rings": 3,
+          "popups": 2,
+          "at_word": "heat",
+          "until_word": "Norway"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -6.0,
+            52.3
+          ],
+          "text": "Giant radiator",
+          "size": 50,
+          "text_color": "#FFC46B",
+          "at_word": "radiator",
+          "until_word": "Norway",
+          "sfx": null
+        },
+        {
+          "type": "GlowingBorderBar",
+          "coordinates": [
+            [
+              -8.0,
+              66.56
+            ],
+            [
+              38.0,
+              66.56
+            ]
+          ],
+          "width": 5,
+          "draw_s": 0.9,
+          "color": "#7FDBFF",
+          "at_word": "Arctic"
+        },
+        {
+          "type": "Label",
+          "at": [
+            24.0,
+            65.4
+          ],
+          "text": "Arctic Circle",
+          "size": 44,
+          "text_color": "#BFEFFF",
+          "at_word": "Arctic",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            23.68,
+            70.66
+          ],
+          "label": "Hammerfest",
+          "size": 0.7,
+          "label_size": 42,
+          "at_word": "ports",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "text": "Ice-free",
+          "label": "ports at 70°N",
+          "at_pct": [
+            50,
+            18
+          ],
+          "size": 66,
+          "color": "#3FC1FF",
+          "at_word": "ice"
+        }
+      ]
+    },
+    {
+      "id": "winds",
+      "mode": "dark_tactical",
+      "narration": "But here's the twist: the ocean is only part of the story. Winds blow from west to east, so Europe breathes mild sea air, while America gets frozen blasts straight from the Arctic.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -47.0,
+            49.0
+          ],
+          "zoom": 2.15,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "America",
+          "center": [
+            -47.0,
+            50.0
+          ],
+          "zoom": 2.15,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "france",
+          "style": "tactical",
+          "at_word": "Europe"
+        },
+        {
+          "feature": "united_kingdom",
+          "style": "tactical",
+          "at_word": "Europe",
+          "offset": 0.1
+        },
+        {
+          "feature": "spain",
+          "style": "tactical",
+          "at_word": "Europe",
+          "offset": 0.2
+        },
+        {
+          "feature": "united_states",
+          "style": "tactical",
+          "at_word": "America"
+        },
+        {
+          "feature": "canada",
+          "style": "tactical",
+          "at_word": "America",
+          "offset": 0.15
+        }
+      ],
+      "elements": [
+        {
+          "type": "AlertBanner",
+          "tag": "PLOT TWIST",
+          "text": "The ocean is only part of it",
+          "color": "#35D0FF",
+          "y_pct": 9,
+          "at_word": "twist",
+          "until_word": "Winds"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -62.0,
+            47.0
+          ],
+          "to": [
+            -12.0,
+            50.0
+          ],
+          "height": 0.12,
+          "draw_s": 1.0,
+          "color": "#FFB347",
+          "at_word": "west"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -58.0,
+            40.0
+          ],
+          "to": [
+            -12.0,
+            43.5
+          ],
+          "height": 0.1,
+          "draw_s": 1.0,
+          "color": "#FFB347",
+          "at_word": "east",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            -40.0,
+            55.5
+          ],
+          "text": "Westerly winds",
+          "size": 50,
+          "text_color": "#FFC46B",
+          "at_word": "west",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            2.0,
+            60.0
+          ],
+          "text": "Mild sea air",
+          "size": 46,
+          "text_color": "#FFC46B",
+          "at_word": "breathes",
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -96.0,
+            70.0
+          ],
+          "to": [
+            -88.0,
+            43.0
+          ],
+          "height": 0.08,
+          "draw_s": 0.9,
+          "color": "#7FDBFF",
+          "at_word": "frozen"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -80.0,
+            66.0
+          ],
+          "to": [
+            -76.0,
+            42.0
+          ],
+          "height": 0.08,
+          "draw_s": 0.9,
+          "color": "#7FDBFF",
+          "at_word": "blasts",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            -88.0,
+            72.0
+          ],
+          "text": "Arctic air",
+          "size": 50,
+          "text_color": "#BFEFFF",
+          "at_word": "Arctic",
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "mode": "satellite",
+      "narration": "And scientists warn this ocean conveyor is slowing down. If it ever collapses, Europe's mild winters could turn a lot more Canadian.",
+      "tail_s": 0.6,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -40.0,
+            47.0
+          ],
+          "zoom": 2.8,
+          "pitch": 10,
+          "bearing": 0
+        },
+        {
+          "at_word": "Europe",
+          "center": [
+            -15.0,
+            50.0
+          ],
+          "zoom": 3.3,
+          "pitch": 16,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "france",
+          "style": "tint",
+          "at_word": "Europe"
+        },
+        {
+          "feature": "spain",
+          "style": "tint",
+          "at_word": "Europe",
+          "offset": 0.2
+        }
+      ],
+      "elements": [
+        {
+          "type": "GlowingBorderBar",
+          "color": "#FF7A1A",
+          "width": 10,
+          "draw_s": 1.0,
+          "t": 0.05,
+          "until_word": "collapses",
+          "sfx": null,
+          "coordinates": [
+            [
+              -81.0,
+              24.1
+            ],
+            [
+              -79.9,
+              25.4
+            ],
+            [
+              -79.8,
+              27.5
+            ],
+            [
+              -79.3,
+              30.0
+            ],
+            [
+              -77.5,
+              32.4
+            ],
+            [
+              -75.2,
+              35.2
+            ],
+            [
+              -72.0,
+              37.0
+            ],
+            [
+              -67.0,
+              38.8
+            ],
+            [
+              -60.0,
+              40.2
+            ],
+            [
+              -52.0,
+              41.6
+            ],
+            [
+              -46.0,
+              43.6
+            ],
+            [
+              -40.0,
+              46.5
+            ],
+            [
+              -30.0,
+              49.5
+            ],
+            [
+              -20.0,
+              52.5
+            ],
+            [
+              -12.0,
+              55.5
+            ],
+            [
+              -6.0,
+              58.6
+            ],
+            [
+              2.5,
+              62.0
+            ],
+            [
+              8.0,
+              65.0
+            ],
+            [
+              11.5,
+              68.3
+            ],
+            [
+              18.0,
+              71.0
+            ]
+          ]
+        },
+        {
+          "type": "AlertBanner",
+          "tag": "WARNING",
+          "text": "Atlantic current slowing",
+          "color": "#FF4D4D",
+          "y_pct": 9,
+          "at_word": "slowing",
+          "until_word": "winters"
+        },
+        {
+          "type": "GlowingBorderBar",
+          "color": "#7FDBFF",
+          "width": 10,
+          "draw_s": 1.2,
+          "at_word": "collapses",
+          "sfx": null,
+          "coordinates": [
+            [
+              -81.0,
+              24.1
+            ],
+            [
+              -79.9,
+              25.4
+            ],
+            [
+              -79.8,
+              27.5
+            ],
+            [
+              -79.3,
+              30.0
+            ],
+            [
+              -77.5,
+              32.4
+            ],
+            [
+              -75.2,
+              35.2
+            ],
+            [
+              -72.0,
+              37.0
+            ],
+            [
+              -67.0,
+              38.8
+            ],
+            [
+              -60.0,
+              40.2
+            ],
+            [
+              -52.0,
+              41.6
+            ],
+            [
+              -46.0,
+              43.6
+            ],
+            [
+              -40.0,
+              46.5
+            ],
+            [
+              -30.0,
+              49.5
+            ],
+            [
+              -20.0,
+              52.5
+            ],
+            [
+              -12.0,
+              55.5
+            ],
+            [
+              -6.0,
+              58.6
+            ],
+            [
+              2.5,
+              62.0
+            ],
+            [
+              8.0,
+              65.0
+            ],
+            [
+              11.5,
+              68.3
+            ],
+            [
+              18.0,
+              71.0
+            ]
+          ]
+        },
+        {
+          "type": "HookBigStat",
+          "big": "-10°C?",
+          "text": "Europe's new winter",
+          "y_pct": 15,
+          "size": 180,
+          "at_word": "winters",
+          "offset": 0.15
+        }
+      ]
+    }
+  ]
+}
