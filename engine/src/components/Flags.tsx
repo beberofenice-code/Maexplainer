@@ -77,6 +77,30 @@ export const FlagArt: React.FC<{ code: string }> = ({ code }) => {
           <rect y="20" width="60" height="20" fill="#FFFFFF" />
         </g>
       );
+    case "NL":
+      return (
+        <g>
+          <rect width="60" height="40" fill="#FFFFFF" />
+          <rect width="60" height="13.4" fill="#AE1C28" />
+          <rect y="26.6" width="60" height="13.4" fill="#21468B" />
+        </g>
+      );
+    case "DE":
+      return (
+        <g>
+          <rect width="60" height="13.4" fill="#000000" />
+          <rect y="13.3" width="60" height="13.4" fill="#DD0000" />
+          <rect y="26.6" width="60" height="13.4" fill="#FFCE00" />
+        </g>
+      );
+    case "BE":
+      return (
+        <g>
+          <rect width="20" height="40" fill="#000000" />
+          <rect x="20" width="20" height="40" fill="#FDDA24" />
+          <rect x="40" width="20" height="40" fill="#EF3340" />
+        </g>
+      );
     default:
       return (
         <g>
@@ -156,6 +180,14 @@ export const NationFlagArt: React.FC<{ nation: string; colors: string[] }> = ({ 
       return <FlagArt code="ES" />;
     case "portugal":
       return <FlagArt code="PT" />;
+    case "netherlands":
+    case "holland":
+    case "dutch_republic":
+      return <FlagArt code="NL" />;
+    case "germany":
+      return <FlagArt code="DE" />;
+    case "belgium":
+      return <FlagArt code="BE" />;
     case "united_states":
     case "usa":
       return <FlagArt code="US" />;

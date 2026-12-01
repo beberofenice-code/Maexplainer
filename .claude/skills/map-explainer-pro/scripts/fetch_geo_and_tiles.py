@@ -265,11 +265,12 @@ def simplify_line(pts, tol):
         ax, ay = pts[a]
         bx, by = pts[b]
         dx, dy = bx - ax, by - ay
-        L = (dx * dx + dy * dy) ** 0.5 or 1e-12
+        L = (dx * dx + dy * dy) ** 0.5
         dmax, idx = 0.0, -1
         for i in range(a + 1, b):
             px, py = pts[i]
-            d = abs(dy * px - dx * py + bx * ay - by * ax) / L
+            # closed rings start and end on the same point: fall back to distance from that point
+            d = abs(dy * px - dx * py + bx * ay - by * ax) / L if L > 1e-12 else ((px - ax) ** 2 + (py - ay) ** 2) ** 0.5
             if d > dmax:
                 dmax, idx = d, i
         if dmax > tol and idx > 0:
@@ -277,6 +278,22 @@ def simplify_line(pts, tol):
             stack += [(a, idx), (idx, b)]
     out = [p for p, k in zip(pts, keep) if k]
     return out if len(out) >= 4 else pts
+
+
+def _ring_area(r):
+    return abs(sum(r[i][0] * r[(i + 1) % len(r)][1] - r[(i + 1) % len(r)][0] * r[i][1] for i in range(len(r)))) / 2
+
+
+def drop_small_parts(geom, min_area):
+    """Remove polygon parts (and holes) whose outer ring is smaller than `min_area` deg^2;
+    always keeps the largest part so a small country never disappears."""
+    if geom["type"] not in ("Polygon", "MultiPolygon"):
+        return geom
+    polys = [geom["coordinates"]] if geom["type"] == "Polygon" else geom["coordinates"]
+    polys = sorted(polys, key=lambda p: -_ring_area(p[0]))
+    keep = [polys[0]] + [p for p in polys[1:] if _ring_area(p[0]) >= min_area]
+    keep = [[p[0]] + [h for h in p[1:] if _ring_area(h) >= min_area] for p in keep]
+    return {"type": "MultiPolygon", "coordinates": keep}
 
 
 def map_rings(geom, fn):
@@ -396,6 +413,8 @@ def build_geo(sb, paths):
     feats = inherit_enclave_parts(feats, colors, report)
 
     tol = sb["geo"].get("context_simplify_deg", 0.004)
+    # world-scale context (e.g. a zoomed-out parchment map): drop islands smaller than this (deg^2)
+    min_area = sb["geo"].get("context_min_area_deg2", 0)
     for code in sb["geo"].get("context", []):
         f = ne_country(code)
         if not f:
@@ -403,7 +422,9 @@ def build_geo(sb, paths):
             continue
         # reuse the storyboard feature when it exists, so context borders also get precise enclave parts
         same = next((x for x in feats if x["properties"].get("adm0_a3") == code and x["properties"].get("source") == "natural_earth_10m"), None)
-        g = map_rings(same["geometry"] if same else f["geometry"], lambda r: simplify_line(r, tol) if len(r) > 400 else r)
+        g = map_rings(same["geometry"] if same else f["geometry"], lambda r: simplify_line(r, tol) if len(r) > 400 or (min_area > 0 and not same) else r)
+        if min_area > 0 and not same:
+            g = drop_small_parts(g, min_area)
         g = round_geom(rewind(g), 5)
         feats.append({
             "type": "Feature",

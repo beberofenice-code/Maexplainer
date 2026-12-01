@@ -1,0 +1,852 @@
+[
+ {
+  "word": "Holland,",
+  "start": 0.0,
+  "end": 0.8
+ },
+ {
+  "word": "the",
+  "start": 0.88,
+  "end": 0.96
+ },
+ {
+  "word": "Netherlands,",
+  "start": 1.04,
+  "end": 1.92
+ },
+ {
+  "word": "the",
+  "start": 1.96,
+  "end": 2.0
+ },
+ {
+  "word": "Dutch.",
+  "start": 2.08,
+  "end": 2.76
+ },
+ {
+  "word": "Most",
+  "start": 3.04,
+  "end": 3.28
+ },
+ {
+  "word": "people",
+  "start": 3.44,
+  "end": 3.6
+ },
+ {
+  "word": "think",
+  "start": 3.68,
+  "end": 3.76
+ },
+ {
+  "word": "these",
+  "start": 3.88,
+  "end": 4.0
+ },
+ {
+  "word": "all",
+  "start": 4.08,
+  "end": 4.24
+ },
+ {
+  "word": "mean",
+  "start": 4.32,
+  "end": 4.4
+ },
+ {
+  "word": "the",
+  "start": 4.48,
+  "end": 4.56
+ },
+ {
+  "word": "same",
+  "start": 4.64,
+  "end": 4.8
+ },
+ {
+  "word": "thing.",
+  "start": 4.88,
+  "end": 5.44
+ },
+ {
+  "word": "They",
+  "start": 5.68,
+  "end": 5.84
+ },
+ {
+  "word": "really",
+  "start": 5.92,
+  "end": 6.16
+ },
+ {
+  "word": "don't.",
+  "start": 6.24,
+  "end": 6.56
+ },
+ {
+  "word": "The",
+  "start": 7.04,
+  "end": 7.12
+ },
+ {
+  "word": "country",
+  "start": 7.2,
+  "end": 7.52
+ },
+ {
+  "word": "is",
+  "start": 7.6,
+  "end": 7.68
+ },
+ {
+  "word": "the",
+  "start": 7.76,
+  "end": 7.84
+ },
+ {
+  "word": "Netherlands,",
+  "start": 7.92,
+  "end": 8.64
+ },
+ {
+  "word": "made",
+  "start": 8.72,
+  "end": 8.88
+ },
+ {
+  "word": "up",
+  "start": 8.92,
+  "end": 8.96
+ },
+ {
+  "word": "of",
+  "start": 9.04,
+  "end": 9.12
+ },
+ {
+  "word": "twelve",
+  "start": 9.2,
+  "end": 9.44
+ },
+ {
+  "word": "provinces.",
+  "start": 9.52,
+  "end": 10.4
+ },
+ {
+  "word": "Holland",
+  "start": 10.64,
+  "end": 11.04
+ },
+ {
+  "word": "is",
+  "start": 11.12,
+  "end": 11.2
+ },
+ {
+  "word": "only",
+  "start": 11.28,
+  "end": 11.36
+ },
+ {
+  "word": "two",
+  "start": 11.52,
+  "end": 11.6
+ },
+ {
+  "word": "of",
+  "start": 11.68,
+  "end": 11.72
+ },
+ {
+  "word": "them:",
+  "start": 11.76,
+  "end": 12.32
+ },
+ {
+  "word": "North",
+  "start": 12.4,
+  "end": 12.64
+ },
+ {
+  "word": "Holland",
+  "start": 12.68,
+  "end": 13.04
+ },
+ {
+  "word": "and",
+  "start": 13.2,
+  "end": 13.28
+ },
+ {
+  "word": "South",
+  "start": 13.36,
+  "end": 13.6
+ },
+ {
+  "word": "Holland.",
+  "start": 13.68,
+  "end": 14.08
+ },
+ {
+  "word": "That's",
+  "start": 14.56,
+  "end": 14.72
+ },
+ {
+  "word": "where",
+  "start": 14.8,
+  "end": 14.88
+ },
+ {
+  "word": "Amsterdam,",
+  "start": 14.96,
+  "end": 15.84
+ },
+ {
+  "word": "Rotterdam",
+  "start": 15.92,
+  "end": 16.48
+ },
+ {
+  "word": "and",
+  "start": 16.64,
+  "end": 16.72
+ },
+ {
+  "word": "The",
+  "start": 16.8,
+  "end": 16.84
+ },
+ {
+  "word": "Hague",
+  "start": 16.88,
+  "end": 17.12
+ },
+ {
+  "word": "are,",
+  "start": 17.24,
+  "end": 17.76
+ },
+ {
+  "word": "so",
+  "start": 17.84,
+  "end": 17.92
+ },
+ {
+  "word": "for",
+  "start": 18.0,
+  "end": 18.16
+ },
+ {
+  "word": "centuries",
+  "start": 18.24,
+  "end": 18.8
+ },
+ {
+  "word": "Holland",
+  "start": 18.96,
+  "end": 19.28
+ },
+ {
+  "word": "was",
+  "start": 19.36,
+  "end": 19.52
+ },
+ {
+  "word": "the",
+  "start": 19.56,
+  "end": 19.6
+ },
+ {
+  "word": "rich,",
+  "start": 19.76,
+  "end": 20.24
+ },
+ {
+  "word": "powerful",
+  "start": 20.4,
+  "end": 20.72
+ },
+ {
+  "word": "heart",
+  "start": 20.8,
+  "end": 20.96
+ },
+ {
+  "word": "of",
+  "start": 21.0,
+  "end": 21.04
+ },
+ {
+  "word": "it",
+  "start": 21.08,
+  "end": 21.12
+ },
+ {
+  "word": "all.",
+  "start": 21.2,
+  "end": 21.44
+ },
+ {
+  "word": "In",
+  "start": 22.0,
+  "end": 22.08
+ },
+ {
+  "word": "the",
+  "start": 22.16,
+  "end": 22.24
+ },
+ {
+  "word": "sixteen",
+  "start": 22.32,
+  "end": 22.64
+ },
+ {
+  "word": "hundreds,",
+  "start": 22.8,
+  "end": 23.44
+ },
+ {
+  "word": "ships",
+  "start": 23.52,
+  "end": 23.76
+ },
+ {
+  "word": "from",
+  "start": 23.84,
+  "end": 23.92
+ },
+ {
+  "word": "Holland",
+  "start": 24.0,
+  "end": 24.32
+ },
+ {
+  "word": "sailed",
+  "start": 24.4,
+  "end": 24.72
+ },
+ {
+  "word": "all",
+  "start": 24.8,
+  "end": 24.96
+ },
+ {
+  "word": "the",
+  "start": 25.04,
+  "end": 25.08
+ },
+ {
+  "word": "way",
+  "start": 25.12,
+  "end": 25.2
+ },
+ {
+  "word": "to",
+  "start": 25.28,
+  "end": 25.36
+ },
+ {
+  "word": "New",
+  "start": 25.44,
+  "end": 25.52
+ },
+ {
+  "word": "York",
+  "start": 25.6,
+  "end": 25.84
+ },
+ {
+  "word": "and",
+  "start": 25.88,
+  "end": 25.92
+ },
+ {
+  "word": "Indonesia,",
+  "start": 26.0,
+  "end": 27.04
+ },
+ {
+  "word": "so",
+  "start": 27.12,
+  "end": 27.2
+ },
+ {
+  "word": "the",
+  "start": 27.28,
+  "end": 27.36
+ },
+ {
+  "word": "whole",
+  "start": 27.44,
+  "end": 27.68
+ },
+ {
+  "word": "world",
+  "start": 27.84,
+  "end": 28.0
+ },
+ {
+  "word": "just",
+  "start": 28.08,
+  "end": 28.16
+ },
+ {
+  "word": "started",
+  "start": 28.32,
+  "end": 28.48
+ },
+ {
+  "word": "calling",
+  "start": 28.64,
+  "end": 28.8
+ },
+ {
+  "word": "the",
+  "start": 28.84,
+  "end": 28.88
+ },
+ {
+  "word": "entire",
+  "start": 29.0,
+  "end": 29.36
+ },
+ {
+  "word": "country",
+  "start": 29.44,
+  "end": 29.76
+ },
+ {
+  "word": "Holland.",
+  "start": 30.0,
+  "end": 30.48
+ },
+ {
+  "word": "But",
+  "start": 31.04,
+  "end": 31.12
+ },
+ {
+  "word": "in",
+  "start": 31.2,
+  "end": 31.28
+ },
+ {
+  "word": "twenty",
+  "start": 31.36,
+  "end": 31.6
+ },
+ {
+  "word": "twenty,",
+  "start": 31.76,
+  "end": 32.32
+ },
+ {
+  "word": "the",
+  "start": 32.4,
+  "end": 32.44
+ },
+ {
+  "word": "government",
+  "start": 32.48,
+  "end": 32.88
+ },
+ {
+  "word": "officially",
+  "start": 32.96,
+  "end": 33.52
+ },
+ {
+  "word": "dropped",
+  "start": 33.6,
+  "end": 33.84
+ },
+ {
+  "word": "Holland",
+  "start": 33.92,
+  "end": 34.24
+ },
+ {
+  "word": "from",
+  "start": 34.32,
+  "end": 34.4
+ },
+ {
+  "word": "its",
+  "start": 34.48,
+  "end": 34.56
+ },
+ {
+  "word": "branding.",
+  "start": 34.72,
+  "end": 35.04
+ },
+ {
+  "word": "Netherlands",
+  "start": 35.68,
+  "end": 36.24
+ },
+ {
+  "word": "simply",
+  "start": 36.36,
+  "end": 36.56
+ },
+ {
+  "word": "means",
+  "start": 36.64,
+  "end": 36.96
+ },
+ {
+  "word": "low",
+  "start": 37.12,
+  "end": 37.28
+ },
+ {
+  "word": "lands,",
+  "start": 37.36,
+  "end": 38.08
+ },
+ {
+  "word": "and",
+  "start": 38.16,
+  "end": 38.24
+ },
+ {
+  "word": "a",
+  "start": 38.28,
+  "end": 38.32
+ },
+ {
+  "word": "quarter",
+  "start": 38.4,
+  "end": 38.72
+ },
+ {
+  "word": "of",
+  "start": 38.8,
+  "end": 38.84
+ },
+ {
+  "word": "it",
+  "start": 38.88,
+  "end": 38.96
+ },
+ {
+  "word": "lies",
+  "start": 39.04,
+  "end": 39.28
+ },
+ {
+  "word": "below",
+  "start": 39.4,
+  "end": 39.52
+ },
+ {
+  "word": "sea",
+  "start": 39.6,
+  "end": 39.76
+ },
+ {
+  "word": "level.",
+  "start": 39.84,
+  "end": 40.56
+ },
+ {
+  "word": "And",
+  "start": 40.64,
+  "end": 40.72
+ },
+ {
+  "word": "Dutch?",
+  "start": 40.8,
+  "end": 41.44
+ },
+ {
+  "word": "It",
+  "start": 41.68,
+  "end": 41.76
+ },
+ {
+  "word": "comes",
+  "start": 41.84,
+  "end": 42.08
+ },
+ {
+  "word": "from",
+  "start": 42.16,
+  "end": 42.24
+ },
+ {
+  "word": "an",
+  "start": 42.32,
+  "end": 42.4
+ },
+ {
+  "word": "old",
+  "start": 42.48,
+  "end": 42.64
+ },
+ {
+  "word": "word",
+  "start": 42.72,
+  "end": 42.96
+ },
+ {
+  "word": "meaning",
+  "start": 43.12,
+  "end": 43.28
+ },
+ {
+  "word": "of",
+  "start": 43.44,
+  "end": 43.52
+ },
+ {
+  "word": "the",
+  "start": 43.6,
+  "end": 43.68
+ },
+ {
+  "word": "people,",
+  "start": 43.76,
+  "end": 44.48
+ },
+ {
+  "word": "the",
+  "start": 44.56,
+  "end": 44.64
+ },
+ {
+  "word": "same",
+  "start": 44.72,
+  "end": 44.96
+ },
+ {
+  "word": "root",
+  "start": 45.08,
+  "end": 45.2
+ },
+ {
+  "word": "as",
+  "start": 45.28,
+  "end": 45.36
+ },
+ {
+  "word": "Deutsch,",
+  "start": 45.44,
+  "end": 46.08
+ },
+ {
+  "word": "which",
+  "start": 46.16,
+  "end": 46.24
+ },
+ {
+  "word": "is",
+  "start": 46.32,
+  "end": 46.36
+ },
+ {
+  "word": "what",
+  "start": 46.4,
+  "end": 46.56
+ },
+ {
+  "word": "Germans",
+  "start": 46.64,
+  "end": 46.96
+ },
+ {
+  "word": "call",
+  "start": 47.04,
+  "end": 47.12
+ },
+ {
+  "word": "themselves.",
+  "start": 47.16,
+  "end": 47.96
+ },
+ {
+  "word": "The",
+  "start": 48.24,
+  "end": 48.4
+ },
+ {
+  "word": "kingdom",
+  "start": 48.52,
+  "end": 48.88
+ },
+ {
+  "word": "even",
+  "start": 49.0,
+  "end": 49.12
+ },
+ {
+  "word": "reaches",
+  "start": 49.2,
+  "end": 49.52
+ },
+ {
+  "word": "the",
+  "start": 49.56,
+  "end": 49.6
+ },
+ {
+  "word": "Caribbean:",
+  "start": 49.68,
+  "end": 50.56
+ },
+ {
+  "word": "Aruba,",
+  "start": 50.64,
+  "end": 51.36
+ },
+ {
+  "word": "Curaçao",
+  "start": 51.44,
+  "end": 52.0
+ },
+ {
+  "word": "and",
+  "start": 52.16,
+  "end": 52.24
+ },
+ {
+  "word": "Sint",
+  "start": 52.32,
+  "end": 52.56
+ },
+ {
+  "word": "Maarten.",
+  "start": 52.6,
+  "end": 53.44
+ },
+ {
+  "word": "And",
+  "start": 53.48,
+  "end": 53.52
+ },
+ {
+  "word": "its",
+  "start": 53.6,
+  "end": 53.76
+ },
+ {
+  "word": "highest",
+  "start": 53.84,
+  "end": 54.16
+ },
+ {
+  "word": "mountain",
+  "start": 54.24,
+  "end": 54.48
+ },
+ {
+  "word": "is",
+  "start": 54.64,
+  "end": 54.72
+ },
+ {
+  "word": "a",
+  "start": 54.8,
+  "end": 54.84
+ },
+ {
+  "word": "volcano",
+  "start": 54.88,
+  "end": 55.36
+ },
+ {
+  "word": "on",
+  "start": 55.44,
+  "end": 55.52
+ },
+ {
+  "word": "Saba.",
+  "start": 55.6,
+  "end": 56.56
+ },
+ {
+  "word": "So,",
+  "start": 56.68,
+  "end": 56.96
+ },
+ {
+  "word": "Holland",
+  "start": 57.04,
+  "end": 57.36
+ },
+ {
+  "word": "is",
+  "start": 57.44,
+  "end": 57.52
+ },
+ {
+  "word": "a",
+  "start": 57.56,
+  "end": 57.6
+ },
+ {
+  "word": "region,",
+  "start": 57.68,
+  "end": 58.4
+ },
+ {
+  "word": "the",
+  "start": 58.44,
+  "end": 58.48
+ },
+ {
+  "word": "Netherlands",
+  "start": 58.64,
+  "end": 59.12
+ },
+ {
+  "word": "is",
+  "start": 59.2,
+  "end": 59.28
+ },
+ {
+  "word": "the",
+  "start": 59.32,
+  "end": 59.36
+ },
+ {
+  "word": "country,",
+  "start": 59.44,
+  "end": 60.24
+ },
+ {
+  "word": "and",
+  "start": 60.28,
+  "end": 60.32
+ },
+ {
+  "word": "the",
+  "start": 60.4,
+  "end": 60.48
+ },
+ {
+  "word": "Dutch",
+  "start": 60.56,
+  "end": 60.88
+ },
+ {
+  "word": "are",
+  "start": 60.96,
+  "end": 61.04
+ },
+ {
+  "word": "its",
+  "start": 61.12,
+  "end": 61.2
+ },
+ {
+  "word": "people.",
+  "start": 61.28,
+  "end": 61.92
+ }
+]

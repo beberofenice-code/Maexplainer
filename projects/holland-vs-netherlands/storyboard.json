@@ -1,0 +1,1335 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "holland-vs-netherlands",
+    "title": "The Difference Between Holland and the Netherlands 🇳🇱 Who Are the Dutch? 🤯",
+    "story_style": "modern-geography",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 15,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.5,
+      "similarity_boost": 0.8,
+      "style": 0.3,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": false,
+      "bpm": 112,
+      "bed_db": -25,
+      "duck_db": -9
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 76
+    },
+    "colors": {
+      "priority": [
+        "netherlands",
+        "germany",
+        "belgium"
+      ],
+      "overrides": {
+        "aruba": "#418FDE",
+        "curacao": "#F9E814",
+        "sint_maarten": "#DD0000"
+      }
+    }
+  },
+  "geo": {
+    "context": [
+      "NLD",
+      "BEL",
+      "LUX",
+      "DEU",
+      "FRA",
+      "GBR",
+      "IRL",
+      "DNK",
+      "NOR",
+      "SWE",
+      "FIN",
+      "POL",
+      "CZE",
+      "AUT",
+      "CHE",
+      "ITA",
+      "ESP",
+      "PRT",
+      "ISL",
+      "EST",
+      "LVA",
+      "LTU",
+      "BLR",
+      "UKR",
+      "SVK",
+      "HUN",
+      "SVN",
+      "HRV",
+      "BIH",
+      "SRB",
+      "MNE",
+      "ALB",
+      "MKD",
+      "GRC",
+      "BGR",
+      "ROU",
+      "MDA",
+      "RUS",
+      "TUR",
+      "CYP",
+      "KOS",
+      "MAR",
+      "DZA",
+      "TUN",
+      "LBY",
+      "EGY",
+      "MRT",
+      "MLI",
+      "NER",
+      "TCD",
+      "SDN",
+      "SAH",
+      "SEN",
+      "GMB",
+      "GNB",
+      "GIN",
+      "SLE",
+      "LBR",
+      "CIV",
+      "BFA",
+      "GHA",
+      "TGO",
+      "BEN",
+      "NGA",
+      "CMR",
+      "CAF",
+      "SSD",
+      "ETH",
+      "ERI",
+      "DJI",
+      "SOM",
+      "SOL",
+      "KEN",
+      "UGA",
+      "RWA",
+      "BDI",
+      "TZA",
+      "COD",
+      "COG",
+      "GAB",
+      "GNQ",
+      "AGO",
+      "ZMB",
+      "MWI",
+      "MOZ",
+      "ZWE",
+      "BWA",
+      "NAM",
+      "ZAF",
+      "LSO",
+      "SWZ",
+      "MDG",
+      "SYR",
+      "IRQ",
+      "IRN",
+      "SAU",
+      "YEM",
+      "OMN",
+      "ARE",
+      "QAT",
+      "KWT",
+      "JOR",
+      "ISR",
+      "LBN",
+      "AFG",
+      "PAK",
+      "IND",
+      "LKA",
+      "BGD",
+      "NPL",
+      "BTN",
+      "MMR",
+      "THA",
+      "LAO",
+      "KHM",
+      "VNM",
+      "MYS",
+      "IDN",
+      "PHL",
+      "CHN",
+      "MNG",
+      "KAZ",
+      "UZB",
+      "TKM",
+      "KGZ",
+      "TJK",
+      "AZE",
+      "GEO",
+      "ARM",
+      "BRN",
+      "TLS",
+      "PNG",
+      "AUS",
+      "JPN",
+      "KOR",
+      "PRK",
+      "TWN",
+      "USA",
+      "CAN",
+      "MEX",
+      "GTM",
+      "BLZ",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN",
+      "CUB",
+      "HTI",
+      "DOM",
+      "JAM",
+      "PRI",
+      "BHS",
+      "COL",
+      "VEN",
+      "GUY",
+      "SUR",
+      "BRA",
+      "ECU",
+      "PER",
+      "BOL",
+      "CHL",
+      "ARG",
+      "URY",
+      "PRY",
+      "GRL",
+      "ABW",
+      "CUW",
+      "SXM",
+      "KNA",
+      "ATG",
+      "MAF"
+    ],
+    "context_simplify_deg": 0.02,
+    "features": [
+      {
+        "id": "netherlands",
+        "source": "natural_earth",
+        "adm0_a3": "NLD",
+        "label": [
+          5.6,
+          52.4
+        ]
+      },
+      {
+        "id": "germany",
+        "source": "natural_earth",
+        "adm0_a3": "DEU",
+        "label": [
+          10.4,
+          51.1
+        ]
+      },
+      {
+        "id": "belgium",
+        "source": "natural_earth",
+        "adm0_a3": "BEL",
+        "label": [
+          4.6,
+          50.6
+        ]
+      },
+      {
+        "id": "aruba",
+        "source": "natural_earth",
+        "adm0_a3": "ABW",
+        "label": [
+          -69.97,
+          12.52
+        ]
+      },
+      {
+        "id": "curacao",
+        "source": "natural_earth",
+        "adm0_a3": "CUW",
+        "label": [
+          -68.95,
+          12.18
+        ]
+      },
+      {
+        "id": "sint_maarten",
+        "source": "natural_earth",
+        "adm0_a3": "SXM",
+        "label": [
+          -63.05,
+          18.03
+        ]
+      },
+      {
+        "id": "north_holland",
+        "source": "osm",
+        "osm": "R47654",
+        "nominatim": "Noord-Holland, Nederland",
+        "clip_to": [
+          "NLD"
+        ],
+        "color": "highlight",
+        "name": "North Holland",
+        "label": [
+          4.85,
+          52.6
+        ]
+      },
+      {
+        "id": "south_holland",
+        "source": "osm",
+        "osm": "R47772",
+        "nominatim": "Zuid-Holland, Nederland",
+        "clip_to": [
+          "NLD"
+        ],
+        "color": "highlight",
+        "name": "South Holland",
+        "label": [
+          4.55,
+          51.98
+        ]
+      }
+    ],
+    "context_min_area_deg2": 0.1
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "Holland, the Netherlands, the Dutch. Most people think these all mean the same thing. They really don't.",
+      "min_duration_s": 6.0,
+      "tail_s": 0.4,
+      "transition_sfx": null,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            6.5,
+            50.5
+          ],
+          "zoom": 3.6,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 2.0,
+          "center": [
+            5.35,
+            52.15
+          ],
+          "zoom": 6.75,
+          "pitch": 20,
+          "bearing": -3,
+          "easing": "easeOutQuart"
+        },
+        {
+          "t": 8.0,
+          "center": [
+            5.3,
+            52.15
+          ],
+          "zoom": 6.95,
+          "pitch": 24,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "north_holland",
+          "style": "highlight",
+          "at_word": "Holland",
+          "offset": 0.6,
+          "until_word": "Dutch"
+        },
+        {
+          "feature": "south_holland",
+          "style": "highlight",
+          "at_word": "Holland",
+          "offset": 0.6,
+          "until_word": "Dutch"
+        },
+        {
+          "feature": "netherlands",
+          "style": "tint",
+          "at_word": "Netherlands"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.2,
+          "accent": "Holland",
+          "text": "or the Netherlands?",
+          "y_pct": 16,
+          "until_word": "same"
+        },
+        {
+          "type": "Label",
+          "at_word": "Dutch",
+          "at_pct": [
+            50,
+            30
+          ],
+          "text": "…the Dutch?",
+          "size": 70,
+          "until_word": "same"
+        },
+        {
+          "type": "QuestionMarks",
+          "at_word": "same",
+          "at": [
+            5.4,
+            52.2
+          ],
+          "count": 3,
+          "radius": 220
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "don't",
+          "at_pct": [
+            50,
+            20
+          ],
+          "text": "NOT the same",
+          "size": 72
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.0,
+          "gain_db": -2
+        }
+      ]
+    },
+    {
+      "id": "provinces",
+      "mode": "dark_cutaway",
+      "narration": "The country is the Netherlands, made up of twelve provinces. Holland is only two of them: North Holland and South Holland.",
+      "min_duration_s": 7.0,
+      "tail_s": 0.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            5.35,
+            52.2
+          ],
+          "zoom": 6.55,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Holland",
+          "center": [
+            4.9,
+            52.25
+          ],
+          "zoom": 6.9,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 10,
+          "center": [
+            4.85,
+            52.25
+          ],
+          "zoom": 7.0,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "netherlands",
+          "style": "hatch",
+          "at_word": "Netherlands",
+          "lift": 14
+        },
+        {
+          "feature": "north_holland",
+          "style": "hatch",
+          "at_word": "North",
+          "lift": 22
+        },
+        {
+          "feature": "south_holland",
+          "style": "hatch",
+          "at_word": "South",
+          "lift": 22
+        }
+      ],
+      "elements": [
+        {
+          "type": "Counter",
+          "label": "provinces",
+          "y_pct": 13,
+          "until_word": "Holland",
+          "steps": [
+            {
+              "at_word": "twelve",
+              "value": 12
+            }
+          ]
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "two",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "2 of 12",
+          "label": "provinces = Holland",
+          "size": 76
+        },
+        {
+          "type": "Label",
+          "at_word": "North",
+          "at": [
+            4.85,
+            52.62
+          ],
+          "text": "North Holland",
+          "size": 46,
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at_word": "South",
+          "at": [
+            4.45,
+            51.95
+          ],
+          "text": "South Holland",
+          "size": 46,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "cities",
+      "mode": "satellite",
+      "narration": "That's where Amsterdam, Rotterdam and The Hague are, so for centuries Holland was the rich, powerful heart of it all.",
+      "min_duration_s": 6.5,
+      "tail_s": 0.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            4.75,
+            52.3
+          ],
+          "zoom": 7.6,
+          "pitch": 12,
+          "bearing": 0
+        },
+        {
+          "at_word": "Amsterdam",
+          "center": [
+            4.62,
+            52.22
+          ],
+          "zoom": 8.45,
+          "pitch": 24,
+          "bearing": -4,
+          "easing": "easeOutQuart"
+        },
+        {
+          "t": 10,
+          "center": [
+            4.62,
+            52.2
+          ],
+          "zoom": 8.6,
+          "pitch": 26,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "north_holland",
+          "style": "highlight",
+          "t": 0
+        },
+        {
+          "feature": "south_holland",
+          "style": "highlight",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at_word": "Amsterdam",
+          "at": [
+            4.9041,
+            52.3676
+          ],
+          "label": "Amsterdam",
+          "size": 0.8,
+          "label_size": 44,
+          "until_word": "centuries"
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "Rotterdam",
+          "at": [
+            4.4792,
+            51.9225
+          ],
+          "label": "Rotterdam",
+          "size": 0.8,
+          "label_size": 44,
+          "until_word": "centuries",
+          "sfx": null,
+          "label_dy": 190
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "Hague",
+          "at": [
+            4.3007,
+            52.0705
+          ],
+          "label": "The Hague",
+          "size": 0.8,
+          "label_size": 44,
+          "label_dx": -120,
+          "until_word": "centuries",
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "rich",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "HOLLAND",
+          "label": "rich & powerful",
+          "size": 80
+        }
+      ]
+    },
+    {
+      "id": "golden_age",
+      "mode": "parchment",
+      "narration": "In the sixteen hundreds, ships from Holland sailed all the way to New York and Indonesia, so the whole world just started calling the entire country Holland.",
+      "min_duration_s": 8.5,
+      "tail_s": 0.5,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            5.0,
+            52.0
+          ],
+          "zoom": 5.0,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "ships",
+          "center": [
+            5.0,
+            51.5
+          ],
+          "zoom": 4.6,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        },
+        {
+          "at_word": "way",
+          "center": [
+            16.0,
+            24.0
+          ],
+          "zoom": 1.82,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "world",
+          "center": [
+            16.0,
+            24.0
+          ],
+          "zoom": 1.86,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        },
+        {
+          "at_word": "entire",
+          "center": [
+            5.2,
+            52.1
+          ],
+          "zoom": 5.2,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 14,
+          "center": [
+            5.2,
+            52.1
+          ],
+          "zoom": 5.3,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "netherlands",
+          "style": "parchment",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "t": 0.1,
+          "text": "1600s",
+          "y_pct": 14,
+          "until_word": "way"
+        },
+        {
+          "type": "EraLabel",
+          "at_word": "ships",
+          "at": [
+            4.9041,
+            52.3676
+          ],
+          "text": "AMSTERDAM",
+          "pin": true,
+          "until_word": "way"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "at_word": "New",
+          "from": [
+            4.9041,
+            52.3676
+          ],
+          "to": [
+            -74.006,
+            40.7128
+          ],
+          "height": 0.22,
+          "draw_s": 1.0,
+          "until_word": "entire"
+        },
+        {
+          "type": "EraLabel",
+          "at_word": "New",
+          "offset": 0.5,
+          "at": [
+            -26,
+            48
+          ],
+          "text": "NEW AMSTERDAM",
+          "date": "1625",
+          "pin": false,
+          "until_word": "entire",
+          "sfx": null,
+          "size": 40
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "at_word": "Indonesia",
+          "from": [
+            4.9041,
+            52.3676
+          ],
+          "to": [
+            106.8456,
+            -6.2088
+          ],
+          "height": 0.18,
+          "draw_s": 1.0,
+          "until_word": "entire"
+        },
+        {
+          "type": "EraLabel",
+          "at_word": "Indonesia",
+          "offset": 0.5,
+          "at": [
+            82,
+            -20
+          ],
+          "text": "BATAVIA",
+          "date": "1619",
+          "pin": false,
+          "until_word": "entire",
+          "sfx": null,
+          "size": 40
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "Holland",
+          "occurrence": 2,
+          "at_pct": [
+            50,
+            18
+          ],
+          "text": "“HOLLAND”",
+          "label": "the whole country?!",
+          "size": 80
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "New",
+          "offset": 0.5,
+          "at": [
+            -74.006,
+            40.7128
+          ],
+          "size": 0.5,
+          "until_word": "entire",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "Indonesia",
+          "offset": 0.5,
+          "at": [
+            106.8456,
+            -6.2088
+          ],
+          "size": 0.5,
+          "until_word": "entire",
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "low_lands",
+      "mode": "satellite",
+      "narration": "But in twenty twenty, the government officially dropped Holland from its branding. Netherlands simply means low lands, and a quarter of it lies below sea level.",
+      "min_duration_s": 9.0,
+      "tail_s": 0.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            5.3,
+            52.2
+          ],
+          "zoom": 6.9,
+          "pitch": 16,
+          "bearing": 0
+        },
+        {
+          "at_word": "Netherlands",
+          "center": [
+            5.4,
+            52.45
+          ],
+          "zoom": 8.2,
+          "pitch": 24,
+          "bearing": -6,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "quarter",
+          "center": [
+            5.55,
+            52.5
+          ],
+          "zoom": 9.4,
+          "pitch": 30,
+          "bearing": -10,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 14,
+          "center": [
+            5.55,
+            52.5
+          ],
+          "zoom": 9.55,
+          "pitch": 30,
+          "bearing": -8,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "netherlands",
+          "style": "tint",
+          "t": 0
+        },
+        {
+          "feature": "north_holland",
+          "style": "highlight",
+          "at_word": "dropped",
+          "until_word": "Netherlands"
+        },
+        {
+          "feature": "south_holland",
+          "style": "highlight",
+          "at_word": "dropped",
+          "until_word": "Netherlands"
+        }
+      ],
+      "elements": [
+        {
+          "type": "StatBadge",
+          "at_word": "twenty",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "2020",
+          "label": "“Holland” branding dropped",
+          "size": 90,
+          "until_word": "Netherlands"
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "low",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "NETHER = LOW",
+          "label": "the low lands",
+          "size": 76,
+          "until_word": "quarter"
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "quarter",
+          "at_pct": [
+            50,
+            16
+          ],
+          "value": 26,
+          "suffix": "%",
+          "label": "below sea level",
+          "size": 96
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "below",
+          "at": [
+            5.6,
+            52.52
+          ],
+          "label": "Flevoland",
+          "size": 0.8,
+          "label_size": 44,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "dutch",
+      "mode": "dark_cutaway",
+      "narration": "And Dutch? It comes from an old word meaning of the people, the same root as Deutsch, which is what Germans call themselves.",
+      "min_duration_s": 8.0,
+      "tail_s": 0.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            6.2,
+            52.0
+          ],
+          "zoom": 6.3,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Deutsch",
+          "center": [
+            9.3,
+            51.4
+          ],
+          "zoom": 5.55,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 12,
+          "center": [
+            9.3,
+            51.4
+          ],
+          "zoom": 5.65,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "netherlands",
+          "style": "hatch",
+          "t": 0.1,
+          "lift": 14
+        },
+        {
+          "feature": "germany",
+          "style": "hatch",
+          "at_word": "Deutsch",
+          "lift": 14
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at_word": "Dutch",
+          "at": [
+            5.7,
+            52.5
+          ],
+          "text": "DUTCH",
+          "size": 58,
+          "sfx": null
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "old",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "þiudisk",
+          "label": "“of the people”",
+          "size": 80,
+          "until_word": "Deutsch"
+        },
+        {
+          "type": "Label",
+          "at_word": "Deutsch",
+          "at": [
+            10.4,
+            51.1
+          ],
+          "text": "DEUTSCH",
+          "size": 64,
+          "sfx": null
+        },
+        {
+          "type": "FlagWithTugArms",
+          "at_word": "Germans",
+          "at_pct": [
+            50,
+            17
+          ],
+          "left": "NL",
+          "right": "DE",
+          "scale": 0.75
+        }
+      ]
+    },
+    {
+      "id": "caribbean",
+      "mode": "satellite",
+      "narration": "The kingdom even reaches the Caribbean: Aruba, Curaçao and Sint Maarten. And its highest mountain is a volcano on Saba.",
+      "min_duration_s": 9.0,
+      "tail_s": 1.2,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            5.3,
+            52.2
+          ],
+          "zoom": 5.6,
+          "pitch": 10,
+          "bearing": 0
+        },
+        {
+          "at_word": "even",
+          "center": [
+            -28.0,
+            37.0
+          ],
+          "zoom": 3.05,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "Caribbean",
+          "offset": 0.3,
+          "center": [
+            -28.0,
+            37.0
+          ],
+          "zoom": 3.1,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        },
+        {
+          "at_word": "Aruba",
+          "offset": 0.2,
+          "center": [
+            -66.4,
+            15.4
+          ],
+          "zoom": 5.75,
+          "pitch": 12,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "highest",
+          "center": [
+            -66.2,
+            15.6
+          ],
+          "zoom": 5.9,
+          "pitch": 12,
+          "bearing": 0,
+          "easing": "linear"
+        },
+        {
+          "at_word": "volcano",
+          "center": [
+            -63.236,
+            17.632
+          ],
+          "zoom": 12.7,
+          "pitch": 30,
+          "bearing": -8,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 14,
+          "center": [
+            -63.236,
+            17.632
+          ],
+          "zoom": 12.9,
+          "pitch": 32,
+          "bearing": -4,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "netherlands",
+          "style": "tint",
+          "t": 0,
+          "until_word": "highest"
+        },
+        {
+          "feature": "aruba",
+          "style": "highlight",
+          "at_word": "Aruba",
+          "width": 5
+        },
+        {
+          "feature": "curacao",
+          "style": "highlight",
+          "at_word": "Curacao",
+          "width": 5
+        },
+        {
+          "feature": "sint_maarten",
+          "style": "highlight",
+          "at_word": "Sint",
+          "width": 5
+        }
+      ],
+      "elements": [
+        {
+          "type": "TravelArc",
+          "at_word": "even",
+          "offset": 0.3,
+          "from": [
+            4.9041,
+            52.3676
+          ],
+          "to": [
+            -68.93,
+            12.11
+          ],
+          "height": 0.2,
+          "draw_s": 1.2,
+          "label": "auto",
+          "until_word": "Aruba"
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "Aruba",
+          "at": [
+            -69.97,
+            12.52
+          ],
+          "label": "Aruba",
+          "size": 0.7,
+          "label_size": 40,
+          "until_word": "volcano"
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "Curacao",
+          "at": [
+            -68.95,
+            12.17
+          ],
+          "label": "Curaçao",
+          "size": 0.7,
+          "label_size": 40,
+          "label_dy": 170,
+          "until_word": "volcano",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "Sint",
+          "at": [
+            -63.06,
+            18.03
+          ],
+          "label": "Sint Maarten",
+          "size": 0.7,
+          "label_size": 40,
+          "until_word": "volcano",
+          "sfx": null
+        },
+        {
+          "type": "HotspotPin",
+          "at_word": "Saba",
+          "at": [
+            -63.2324,
+            17.6348
+          ],
+          "label": "Mount Scenery",
+          "size": 0.9,
+          "label_size": 46
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "Saba",
+          "offset": 0.4,
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "887 m",
+          "label": "highest point of the Netherlands",
+          "size": 90
+        }
+      ]
+    },
+    {
+      "id": "recap",
+      "mode": "satellite",
+      "narration": "So, Holland is a region, the Netherlands is the country, and the Dutch are its people.",
+      "min_duration_s": 6.0,
+      "tail_s": 1.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            5.3,
+            52.0
+          ],
+          "zoom": 6.4,
+          "pitch": 12,
+          "bearing": 0
+        },
+        {
+          "t": 8,
+          "center": [
+            5.3,
+            52.05
+          ],
+          "zoom": 6.75,
+          "pitch": 20,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "netherlands",
+          "style": "tint",
+          "at_word": "Netherlands"
+        },
+        {
+          "feature": "north_holland",
+          "style": "highlight",
+          "at_word": "Holland"
+        },
+        {
+          "feature": "south_holland",
+          "style": "highlight",
+          "at_word": "Holland"
+        }
+      ],
+      "elements": [
+        {
+          "type": "StatBadge",
+          "at_word": "region",
+          "at_pct": [
+            50,
+            13
+          ],
+          "text": "HOLLAND",
+          "label": "= a region",
+          "size": 62
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "country",
+          "at_pct": [
+            50,
+            22
+          ],
+          "text": "THE NETHERLANDS",
+          "label": "= the country",
+          "size": 62
+        },
+        {
+          "type": "StatBadge",
+          "at_word": "people",
+          "at_pct": [
+            50,
+            31
+          ],
+          "text": "DUTCH",
+          "label": "= the people",
+          "size": 62
+        }
+      ]
+    }
+  ]
+}
