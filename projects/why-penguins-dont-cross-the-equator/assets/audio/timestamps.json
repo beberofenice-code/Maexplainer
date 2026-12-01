@@ -1,0 +1,1188 @@
+{
+ "fps": 30,
+ "total_s": 63.328,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 7.14,
+   "vo_start": 0.3,
+   "vo_end": 6.98
+  },
+  {
+   "id": "south",
+   "start": 7.14,
+   "end": 15.54,
+   "vo_start": 7.26,
+   "vo_end": 15.38
+  },
+  {
+   "id": "why",
+   "start": 15.54,
+   "end": 26.02,
+   "vo_start": 15.66,
+   "vo_end": 25.86
+  },
+  {
+   "id": "humboldt",
+   "start": 26.02,
+   "end": 35.7,
+   "vo_start": 26.14,
+   "vo_end": 35.5
+  },
+  {
+   "id": "isabela",
+   "start": 35.7,
+   "end": 46.9,
+   "vo_start": 35.82,
+   "vo_end": 46.54
+  },
+  {
+   "id": "auk",
+   "start": 46.9,
+   "end": 57.46,
+   "vo_start": 47.02,
+   "vo_end": 57.5
+  },
+  {
+   "id": "outro",
+   "start": 57.46,
+   "end": 63.328,
+   "vo_start": 57.58,
+   "vo_end": 62.3
+  }
+ ],
+ "words": [
+  {
+   "word": "Polar",
+   "start": 0.3,
+   "end": 0.62,
+   "scene": "hook"
+  },
+  {
+   "word": "bears",
+   "start": 0.7,
+   "end": 0.94,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 1.02,
+   "end": 1.1,
+   "scene": "hook"
+  },
+  {
+   "word": "penguins",
+   "start": 1.18,
+   "end": 1.74,
+   "scene": "hook"
+  },
+  {
+   "word": "will",
+   "start": 1.86,
+   "end": 1.98,
+   "scene": "hook"
+  },
+  {
+   "word": "never",
+   "start": 2.14,
+   "end": 2.38,
+   "scene": "hook"
+  },
+  {
+   "word": "meet.",
+   "start": 2.46,
+   "end": 3.02,
+   "scene": "hook"
+  },
+  {
+   "word": "And",
+   "start": 3.26,
+   "end": 3.34,
+   "scene": "hook"
+  },
+  {
+   "word": "it's",
+   "start": 3.42,
+   "end": 3.58,
+   "scene": "hook"
+  },
+  {
+   "word": "all",
+   "start": 3.66,
+   "end": 3.82,
+   "scene": "hook"
+  },
+  {
+   "word": "because",
+   "start": 3.9,
+   "end": 4.14,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 4.22,
+   "end": 4.3,
+   "scene": "hook"
+  },
+  {
+   "word": "one",
+   "start": 4.46,
+   "end": 4.62,
+   "scene": "hook"
+  },
+  {
+   "word": "invisible",
+   "start": 4.78,
+   "end": 5.26,
+   "scene": "hook"
+  },
+  {
+   "word": "line,",
+   "start": 5.34,
+   "end": 5.98,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 6.06,
+   "end": 6.14,
+   "scene": "hook"
+  },
+  {
+   "word": "Equator.",
+   "start": 6.26,
+   "end": 6.98,
+   "scene": "hook"
+  },
+  {
+   "word": "Almost",
+   "start": 7.26,
+   "end": 7.66,
+   "scene": "south"
+  },
+  {
+   "word": "every",
+   "start": 7.74,
+   "end": 7.9,
+   "scene": "south"
+  },
+  {
+   "word": "penguin",
+   "start": 8.06,
+   "end": 8.38,
+   "scene": "south"
+  },
+  {
+   "word": "species",
+   "start": 8.46,
+   "end": 8.94,
+   "scene": "south"
+  },
+  {
+   "word": "lives",
+   "start": 8.98,
+   "end": 9.18,
+   "scene": "south"
+  },
+  {
+   "word": "south",
+   "start": 9.26,
+   "end": 9.5,
+   "scene": "south"
+  },
+  {
+   "word": "of",
+   "start": 9.54,
+   "end": 9.58,
+   "scene": "south"
+  },
+  {
+   "word": "it:",
+   "start": 9.66,
+   "end": 10.14,
+   "scene": "south"
+  },
+  {
+   "word": "in",
+   "start": 10.22,
+   "end": 10.3,
+   "scene": "south"
+  },
+  {
+   "word": "Antarctica,",
+   "start": 10.38,
+   "end": 11.18,
+   "scene": "south"
+  },
+  {
+   "word": "South",
+   "start": 11.26,
+   "end": 11.5,
+   "scene": "south"
+  },
+  {
+   "word": "America,",
+   "start": 11.78,
+   "end": 12.3,
+   "scene": "south"
+  },
+  {
+   "word": "South",
+   "start": 12.38,
+   "end": 12.62,
+   "scene": "south"
+  },
+  {
+   "word": "Africa,",
+   "start": 12.7,
+   "end": 13.42,
+   "scene": "south"
+  },
+  {
+   "word": "Australia",
+   "start": 13.5,
+   "end": 14.14,
+   "scene": "south"
+  },
+  {
+   "word": "and",
+   "start": 14.38,
+   "end": 14.46,
+   "scene": "south"
+  },
+  {
+   "word": "New",
+   "start": 14.54,
+   "end": 14.62,
+   "scene": "south"
+  },
+  {
+   "word": "Zealand.",
+   "start": 14.7,
+   "end": 15.38,
+   "scene": "south"
+  },
+  {
+   "word": "Why",
+   "start": 15.66,
+   "end": 15.82,
+   "scene": "why"
+  },
+  {
+   "word": "stop",
+   "start": 15.9,
+   "end": 16.14,
+   "scene": "why"
+  },
+  {
+   "word": "there?",
+   "start": 16.3,
+   "end": 16.74,
+   "scene": "why"
+  },
+  {
+   "word": "Penguins",
+   "start": 17.02,
+   "end": 17.42,
+   "scene": "why"
+  },
+  {
+   "word": "are",
+   "start": 17.5,
+   "end": 17.58,
+   "scene": "why"
+  },
+  {
+   "word": "built",
+   "start": 17.7,
+   "end": 17.82,
+   "scene": "why"
+  },
+  {
+   "word": "for",
+   "start": 17.9,
+   "end": 18.06,
+   "scene": "why"
+  },
+  {
+   "word": "cold,",
+   "start": 18.14,
+   "end": 18.7,
+   "scene": "why"
+  },
+  {
+   "word": "food-rich",
+   "start": 18.78,
+   "end": 19.18,
+   "scene": "why"
+  },
+  {
+   "word": "water.",
+   "start": 19.26,
+   "end": 19.66,
+   "scene": "why"
+  },
+  {
+   "word": "But",
+   "start": 20.14,
+   "end": 20.3,
+   "scene": "why"
+  },
+  {
+   "word": "near",
+   "start": 20.38,
+   "end": 20.54,
+   "scene": "why"
+  },
+  {
+   "word": "the",
+   "start": 20.62,
+   "end": 20.66,
+   "scene": "why"
+  },
+  {
+   "word": "Equator",
+   "start": 20.7,
+   "end": 21.26,
+   "scene": "why"
+  },
+  {
+   "word": "the",
+   "start": 21.5,
+   "end": 21.58,
+   "scene": "why"
+  },
+  {
+   "word": "sea",
+   "start": 21.66,
+   "end": 21.82,
+   "scene": "why"
+  },
+  {
+   "word": "turns",
+   "start": 21.9,
+   "end": 22.14,
+   "scene": "why"
+  },
+  {
+   "word": "warm",
+   "start": 22.3,
+   "end": 22.54,
+   "scene": "why"
+  },
+  {
+   "word": "and",
+   "start": 22.58,
+   "end": 22.62,
+   "scene": "why"
+  },
+  {
+   "word": "empty,",
+   "start": 22.7,
+   "end": 23.42,
+   "scene": "why"
+  },
+  {
+   "word": "a",
+   "start": 23.5,
+   "end": 23.58,
+   "scene": "why"
+  },
+  {
+   "word": "wall",
+   "start": 23.66,
+   "end": 23.9,
+   "scene": "why"
+  },
+  {
+   "word": "of",
+   "start": 23.98,
+   "end": 24.06,
+   "scene": "why"
+  },
+  {
+   "word": "hot",
+   "start": 24.14,
+   "end": 24.3,
+   "scene": "why"
+  },
+  {
+   "word": "water",
+   "start": 24.38,
+   "end": 24.62,
+   "scene": "why"
+  },
+  {
+   "word": "they",
+   "start": 24.7,
+   "end": 24.86,
+   "scene": "why"
+  },
+  {
+   "word": "can't",
+   "start": 24.94,
+   "end": 25.1,
+   "scene": "why"
+  },
+  {
+   "word": "cross.",
+   "start": 25.18,
+   "end": 25.86,
+   "scene": "why"
+  },
+  {
+   "word": "But",
+   "start": 26.14,
+   "end": 26.3,
+   "scene": "humboldt"
+  },
+  {
+   "word": "one",
+   "start": 26.46,
+   "end": 26.62,
+   "scene": "humboldt"
+  },
+  {
+   "word": "species",
+   "start": 26.7,
+   "end": 27.18,
+   "scene": "humboldt"
+  },
+  {
+   "word": "cheats.",
+   "start": 27.26,
+   "end": 27.98,
+   "scene": "humboldt"
+  },
+  {
+   "word": "A",
+   "start": 28.22,
+   "end": 28.38,
+   "scene": "humboldt"
+  },
+  {
+   "word": "cold",
+   "start": 28.54,
+   "end": 28.7,
+   "scene": "humboldt"
+  },
+  {
+   "word": "current,",
+   "start": 28.78,
+   "end": 29.34,
+   "scene": "humboldt"
+  },
+  {
+   "word": "the",
+   "start": 29.38,
+   "end": 29.42,
+   "scene": "humboldt"
+  },
+  {
+   "word": "Humboldt,",
+   "start": 29.5,
+   "end": 30.3,
+   "scene": "humboldt"
+  },
+  {
+   "word": "flows",
+   "start": 30.38,
+   "end": 30.7,
+   "scene": "humboldt"
+  },
+  {
+   "word": "up",
+   "start": 30.78,
+   "end": 30.86,
+   "scene": "humboldt"
+  },
+  {
+   "word": "from",
+   "start": 30.94,
+   "end": 31.02,
+   "scene": "humboldt"
+  },
+  {
+   "word": "the",
+   "start": 31.06,
+   "end": 31.1,
+   "scene": "humboldt"
+  },
+  {
+   "word": "Antarctic,",
+   "start": 31.18,
+   "end": 31.98,
+   "scene": "humboldt"
+  },
+  {
+   "word": "carrying",
+   "start": 32.06,
+   "end": 32.46,
+   "scene": "humboldt"
+  },
+  {
+   "word": "chilly",
+   "start": 32.54,
+   "end": 32.78,
+   "scene": "humboldt"
+  },
+  {
+   "word": "water",
+   "start": 32.86,
+   "end": 33.18,
+   "scene": "humboldt"
+  },
+  {
+   "word": "all",
+   "start": 33.34,
+   "end": 33.5,
+   "scene": "humboldt"
+  },
+  {
+   "word": "the",
+   "start": 33.58,
+   "end": 33.62,
+   "scene": "humboldt"
+  },
+  {
+   "word": "way",
+   "start": 33.66,
+   "end": 33.82,
+   "scene": "humboldt"
+  },
+  {
+   "word": "to",
+   "start": 33.9,
+   "end": 33.98,
+   "scene": "humboldt"
+  },
+  {
+   "word": "the",
+   "start": 34.02,
+   "end": 34.06,
+   "scene": "humboldt"
+  },
+  {
+   "word": "Galápagos",
+   "start": 34.14,
+   "end": 34.7,
+   "scene": "humboldt"
+  },
+  {
+   "word": "Islands.",
+   "start": 34.78,
+   "end": 35.5,
+   "scene": "humboldt"
+  },
+  {
+   "word": "Meet",
+   "start": 35.82,
+   "end": 36.06,
+   "scene": "isabela"
+  },
+  {
+   "word": "the",
+   "start": 36.1,
+   "end": 36.14,
+   "scene": "isabela"
+  },
+  {
+   "word": "Galápagos",
+   "start": 36.22,
+   "end": 36.86,
+   "scene": "isabela"
+  },
+  {
+   "word": "penguin.",
+   "start": 36.94,
+   "end": 37.42,
+   "scene": "isabela"
+  },
+  {
+   "word": "The",
+   "start": 37.9,
+   "end": 38.06,
+   "scene": "isabela"
+  },
+  {
+   "word": "tip",
+   "start": 38.14,
+   "end": 38.3,
+   "scene": "isabela"
+  },
+  {
+   "word": "of",
+   "start": 38.34,
+   "end": 38.38,
+   "scene": "isabela"
+  },
+  {
+   "word": "Isabela",
+   "start": 38.54,
+   "end": 39.02,
+   "scene": "isabela"
+  },
+  {
+   "word": "Island",
+   "start": 39.1,
+   "end": 39.34,
+   "scene": "isabela"
+  },
+  {
+   "word": "pokes",
+   "start": 39.5,
+   "end": 39.74,
+   "scene": "isabela"
+  },
+  {
+   "word": "just",
+   "start": 39.9,
+   "end": 40.14,
+   "scene": "isabela"
+  },
+  {
+   "word": "north",
+   "start": 40.22,
+   "end": 40.38,
+   "scene": "isabela"
+  },
+  {
+   "word": "of",
+   "start": 40.46,
+   "end": 40.54,
+   "scene": "isabela"
+  },
+  {
+   "word": "the",
+   "start": 40.58,
+   "end": 40.62,
+   "scene": "isabela"
+  },
+  {
+   "word": "Equator,",
+   "start": 40.7,
+   "end": 41.58,
+   "scene": "isabela"
+  },
+  {
+   "word": "so",
+   "start": 41.66,
+   "end": 41.74,
+   "scene": "isabela"
+  },
+  {
+   "word": "a",
+   "start": 41.82,
+   "end": 41.9,
+   "scene": "isabela"
+  },
+  {
+   "word": "few",
+   "start": 41.98,
+   "end": 42.06,
+   "scene": "isabela"
+  },
+  {
+   "word": "of",
+   "start": 42.14,
+   "end": 42.22,
+   "scene": "isabela"
+  },
+  {
+   "word": "them",
+   "start": 42.3,
+   "end": 42.38,
+   "scene": "isabela"
+  },
+  {
+   "word": "live",
+   "start": 42.46,
+   "end": 42.62,
+   "scene": "isabela"
+  },
+  {
+   "word": "in",
+   "start": 42.66,
+   "end": 42.7,
+   "scene": "isabela"
+  },
+  {
+   "word": "the",
+   "start": 42.74,
+   "end": 42.78,
+   "scene": "isabela"
+  },
+  {
+   "word": "Northern",
+   "start": 42.86,
+   "end": 43.1,
+   "scene": "isabela"
+  },
+  {
+   "word": "Hemisphere,",
+   "start": 43.18,
+   "end": 44.06,
+   "scene": "isabela"
+  },
+  {
+   "word": "the",
+   "start": 44.14,
+   "end": 44.3,
+   "scene": "isabela"
+  },
+  {
+   "word": "only",
+   "start": 44.38,
+   "end": 44.7,
+   "scene": "isabela"
+  },
+  {
+   "word": "wild",
+   "start": 44.78,
+   "end": 45.02,
+   "scene": "isabela"
+  },
+  {
+   "word": "penguins",
+   "start": 45.1,
+   "end": 45.5,
+   "scene": "isabela"
+  },
+  {
+   "word": "on",
+   "start": 45.58,
+   "end": 45.66,
+   "scene": "isabela"
+  },
+  {
+   "word": "Earth",
+   "start": 45.74,
+   "end": 45.98,
+   "scene": "isabela"
+  },
+  {
+   "word": "that",
+   "start": 46.06,
+   "end": 46.14,
+   "scene": "isabela"
+  },
+  {
+   "word": "do.",
+   "start": 46.22,
+   "end": 46.54,
+   "scene": "isabela"
+  },
+  {
+   "word": "And",
+   "start": 47.02,
+   "end": 47.1,
+   "scene": "auk"
+  },
+  {
+   "word": "the",
+   "start": 47.18,
+   "end": 47.26,
+   "scene": "auk"
+  },
+  {
+   "word": "north",
+   "start": 47.34,
+   "end": 47.66,
+   "scene": "auk"
+  },
+  {
+   "word": "once",
+   "start": 47.74,
+   "end": 47.98,
+   "scene": "auk"
+  },
+  {
+   "word": "had",
+   "start": 48.06,
+   "end": 48.14,
+   "scene": "auk"
+  },
+  {
+   "word": "a",
+   "start": 48.18,
+   "end": 48.22,
+   "scene": "auk"
+  },
+  {
+   "word": "penguin",
+   "start": 48.3,
+   "end": 48.54,
+   "scene": "auk"
+  },
+  {
+   "word": "of",
+   "start": 48.62,
+   "end": 48.66,
+   "scene": "auk"
+  },
+  {
+   "word": "its",
+   "start": 48.7,
+   "end": 48.86,
+   "scene": "auk"
+  },
+  {
+   "word": "own:",
+   "start": 48.98,
+   "end": 49.58,
+   "scene": "auk"
+  },
+  {
+   "word": "the",
+   "start": 49.66,
+   "end": 49.74,
+   "scene": "auk"
+  },
+  {
+   "word": "great",
+   "start": 49.82,
+   "end": 50.14,
+   "scene": "auk"
+  },
+  {
+   "word": "auk,",
+   "start": 50.22,
+   "end": 50.94,
+   "scene": "auk"
+  },
+  {
+   "word": "the",
+   "start": 51.02,
+   "end": 51.1,
+   "scene": "auk"
+  },
+  {
+   "word": "bird",
+   "start": 51.18,
+   "end": 51.42,
+   "scene": "auk"
+  },
+  {
+   "word": "the",
+   "start": 51.46,
+   "end": 51.5,
+   "scene": "auk"
+  },
+  {
+   "word": "name",
+   "start": 51.58,
+   "end": 51.82,
+   "scene": "auk"
+  },
+  {
+   "word": "penguin",
+   "start": 51.9,
+   "end": 52.38,
+   "scene": "auk"
+  },
+  {
+   "word": "first",
+   "start": 52.46,
+   "end": 52.62,
+   "scene": "auk"
+  },
+  {
+   "word": "belonged",
+   "start": 52.7,
+   "end": 53.1,
+   "scene": "auk"
+  },
+  {
+   "word": "to.",
+   "start": 53.22,
+   "end": 53.62,
+   "scene": "auk"
+  },
+  {
+   "word": "The",
+   "start": 53.9,
+   "end": 53.98,
+   "scene": "auk"
+  },
+  {
+   "word": "last",
+   "start": 54.06,
+   "end": 54.3,
+   "scene": "auk"
+  },
+  {
+   "word": "pair",
+   "start": 54.38,
+   "end": 54.54,
+   "scene": "auk"
+  },
+  {
+   "word": "was",
+   "start": 54.62,
+   "end": 54.7,
+   "scene": "auk"
+  },
+  {
+   "word": "killed",
+   "start": 54.78,
+   "end": 54.94,
+   "scene": "auk"
+  },
+  {
+   "word": "in",
+   "start": 55.02,
+   "end": 55.1,
+   "scene": "auk"
+  },
+  {
+   "word": "Iceland",
+   "start": 55.18,
+   "end": 55.58,
+   "scene": "auk"
+  },
+  {
+   "word": "in",
+   "start": 55.66,
+   "end": 55.82,
+   "scene": "auk"
+  },
+  {
+   "word": "eighteen",
+   "start": 55.9,
+   "end": 56.22,
+   "scene": "auk"
+  },
+  {
+   "word": "forty-four.",
+   "start": 56.38,
+   "end": 57.5,
+   "scene": "auk"
+  },
+  {
+   "word": "So",
+   "start": 57.58,
+   "end": 57.66,
+   "scene": "outro"
+  },
+  {
+   "word": "today,",
+   "start": 57.74,
+   "end": 58.46,
+   "scene": "outro"
+  },
+  {
+   "word": "the",
+   "start": 58.5,
+   "end": 58.54,
+   "scene": "outro"
+  },
+  {
+   "word": "Equator",
+   "start": 58.62,
+   "end": 59.1,
+   "scene": "outro"
+  },
+  {
+   "word": "really",
+   "start": 59.26,
+   "end": 59.58,
+   "scene": "outro"
+  },
+  {
+   "word": "is",
+   "start": 59.66,
+   "end": 59.74,
+   "scene": "outro"
+  },
+  {
+   "word": "the",
+   "start": 59.78,
+   "end": 59.82,
+   "scene": "outro"
+  },
+  {
+   "word": "line",
+   "start": 59.9,
+   "end": 60.14,
+   "scene": "outro"
+  },
+  {
+   "word": "penguins",
+   "start": 60.22,
+   "end": 60.7,
+   "scene": "outro"
+  },
+  {
+   "word": "almost",
+   "start": 60.78,
+   "end": 61.18,
+   "scene": "outro"
+  },
+  {
+   "word": "never",
+   "start": 61.34,
+   "end": 61.5,
+   "scene": "outro"
+  },
+  {
+   "word": "cross.",
+   "start": 61.58,
+   "end": 62.3,
+   "scene": "outro"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 0.3,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 1.18,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 2.14,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 5.34,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 7.14,
+   "gain_db": -4.0,
+   "scene": "south",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 15.54,
+   "gain_db": -4.0,
+   "scene": "why",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 15.66,
+   "gain_db": -6.0,
+   "scene": "why",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 26.02,
+   "gain_db": -4.0,
+   "scene": "humboldt",
+   "source": "transition"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 29.5,
+   "gain_db": -6.0,
+   "scene": "humboldt",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 34.14,
+   "gain_db": -6.0,
+   "scene": "humboldt",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 35.7,
+   "gain_db": -4.0,
+   "scene": "isabela",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 38.54,
+   "gain_db": -6.0,
+   "scene": "isabela",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 40.7,
+   "gain_db": -6.0,
+   "scene": "isabela",
+   "source": "GlowingBorderBar"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 41.98,
+   "gain_db": -6.0,
+   "scene": "isabela",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 46.9,
+   "gain_db": -4.0,
+   "scene": "auk",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 55.18,
+   "gain_db": -6.0,
+   "scene": "auk",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 57.46,
+   "gain_db": -4.0,
+   "scene": "outro",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 58.62,
+   "gain_db": -6.0,
+   "scene": "outro",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 59.9,
+   "gain_db": -6.0,
+   "scene": "outro",
+   "source": "GlowingBorderBar"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

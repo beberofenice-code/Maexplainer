@@ -1,0 +1,1942 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "why-penguins-dont-cross-the-equator",
+  "title": "Why Penguins Don't Cross This Invisible Line: The Equator",
+  "story_style": "modern-geography",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 15,
+  "voice": {
+   "provider": "auto",
+   "continuous": true,
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+6%"
+  },
+  "music": {
+   "enabled": false,
+   "bpm": 112,
+   "bed_db": -25,
+   "duck_db": -9
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 78
+  }
+ },
+ "geo": {
+  "context": [
+   "USA",
+   "CAN",
+   "MEX",
+   "GTM",
+   "HND",
+   "NIC",
+   "CRI",
+   "PAN",
+   "COL",
+   "VEN",
+   "ECU",
+   "PER",
+   "BOL",
+   "BRA",
+   "CHL",
+   "ARG",
+   "URY",
+   "PRY",
+   "GUY",
+   "SUR",
+   "CUB",
+   "GRL",
+   "ISL",
+   "NOR",
+   "SWE",
+   "FIN",
+   "RUS",
+   "GBR",
+   "IRL",
+   "FRA",
+   "ESP",
+   "PRT",
+   "DEU",
+   "POL",
+   "ITA",
+   "UKR",
+   "TUR",
+   "KAZ",
+   "MNG",
+   "CHN",
+   "IND",
+   "PAK",
+   "IRN",
+   "SAU",
+   "EGY",
+   "LBY",
+   "DZA",
+   "MAR",
+   "MRT",
+   "MLI",
+   "NER",
+   "TCD",
+   "SDN",
+   "ETH",
+   "SOM",
+   "KEN",
+   "TZA",
+   "COD",
+   "AGO",
+   "NAM",
+   "BWA",
+   "ZAF",
+   "MOZ",
+   "MDG",
+   "NGA",
+   "CMR",
+   "GAB",
+   "COG",
+   "CAF",
+   "ZMB",
+   "ZWE",
+   "AUS",
+   "NZL",
+   "PNG",
+   "IDN",
+   "MYS",
+   "THA",
+   "VNM",
+   "MMR",
+   "PHL",
+   "JPN",
+   "KOR",
+   "PRK",
+   "AFG",
+   "IRQ",
+   "YEM",
+   "OMN",
+   "ATA",
+   "SSD",
+   "UGA",
+   "GHA",
+   "CIV",
+   "BFA",
+   "LBR",
+   "SEN",
+   "GIN"
+  ],
+  "context_simplify_deg": 0.05,
+  "features": [
+   {
+    "id": "equator",
+    "source": "inline",
+    "color": "highlight",
+    "name": "Equator",
+    "type": "LineString",
+    "coordinates": [
+     [
+      -179.9,
+      0.0
+     ],
+     [
+      -175,
+      0.0
+     ],
+     [
+      -171,
+      0.0
+     ],
+     [
+      -167,
+      0.0
+     ],
+     [
+      -163,
+      0.0
+     ],
+     [
+      -159,
+      0.0
+     ],
+     [
+      -155,
+      0.0
+     ],
+     [
+      -151,
+      0.0
+     ],
+     [
+      -147,
+      0.0
+     ],
+     [
+      -143,
+      0.0
+     ],
+     [
+      -139,
+      0.0
+     ],
+     [
+      -135,
+      0.0
+     ],
+     [
+      -131,
+      0.0
+     ],
+     [
+      -127,
+      0.0
+     ],
+     [
+      -123,
+      0.0
+     ],
+     [
+      -119,
+      0.0
+     ],
+     [
+      -115,
+      0.0
+     ],
+     [
+      -111,
+      0.0
+     ],
+     [
+      -107,
+      0.0
+     ],
+     [
+      -103,
+      0.0
+     ],
+     [
+      -99,
+      0.0
+     ],
+     [
+      -95,
+      0.0
+     ],
+     [
+      -91,
+      0.0
+     ],
+     [
+      -87,
+      0.0
+     ],
+     [
+      -83,
+      0.0
+     ],
+     [
+      -79,
+      0.0
+     ],
+     [
+      -75,
+      0.0
+     ],
+     [
+      -71,
+      0.0
+     ],
+     [
+      -67,
+      0.0
+     ],
+     [
+      -63,
+      0.0
+     ],
+     [
+      -59,
+      0.0
+     ],
+     [
+      -55,
+      0.0
+     ],
+     [
+      -51,
+      0.0
+     ],
+     [
+      -47,
+      0.0
+     ],
+     [
+      -43,
+      0.0
+     ],
+     [
+      -39,
+      0.0
+     ],
+     [
+      -35,
+      0.0
+     ],
+     [
+      -31,
+      0.0
+     ],
+     [
+      -27,
+      0.0
+     ],
+     [
+      -23,
+      0.0
+     ],
+     [
+      -19,
+      0.0
+     ],
+     [
+      -15,
+      0.0
+     ],
+     [
+      -11,
+      0.0
+     ],
+     [
+      -7,
+      0.0
+     ],
+     [
+      -3,
+      0.0
+     ],
+     [
+      1,
+      0.0
+     ],
+     [
+      5,
+      0.0
+     ],
+     [
+      9,
+      0.0
+     ],
+     [
+      13,
+      0.0
+     ],
+     [
+      17,
+      0.0
+     ],
+     [
+      21,
+      0.0
+     ],
+     [
+      25,
+      0.0
+     ],
+     [
+      29,
+      0.0
+     ],
+     [
+      33,
+      0.0
+     ],
+     [
+      37,
+      0.0
+     ],
+     [
+      41,
+      0.0
+     ],
+     [
+      45,
+      0.0
+     ],
+     [
+      49,
+      0.0
+     ],
+     [
+      53,
+      0.0
+     ],
+     [
+      57,
+      0.0
+     ],
+     [
+      61,
+      0.0
+     ],
+     [
+      65,
+      0.0
+     ],
+     [
+      69,
+      0.0
+     ],
+     [
+      73,
+      0.0
+     ],
+     [
+      77,
+      0.0
+     ],
+     [
+      81,
+      0.0
+     ],
+     [
+      85,
+      0.0
+     ],
+     [
+      89,
+      0.0
+     ],
+     [
+      93,
+      0.0
+     ],
+     [
+      97,
+      0.0
+     ],
+     [
+      101,
+      0.0
+     ],
+     [
+      105,
+      0.0
+     ],
+     [
+      109,
+      0.0
+     ],
+     [
+      113,
+      0.0
+     ],
+     [
+      117,
+      0.0
+     ],
+     [
+      121,
+      0.0
+     ],
+     [
+      125,
+      0.0
+     ],
+     [
+      129,
+      0.0
+     ],
+     [
+      133,
+      0.0
+     ],
+     [
+      137,
+      0.0
+     ],
+     [
+      141,
+      0.0
+     ],
+     [
+      145,
+      0.0
+     ],
+     [
+      149,
+      0.0
+     ],
+     [
+      153,
+      0.0
+     ],
+     [
+      157,
+      0.0
+     ],
+     [
+      161,
+      0.0
+     ],
+     [
+      165,
+      0.0
+     ],
+     [
+      169,
+      0.0
+     ],
+     [
+      173,
+      0.0
+     ],
+     [
+      177,
+      0.0
+     ],
+     [
+      179.9,
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "tropics",
+    "source": "inline",
+    "color": "#FF7A3D",
+    "name": "Warm tropical waters",
+    "label": [
+     -140,
+     10
+    ],
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -179.9,
+       -23.44
+      ],
+      [
+       -179,
+       -23.44
+      ],
+      [
+       -173,
+       -23.44
+      ],
+      [
+       -167,
+       -23.44
+      ],
+      [
+       -161,
+       -23.44
+      ],
+      [
+       -155,
+       -23.44
+      ],
+      [
+       -149,
+       -23.44
+      ],
+      [
+       -143,
+       -23.44
+      ],
+      [
+       -137,
+       -23.44
+      ],
+      [
+       -131,
+       -23.44
+      ],
+      [
+       -125,
+       -23.44
+      ],
+      [
+       -119,
+       -23.44
+      ],
+      [
+       -113,
+       -23.44
+      ],
+      [
+       -107,
+       -23.44
+      ],
+      [
+       -101,
+       -23.44
+      ],
+      [
+       -95,
+       -23.44
+      ],
+      [
+       -89,
+       -23.44
+      ],
+      [
+       -83,
+       -23.44
+      ],
+      [
+       -77,
+       -23.44
+      ],
+      [
+       -71,
+       -23.44
+      ],
+      [
+       -65,
+       -23.44
+      ],
+      [
+       -59,
+       -23.44
+      ],
+      [
+       -53,
+       -23.44
+      ],
+      [
+       -47,
+       -23.44
+      ],
+      [
+       -41,
+       -23.44
+      ],
+      [
+       -35,
+       -23.44
+      ],
+      [
+       -29,
+       -23.44
+      ],
+      [
+       -23,
+       -23.44
+      ],
+      [
+       -17,
+       -23.44
+      ],
+      [
+       -11,
+       -23.44
+      ],
+      [
+       -5,
+       -23.44
+      ],
+      [
+       1,
+       -23.44
+      ],
+      [
+       7,
+       -23.44
+      ],
+      [
+       13,
+       -23.44
+      ],
+      [
+       19,
+       -23.44
+      ],
+      [
+       25,
+       -23.44
+      ],
+      [
+       31,
+       -23.44
+      ],
+      [
+       37,
+       -23.44
+      ],
+      [
+       43,
+       -23.44
+      ],
+      [
+       49,
+       -23.44
+      ],
+      [
+       55,
+       -23.44
+      ],
+      [
+       61,
+       -23.44
+      ],
+      [
+       67,
+       -23.44
+      ],
+      [
+       73,
+       -23.44
+      ],
+      [
+       79,
+       -23.44
+      ],
+      [
+       85,
+       -23.44
+      ],
+      [
+       91,
+       -23.44
+      ],
+      [
+       97,
+       -23.44
+      ],
+      [
+       103,
+       -23.44
+      ],
+      [
+       109,
+       -23.44
+      ],
+      [
+       115,
+       -23.44
+      ],
+      [
+       121,
+       -23.44
+      ],
+      [
+       127,
+       -23.44
+      ],
+      [
+       133,
+       -23.44
+      ],
+      [
+       139,
+       -23.44
+      ],
+      [
+       145,
+       -23.44
+      ],
+      [
+       151,
+       -23.44
+      ],
+      [
+       157,
+       -23.44
+      ],
+      [
+       163,
+       -23.44
+      ],
+      [
+       169,
+       -23.44
+      ],
+      [
+       175,
+       -23.44
+      ],
+      [
+       179.9,
+       -23.44
+      ],
+      [
+       179.9,
+       23.44
+      ],
+      [
+       179,
+       23.44
+      ],
+      [
+       173,
+       23.44
+      ],
+      [
+       167,
+       23.44
+      ],
+      [
+       161,
+       23.44
+      ],
+      [
+       155,
+       23.44
+      ],
+      [
+       149,
+       23.44
+      ],
+      [
+       143,
+       23.44
+      ],
+      [
+       137,
+       23.44
+      ],
+      [
+       131,
+       23.44
+      ],
+      [
+       125,
+       23.44
+      ],
+      [
+       119,
+       23.44
+      ],
+      [
+       113,
+       23.44
+      ],
+      [
+       107,
+       23.44
+      ],
+      [
+       101,
+       23.44
+      ],
+      [
+       95,
+       23.44
+      ],
+      [
+       89,
+       23.44
+      ],
+      [
+       83,
+       23.44
+      ],
+      [
+       77,
+       23.44
+      ],
+      [
+       71,
+       23.44
+      ],
+      [
+       65,
+       23.44
+      ],
+      [
+       59,
+       23.44
+      ],
+      [
+       53,
+       23.44
+      ],
+      [
+       47,
+       23.44
+      ],
+      [
+       41,
+       23.44
+      ],
+      [
+       35,
+       23.44
+      ],
+      [
+       29,
+       23.44
+      ],
+      [
+       23,
+       23.44
+      ],
+      [
+       17,
+       23.44
+      ],
+      [
+       11,
+       23.44
+      ],
+      [
+       5,
+       23.44
+      ],
+      [
+       -1,
+       23.44
+      ],
+      [
+       -7,
+       23.44
+      ],
+      [
+       -13,
+       23.44
+      ],
+      [
+       -19,
+       23.44
+      ],
+      [
+       -25,
+       23.44
+      ],
+      [
+       -31,
+       23.44
+      ],
+      [
+       -37,
+       23.44
+      ],
+      [
+       -43,
+       23.44
+      ],
+      [
+       -49,
+       23.44
+      ],
+      [
+       -55,
+       23.44
+      ],
+      [
+       -61,
+       23.44
+      ],
+      [
+       -67,
+       23.44
+      ],
+      [
+       -73,
+       23.44
+      ],
+      [
+       -79,
+       23.44
+      ],
+      [
+       -85,
+       23.44
+      ],
+      [
+       -91,
+       23.44
+      ],
+      [
+       -97,
+       23.44
+      ],
+      [
+       -103,
+       23.44
+      ],
+      [
+       -109,
+       23.44
+      ],
+      [
+       -115,
+       23.44
+      ],
+      [
+       -121,
+       23.44
+      ],
+      [
+       -127,
+       23.44
+      ],
+      [
+       -133,
+       23.44
+      ],
+      [
+       -139,
+       23.44
+      ],
+      [
+       -145,
+       23.44
+      ],
+      [
+       -151,
+       23.44
+      ],
+      [
+       -157,
+       23.44
+      ],
+      [
+       -163,
+       23.44
+      ],
+      [
+       -169,
+       23.44
+      ],
+      [
+       -175,
+       23.44
+      ],
+      [
+       -179.9,
+       23.44
+      ],
+      [
+       -179.9,
+       -23.44
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "antarctica",
+    "source": "natural_earth",
+    "adm0_a3": "ATA",
+    "label": [
+     20,
+     -78
+    ],
+    "color": "#9FD8FF"
+   },
+   {
+    "id": "argentina",
+    "source": "natural_earth",
+    "adm0_a3": "ARG",
+    "label": [
+     -65,
+     -38
+    ]
+   },
+   {
+    "id": "chile",
+    "source": "natural_earth",
+    "adm0_a3": "CHL",
+    "label": [
+     -70.5,
+     -30
+    ]
+   },
+   {
+    "id": "south_africa",
+    "source": "natural_earth",
+    "adm0_a3": "ZAF",
+    "label": [
+     24,
+     -30
+    ]
+   },
+   {
+    "id": "australia",
+    "source": "natural_earth",
+    "adm0_a3": "AUS",
+    "label": [
+     134,
+     -25
+    ]
+   },
+   {
+    "id": "new_zealand",
+    "source": "natural_earth",
+    "adm0_a3": "NZL",
+    "label": [
+     172.5,
+     -42.5
+    ]
+   },
+   {
+    "id": "ecuador",
+    "source": "natural_earth",
+    "adm0_a3": "ECU",
+    "label": [
+     -78.5,
+     -1.5
+    ]
+   },
+   {
+    "id": "iceland",
+    "source": "natural_earth",
+    "adm0_a3": "ISL",
+    "label": [
+     -18.5,
+     64.9
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "narration": "Polar bears and penguins will never meet. And it's all because of one invisible line, the Equator.",
+   "min_duration_s": 6.0,
+   "tail_s": 0.3,
+   "camera": [
+    {
+     "center": [
+      -20,
+      8
+     ],
+     "zoom": 1.9,
+     "pitch": 0,
+     "bearing": 0,
+     "t": 0
+    },
+    {
+     "center": [
+      -30,
+      0
+     ],
+     "zoom": 2.25,
+     "pitch": 0,
+     "bearing": 0,
+     "t": 2.5,
+     "easing": "easeOutQuart"
+    },
+    {
+     "center": [
+      -32,
+      0
+     ],
+     "zoom": 2.35,
+     "pitch": 0,
+     "bearing": 0,
+     "t": 8,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "equator",
+     "style": "line",
+     "at_word": "line",
+     "width": 6,
+     "color": "highlight"
+    }
+   ],
+   "elements": [
+    {
+     "type": "HookTitle",
+     "t": 0.2,
+     "accent": "Penguins",
+     "text": "never cross this line",
+     "y_pct": 13,
+     "until_word": "invisible"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Polar",
+     "at": [
+      -72,
+      49
+     ],
+     "label": "Polar bears",
+     "label_size": 44,
+     "until_word": "line"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "penguins",
+     "at": [
+      -60,
+      -52
+     ],
+     "label": "Penguins",
+     "label_size": 44,
+     "until_word": "line"
+    },
+    {
+     "type": "QuestionMarks",
+     "at_word": "never",
+     "at": [
+      -35,
+      4
+     ],
+     "count": 3,
+     "radius": 160,
+     "until_word": "line",
+     "sfx": "pop_marimba"
+    },
+    {
+     "type": "GlowingBorderBar",
+     "feature": "equator",
+     "at_word": "line",
+     "width": 9,
+     "color": "highlight",
+     "draw_s": 1.0
+    },
+    {
+     "type": "Label",
+     "at_word": "Equator",
+     "at_pct": [
+      50,
+      13
+     ],
+     "text": "THE EQUATOR · 0°",
+     "size": 66,
+     "text_color": "#FFE600"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_deep",
+     "t": 0.0,
+     "gain_db": -2
+    }
+   ],
+   "transition_sfx": null
+  },
+  {
+   "id": "south",
+   "mode": "dark_cutaway",
+   "narration": "Almost every penguin species lives south of it: in Antarctica, South America, South Africa, Australia and New Zealand.",
+   "min_duration_s": 7.0,
+   "tail_s": 0.3,
+   "camera": [
+    {
+     "center": [
+      42,
+      -12
+     ],
+     "zoom": 1.42,
+     "pitch": 0,
+     "bearing": 0,
+     "t": 0
+    },
+    {
+     "center": [
+      42,
+      -14
+     ],
+     "zoom": 1.48,
+     "pitch": 0,
+     "bearing": 0,
+     "t": 9,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "equator",
+     "style": "line",
+     "t": 0,
+     "width": 5,
+     "color": "highlight"
+    },
+    {
+     "feature": "antarctica",
+     "style": "hatch",
+     "at_word": "Antarctica",
+     "lift": 8
+    },
+    {
+     "feature": "argentina",
+     "style": "hatch",
+     "at_word": "America",
+     "lift": 8
+    },
+    {
+     "feature": "chile",
+     "style": "hatch",
+     "at_word": "America",
+     "lift": 8
+    },
+    {
+     "feature": "south_africa",
+     "style": "hatch",
+     "at_word": "Africa",
+     "occurrence": 1,
+     "lift": 8
+    },
+    {
+     "feature": "australia",
+     "style": "hatch",
+     "at_word": "Australia",
+     "lift": 8
+    },
+    {
+     "feature": "new_zealand",
+     "style": "hatch",
+     "at_word": "Zealand",
+     "lift": 8
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at_word": "south",
+     "at_pct": [
+      50,
+      12
+     ],
+     "text": "SOUTHERN HEMISPHERE",
+     "size": 60,
+     "text_color": "#FFE600"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "species",
+     "at_pct": [
+      50,
+      20
+     ],
+     "value": 18,
+     "suffix": " species",
+     "label": "of penguins",
+     "size": 58,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Antarctica",
+     "at": [
+      30,
+      -75
+     ],
+     "text": "Antarctica",
+     "size": 44,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "America",
+     "at": [
+      -62,
+      -30
+     ],
+     "text": "S. America",
+     "size": 40,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Africa",
+     "occurrence": 1,
+     "at": [
+      24,
+      -33
+     ],
+     "text": "S. Africa",
+     "size": 40,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Australia",
+     "at": [
+      134,
+      -27
+     ],
+     "text": "Australia",
+     "size": 40,
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "Zealand",
+     "at": [
+      158,
+      -38
+     ],
+     "text": "N. Zealand",
+     "size": 36,
+     "sfx": null
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "why",
+   "mode": "dark_cutaway",
+   "narration": "Why stop there? Penguins are built for cold, food-rich water. But near the Equator the sea turns warm and empty, a wall of hot water they can't cross.",
+   "min_duration_s": 8.0,
+   "tail_s": 0.3,
+   "camera": [
+    {
+     "center": [
+      -20,
+      0
+     ],
+     "zoom": 1.85,
+     "pitch": 0,
+     "bearing": 0,
+     "t": 0
+    },
+    {
+     "center": [
+      -25,
+      2
+     ],
+     "zoom": 2.1,
+     "pitch": 0,
+     "bearing": 0,
+     "at_word": "warm",
+     "easing": "easeInOutCubic"
+    },
+    {
+     "center": [
+      -27,
+      2
+     ],
+     "zoom": 2.2,
+     "pitch": 0,
+     "bearing": 0,
+     "t": 12,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "tropics",
+     "style": "flat",
+     "at_word": "warm",
+     "opacity": 0.4,
+     "color": "#FF7A3D"
+    },
+    {
+     "feature": "equator",
+     "style": "line",
+     "t": 0,
+     "width": 6,
+     "color": "highlight"
+    }
+   ],
+   "elements": [
+    {
+     "type": "QuestionMarks",
+     "at_word": "Why",
+     "at": [
+      -25,
+      0
+     ],
+     "count": 3,
+     "radius": 170,
+     "until_word": "Penguins"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "cold",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "Cold water = food",
+     "label": "krill, fish & squid",
+     "size": 58,
+     "until_word": "warm",
+     "sfx": null
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "warm",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "≈ 28 °C",
+     "label": "tropical sea surface",
+     "size": 64,
+     "until_word": "wall",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "wall",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "A WALL OF HOT WATER",
+     "size": 60,
+     "text_color": "#FF9A5C"
+    },
+    {
+     "type": "Label",
+     "at_word": "empty",
+     "at": [
+      -30,
+      -13
+     ],
+     "text": "too warm · too empty",
+     "size": 40,
+     "sfx": null
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "humboldt",
+   "mode": "satellite",
+   "narration": "But one species cheats. A cold current, the Humboldt, flows up from the Antarctic, carrying chilly water all the way to the Galápagos Islands.",
+   "min_duration_s": 8.0,
+   "tail_s": 0.2,
+   "camera": [
+    {
+     "center": [
+      -78,
+      -28
+     ],
+     "zoom": 3.0,
+     "pitch": 0,
+     "bearing": 0,
+     "t": 0
+    },
+    {
+     "center": [
+      -82,
+      -24
+     ],
+     "zoom": 3.2,
+     "pitch": 8,
+     "bearing": 0,
+     "at_word": "Humboldt",
+     "easing": "easeInOutCubic"
+    },
+    {
+     "center": [
+      -86,
+      -12
+     ],
+     "zoom": 3.5,
+     "pitch": 12,
+     "bearing": 0,
+     "at_word": "Galápagos",
+     "easing": "easeInOutCubic"
+    },
+    {
+     "center": [
+      -87,
+      -10
+     ],
+     "zoom": 3.6,
+     "pitch": 14,
+     "bearing": 0,
+     "t": 12,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "equator",
+     "style": "line",
+     "t": 0,
+     "width": 5,
+     "color": "highlight"
+    },
+    {
+     "feature": "ecuador",
+     "style": "tint",
+     "at_word": "Galápagos"
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at_word": "cheats",
+     "at_pct": [
+      50,
+      13
+     ],
+     "text": "ONE SPECIES CHEATS",
+     "size": 62,
+     "text_color": "#FFE600",
+     "until_word": "Humboldt"
+    },
+    {
+     "type": "TravelArc",
+     "variant": "trade",
+     "from": [
+      -76,
+      -50
+     ],
+     "to": [
+      -90.5,
+      -1.0
+     ],
+     "height": 0.12,
+     "side": 1,
+     "draw_s": 2.2,
+     "color": "#35D0FF",
+     "at_word": "Humboldt"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "Humboldt",
+     "offset": 0.2,
+     "at_pct": [
+      50,
+      13
+     ],
+     "text": "Humboldt Current",
+     "label": "cold water from the south",
+     "color": "#35D0FF",
+     "size": 58,
+     "until_word": "Galápagos",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Galápagos",
+     "at": [
+      -90.8,
+      -0.6
+     ],
+     "label": "Galápagos",
+     "label_size": 44
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "isabela",
+   "mode": "satellite",
+   "narration": "Meet the Galápagos penguin. The tip of Isabela Island pokes just north of the Equator, so a few of them live in the Northern Hemisphere, the only wild penguins on Earth that do.",
+   "min_duration_s": 10.0,
+   "tail_s": 0.3,
+   "camera": [
+    {
+     "center": [
+      -90.9,
+      -0.6
+     ],
+     "zoom": 7.2,
+     "pitch": 10,
+     "bearing": 0,
+     "t": 0
+    },
+    {
+     "center": [
+      -91.3,
+      -0.25
+     ],
+     "zoom": 8.6,
+     "pitch": 22,
+     "bearing": -4,
+     "at_word": "Isabela",
+     "easing": "easeInOutCubic"
+    },
+    {
+     "center": [
+      -91.35,
+      0.0
+     ],
+     "zoom": 9.4,
+     "pitch": 26,
+     "bearing": -6,
+     "at_word": "north",
+     "occurrence": 1,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "center": [
+      -91.36,
+      0.02
+     ],
+     "zoom": 9.6,
+     "pitch": 28,
+     "bearing": -4,
+     "t": 16,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "equator",
+     "style": "line",
+     "at_word": "Equator",
+     "width": 7,
+     "color": "highlight"
+    }
+   ],
+   "elements": [
+    {
+     "type": "StatBadge",
+     "at_word": "Meet",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "Galápagos penguin",
+     "label": "fewer than 2,000 left",
+     "size": 58,
+     "until_word": "Isabela",
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Isabela",
+     "at": [
+      -91.4,
+      -0.5
+     ],
+     "label": "Isabela Island",
+     "label_size": 42,
+     "until_word": "north"
+    },
+    {
+     "type": "GlowingBorderBar",
+     "feature": "equator",
+     "at_word": "Equator",
+     "width": 9,
+     "color": "highlight",
+     "draw_s": 0.9
+    },
+    {
+     "type": "Label",
+     "at_word": "Northern",
+     "at": [
+      -90.98,
+      0.1
+     ],
+     "text": "NORTH ▲",
+     "size": 46,
+     "text_color": "#FFE600"
+    },
+    {
+     "type": "Label",
+     "at_word": "Northern",
+     "offset": 0.3,
+     "at": [
+      -90.98,
+      -0.1
+     ],
+     "text": "SOUTH ▼",
+     "size": 46,
+     "sfx": null
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "few",
+     "at": [
+      -91.38,
+      0.08
+     ],
+     "label": "penguins up here!",
+     "label_size": 40
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "only",
+     "at_pct": [
+      50,
+      14
+     ],
+     "text": "The only ones",
+     "label": "wild penguins north of 0°",
+     "size": 58,
+     "sfx": null
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "auk",
+   "mode": "dark_cutaway",
+   "narration": "And the north once had a penguin of its own: the great auk, the bird the name penguin first belonged to. The last pair was killed in Iceland in eighteen forty-four.",
+   "min_duration_s": 9.0,
+   "tail_s": 0.3,
+   "camera": [
+    {
+     "center": [
+      -35,
+      58
+     ],
+     "zoom": 3.0,
+     "pitch": 0,
+     "bearing": 0,
+     "t": 0
+    },
+    {
+     "center": [
+      -22,
+      63
+     ],
+     "zoom": 4.6,
+     "pitch": 0,
+     "bearing": 0,
+     "at_word": "Iceland",
+     "easing": "easeInOutCubic"
+    },
+    {
+     "center": [
+      -21,
+      63.5
+     ],
+     "zoom": 4.8,
+     "pitch": 0,
+     "bearing": 0,
+     "t": 13,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "iceland",
+     "style": "hatch",
+     "at_word": "Iceland",
+     "lift": 10
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at_word": "north",
+     "at_pct": [
+      50,
+      12
+     ],
+     "text": "THE NORTH'S PENGUIN",
+     "size": 60,
+     "text_color": "#FFE600",
+     "until_word": "last"
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "auk",
+     "at_pct": [
+      50,
+      20
+     ],
+     "text": "Great auk",
+     "label": "the original \"penguin\"",
+     "size": 60,
+     "until_word": "last",
+     "sfx": null
+    },
+    {
+     "type": "Label",
+     "at_word": "auk",
+     "offset": 0.4,
+     "at": [
+      -38,
+      53
+     ],
+     "text": "N. Atlantic range",
+     "size": 38,
+     "sfx": null,
+     "until_word": "last"
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Iceland",
+     "at": [
+      -22.96,
+      63.74
+     ],
+     "label": "Eldey",
+     "label_size": 42
+    },
+    {
+     "type": "StatBadge",
+     "at_word": "eighteen",
+     "at_pct": [
+      50,
+      16
+     ],
+     "value": 1844,
+     "label": "extinct",
+     "size": 70,
+     "sfx": null
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "outro",
+   "mode": "satellite",
+   "narration": "So today, the Equator really is the line penguins almost never cross.",
+   "min_duration_s": 5.0,
+   "tail_s": 1.2,
+   "camera": [
+    {
+     "center": [
+      -60,
+      -5
+     ],
+     "zoom": 2.6,
+     "pitch": 0,
+     "bearing": 0,
+     "t": 0
+    },
+    {
+     "center": [
+      -35,
+      0
+     ],
+     "zoom": 2.2,
+     "pitch": 0,
+     "bearing": 0,
+     "t": 5.5,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "equator",
+     "style": "line",
+     "t": 0,
+     "width": 7,
+     "color": "highlight"
+    }
+   ],
+   "elements": [
+    {
+     "type": "GlowingBorderBar",
+     "feature": "equator",
+     "at_word": "line",
+     "width": 10,
+     "color": "highlight",
+     "draw_s": 0.8
+    },
+    {
+     "type": "HookTitle",
+     "at_word": "line",
+     "accent": "Penguins",
+     "text": "almost never cross",
+     "y_pct": 13
+    },
+    {
+     "type": "HotspotPin",
+     "at_word": "Equator",
+     "at": [
+      -60,
+      -52
+     ],
+     "label": "Penguins",
+     "label_size": 42
+    }
+   ]
+  }
+ ]
+}

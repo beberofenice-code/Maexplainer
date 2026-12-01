@@ -1,0 +1,817 @@
+[
+ {
+  "word": "Polar",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "bears",
+  "start": 0.4,
+  "end": 0.64
+ },
+ {
+  "word": "and",
+  "start": 0.72,
+  "end": 0.8
+ },
+ {
+  "word": "penguins",
+  "start": 0.88,
+  "end": 1.44
+ },
+ {
+  "word": "will",
+  "start": 1.56,
+  "end": 1.68
+ },
+ {
+  "word": "never",
+  "start": 1.84,
+  "end": 2.08
+ },
+ {
+  "word": "meet.",
+  "start": 2.16,
+  "end": 2.72
+ },
+ {
+  "word": "And",
+  "start": 2.96,
+  "end": 3.04
+ },
+ {
+  "word": "it's",
+  "start": 3.12,
+  "end": 3.28
+ },
+ {
+  "word": "all",
+  "start": 3.36,
+  "end": 3.52
+ },
+ {
+  "word": "because",
+  "start": 3.6,
+  "end": 3.84
+ },
+ {
+  "word": "of",
+  "start": 3.92,
+  "end": 4.0
+ },
+ {
+  "word": "one",
+  "start": 4.16,
+  "end": 4.32
+ },
+ {
+  "word": "invisible",
+  "start": 4.48,
+  "end": 4.96
+ },
+ {
+  "word": "line,",
+  "start": 5.04,
+  "end": 5.68
+ },
+ {
+  "word": "the",
+  "start": 5.76,
+  "end": 5.84
+ },
+ {
+  "word": "Equator.",
+  "start": 5.96,
+  "end": 6.68
+ },
+ {
+  "word": "Almost",
+  "start": 6.96,
+  "end": 7.36
+ },
+ {
+  "word": "every",
+  "start": 7.44,
+  "end": 7.6
+ },
+ {
+  "word": "penguin",
+  "start": 7.76,
+  "end": 8.08
+ },
+ {
+  "word": "species",
+  "start": 8.16,
+  "end": 8.64
+ },
+ {
+  "word": "lives",
+  "start": 8.68,
+  "end": 8.88
+ },
+ {
+  "word": "south",
+  "start": 8.96,
+  "end": 9.2
+ },
+ {
+  "word": "of",
+  "start": 9.24,
+  "end": 9.28
+ },
+ {
+  "word": "it:",
+  "start": 9.36,
+  "end": 9.84
+ },
+ {
+  "word": "in",
+  "start": 9.92,
+  "end": 10.0
+ },
+ {
+  "word": "Antarctica,",
+  "start": 10.08,
+  "end": 10.88
+ },
+ {
+  "word": "South",
+  "start": 10.96,
+  "end": 11.2
+ },
+ {
+  "word": "America,",
+  "start": 11.48,
+  "end": 12.0
+ },
+ {
+  "word": "South",
+  "start": 12.08,
+  "end": 12.32
+ },
+ {
+  "word": "Africa,",
+  "start": 12.4,
+  "end": 13.12
+ },
+ {
+  "word": "Australia",
+  "start": 13.2,
+  "end": 13.84
+ },
+ {
+  "word": "and",
+  "start": 14.08,
+  "end": 14.16
+ },
+ {
+  "word": "New",
+  "start": 14.24,
+  "end": 14.32
+ },
+ {
+  "word": "Zealand.",
+  "start": 14.4,
+  "end": 15.08
+ },
+ {
+  "word": "Why",
+  "start": 15.36,
+  "end": 15.52
+ },
+ {
+  "word": "stop",
+  "start": 15.6,
+  "end": 15.84
+ },
+ {
+  "word": "there?",
+  "start": 16.0,
+  "end": 16.44
+ },
+ {
+  "word": "Penguins",
+  "start": 16.72,
+  "end": 17.12
+ },
+ {
+  "word": "are",
+  "start": 17.2,
+  "end": 17.28
+ },
+ {
+  "word": "built",
+  "start": 17.4,
+  "end": 17.52
+ },
+ {
+  "word": "for",
+  "start": 17.6,
+  "end": 17.76
+ },
+ {
+  "word": "cold,",
+  "start": 17.84,
+  "end": 18.4
+ },
+ {
+  "word": "food-rich",
+  "start": 18.48,
+  "end": 18.88
+ },
+ {
+  "word": "water.",
+  "start": 18.96,
+  "end": 19.36
+ },
+ {
+  "word": "But",
+  "start": 19.84,
+  "end": 20.0
+ },
+ {
+  "word": "near",
+  "start": 20.08,
+  "end": 20.24
+ },
+ {
+  "word": "the",
+  "start": 20.32,
+  "end": 20.36
+ },
+ {
+  "word": "Equator",
+  "start": 20.4,
+  "end": 20.96
+ },
+ {
+  "word": "the",
+  "start": 21.2,
+  "end": 21.28
+ },
+ {
+  "word": "sea",
+  "start": 21.36,
+  "end": 21.52
+ },
+ {
+  "word": "turns",
+  "start": 21.6,
+  "end": 21.84
+ },
+ {
+  "word": "warm",
+  "start": 22.0,
+  "end": 22.24
+ },
+ {
+  "word": "and",
+  "start": 22.28,
+  "end": 22.32
+ },
+ {
+  "word": "empty,",
+  "start": 22.4,
+  "end": 23.12
+ },
+ {
+  "word": "a",
+  "start": 23.2,
+  "end": 23.28
+ },
+ {
+  "word": "wall",
+  "start": 23.36,
+  "end": 23.6
+ },
+ {
+  "word": "of",
+  "start": 23.68,
+  "end": 23.76
+ },
+ {
+  "word": "hot",
+  "start": 23.84,
+  "end": 24.0
+ },
+ {
+  "word": "water",
+  "start": 24.08,
+  "end": 24.32
+ },
+ {
+  "word": "they",
+  "start": 24.4,
+  "end": 24.56
+ },
+ {
+  "word": "can't",
+  "start": 24.64,
+  "end": 24.8
+ },
+ {
+  "word": "cross.",
+  "start": 24.88,
+  "end": 25.56
+ },
+ {
+  "word": "But",
+  "start": 25.84,
+  "end": 26.0
+ },
+ {
+  "word": "one",
+  "start": 26.16,
+  "end": 26.32
+ },
+ {
+  "word": "species",
+  "start": 26.4,
+  "end": 26.88
+ },
+ {
+  "word": "cheats.",
+  "start": 26.96,
+  "end": 27.68
+ },
+ {
+  "word": "A",
+  "start": 27.92,
+  "end": 28.08
+ },
+ {
+  "word": "cold",
+  "start": 28.24,
+  "end": 28.4
+ },
+ {
+  "word": "current,",
+  "start": 28.48,
+  "end": 29.04
+ },
+ {
+  "word": "the",
+  "start": 29.08,
+  "end": 29.12
+ },
+ {
+  "word": "Humboldt,",
+  "start": 29.2,
+  "end": 30.0
+ },
+ {
+  "word": "flows",
+  "start": 30.08,
+  "end": 30.4
+ },
+ {
+  "word": "up",
+  "start": 30.48,
+  "end": 30.56
+ },
+ {
+  "word": "from",
+  "start": 30.64,
+  "end": 30.72
+ },
+ {
+  "word": "the",
+  "start": 30.76,
+  "end": 30.8
+ },
+ {
+  "word": "Antarctic,",
+  "start": 30.88,
+  "end": 31.68
+ },
+ {
+  "word": "carrying",
+  "start": 31.76,
+  "end": 32.16
+ },
+ {
+  "word": "chilly",
+  "start": 32.24,
+  "end": 32.48
+ },
+ {
+  "word": "water",
+  "start": 32.56,
+  "end": 32.88
+ },
+ {
+  "word": "all",
+  "start": 33.04,
+  "end": 33.2
+ },
+ {
+  "word": "the",
+  "start": 33.28,
+  "end": 33.32
+ },
+ {
+  "word": "way",
+  "start": 33.36,
+  "end": 33.52
+ },
+ {
+  "word": "to",
+  "start": 33.6,
+  "end": 33.68
+ },
+ {
+  "word": "the",
+  "start": 33.72,
+  "end": 33.76
+ },
+ {
+  "word": "Galápagos",
+  "start": 33.84,
+  "end": 34.4
+ },
+ {
+  "word": "Islands.",
+  "start": 34.48,
+  "end": 35.2
+ },
+ {
+  "word": "Meet",
+  "start": 35.52,
+  "end": 35.76
+ },
+ {
+  "word": "the",
+  "start": 35.8,
+  "end": 35.84
+ },
+ {
+  "word": "Galápagos",
+  "start": 35.92,
+  "end": 36.56
+ },
+ {
+  "word": "penguin.",
+  "start": 36.64,
+  "end": 37.12
+ },
+ {
+  "word": "The",
+  "start": 37.6,
+  "end": 37.76
+ },
+ {
+  "word": "tip",
+  "start": 37.84,
+  "end": 38.0
+ },
+ {
+  "word": "of",
+  "start": 38.04,
+  "end": 38.08
+ },
+ {
+  "word": "Isabela",
+  "start": 38.24,
+  "end": 38.72
+ },
+ {
+  "word": "Island",
+  "start": 38.8,
+  "end": 39.04
+ },
+ {
+  "word": "pokes",
+  "start": 39.2,
+  "end": 39.44
+ },
+ {
+  "word": "just",
+  "start": 39.6,
+  "end": 39.84
+ },
+ {
+  "word": "north",
+  "start": 39.92,
+  "end": 40.08
+ },
+ {
+  "word": "of",
+  "start": 40.16,
+  "end": 40.24
+ },
+ {
+  "word": "the",
+  "start": 40.28,
+  "end": 40.32
+ },
+ {
+  "word": "Equator,",
+  "start": 40.4,
+  "end": 41.28
+ },
+ {
+  "word": "so",
+  "start": 41.36,
+  "end": 41.44
+ },
+ {
+  "word": "a",
+  "start": 41.52,
+  "end": 41.6
+ },
+ {
+  "word": "few",
+  "start": 41.68,
+  "end": 41.76
+ },
+ {
+  "word": "of",
+  "start": 41.84,
+  "end": 41.92
+ },
+ {
+  "word": "them",
+  "start": 42.0,
+  "end": 42.08
+ },
+ {
+  "word": "live",
+  "start": 42.16,
+  "end": 42.32
+ },
+ {
+  "word": "in",
+  "start": 42.36,
+  "end": 42.4
+ },
+ {
+  "word": "the",
+  "start": 42.44,
+  "end": 42.48
+ },
+ {
+  "word": "Northern",
+  "start": 42.56,
+  "end": 42.8
+ },
+ {
+  "word": "Hemisphere,",
+  "start": 42.88,
+  "end": 43.76
+ },
+ {
+  "word": "the",
+  "start": 43.84,
+  "end": 44.0
+ },
+ {
+  "word": "only",
+  "start": 44.08,
+  "end": 44.4
+ },
+ {
+  "word": "wild",
+  "start": 44.48,
+  "end": 44.72
+ },
+ {
+  "word": "penguins",
+  "start": 44.8,
+  "end": 45.2
+ },
+ {
+  "word": "on",
+  "start": 45.28,
+  "end": 45.36
+ },
+ {
+  "word": "Earth",
+  "start": 45.44,
+  "end": 45.68
+ },
+ {
+  "word": "that",
+  "start": 45.76,
+  "end": 45.84
+ },
+ {
+  "word": "do.",
+  "start": 45.92,
+  "end": 46.24
+ },
+ {
+  "word": "And",
+  "start": 46.72,
+  "end": 46.8
+ },
+ {
+  "word": "the",
+  "start": 46.88,
+  "end": 46.96
+ },
+ {
+  "word": "north",
+  "start": 47.04,
+  "end": 47.36
+ },
+ {
+  "word": "once",
+  "start": 47.44,
+  "end": 47.68
+ },
+ {
+  "word": "had",
+  "start": 47.76,
+  "end": 47.84
+ },
+ {
+  "word": "a",
+  "start": 47.88,
+  "end": 47.92
+ },
+ {
+  "word": "penguin",
+  "start": 48.0,
+  "end": 48.24
+ },
+ {
+  "word": "of",
+  "start": 48.32,
+  "end": 48.36
+ },
+ {
+  "word": "its",
+  "start": 48.4,
+  "end": 48.56
+ },
+ {
+  "word": "own:",
+  "start": 48.68,
+  "end": 49.28
+ },
+ {
+  "word": "the",
+  "start": 49.36,
+  "end": 49.44
+ },
+ {
+  "word": "great",
+  "start": 49.52,
+  "end": 49.84
+ },
+ {
+  "word": "auk,",
+  "start": 49.92,
+  "end": 50.64
+ },
+ {
+  "word": "the",
+  "start": 50.72,
+  "end": 50.8
+ },
+ {
+  "word": "bird",
+  "start": 50.88,
+  "end": 51.12
+ },
+ {
+  "word": "the",
+  "start": 51.16,
+  "end": 51.2
+ },
+ {
+  "word": "name",
+  "start": 51.28,
+  "end": 51.52
+ },
+ {
+  "word": "penguin",
+  "start": 51.6,
+  "end": 52.08
+ },
+ {
+  "word": "first",
+  "start": 52.16,
+  "end": 52.32
+ },
+ {
+  "word": "belonged",
+  "start": 52.4,
+  "end": 52.8
+ },
+ {
+  "word": "to.",
+  "start": 52.92,
+  "end": 53.32
+ },
+ {
+  "word": "The",
+  "start": 53.6,
+  "end": 53.68
+ },
+ {
+  "word": "last",
+  "start": 53.76,
+  "end": 54.0
+ },
+ {
+  "word": "pair",
+  "start": 54.08,
+  "end": 54.24
+ },
+ {
+  "word": "was",
+  "start": 54.32,
+  "end": 54.4
+ },
+ {
+  "word": "killed",
+  "start": 54.48,
+  "end": 54.64
+ },
+ {
+  "word": "in",
+  "start": 54.72,
+  "end": 54.8
+ },
+ {
+  "word": "Iceland",
+  "start": 54.88,
+  "end": 55.28
+ },
+ {
+  "word": "in",
+  "start": 55.36,
+  "end": 55.52
+ },
+ {
+  "word": "eighteen",
+  "start": 55.6,
+  "end": 55.92
+ },
+ {
+  "word": "forty-four.",
+  "start": 56.08,
+  "end": 57.2
+ },
+ {
+  "word": "So",
+  "start": 57.28,
+  "end": 57.36
+ },
+ {
+  "word": "today,",
+  "start": 57.44,
+  "end": 58.16
+ },
+ {
+  "word": "the",
+  "start": 58.2,
+  "end": 58.24
+ },
+ {
+  "word": "Equator",
+  "start": 58.32,
+  "end": 58.8
+ },
+ {
+  "word": "really",
+  "start": 58.96,
+  "end": 59.28
+ },
+ {
+  "word": "is",
+  "start": 59.36,
+  "end": 59.44
+ },
+ {
+  "word": "the",
+  "start": 59.48,
+  "end": 59.52
+ },
+ {
+  "word": "line",
+  "start": 59.6,
+  "end": 59.84
+ },
+ {
+  "word": "penguins",
+  "start": 59.92,
+  "end": 60.4
+ },
+ {
+  "word": "almost",
+  "start": 60.48,
+  "end": 60.88
+ },
+ {
+  "word": "never",
+  "start": 61.04,
+  "end": 61.2
+ },
+ {
+  "word": "cross.",
+  "start": 61.28,
+  "end": 62.0
+ }
+]
