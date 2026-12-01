@@ -118,7 +118,7 @@
       {
         "id": "occupied_france",
         "source": "inline",
-        "country": "nazi_germany",
+        "country": "france",
         "clip_to": [
           "FRA"
         ],
@@ -559,7 +559,11 @@
           "t": 0
         },
         {
-          "feature": "france",
+          "feature": "occupied_france",
+          "t": 0
+        },
+        {
+          "feature": "vichy_zone",
           "t": 0
         }
       ],
@@ -822,8 +826,6 @@
         {
           "type": "StrategyChat",
           "at_word": "Easy",
-          "zoom_at_word": "Not",
-          "zoom_offset": -0.05,
           "messages": [
             {
               "from": "GERMANY",

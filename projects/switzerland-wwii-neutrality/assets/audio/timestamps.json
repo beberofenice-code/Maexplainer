@@ -1232,13 +1232,6 @@
    "source": "StrategyChat.msg"
   },
   {
-   "name": "whip_pan",
-   "t": 31.29,
-   "gain_db": -6.0,
-   "scene": "tannenbaum",
-   "source": "StrategyChat.zoom"
-  },
-  {
    "name": "chat_pop",
    "t": 31.34,
    "gain_db": -6.0,

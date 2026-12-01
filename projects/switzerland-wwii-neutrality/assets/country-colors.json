@@ -4603,7 +4603,7 @@
   },
   "occupied_france": {
    "name": "occupied_france",
-   "parent": "nazi_germany",
+   "parent": "france",
    "type": "feature"
   },
   "vichy_zone": {

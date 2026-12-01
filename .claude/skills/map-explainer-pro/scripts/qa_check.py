@@ -188,9 +188,14 @@ def main():
                     score = float(np.linalg.norm(got - exp))
                 else:
                     got = np.median(patch, axis=0)
-                    he, _, _ = hue_deg(exp)
-                    hg, sg, _ = hue_deg(got)
-                    score = min(abs(he - hg), 360 - abs(he - hg)) + (0 if sg > 0.15 else 999)
+                    he, se, ve = hue_deg(exp)
+                    hg, sg, vg = hue_deg(got)
+                    if se < 0.12:
+                        # achromatic fill (grey/black/white flags): hue is undefined -> require a
+                        # low-saturation probe of similar brightness instead
+                        score = abs(vg - ve) * 100 + (0 if sg < 0.3 else 999)
+                    else:
+                        score = min(abs(he - hg), 360 - abs(he - hg)) + (0 if sg > 0.15 else 999)
                 if best is None or score < best[0]:
                     best = (score, got, k)
             if best is None:

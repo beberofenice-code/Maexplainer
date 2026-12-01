@@ -1,0 +1,171 @@
+{
+ "video": "/home/user/Maexplainer/projects/switzerland-wwii-neutrality/out/switzerland-wwii-neutrality.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "73.97s (timeline 0.00->73.97s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.0 LUFS (target -15), true peak -1.1 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.1 dBFS"
+  },
+  {
+   "check": "color hook/switzerland (tint over imagery)",
+   "ok": true,
+   "detail": "#C26050 hue Δ4° vs locked #DA291C (probe 3)"
+  },
+  {
+   "check": "color hook/reich_germany (tint over imagery)",
+   "ok": true,
+   "detail": "#3A4230 hue Δ4° vs locked #393939 (probe 0)"
+  },
+  {
+   "check": "color hook/axis_italy (tint over imagery)",
+   "ok": true,
+   "detail": "#348149 hue Δ12° vs locked #009246 (probe 2)"
+  },
+  {
+   "check": "color encircled/switzerland (fill over parchment)",
+   "ok": true,
+   "detail": "#D45041 hue Δ2° vs locked #DA291C (probe 1)"
+  },
+  {
+   "check": "color encircled/reich_germany (fill over parchment)",
+   "ok": true,
+   "detail": "#534F49 hue Δ10° vs locked #393939 (probe 0)"
+  },
+  {
+   "check": "color encircled/austria",
+   "ok": true,
+   "detail": "skipped: intentionally covered by TerritoryConquestWipe"
+  },
+  {
+   "check": "color encircled/axis_italy (fill over parchment)",
+   "ok": true,
+   "detail": "#239553 hue Δ4° vs locked #009246 (probe 4)"
+  },
+  {
+   "check": "color encircled/occupied_france",
+   "ok": true,
+   "detail": "skipped: intentionally covered by TerritoryConquestWipe"
+  },
+  {
+   "check": "color encircled/vichy_zone",
+   "ok": true,
+   "detail": "skipped: intentionally covered by TerritoryConquestWipe"
+  },
+  {
+   "check": "color tannenbaum/switzerland (game)",
+   "ok": true,
+   "detail": "got #D42C1E vs locked #DA291C (ΔRGB 7, probe 0)"
+  },
+  {
+   "check": "color tannenbaum/reich_germany (game)",
+   "ok": true,
+   "detail": "got #373734 vs locked #393939 (ΔRGB 6, probe 3)"
+  },
+  {
+   "check": "color tannenbaum/axis_italy (game)",
+   "ok": true,
+   "detail": "got #048F45 vs locked #009246 (ΔRGB 5, probe 0)"
+  },
+  {
+   "check": "color redoubt/switzerland (tactical fill)",
+   "ok": true,
+   "detail": "#89261F hue Δ0° vs locked #DA291C (probe 2)"
+  },
+  {
+   "check": "color redoubt/redoubt (flat)",
+   "ok": true,
+   "detail": "got #FBE300 vs locked #FFE600 (ΔRGB 5, probe 4)"
+  },
+  {
+   "check": "scene tunnels",
+   "ok": true,
+   "detail": "cutaway stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "color money/switzerland (game)",
+   "ok": true,
+   "detail": "got #D42C1E vs locked #DA291C (ΔRGB 7, probe 0)"
+  },
+  {
+   "check": "color money/reich_germany (game)",
+   "ok": true,
+   "detail": "got #3B3B38 vs locked #393939 (ΔRGB 3, probe 3)"
+  },
+  {
+   "check": "color money/austria (game)",
+   "ok": true,
+   "detail": "got #3B3B38 vs locked #393939 (ΔRGB 3, probe 0)"
+  },
+  {
+   "check": "color money/france (game)",
+   "ok": true,
+   "detail": "got #3B3B38 vs locked #393939 (ΔRGB 3, probe 1)"
+  },
+  {
+   "check": "color money/axis_italy (game)",
+   "ok": true,
+   "detail": "got #048F45 vs locked #009246 (ΔRGB 5, probe 0)"
+  },
+  {
+   "check": "color finale/switzerland (tint over imagery)",
+   "ok": true,
+   "detail": "#9A3E23 hue Δ10° vs locked #DA291C (probe 2)"
+  },
+  {
+   "check": "color finale/reich_germany (tint over imagery)",
+   "ok": true,
+   "detail": "#464937 hue Δ6° vs locked #393939 (probe 4)"
+  },
+  {
+   "check": "color finale/austria (tint over imagery)",
+   "ok": true,
+   "detail": "#36392A hue Δ0° vs locked #393939 (probe 2)"
+  },
+  {
+   "check": "color finale/france (tint over imagery)",
+   "ok": true,
+   "detail": "#4B4B35 hue Δ7° vs locked #393939 (probe 0)"
+  },
+  {
+   "check": "color finale/axis_italy (tint over imagery)",
+   "ok": true,
+   "detail": "#328348 hue Δ12° vs locked #009246 (probe 4)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [71, 110, 58, 48, 154, 62, 87]"
+  }
+ ]
+}
