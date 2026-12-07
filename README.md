@@ -16,6 +16,15 @@ colors**, voice it, score it, render it CPU-only, and QA the result.
 Set `meta.story_style` (or `init_project.py --style …`); blend hybrids with `meta.style_overrides`.
 Presets live in `.claude/skills/map-explainer-pro/references/style-presets.json`.
 
+## Clean on-screen UI
+
+The shared overlays use a clean, high-contrast look (tokens in `engine/src/lib/ui.ts`):
+**karaoke subtitles** (the word being spoken sits on an accent-colored chip; spoken words white, upcoming
+words dimmed), **frosted-glass stat cards** with an accent rail and a tracked caption, **hook titles** with
+the accent phrase in a solid highlight chip, map labels with soft shadows and a growing accent underline,
+pins with glass label chips, and calmer motion (rise + blur-in, a small 4 % overshoot instead of a big pop).
+The accent comes from `style.accent` (default `#FFE600`). Storyboard fields are unchanged.
+
 ## Automatic flag colors
 
 `references/flag-colors-world.json` holds `[primary, secondary, accent, stroke]` flag colors for all 193 UN
