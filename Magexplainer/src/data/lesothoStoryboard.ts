@@ -8,7 +8,24 @@ import {
 } from "./lesothoGeo";
 
 const FPS = 30;
-const s = (seconds: number) => Math.round(seconds * FPS);
+/**
+ * Storyboard times are authored on a 54 s script timeline; ANCHORS maps them
+ * (script sec -> narration sec) onto the real ElevenLabs narration word timestamps.
+ */
+const ANCHORS: [number, number][] = [
+  [0, 0], [2, 1.8], [4, 3.8], [6, 5.5], [8, 8], [10, 10.5], [12.5, 12.8],
+  [16, 14.0], [19, 16.9], [22, 19.6], [26, 22.2], [29, 25.2], [32, 27.1],
+  [35, 29.5], [38, 32.6], [41.5, 35.4], [47, 37.8], [51, 39.6], [54, 44],
+];
+const warp = (sec: number) => {
+  for (let i = 1; i < ANCHORS.length; i++) {
+    const [a0, b0] = ANCHORS[i - 1];
+    const [a1, b1] = ANCHORS[i];
+    if (sec <= a1) return b0 + ((sec - a0) / (a1 - a0)) * (b1 - b0);
+  }
+  return ANCHORS[ANCHORS.length - 1][1];
+};
+const s = (seconds: number) => Math.round(warp(seconds) * FPS);
 
 /** ~54 s explainer: Lesotho, the country completely surrounded by South Africa. */
 export const LESOTHO_STORYBOARD: StoryboardConfig = {
@@ -161,13 +178,5 @@ export const LESOTHO_STORYBOARD: StoryboardConfig = {
 
   audio: {
     narration: { src: "audio/lesotho/narration.mp3", startFrame: 0, volume: 1 },
-    bgm: { src: "audio/bgm.mp3", startFrame: 0, volume: 0.18 },
-    sfx: [
-      { src: "audio/sfx/whoosh.mp3", startFrame: s(2.0), volume: 0.5 },
-      { src: "audio/sfx/pop.mp3", startFrame: s(8.0), volume: 0.55 },
-      { src: "audio/sfx/whoosh.mp3", startFrame: s(13.0), volume: 0.5 },
-      { src: "audio/sfx/whoosh.mp3", startFrame: s(26.0), volume: 0.5 },
-      { src: "audio/sfx/whoosh.mp3", startFrame: s(38.0), volume: 0.5 },
-    ],
   },
 };

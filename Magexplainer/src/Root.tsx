@@ -75,6 +75,7 @@ export const RemotionRoot: React.FC = () => {
         height={LESOTHO_STORYBOARD.height}
         defaultProps={{
           storyboard: LESOTHO_STORYBOARD,
+          enableAudio: true,
         }}
       />
     </>
