@@ -26,6 +26,8 @@ export const THEME = {
     poland: "#E11D48",
     czechia: "#8B5CF6",
     liechtenstein: "#2563EB",
+    lesotho: "#2563EB",
+    southAfrica: "#16A34A",
     lake: "#38BDF8",
     accentYellow: "#FACC15",
     accentRed: "#EF4444",

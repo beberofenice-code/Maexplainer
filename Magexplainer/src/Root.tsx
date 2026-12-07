@@ -6,6 +6,7 @@ import { ITALY_BORDERS_STORYBOARD } from "./data/italyBordersStoryboard";
 import { FRANCE_BORDERS_STORYBOARD } from "./data/franceBordersStoryboard";
 import { GERMANY_BORDERS_STORYBOARD } from "./data/germanyBordersStoryboard";
 import { SWITZERLAND_BORDERS_STORYBOARD } from "./data/switzerlandBordersStoryboard";
+import { LESOTHO_STORYBOARD } from "./data/lesothoStoryboard";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -63,6 +64,17 @@ export const RemotionRoot: React.FC = () => {
         height={SWITZERLAND_BORDERS_STORYBOARD.height}
         defaultProps={{
           storyboard: SWITZERLAND_BORDERS_STORYBOARD,
+        }}
+      />
+      <Composition
+        id="LesothoSurrounded"
+        component={GeoExplainerVideo}
+        durationInFrames={LESOTHO_STORYBOARD.durationInFrames}
+        fps={LESOTHO_STORYBOARD.fps}
+        width={LESOTHO_STORYBOARD.width}
+        height={LESOTHO_STORYBOARD.height}
+        defaultProps={{
+          storyboard: LESOTHO_STORYBOARD,
         }}
       />
     </>

@@ -139,6 +139,23 @@ const FlagGraphic: React.FC<{ code: NonNullable<CalloutItem["flagCode"]>; width?
           <path d="M22,30 L26,16 L32,24 L38,14 L44,24 L50,16 L54,30 Z" fill="#FFD83D" stroke="#9A7B00" strokeWidth="1.5" />
         </>
       )}
+      {code === "LS" && (
+        <>
+          <rect width="140" height="27" y="0" fill="#00209F" />
+          <rect width="140" height="37" y="27" fill="#FFFFFF" />
+          <rect width="140" height="27" y="64" fill="#009543" />
+          <path d="M70,34 L82,52 L58,52 Z" fill="#000000" />
+          <rect x="52" y="52" width="36" height="4" fill="#000000" />
+        </>
+      )}
+      {code === "ZA" && (
+        <>
+          <rect width="140" height="45.5" y="0" fill="#E03C31" />
+          <rect width="140" height="45.5" y="45.5" fill="#001489" />
+          <path d="M0,0 L40,45.5 L0,91 Z" fill="#000000" stroke="#FFB81C" strokeWidth="4" />
+          <path d="M0,10 L30,45.5 L0,81 M30,45.5 H140" stroke="#007749" strokeWidth="18" fill="none" />
+        </>
+      )}
     </svg>
   );
 };

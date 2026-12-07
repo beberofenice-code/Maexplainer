@@ -79,7 +79,7 @@ export interface CalloutItem {
   subtext?: string;
   accentWord?: string;
   color?: string;
-  flagCode?: "ES" | "FR" | "UK" | "AD" | "MA" | "IT" | "CH" | "SM" | "VA" | "MC" | "NL" | "BR" | "DE" | "AT" | "BE" | "LI";
+  flagCode?: "ES" | "FR" | "UK" | "AD" | "MA" | "IT" | "CH" | "SM" | "VA" | "MC" | "NL" | "BR" | "DE" | "AT" | "BE" | "LI" | "ZA" | "LS";
   rotationDeg?: number;
   scale?: number;
   /** Counter values keyed by frame offset */
