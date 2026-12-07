@@ -29,11 +29,17 @@ The output video is written to `out/spains-strangest-borders.mp4`.
 
 ## Architecture
 
-- `src/engine/MapCanvas.tsx` — Deterministic MapLibre GL JS canvas using Remotion's `delayRender` / `continueRender` so every frame waits for satellite tiles and GeoJSON layers before capturing. Supports zero-API-key Esri Satellite + Carto Dark basemaps, diagonal hatched fills, glowing borders, and pulsing beacons.
+- `src/engine/MapCanvas.tsx` — Deterministic MapLibre GL JS canvas using Remotion's `delayRender` / `continueRender` so every frame waits for satellite tiles and GeoJSON layers before capturing. Supports a zero-API-key Esri Satellite basemap plus a "dark" mode (the same imagery dimmed and desaturated; Carto's dark tiles now require an API key), diagonal hatched fills, glowing borders, and pulsing beacons.
 - `src/engine/camera.ts` — Smooth eased interpolation of `center`, `zoom`, `pitch`, `bearing`, and `basemap` between keyframes.
 - `src/engine/OverlayLayer.tsx` — React/SVG motion graphics (country labels, pin-and-stem markers, hand-drawn arrows, distance badges, counters, flags, and the Pheasant Island tug-of-war animation).
 - `src/engine/Captions.tsx` — Synced 2–4 word vertical captions.
 - `src/data/spainBordersStoryboard.ts` & `src/data/spainBordersGeo.ts` — Declarative storyboard timeline and GeoJSON shapes.
+
+## Other compositions
+
+- `OneHouseTwoCountries` — **The Border That Divides One House Between Two Countries** (55 s, with voiceover, music and SFX). Baarle-Hertog / Baarle-Nassau: a house on Frederikstraat split by the Dutch–Belgian border, 22 Belgian enclaves, 7 Dutch counter-enclaves, the 1959 World Court case and the front-door rule. Enclave and building geometry comes from OpenStreetMap; country outlines from Natural Earth. Render with `npm run render:baarle`.
+
+Renders use `--gl=swangle` (software WebGL) on machines without a GPU.
 
 ## Creating Your Own Video
 

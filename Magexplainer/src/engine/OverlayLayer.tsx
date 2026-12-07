@@ -251,6 +251,7 @@ export const OverlayLayer: React.FC<{ callouts: CalloutItem[] }> = ({ callouts }
                 </span>
               )}
               <span>{item.text}</span>
+              {item.subtext && <div style={{ fontSize: 46, marginTop: 6 }}>{item.subtext}</div>}
             </div>
           );
         }
@@ -268,7 +269,7 @@ export const OverlayLayer: React.FC<{ callouts: CalloutItem[] }> = ({ callouts }
                 fontFamily: THEME.fonts.display,
                 fontWeight: 900,
                 fontSize: 132,
-                color: THEME.colors.accentYellow,
+                color: item.color ?? THEME.colors.accentYellow,
                 textShadow: "0 10px 28px rgba(0,0,0,0.85)",
               }}
             >

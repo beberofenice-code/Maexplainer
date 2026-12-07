@@ -11,6 +11,7 @@
     "render:france": "remotion render src/index.ts FrancesStrangestBorders out/frances-strangest-borders.mp4 --codec=h264 --pixel-format=yuv420p",
     "render:germany": "remotion render src/index.ts GermanysStrangestBorders out/germanys-strangest-borders.mp4 --codec=h264 --pixel-format=yuv420p",
     "render:switzerland": "remotion render src/index.ts SwitzerlandsStrangestBorders out/switzerlands-strangest-borders.mp4 --codec=h264 --pixel-format=yuv420p",
+    "render:baarle": "remotion render src/index.ts OneHouseTwoCountries out/one-house-two-countries.mp4 --codec=h264 --pixel-format=yuv420p --gl=swangle",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

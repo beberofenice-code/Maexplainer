@@ -6,6 +6,7 @@ import { ITALY_BORDERS_STORYBOARD } from "./data/italyBordersStoryboard";
 import { FRANCE_BORDERS_STORYBOARD } from "./data/franceBordersStoryboard";
 import { GERMANY_BORDERS_STORYBOARD } from "./data/germanyBordersStoryboard";
 import { SWITZERLAND_BORDERS_STORYBOARD } from "./data/switzerlandBordersStoryboard";
+import { BAARLE_HOUSE_STORYBOARD } from "./data/baarleHouseStoryboard";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -63,6 +64,18 @@ export const RemotionRoot: React.FC = () => {
         height={SWITZERLAND_BORDERS_STORYBOARD.height}
         defaultProps={{
           storyboard: SWITZERLAND_BORDERS_STORYBOARD,
+        }}
+      />
+      <Composition
+        id="OneHouseTwoCountries"
+        component={GeoExplainerVideo}
+        durationInFrames={BAARLE_HOUSE_STORYBOARD.durationInFrames}
+        fps={BAARLE_HOUSE_STORYBOARD.fps}
+        width={BAARLE_HOUSE_STORYBOARD.width}
+        height={BAARLE_HOUSE_STORYBOARD.height}
+        defaultProps={{
+          storyboard: BAARLE_HOUSE_STORYBOARD,
+          enableAudio: true,
         }}
       />
     </>
