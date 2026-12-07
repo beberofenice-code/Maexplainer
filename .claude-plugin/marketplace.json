@@ -1,0 +1,13 @@
+{
+  "name": "maexplainer",
+  "owner": { "name": "beberofenice-code" },
+  "metadata": { "description": "Map explainer video tools for Claude Code." },
+  "plugins": [
+    {
+      "name": "map-explainer-pro",
+      "source": "./plugins/map-explainer-pro",
+      "description": "End-to-end vertical map explainer videos: storyboard, geo, flag colors, voiceover, music, Remotion render, QA.",
+      "version": "1.0.0"
+    }
+  ]
+}
