@@ -132,6 +132,17 @@ const FlagGraphic: React.FC<{ code: NonNullable<CalloutItem["flagCode"]>; width?
           <rect width="47" height="91" x="93" fill="#EF3340" />
         </>
       )}
+      {code === "EU" && (
+        <>
+          <rect width="140" height="91" fill="#003399" />
+          {Array.from({ length: 12 }).map((_, i) => {
+            const a = (i / 12) * Math.PI * 2;
+            return (
+              <circle key={i} cx={70 + Math.cos(a) * 26} cy={45.5 + Math.sin(a) * 26} r="4.2" fill="#FFCC00" />
+            );
+          })}
+        </>
+      )}
       {code === "LI" && (
         <>
           <rect width="140" height="45.5" y="0" fill="#002B7F" />

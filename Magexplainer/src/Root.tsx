@@ -6,6 +6,7 @@ import { ITALY_BORDERS_STORYBOARD } from "./data/italyBordersStoryboard";
 import { FRANCE_BORDERS_STORYBOARD } from "./data/franceBordersStoryboard";
 import { GERMANY_BORDERS_STORYBOARD } from "./data/germanyBordersStoryboard";
 import { SWITZERLAND_BORDERS_STORYBOARD } from "./data/switzerlandBordersStoryboard";
+import { SAINT_MARTIN_STORYBOARD } from "./data/saintMartinStoryboard";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -63,6 +64,17 @@ export const RemotionRoot: React.FC = () => {
         height={SWITZERLAND_BORDERS_STORYBOARD.height}
         defaultProps={{
           storyboard: SWITZERLAND_BORDERS_STORYBOARD,
+        }}
+      />
+      <Composition
+        id="SaintMartinTwoCountries"
+        component={GeoExplainerVideo}
+        durationInFrames={SAINT_MARTIN_STORYBOARD.durationInFrames}
+        fps={SAINT_MARTIN_STORYBOARD.fps}
+        width={SAINT_MARTIN_STORYBOARD.width}
+        height={SAINT_MARTIN_STORYBOARD.height}
+        defaultProps={{
+          storyboard: SAINT_MARTIN_STORYBOARD,
         }}
       />
     </>

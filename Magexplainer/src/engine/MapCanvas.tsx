@@ -21,13 +21,16 @@ const BASE_STYLE: StyleSpecification = {
       tileSize: 256,
       attribution: "Esri, Maxar, Earthstar Geographics",
     },
+    // Keyless dark basemap. (Carto's dark_nolabels tiles now return an
+    // "API KEY REQUIRED" watermark without a key.)
     "carto-dark": {
       type: "raster",
       tiles: [
-        "https://a.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}@2x.png",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
       ],
       tileSize: 256,
-      attribution: "CARTO",
+      maxzoom: 16,
+      attribution: "Esri, HERE, Garmin, OpenStreetMap contributors",
     },
   },
   layers: [
@@ -365,7 +368,9 @@ export const MapCanvas: React.FC<{ storyboard: StoryboardConfig }> = ({ storyboa
     };
 
     map.once("idle", done);
-    const fallbackTimer = setTimeout(done, 1500);
+    // Normally "idle" fires as soon as tiles are in; the timeout only guards against a
+    // hung tile request. 1.5 s was too short for slow networks / software GL (black basemap).
+    const fallbackTimer = setTimeout(done, 12000);
     return () => {
       clearTimeout(fallbackTimer);
       done();
