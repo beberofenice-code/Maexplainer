@@ -124,3 +124,15 @@ Imagery © Esri, Maxar, Earthstar Geographics and the GIS User Community (World 
 locally for rendering). Boundaries © Natural Earth (public domain) and © OpenStreetMap contributors (ODbL).
 Montserrat, Cinzel and Rajdhani fonts (SIL OFL). Characters, flags-as-fighters, HUD and cutaway art are
 original vector designs inspired by the general genre of comedic history map explainers.
+
+## Install as a Claude Code plugin
+
+The `map-explainer-pro` skill ships as a plugin, so `/map-explainer-pro` works in any project:
+
+```
+/plugin marketplace add beberofenice-code/Maexplainer
+/plugin install map-explainer-pro@maexplainer
+```
+
+The plugin lives in `plugins/map-explainer-pro/`; `.claude/skills/map-explainer-pro` is a symlink to it,
+so sessions opened on this repo keep loading the skill directly.
