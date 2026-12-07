@@ -29,7 +29,7 @@ The output video is written to `out/spains-strangest-borders.mp4`.
 
 ## Architecture
 
-- `src/engine/MapCanvas.tsx` — Deterministic MapLibre GL JS canvas using Remotion's `delayRender` / `continueRender` so every frame waits for satellite tiles and GeoJSON layers before capturing. Supports zero-API-key Esri Satellite + Carto Dark basemaps, diagonal hatched fills, glowing borders, and pulsing beacons.
+- `src/engine/MapCanvas.tsx` — Deterministic MapLibre GL JS canvas using Remotion's `delayRender` / `continueRender` so every frame waits for satellite tiles and GeoJSON layers before capturing. Supports zero-API-key Esri Satellite + a darkened, desaturated Esri "dark" basemap, diagonal hatched fills, glowing borders, and pulsing beacons.
 - `src/engine/camera.ts` — Smooth eased interpolation of `center`, `zoom`, `pitch`, `bearing`, and `basemap` between keyframes.
 - `src/engine/OverlayLayer.tsx` — React/SVG motion graphics (country labels, pin-and-stem markers, hand-drawn arrows, distance badges, counters, flags, and the Pheasant Island tug-of-war animation).
 - `src/engine/Captions.tsx` — Synced 2–4 word vertical captions.

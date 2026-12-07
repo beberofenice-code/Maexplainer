@@ -28,7 +28,7 @@ The reference video is "Spain's Strangest Borders" (`src/data/spainBordersStoryb
 
 - **cameraKeyframes** `{ frame, center:[lng,lat], zoom, pitch?, bearing?, basemap?, easing? }`
   - Interpolated between consecutive keyframes; the `easing` on the *later* keyframe applies to the segment leading into it (default `easeInOutCubic`; also `linear`, `easeOutQuart`, `easeInOutQuart`).
-  - `basemap`: `"satellite"` (Esri imagery) or `"dark"` (Carto dark vector). It switches at the midpoint of a segment — use it as a stylistic cut (e.g. satellite zoom-in → dark map for a counter/overview).
+  - `basemap`: `"satellite"` (Esri imagery) or `"dark"` (the same Esri imagery, desaturated and darkened — keyless and label-free). It switches at the midpoint of a segment — use it as a stylistic cut (e.g. satellite zoom-in → dark map for a counter/overview).
   - Zoom guide: 3–4 continent, 5–6 country, 9–12 region/town, 15–17 street level. Hold shots by repeating a keyframe with a tiny drift in center/zoom so the frame never feels frozen.
   - Typical beat: wide establishing shot → fast zoom (2–3 s) → slow drift while callouts play.
 - **polygons** `{ id, startFrame, endFrame, fillColor, fillOpacity, strokeColor?, strokeWidth?, glowColor?, hatched?, slideFromOffset?, coordinates }`
@@ -54,6 +54,8 @@ The reference video is "Spain's Strangest Borders" (`src/data/spainBordersStoryb
 
 ## Notes
 
-- MapCanvas uses `delayRender` to wait for tiles, so renders need network access to Esri/Carto tile servers (no API key).
+- MapCanvas uses `delayRender` to wait for tiles, so renders need network access to the Esri tile server (no API key). Carto's dark tiles now need a key and are no longer used.
+- In a sandbox behind an HTTPS proxy (e.g. a Claude Code cloud session), Remotion's default `--proxy-server=direct://` skips the proxy and tiles fail with `ERR_CERT_AUTHORITY_INVALID`, and the `angle` GL renderer has no WebGL. Render with
+  `--gl=swangle --chromium-flags='{"no-proxy-server":false,"proxy-bypass-list":false,"proxy-server":"'"$HTTPS_PROXY"'"}'` (TLS verification stays on).
 - Keep ids unique within each array.
 - Leave the Spain storyboard intact as the reference unless asked to change it.

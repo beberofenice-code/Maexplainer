@@ -6,6 +6,7 @@ import { ITALY_BORDERS_STORYBOARD } from "./data/italyBordersStoryboard";
 import { FRANCE_BORDERS_STORYBOARD } from "./data/franceBordersStoryboard";
 import { GERMANY_BORDERS_STORYBOARD } from "./data/germanyBordersStoryboard";
 import { SWITZERLAND_BORDERS_STORYBOARD } from "./data/switzerlandBordersStoryboard";
+import { KALININGRAD_STORYBOARD } from "./data/kaliningradStoryboard";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -63,6 +64,17 @@ export const RemotionRoot: React.FC = () => {
         height={SWITZERLAND_BORDERS_STORYBOARD.height}
         defaultProps={{
           storyboard: SWITZERLAND_BORDERS_STORYBOARD,
+        }}
+      />
+      <Composition
+        id="WhyRussiaHasKaliningrad"
+        component={GeoExplainerVideo}
+        durationInFrames={KALININGRAD_STORYBOARD.durationInFrames}
+        fps={KALININGRAD_STORYBOARD.fps}
+        width={KALININGRAD_STORYBOARD.width}
+        height={KALININGRAD_STORYBOARD.height}
+        defaultProps={{
+          storyboard: KALININGRAD_STORYBOARD,
         }}
       />
     </>

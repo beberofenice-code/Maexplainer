@@ -139,6 +139,74 @@ const FlagGraphic: React.FC<{ code: NonNullable<CalloutItem["flagCode"]>; width?
           <path d="M22,30 L26,16 L32,24 L38,14 L44,24 L50,16 L54,30 Z" fill="#FFD83D" stroke="#9A7B00" strokeWidth="1.5" />
         </>
       )}
+      {code === "RU" && (
+        <>
+          <rect width="140" height="30.4" y="0" fill="#FFFFFF" />
+          <rect width="140" height="30.3" y="30.4" fill="#0039A6" />
+          <rect width="140" height="30.3" y="60.7" fill="#D52B1E" />
+        </>
+      )}
+      {code === "PL" && (
+        <>
+          <rect width="140" height="45.5" y="0" fill="#FFFFFF" />
+          <rect width="140" height="45.5" y="45.5" fill="#DC143C" />
+        </>
+      )}
+      {code === "LT" && (
+        <>
+          <rect width="140" height="30.4" y="0" fill="#FDB913" />
+          <rect width="140" height="30.3" y="30.4" fill="#006A44" />
+          <rect width="140" height="30.3" y="60.7" fill="#C1272D" />
+        </>
+      )}
+      {code === "LV" && (
+        <>
+          <rect width="140" height="91" fill="#9E3039" />
+          <rect width="140" height="18" y="36.5" fill="#FFFFFF" />
+        </>
+      )}
+      {code === "BY" && (
+        <>
+          <rect width="140" height="60.7" y="0" fill="#C8313E" />
+          <rect width="140" height="30.3" y="60.7" fill="#4AA657" />
+          <rect width="20" height="91" x="0" fill="#FFFFFF" />
+          <path d="M10,4 L16,12 L10,20 L4,12 Z M10,26 L16,34 L10,42 L4,34 Z M10,48 L16,56 L10,64 L4,56 Z M10,70 L16,78 L10,86 L4,78 Z" fill="#C8313E" />
+        </>
+      )}
+      {code === "SU" && (
+        <>
+          <rect width="140" height="91" fill="#CC0000" />
+          <polygon
+            points="30,6 32.2,12.4 39,12.4 33.5,16.4 35.6,22.8 30,18.8 24.4,22.8 26.5,16.4 21,12.4 27.8,12.4"
+            fill="none"
+            stroke="#FFD700"
+            strokeWidth="1.8"
+          />
+          {/* sickle */}
+          <path d="M37,30 A12,12 0 1 1 21,44" stroke="#FFD700" strokeWidth="5" fill="none" strokeLinecap="round" />
+          <path d="M21,44 L17,48" stroke="#FFD700" strokeWidth="5" strokeLinecap="round" />
+          {/* hammer */}
+          <path d="M20,30 L38,48" stroke="#FFD700" strokeWidth="4" strokeLinecap="round" />
+          <path d="M16,34 L24,26" stroke="#FFD700" strokeWidth="6" strokeLinecap="round" />
+        </>
+      )}
+      {code === "EU" && (
+        <>
+          <rect width="140" height="91" fill="#003399" />
+          {Array.from({ length: 12 }).map((_, i) => {
+            const a = (i / 12) * Math.PI * 2;
+            return <circle key={i} cx={70 + Math.cos(a) * 28} cy={45.5 + Math.sin(a) * 28} r="4.2" fill="#FFCC00" />;
+          })}
+        </>
+      )}
+      {code === "NATO" && (
+        <>
+          <rect width="140" height="91" fill="#004990" />
+          <circle cx="70" cy="45.5" r="17" fill="none" stroke="#FFFFFF" strokeWidth="2.5" />
+          <polygon points="70,18 74,41.5 97,45.5 74,49.5 70,73 66,49.5 43,45.5 66,41.5" fill="#FFFFFF" />
+          <path d="M70,8 V16 M70,75 V83 M33,45.5 H41 M99,45.5 H107" stroke="#FFFFFF" strokeWidth="2.5" />
+        </>
+      )}
     </svg>
   );
 };

@@ -21,14 +21,6 @@ const BASE_STYLE: StyleSpecification = {
       tileSize: 256,
       attribution: "Esri, Maxar, Earthstar Geographics",
     },
-    "carto-dark": {
-      type: "raster",
-      tiles: [
-        "https://a.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}@2x.png",
-      ],
-      tileSize: 256,
-      attribution: "CARTO",
-    },
   },
   layers: [
     {
@@ -38,10 +30,18 @@ const BASE_STYLE: StyleSpecification = {
       paint: { "raster-opacity": 1 },
     },
     {
+      // The "dark" basemap is the same Esri imagery, desaturated and darkened:
+      // keyless and label-free (Carto's dark tiles now require an API key and
+      // render an "API KEY REQUIRED" watermark without one).
       id: "basemap-dark",
       type: "raster",
-      source: "carto-dark",
-      paint: { "raster-opacity": 0 },
+      source: "esri-satellite",
+      paint: {
+        "raster-opacity": 0,
+        "raster-saturation": -0.85,
+        "raster-brightness-max": 0.34,
+        "raster-contrast": 0.2,
+      },
     },
   ],
 };
@@ -365,7 +365,8 @@ export const MapCanvas: React.FC<{ storyboard: StoryboardConfig }> = ({ storyboa
     };
 
     map.once("idle", done);
-    const fallbackTimer = setTimeout(done, 1500);
+    // Give slow tile servers time to deliver before the frame is captured.
+    const fallbackTimer = setTimeout(done, 4000);
     return () => {
       clearTimeout(fallbackTimer);
       done();
