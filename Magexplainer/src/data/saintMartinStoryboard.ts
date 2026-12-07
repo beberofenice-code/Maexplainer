@@ -13,9 +13,35 @@ import {
   SAINT_MARTIN_FR_POLYGON,
   SINT_MAARTEN_NL_POLYGON,
 } from "./saintMartinGeo";
+import { SAINT_MARTIN_VO_CAPTIONS, VO_END_SECONDS } from "./saintMartinVoiceover";
 
 const FPS = 30;
-const s = (seconds: number) => Math.round(seconds * FPS);
+
+/**
+ * The visuals were laid out against a 62 s script (DESIGN_CUES = when each caption
+ * line started). The ElevenLabs voiceover reads those lines at slightly different
+ * times, so every timestamp in this file goes through a piecewise-linear warp that
+ * maps each design cue onto the moment the narrator actually says that line.
+ */
+const DESIGN_CUES = [
+  1.6, 3.5, 5.6, 7.4, 9.5, 11.8, 14.4, 16.6, 19.5, 22.3, 25.0, 27.4, 29.6, 31.8, 34.0,
+  37.0, 39.7, 42.2, 44.6, 47.4, 50.3, 52.2, 54.6, 56.8, 59.2,
+];
+const DESIGN_END = 62;
+const ANCHORS: [number, number][] = [
+  [0, 0],
+  ...DESIGN_CUES.map((d, i): [number, number] => [d, SAINT_MARTIN_VO_CAPTIONS[i + 1].startFrame / FPS]),
+  [DESIGN_END, VO_END_SECONDS],
+];
+const warp = (sec: number): number => {
+  for (let i = 1; i < ANCHORS.length; i++) {
+    const [d0, v0] = ANCHORS[i - 1];
+    const [d1, v1] = ANCHORS[i];
+    if (sec <= d1 || i === ANCHORS.length - 1) return v0 + ((sec - d0) * (v1 - v0)) / (d1 - d0);
+  }
+  return sec;
+};
+const s = (seconds: number) => Math.round(warp(seconds) * FPS);
 
 const FR = THEME.colors.france;
 const NL = THEME.colors.sintMaarten;
@@ -29,11 +55,11 @@ const splitParts = (p: PolygonOverlayConfig): PolygonOverlayConfig[] =>
   p.coordinates.map((ring, i) => ({ ...p, id: `${p.id}-${i}`, coordinates: [ring] }));
 
 /**
- * "The Island Shared by Two Countries – Saint Martin" (62 s @ 30 fps).
+ * "The Island Shared by Two Countries – Saint Martin" (~63.5 s @ 30 fps, ElevenLabs voiceover).
  *
  * Beats:
  *  1. Hook: one Caribbean island, two countries (France north / Netherlands south).
- *  2. Both owners are in Europe, ~6,700 km across the Atlantic.
+ *  2. Both owners are in Europe, nearly 7,000 km across the Atlantic.
  *  3. 1648 Treaty of Concordia + the wine-vs-gin walking legend; 53 km² vs 34 km².
  *  4. A ~10 km open border: no passport control, just a monument; it even crosses a lagoon.
  *  5. Payoff: the French side is in the EU, the Dutch side is not — one step and you leave the EU.
@@ -281,7 +307,7 @@ export const SAINT_MARTIN_STORYBOARD: StoryboardConfig = {
     { id: "flag-fr-paris", kind: "flag", startFrame: s(12.0), endFrame: s(19.6), xPct: 75, yPct: 49, flagCode: "FR", rotationDeg: -5, scale: 0.7 },
     { id: "flag-nl-ams", kind: "flag", startFrame: s(12.6), endFrame: s(19.6), xPct: 89, yPct: 45, flagCode: "NL", rotationDeg: 6, scale: 0.7 },
     { id: "pin-island-atlantic", kind: "pinLabel", startFrame: s(11.0), endFrame: s(16.4), xPct: 19, yPct: 58.7, text: "Saint Martin", scale: 0.8 },
-    { id: "dist-atlantic", kind: "distanceBadge", startFrame: s(13.4), endFrame: s(19.6), xPct: 48, yPct: 41, text: "6,700 km", subtext: "(4,200 mi)", color: "#FFFFFF", rotationDeg: -20 },
+    { id: "dist-atlantic", kind: "distanceBadge", startFrame: s(13.4), endFrame: s(19.6), xPct: 48, yPct: 41, text: "~7,000 km", subtext: "(4,300 mi)", color: "#FFFFFF", rotationDeg: -20 },
     { id: "lbl-atlantic", kind: "countryLabel", startFrame: s(14.4), endFrame: s(19.6), xPct: 46, yPct: 57, text: "Atlantic Ocean", scale: 0.55, color: "#BAE6FD" },
     { id: "qmarks-why", kind: "questionMarks", startFrame: s(16.6), endFrame: s(19.6), xPct: 24, yPct: 67 },
 
@@ -310,46 +336,11 @@ export const SAINT_MARTIN_STORYBOARD: StoryboardConfig = {
     { id: "hook-one-step", kind: "hookBanner", startFrame: s(59.2), endFrame: s(62), xPct: 50, yPct: 45, accentWord: "ONE STEP", text: "" },
   ],
 
-  captions: [
-    { startFrame: s(0.0), endFrame: s(1.6), text: "This tiny Caribbean island" },
-    { startFrame: s(1.6), endFrame: s(3.5), text: "is split between TWO countries." },
-    { startFrame: s(3.5), endFrame: s(5.6), text: "The north belongs to France," },
-    { startFrame: s(5.6), endFrame: s(7.4), text: "the south to the Netherlands." },
-    { startFrame: s(7.4), endFrame: s(9.5), text: "Saint-Martin and Sint Maarten." },
-    { startFrame: s(9.5), endFrame: s(11.8), text: "Both countries are in Europe," },
-    { startFrame: s(11.8), endFrame: s(14.4), text: "more than 6,700 km away" },
-    { startFrame: s(14.4), endFrame: s(16.6), text: "across the Atlantic Ocean." },
-    { startFrame: s(16.6), endFrame: s(19.5), text: "So how did they end up sharing one island?" },
-    { startFrame: s(19.5), endFrame: s(22.3), text: "In 1648, the French and the Dutch" },
-    { startFrame: s(22.3), endFrame: s(25.0), text: "signed the Treaty of Concordia" },
-    { startFrame: s(25.0), endFrame: s(27.4), text: "and drew a line across the island." },
-    { startFrame: s(27.4), endFrame: s(29.6), text: "Legend says a Frenchman and a Dutchman" },
-    { startFrame: s(29.6), endFrame: s(31.8), text: "walked the coast in opposite directions." },
-    { startFrame: s(31.8), endFrame: s(34.0), text: "The Frenchman drank wine, the Dutchman gin…" },
-    { startFrame: s(34.0), endFrame: s(37.0), text: "and France ended up with the bigger half!" },
-    { startFrame: s(37.0), endFrame: s(39.7), text: "Today the border is about 10 km long," },
-    { startFrame: s(39.7), endFrame: s(42.2), text: "and there's no passport control at all." },
-    { startFrame: s(42.2), endFrame: s(44.6), text: "Just a small monument by the road," },
-    { startFrame: s(44.6), endFrame: s(47.4), text: "and you're already in another country." },
-    { startFrame: s(47.4), endFrame: s(50.3), text: "The line even cuts through a lagoon." },
-    { startFrame: s(50.3), endFrame: s(52.2), text: "But here's the strangest part:" },
-    { startFrame: s(52.2), endFrame: s(54.6), text: "the French side is in the European Union…" },
-    { startFrame: s(54.6), endFrame: s(56.8), text: "the Dutch side is not." },
-    { startFrame: s(56.8), endFrame: s(59.2), text: "Euros on one side, guilders on the other." },
-    { startFrame: s(59.2), endFrame: s(62.0), text: "One step, and you leave the EU." },
-  ],
+  captions: SAINT_MARTIN_VO_CAPTIONS,
 
   audio: {
-    narration: { src: "audio/narration.mp3", startFrame: 0, volume: 1 },
-    bgm: { src: "audio/bgm.mp3", startFrame: 0, volume: 0.18 },
-    sfx: [
-      { src: "audio/sfx/whoosh.mp3", startFrame: s(1.0), volume: 0.5 },
-      { src: "audio/sfx/pop.mp3", startFrame: s(4.1), volume: 0.55 },
-      { src: "audio/sfx/whoosh.mp3", startFrame: s(9.8), volume: 0.5 },
-      { src: "audio/sfx/whoosh.mp3", startFrame: s(19.8), volume: 0.5 },
-      { src: "audio/sfx/pop.mp3", startFrame: s(34.2), volume: 0.55 },
-      { src: "audio/sfx/whoosh.mp3", startFrame: s(40.0), volume: 0.5 },
-      { src: "audio/sfx/pop.mp3", startFrame: s(59.2), volume: 0.55 },
-    ],
+    // ElevenLabs voiceover ("Ryan - American Documentary Narrator", eleven_v4), built by
+    // scripts/saint_martin_voiceover.py from the five per-beat clips.
+    narration: { src: "audio/saint-martin/narration.mp3", startFrame: 0, volume: 1 },
   },
 };

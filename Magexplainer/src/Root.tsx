@@ -75,6 +75,9 @@ export const RemotionRoot: React.FC = () => {
         height={SAINT_MARTIN_STORYBOARD.height}
         defaultProps={{
           storyboard: SAINT_MARTIN_STORYBOARD,
+          // Flip to true once public/audio/saint-martin/narration.mp3 is built
+          // (python3 scripts/saint_martin_voiceover.py with the five ElevenLabs clips).
+          enableAudio: false,
         }}
       />
     </>
