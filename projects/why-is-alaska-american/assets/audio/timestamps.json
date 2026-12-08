@@ -1160,18 +1160,18 @@
    "source": "QuestionMarks"
   },
   {
-   "name": "paper_slide",
+   "name": "pop_marimba",
    "t": 7.66,
    "gain_db": -6.0,
    "scene": "hook",
-   "source": "DistanceRuler"
+   "source": "HotspotPin"
   },
   {
-   "name": "pop_marimba",
-   "t": 7.76,
+   "name": "paper_slide",
+   "t": 7.9,
    "gain_db": -6.0,
    "scene": "hook",
-   "source": "HotspotPin"
+   "source": "DistanceRuler"
   },
   {
    "name": "whoosh_deep",

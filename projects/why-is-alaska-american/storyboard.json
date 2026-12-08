@@ -783,8 +783,6 @@
         {
           "type": "StrategyChat",
           "at_word": "sat",
-          "zoom_at_word": "Sell",
-          "zoom_offset": -0.05,
           "messages": [
             {
               "from": "BRITAIN",
@@ -804,12 +802,9 @@
               "text": "Sell it before they take it!",
               "at_word": "Sell"
             }
-          ],
-          "until_word": "take",
-          "until_offset": 0.45
+          ]
         }
-      ],
-      "tail_s": 0.7
+      ]
     },
     {
       "id": "sale_1867",
