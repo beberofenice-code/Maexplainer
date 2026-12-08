@@ -1,0 +1,1385 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "why-is-alaska-american",
+    "title": "Why Does Alaska Belong to the United States?",
+    "story_style": "history-comedy",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 13,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.4,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": true,
+      "bed": "epic_playful_history",
+      "bpm": 104,
+      "bed_db": -24,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 80
+    },
+    "colors": {
+      "priority": [
+        "united_states",
+        "russian_empire",
+        "united_kingdom",
+        "canada",
+        "russia"
+      ],
+      "overrides": {
+        "russian_empire": "secondary",
+        "russia": "#D52B1E"
+      }
+    }
+  },
+  "geo": {
+    "context": [
+      "USA",
+      "CAN",
+      "RUS",
+      "MEX"
+    ],
+    "features": [
+      {
+        "id": "alaska",
+        "source": "inline",
+        "country": "united_states",
+        "clip_to": [
+          "USA"
+        ],
+        "name": "Alaska",
+        "label": [
+          -151.0,
+          64.0
+        ],
+        "_note": "Alaska = USA north of 50.5N and west of 128.5W (lower 48 excluded); western Aleutians past the antimeridian are left out",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -179.99,
+              50.5
+            ],
+            [
+              -128.5,
+              50.5
+            ],
+            [
+              -128.5,
+              72.5
+            ],
+            [
+              -179.99,
+              72.5
+            ],
+            [
+              -179.99,
+              50.5
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "russian_america",
+        "source": "inline",
+        "country": "russian_empire",
+        "clip_to": [
+          "USA"
+        ],
+        "name": "Russian America",
+        "label": [
+          -151.0,
+          64.0
+        ],
+        "_note": "Russian America (1799-1867) on modern Alaska geometry",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -179.99,
+              50.5
+            ],
+            [
+              -128.5,
+              50.5
+            ],
+            [
+              -128.5,
+              72.5
+            ],
+            [
+              -179.99,
+              72.5
+            ],
+            [
+              -179.99,
+              50.5
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "lower48",
+        "source": "inline",
+        "country": "united_states",
+        "clip_to": [
+          "USA"
+        ],
+        "name": "Lower 48",
+        "label": [
+          -99.0,
+          39.0
+        ],
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -126.0,
+              24.0
+            ],
+            [
+              -66.0,
+              24.0
+            ],
+            [
+              -66.0,
+              49.6
+            ],
+            [
+              -126.0,
+              49.6
+            ],
+            [
+              -126.0,
+              24.0
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "canada",
+        "source": "natural_earth",
+        "adm0_a3": "CAN",
+        "label": [
+          -115.0,
+          58.0
+        ]
+      },
+      {
+        "id": "british_canada",
+        "source": "inline",
+        "country": "united_kingdom",
+        "clip_to": [
+          "CAN"
+        ],
+        "name": "British North America",
+        "label": [
+          -115.0,
+          58.0
+        ],
+        "_note": "British North America in the 1850s, simplified to modern Canada",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -141.5,
+              41.0
+            ],
+            [
+              -52.0,
+              41.0
+            ],
+            [
+              -52.0,
+              84.0
+            ],
+            [
+              -141.5,
+              84.0
+            ],
+            [
+              -141.5,
+              41.0
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "chukotka",
+        "source": "inline",
+        "country": "russia",
+        "clip_to": [
+          "RUS"
+        ],
+        "name": "Russia (Chukotka)",
+        "label": [
+          -173.5,
+          66.0
+        ],
+        "_note": "Russian land east of the antimeridian (Chukotka tip + Big Diomede)",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -179.99,
+              60.0
+            ],
+            [
+              -168.0,
+              60.0
+            ],
+            [
+              -168.0,
+              72.0
+            ],
+            [
+              -179.99,
+              72.0
+            ],
+            [
+              -179.99,
+              60.0
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "Alaska is America's biggest state, but it doesn't even touch the rest of the USA. Its neighbour? Russia, four kilometres away. So how did America get it?",
+      "tail_s": 0.2,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -128.0,
+            53.0
+          ],
+          "zoom": 3.35,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Its",
+          "offset": -0.2,
+          "center": [
+            -130.0,
+            54.0
+          ],
+          "zoom": 3.45,
+          "pitch": 10,
+          "bearing": 0,
+          "easing": "linear"
+        },
+        {
+          "at_word": "four",
+          "offset": -0.05,
+          "center": [
+            -168.995,
+            65.77
+          ],
+          "zoom": 11.75,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "So",
+          "offset": 0.6,
+          "center": [
+            -168.995,
+            65.772
+          ],
+          "zoom": 11.95,
+          "pitch": 24,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "alaska",
+          "style": "highlight",
+          "at_word": "Alaska",
+          "width": 4
+        },
+        {
+          "feature": "lower48",
+          "style": "tint",
+          "at_word": "rest"
+        },
+        {
+          "feature": "canada",
+          "style": "tint",
+          "at_word": "touch",
+          "until_word": "neighbour"
+        },
+        {
+          "feature": "chukotka",
+          "style": "tint",
+          "at_word": "Russia"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "Why Is Alaska",
+          "text": "American?",
+          "y_pct": 14,
+          "size": 80,
+          "until_word": "neighbour"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -152.0,
+            64.5
+          ],
+          "text": "Alaska",
+          "size": 58,
+          "at_word": "Alaska",
+          "until_word": "neighbour",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            -100.0,
+            40.0
+          ],
+          "text": "USA",
+          "size": 58,
+          "at_word": "rest",
+          "until_word": "neighbour",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            -116.0,
+            57.0
+          ],
+          "text": "Canada",
+          "size": 50,
+          "at_word": "touch",
+          "until_word": "neighbour",
+          "sfx": null
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            -133.0,
+            55.0
+          ],
+          "at_word": "touch",
+          "until_word": "neighbour",
+          "count": 3,
+          "radius": 110,
+          "size": 90,
+          "sfx": "pop_marimba"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -169.06,
+            65.79
+          ],
+          "label": "Big Diomede (Russia)",
+          "size": 0.8,
+          "label_size": 40,
+          "label_dx": 0,
+          "label_dy": -30,
+          "at_word": "four",
+          "offset": 0.0,
+          "until_word": "So"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -168.925,
+            65.755
+          ],
+          "label": "Little Diomede (USA)",
+          "size": 0.8,
+          "label_size": 40,
+          "label_dx": -130,
+          "label_dy": 95,
+          "at_word": "four",
+          "offset": 0.25,
+          "until_word": "So",
+          "sfx": null
+        },
+        {
+          "type": "DistanceRuler",
+          "from": [
+            -168.955,
+            65.757
+          ],
+          "to": [
+            -169.03,
+            65.765
+          ],
+          "label": "3.8 km (2.4 mi)",
+          "label_offset": 140,
+          "at_word": "kilometres",
+          "until_word": "So"
+        },
+        {
+          "type": "FlagFight",
+          "left": "united_states",
+          "right": "russia",
+          "at_pct": [
+            50,
+            60
+          ],
+          "scale": 1.4,
+          "gap": 155,
+          "clashes": 3,
+          "clash_period_s": 0.32,
+          "brawl": true,
+          "at_word": "So"
+        }
+      ]
+    },
+    {
+      "id": "russian_america",
+      "mode": "parchment",
+      "mode_at": [
+        {
+          "at_word": "chasing",
+          "mode": "cutaway"
+        }
+      ],
+      "narration": "Rewind to 1741. Russian explorers landed in Alaska, and fur hunters followed, chasing sea otter pelts. Soft gold, brothers!",
+      "dialogue": [
+        {
+          "text": "Soft gold, brothers!",
+          "speaker": "trader",
+          "country": "russian_empire",
+          "pitch": 2
+        }
+      ],
+      "cutaway": {
+        "backdrop": "fleet",
+        "panels": 2,
+        "start_panel": 0,
+        "time_of_day": "day",
+        "drift": 4,
+        "pans": [
+          {
+            "at_word": "Soft",
+            "panel": 1,
+            "duration_s": 0.32
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -152.0,
+            60.5
+          ],
+          "zoom": 4.25,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "chasing",
+          "center": [
+            -148.0,
+            60.0
+          ],
+          "zoom": 4.5,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "russian_america",
+          "at_word": "landed"
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1741",
+          "t": 0.08,
+          "until_word": "chasing",
+          "y_pct": 13
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -178.0,
+            57.5
+          ],
+          "to": [
+            -144.4,
+            59.9
+          ],
+          "color": "russian_empire",
+          "height": 0.25,
+          "draw_s": 1.0,
+          "at_word": "explorers",
+          "until_word": "chasing"
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -144.4,
+            59.9
+          ],
+          "text": "Kayak Island",
+          "date": "1741",
+          "pin": true,
+          "at_word": "landed",
+          "until_word": "chasing",
+          "size": 50
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -135.33,
+            57.05
+          ],
+          "text": "Sitka",
+          "date": "1799",
+          "pin": true,
+          "at_word": "fur",
+          "until_word": "chasing",
+          "size": 50,
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Russian America",
+          "date": "1799–1867",
+          "tone": "white",
+          "at_word": "chasing",
+          "until_word": "Soft",
+          "size": 54,
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "russian_empire",
+          "panel": 0,
+          "at_pct": [
+            34,
+            76
+          ],
+          "scale": 1.4,
+          "headwear": "hood",
+          "hair": "short",
+          "beard": true,
+          "expression": "determined",
+          "pose": "hold",
+          "prop": "banner",
+          "at_word": "chasing"
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "russian_empire",
+          "panel": 0,
+          "at_pct": [
+            70,
+            77
+          ],
+          "scale": 1.32,
+          "facing": "left",
+          "headwear": "peasant_scarf",
+          "expression": "happy",
+          "pose": "point",
+          "at_word": "sea",
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "trader",
+          "speaker": "trader",
+          "country": "russian_empire",
+          "panel": 1,
+          "at_pct": [
+            50,
+            74
+          ],
+          "scale": 1.5,
+          "headwear": "hood",
+          "hair": "short",
+          "beard": true,
+          "expression": "smug",
+          "pose": "raise",
+          "bubble": "Soft gold!",
+          "enter": "pop",
+          "at_word": "Soft"
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            16
+          ],
+          "text": "Sea Otter Fur",
+          "date": "\"Soft Gold\"",
+          "tone": "gold",
+          "at_word": "Soft",
+          "size": 54,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "broke_1856",
+      "mode": "strategy_hud",
+      "narration": "But by 1856, Russia was broke. It had just lost the Crimean War to Britain, and British Canada sat right next door. Sell it before they take it!",
+      "dialogue": [
+        {
+          "text": "Sell it before they take it!",
+          "speaker": "tsar",
+          "country": "russian_empire",
+          "pitch": -2
+        }
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -140.0,
+            60.0
+          ],
+          "zoom": 3.75,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 9.0,
+          "center": [
+            -139.0,
+            59.5
+          ],
+          "zoom": 3.9,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "russian_america",
+          "t": 0
+        },
+        {
+          "feature": "british_canada",
+          "at_word": "Canada"
+        }
+      ],
+      "elements": [
+        {
+          "type": "StrategyHud",
+          "player": "russian_empire",
+          "date": [
+            1856,
+            3,
+            30
+          ],
+          "days_per_s": 40,
+          "resources": {
+            "gold": 120,
+            "men": 9000,
+            "prestige": 7
+          },
+          "minimap": {
+            "center": [
+              -140.0,
+              60.0
+            ],
+            "zoom": 1.8
+          },
+          "t": 0
+        },
+        {
+          "type": "NationHealthBar",
+          "y_pct": 52,
+          "width": 650,
+          "at_word": "broke",
+          "until_word": "Crimean",
+          "bars": [
+            {
+              "country": "russian_empire",
+              "label": "Russian Treasury",
+              "value": 100,
+              "to": 14,
+              "at_word": "broke",
+              "duration_s": 1.1
+            }
+          ]
+        },
+        {
+          "type": "NotificationToast",
+          "country": "united_kingdom",
+          "title": "CRIMEAN WAR LOST (1856)",
+          "text": "Britain and allies defeated Russia",
+          "tone": "bad",
+          "at_word": "Crimean",
+          "until_word": "Sell",
+          "y_pct": 14
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -112.0,
+            56.0
+          ],
+          "text": "British Canada",
+          "date": "1856",
+          "tone": "ink",
+          "at_word": "Canada",
+          "until_word": "Sell",
+          "size": 50,
+          "sfx": null
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -123.4,
+            48.6
+          ],
+          "to": [
+            -135.33,
+            57.05
+          ],
+          "color": "united_kingdom",
+          "height": 0.3,
+          "draw_s": 0.8,
+          "at_word": "next",
+          "until_word": "Sell"
+        },
+        {
+          "type": "StrategyChat",
+          "at_word": "sat",
+          "zoom_at_word": "Sell",
+          "zoom_offset": -0.05,
+          "messages": [
+            {
+              "from": "BRITAIN",
+              "country": "united_kingdom",
+              "text": "nice colony you got there",
+              "at_word": "sat"
+            },
+            {
+              "from": "RUSSIA",
+              "country": "russian_empire",
+              "text": "can't defend it lol",
+              "at_word": "door"
+            },
+            {
+              "from": "TSAR",
+              "country": "russian_empire",
+              "text": "Sell it before they take it!",
+              "at_word": "Sell"
+            }
+          ],
+          "until_word": "take",
+          "until_offset": 0.45
+        }
+      ],
+      "tail_s": 0.7
+    },
+    {
+      "id": "sale_1867",
+      "mode": "parchment",
+      "mode_at": [
+        {
+          "at_word": "Secretary",
+          "mode": "cutaway"
+        }
+      ],
+      "narration": "In 1867, Russia offered Alaska to the United States. Secretary of State William Seward paid seven point two million dollars. Deal! About two cents an acre.",
+      "dialogue": [
+        {
+          "text": "Deal!",
+          "speaker": "seward",
+          "country": "united_states",
+          "pitch": -1
+        }
+      ],
+      "cutaway": {
+        "backdrop": "court",
+        "panels": 2,
+        "start_panel": 0,
+        "drift": 3,
+        "pans": [
+          {
+            "at_word": "Deal",
+            "panel": 1,
+            "duration_s": 0.3
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -148.0,
+            61.0
+          ],
+          "zoom": 4.2,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Secretary",
+          "center": [
+            -150.0,
+            61.5
+          ],
+          "zoom": 4.4,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "russian_america",
+          "t": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1867",
+          "t": 0.08,
+          "until_word": "Secretary",
+          "y_pct": 13
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "alaska",
+          "from": "russian_empire",
+          "to": "united_states",
+          "at_word": "offered",
+          "duration_s": 1.5,
+          "direction_deg": 180,
+          "until_word": "Secretary"
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -151.0,
+            64.5
+          ],
+          "text": "Alaska",
+          "date": "1867",
+          "pin": true,
+          "at_word": "Alaska",
+          "until_word": "Secretary",
+          "size": 56,
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Alaska Purchase",
+          "date": "1867",
+          "tone": "gold",
+          "at_word": "Secretary",
+          "until_word": "seven",
+          "size": 56,
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "russian_empire",
+          "panel": 0,
+          "at_pct": [
+            31,
+            77
+          ],
+          "scale": 1.4,
+          "headwear": "modern_suit",
+          "hair": "short",
+          "beard": true,
+          "expression": "worried",
+          "pose": "hold",
+          "prop": "scroll",
+          "at_word": "Secretary"
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "seward_0",
+          "country": "united_states",
+          "panel": 0,
+          "at_pct": [
+            70,
+            77
+          ],
+          "scale": 1.4,
+          "facing": "left",
+          "headwear": "modern_suit",
+          "hair": "short",
+          "hair_color": "#D9D2C5",
+          "expression": "smug",
+          "pose": "point",
+          "at_word": "Seward",
+          "sfx": null
+        },
+        {
+          "type": "HookBigStat",
+          "big": "$7.2M",
+          "text": "for all of Alaska",
+          "at_word": "seven",
+          "until_word": "Deal",
+          "y_pct": 18,
+          "size": 200
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "seward",
+          "speaker": "seward",
+          "country": "united_states",
+          "panel": 1,
+          "at_pct": [
+            50,
+            74
+          ],
+          "scale": 1.55,
+          "headwear": "modern_suit",
+          "hair": "short",
+          "hair_color": "#D9D2C5",
+          "expression": "happy",
+          "pose": "raise",
+          "prop": "scroll",
+          "bubble": "Deal!",
+          "at_word": "Deal"
+        },
+        {
+          "type": "StatBadge",
+          "text": "2¢",
+          "label": "per acre",
+          "at_pct": [
+            50,
+            20
+          ],
+          "size": 96,
+          "at_word": "cents",
+          "offset": -0.25
+        }
+      ]
+    },
+    {
+      "id": "folly",
+      "mode": "cutaway",
+      "narration": "Back home, critics laughed. They called it Seward's Folly, a giant icebox full of snow and polar bears. Who buys a fridge?",
+      "dialogue": [
+        {
+          "text": "Who buys a fridge?",
+          "speaker": "critic",
+          "country": "united_states",
+          "pitch": 4
+        }
+      ],
+      "cutaway": {
+        "backdrop": "parliament",
+        "panels": 2,
+        "start_panel": 0,
+        "drift": 4,
+        "pans": [
+          {
+            "at_word": "icebox",
+            "panel": 1,
+            "duration_s": 0.3
+          },
+          {
+            "at_word": "Who",
+            "panel": 0,
+            "duration_s": 0.3
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -77.0,
+            38.9
+          ],
+          "zoom": 5,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "CharacterPuppet",
+          "country": "united_states",
+          "panel": 0,
+          "at_pct": [
+            30,
+            77
+          ],
+          "scale": 1.35,
+          "headwear": "modern_suit",
+          "hair": "short",
+          "beard": true,
+          "expression": "happy",
+          "pose": "point",
+          "at_word": "critics"
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "united_states",
+          "panel": 0,
+          "at_pct": [
+            70,
+            78
+          ],
+          "scale": 1.35,
+          "facing": "left",
+          "headwear": "modern_suit",
+          "hair": "long",
+          "expression": "happy",
+          "pose": "shrug",
+          "at_word": "laughed",
+          "until_word": "Who",
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Seward's Folly",
+          "date": "1867",
+          "tone": "gold",
+          "at_word": "Folly",
+          "until_word": "icebox",
+          "size": 58
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "united_states",
+          "panel": 1,
+          "at_pct": [
+            50,
+            76
+          ],
+          "scale": 1.5,
+          "headwear": "modern_suit",
+          "hair": "short",
+          "hair_color": "#D9D2C5",
+          "expression": "worried",
+          "pose": "shrug",
+          "at_word": "icebox",
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Seward's Icebox",
+          "date": "❄ ❄ ❄",
+          "tone": "white",
+          "at_word": "icebox",
+          "until_word": "Who",
+          "size": 58,
+          "sfx": null
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "critic",
+          "speaker": "critic",
+          "country": "united_states",
+          "panel": 0,
+          "at_pct": [
+            70,
+            78
+          ],
+          "scale": 1.35,
+          "facing": "left",
+          "headwear": "modern_suit",
+          "hair": "long",
+          "expression": "smug",
+          "pose": "cross",
+          "bubble": "Who buys a fridge?!",
+          "at_word": "Who",
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "jackpot",
+      "mode": "satellite",
+      "transition": "fire_burn",
+      "narration": "Then Alaska struck gold at Juneau and Nome, then salmon, then in 1968, North America's biggest oil field. That icebox paid for itself many times over.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -150.0,
+            63.0
+          ],
+          "zoom": 4.05,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "oil",
+          "center": [
+            -150.0,
+            64.0
+          ],
+          "zoom": 4.25,
+          "pitch": 18,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 12.0,
+          "center": [
+            -150.0,
+            64.2
+          ],
+          "zoom": 4.35,
+          "pitch": 20,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "alaska",
+          "style": "tint",
+          "t": 0.1
+        }
+      ],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at": [
+            -134.42,
+            58.3
+          ],
+          "label": "Juneau gold (1880)",
+          "size": 0.75,
+          "label_size": 38,
+          "label_dx": -150,
+          "label_dy": 50,
+          "at_word": "Juneau"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -165.41,
+            64.5
+          ],
+          "label": "Nome gold (1899)",
+          "size": 0.75,
+          "label_size": 38,
+          "label_dx": 60,
+          "label_dy": 60,
+          "at_word": "Nome",
+          "sfx": null
+        },
+        {
+          "type": "Label",
+          "at": [
+            -152.0,
+            57.2
+          ],
+          "text": "🐟 Salmon",
+          "size": 46,
+          "at_word": "salmon",
+          "sfx": "pop_marimba"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -148.34,
+            70.26
+          ],
+          "label": "Prudhoe Bay oil (1968)",
+          "size": 0.85,
+          "label_size": 40,
+          "label_dy": 70,
+          "at_word": "oil",
+          "until_word": "icebox"
+        },
+        {
+          "type": "HookBigStat",
+          "big": "$$$",
+          "text": "paid back many times over",
+          "at_word": "icebox",
+          "y_pct": 15,
+          "size": 190
+        },
+        {
+          "type": "MoralePulse",
+          "country": "united_states",
+          "at": [
+            -151.0,
+            64.0
+          ],
+          "text": "+$$$",
+          "at_word": "paid",
+          "rings": 3,
+          "popups": 3
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "mode": "satellite",
+      "transition": "dip",
+      "narration": "In 1959, Alaska became the forty ninth state. Two cents an acre, for land over twice the size of Texas. Russia might want a refund.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -150.0,
+            63.0
+          ],
+          "zoom": 4.1,
+          "pitch": 16,
+          "bearing": 0
+        },
+        {
+          "at_word": "Russia",
+          "center": [
+            -158.0,
+            63.5
+          ],
+          "zoom": 4.0,
+          "pitch": 18,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 9.5,
+          "center": [
+            -158.5,
+            63.5
+          ],
+          "zoom": 4.05,
+          "pitch": 20,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "alaska",
+          "style": "highlight",
+          "t": 0,
+          "width": 4
+        },
+        {
+          "feature": "chukotka",
+          "style": "tint",
+          "at_word": "Russia"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookBigStat",
+          "value": 49,
+          "suffix": "th",
+          "text": "US state (1959)",
+          "at_word": "forty",
+          "until_word": "Two",
+          "y_pct": 14,
+          "size": 220,
+          "count_s": 0.8
+        },
+        {
+          "type": "RpgStatCard",
+          "title": "ALASKA",
+          "subtitle": "Best deal ever?",
+          "country": "united_states",
+          "at_pct": [
+            50,
+            21
+          ],
+          "width": 860,
+          "at_word": "Two",
+          "until_word": "refund",
+          "stat_step_s": 0.35,
+          "stats": [
+            {
+              "icon": "coin",
+              "label": "Per acre",
+              "value": 2,
+              "suffix": "¢"
+            },
+            {
+              "icon": "crown",
+              "label": "State no.",
+              "value": 49
+            },
+            {
+              "icon": "star",
+              "label": "vs Texas",
+              "value": 2,
+              "suffix": "x"
+            }
+          ]
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            -173.0,
+            66.2
+          ],
+          "at_word": "refund",
+          "count": 3,
+          "radius": 110,
+          "size": 95,
+          "sfx": "pop_marimba"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -173.5,
+            64.6
+          ],
+          "text": "Russia",
+          "size": 50,
+          "at_word": "Russia",
+          "sfx": null
+        }
+      ]
+    }
+  ]
+}

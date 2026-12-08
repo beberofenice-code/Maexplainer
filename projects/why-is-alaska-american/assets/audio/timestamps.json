@@ -1,0 +1,1535 @@
+{
+ "fps": 30,
+ "total_s": 74.385,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 11.22,
+   "vo_start": 0.3,
+   "vo_end": 10.78
+  },
+  {
+   "id": "russian_america",
+   "start": 11.22,
+   "end": 21.3,
+   "vo_start": 11.34,
+   "vo_end": 20.94
+  },
+  {
+   "id": "broke_1856",
+   "start": 21.3,
+   "end": 31.78,
+   "vo_start": 21.42,
+   "vo_end": 31.5
+  },
+  {
+   "id": "sale_1867",
+   "start": 31.78,
+   "end": 43.62,
+   "vo_start": 31.9,
+   "vo_end": 43.26
+  },
+  {
+   "id": "folly",
+   "start": 43.62,
+   "end": 52.42,
+   "vo_start": 43.74,
+   "vo_end": 51.98
+  },
+  {
+   "id": "jackpot",
+   "start": 52.42,
+   "end": 63.94,
+   "vo_start": 52.54,
+   "vo_end": 63.5
+  },
+  {
+   "id": "finale",
+   "start": 63.94,
+   "end": 74.385,
+   "vo_start": 64.06,
+   "vo_end": 73.82
+  }
+ ],
+ "words": [
+  {
+   "word": "Alaska",
+   "start": 0.3,
+   "end": 0.78,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 0.86,
+   "end": 0.98,
+   "scene": "hook"
+  },
+  {
+   "word": "America's",
+   "start": 1.02,
+   "end": 1.66,
+   "scene": "hook"
+  },
+  {
+   "word": "biggest",
+   "start": 1.74,
+   "end": 1.98,
+   "scene": "hook"
+  },
+  {
+   "word": "state,",
+   "start": 2.06,
+   "end": 2.78,
+   "scene": "hook"
+  },
+  {
+   "word": "but",
+   "start": 2.86,
+   "end": 2.94,
+   "scene": "hook"
+  },
+  {
+   "word": "it",
+   "start": 3.02,
+   "end": 3.1,
+   "scene": "hook"
+  },
+  {
+   "word": "doesn't",
+   "start": 3.22,
+   "end": 3.38,
+   "scene": "hook"
+  },
+  {
+   "word": "even",
+   "start": 3.42,
+   "end": 3.58,
+   "scene": "hook"
+  },
+  {
+   "word": "touch",
+   "start": 3.74,
+   "end": 4.06,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 4.14,
+   "end": 4.22,
+   "scene": "hook"
+  },
+  {
+   "word": "rest",
+   "start": 4.34,
+   "end": 4.46,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 4.5,
+   "end": 4.54,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 4.58,
+   "end": 4.62,
+   "scene": "hook"
+  },
+  {
+   "word": "USA.",
+   "start": 4.7,
+   "end": 5.5,
+   "scene": "hook"
+  },
+  {
+   "word": "Its",
+   "start": 5.74,
+   "end": 5.9,
+   "scene": "hook"
+  },
+  {
+   "word": "neighbour?",
+   "start": 5.98,
+   "end": 6.38,
+   "scene": "hook"
+  },
+  {
+   "word": "Russia,",
+   "start": 6.86,
+   "end": 7.58,
+   "scene": "hook"
+  },
+  {
+   "word": "four",
+   "start": 7.66,
+   "end": 7.82,
+   "scene": "hook"
+  },
+  {
+   "word": "kilometres",
+   "start": 7.9,
+   "end": 8.38,
+   "scene": "hook"
+  },
+  {
+   "word": "away.",
+   "start": 8.46,
+   "end": 8.86,
+   "scene": "hook"
+  },
+  {
+   "word": "So",
+   "start": 9.42,
+   "end": 9.58,
+   "scene": "hook"
+  },
+  {
+   "word": "how",
+   "start": 9.66,
+   "end": 9.74,
+   "scene": "hook"
+  },
+  {
+   "word": "did",
+   "start": 9.82,
+   "end": 9.9,
+   "scene": "hook"
+  },
+  {
+   "word": "America",
+   "start": 10.1,
+   "end": 10.3,
+   "scene": "hook"
+  },
+  {
+   "word": "get",
+   "start": 10.38,
+   "end": 10.54,
+   "scene": "hook"
+  },
+  {
+   "word": "it?",
+   "start": 10.62,
+   "end": 10.78,
+   "scene": "hook"
+  },
+  {
+   "word": "Rewind",
+   "start": 11.34,
+   "end": 11.82,
+   "scene": "russian_america"
+  },
+  {
+   "word": "to",
+   "start": 11.9,
+   "end": 11.98,
+   "scene": "russian_america"
+  },
+  {
+   "word": "1741.",
+   "start": 12.06,
+   "end": 13.5,
+   "scene": "russian_america"
+  },
+  {
+   "word": "Russian",
+   "start": 13.82,
+   "end": 14.14,
+   "scene": "russian_america"
+  },
+  {
+   "word": "explorers",
+   "start": 14.3,
+   "end": 14.78,
+   "scene": "russian_america"
+  },
+  {
+   "word": "landed",
+   "start": 14.86,
+   "end": 15.1,
+   "scene": "russian_america"
+  },
+  {
+   "word": "in",
+   "start": 15.18,
+   "end": 15.26,
+   "scene": "russian_america"
+  },
+  {
+   "word": "Alaska,",
+   "start": 15.34,
+   "end": 16.06,
+   "scene": "russian_america"
+  },
+  {
+   "word": "and",
+   "start": 16.14,
+   "end": 16.22,
+   "scene": "russian_america"
+  },
+  {
+   "word": "fur",
+   "start": 16.3,
+   "end": 16.54,
+   "scene": "russian_america"
+  },
+  {
+   "word": "hunters",
+   "start": 16.62,
+   "end": 16.86,
+   "scene": "russian_america"
+  },
+  {
+   "word": "followed,",
+   "start": 16.94,
+   "end": 17.58,
+   "scene": "russian_america"
+  },
+  {
+   "word": "chasing",
+   "start": 17.66,
+   "end": 18.06,
+   "scene": "russian_america"
+  },
+  {
+   "word": "sea",
+   "start": 18.14,
+   "end": 18.3,
+   "scene": "russian_america"
+  },
+  {
+   "word": "otter",
+   "start": 18.38,
+   "end": 18.54,
+   "scene": "russian_america"
+  },
+  {
+   "word": "pelts.",
+   "start": 18.62,
+   "end": 19.1,
+   "scene": "russian_america"
+  },
+  {
+   "word": "Soft",
+   "start": 19.66,
+   "end": 19.9,
+   "scene": "russian_america",
+   "style": "line",
+   "speaker": "trader",
+   "speaker_country": "russian_empire",
+   "pitch": 2
+  },
+  {
+   "word": "gold,",
+   "start": 19.98,
+   "end": 20.38,
+   "scene": "russian_america",
+   "style": "line",
+   "speaker": "trader",
+   "speaker_country": "russian_empire",
+   "pitch": 2
+  },
+  {
+   "word": "brothers!",
+   "start": 20.46,
+   "end": 20.94,
+   "scene": "russian_america",
+   "style": "line",
+   "speaker": "trader",
+   "speaker_country": "russian_empire",
+   "pitch": 2
+  },
+  {
+   "word": "But",
+   "start": 21.42,
+   "end": 21.5,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "by",
+   "start": 21.58,
+   "end": 21.74,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "1856,",
+   "start": 21.82,
+   "end": 23.26,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "Russia",
+   "start": 23.42,
+   "end": 23.58,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "was",
+   "start": 23.66,
+   "end": 23.74,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "broke.",
+   "start": 23.82,
+   "end": 24.3,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "It",
+   "start": 24.7,
+   "end": 24.78,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "had",
+   "start": 24.86,
+   "end": 25.02,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "just",
+   "start": 25.1,
+   "end": 25.34,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "lost",
+   "start": 25.42,
+   "end": 25.66,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "the",
+   "start": 25.7,
+   "end": 25.74,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "Crimean",
+   "start": 25.82,
+   "end": 26.3,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "War",
+   "start": 26.38,
+   "end": 26.46,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "to",
+   "start": 26.54,
+   "end": 26.62,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "Britain,",
+   "start": 26.82,
+   "end": 27.34,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "and",
+   "start": 27.42,
+   "end": 27.5,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "British",
+   "start": 27.58,
+   "end": 27.9,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "Canada",
+   "start": 27.98,
+   "end": 28.38,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "sat",
+   "start": 28.46,
+   "end": 28.7,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "right",
+   "start": 28.78,
+   "end": 28.94,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "next",
+   "start": 29.02,
+   "end": 29.18,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "door.",
+   "start": 29.26,
+   "end": 29.66,
+   "scene": "broke_1856"
+  },
+  {
+   "word": "Sell",
+   "start": 30.14,
+   "end": 30.3,
+   "scene": "broke_1856",
+   "style": "line",
+   "speaker": "tsar",
+   "speaker_country": "russian_empire",
+   "pitch": -2
+  },
+  {
+   "word": "it",
+   "start": 30.38,
+   "end": 30.46,
+   "scene": "broke_1856",
+   "style": "line",
+   "speaker": "tsar",
+   "speaker_country": "russian_empire",
+   "pitch": -2
+  },
+  {
+   "word": "before",
+   "start": 30.62,
+   "end": 30.78,
+   "scene": "broke_1856",
+   "style": "line",
+   "speaker": "tsar",
+   "speaker_country": "russian_empire",
+   "pitch": -2
+  },
+  {
+   "word": "they",
+   "start": 30.86,
+   "end": 30.94,
+   "scene": "broke_1856",
+   "style": "line",
+   "speaker": "tsar",
+   "speaker_country": "russian_empire",
+   "pitch": -2
+  },
+  {
+   "word": "take",
+   "start": 31.02,
+   "end": 31.26,
+   "scene": "broke_1856",
+   "style": "line",
+   "speaker": "tsar",
+   "speaker_country": "russian_empire",
+   "pitch": -2
+  },
+  {
+   "word": "it!",
+   "start": 31.34,
+   "end": 31.5,
+   "scene": "broke_1856",
+   "style": "line",
+   "speaker": "tsar",
+   "speaker_country": "russian_empire",
+   "pitch": -2
+  },
+  {
+   "word": "In",
+   "start": 31.9,
+   "end": 32.06,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "1867,",
+   "start": 32.14,
+   "end": 33.66,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "Russia",
+   "start": 33.74,
+   "end": 34.06,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "offered",
+   "start": 34.14,
+   "end": 34.38,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "Alaska",
+   "start": 34.46,
+   "end": 34.94,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "to",
+   "start": 35.02,
+   "end": 35.1,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "the",
+   "start": 35.14,
+   "end": 35.18,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "United",
+   "start": 35.26,
+   "end": 35.58,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "States.",
+   "start": 35.66,
+   "end": 36.38,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "Secretary",
+   "start": 36.7,
+   "end": 37.18,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "of",
+   "start": 37.22,
+   "end": 37.26,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "State",
+   "start": 37.34,
+   "end": 37.58,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "William",
+   "start": 37.66,
+   "end": 37.98,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "Seward",
+   "start": 38.06,
+   "end": 38.46,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "paid",
+   "start": 38.54,
+   "end": 38.78,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "seven",
+   "start": 38.86,
+   "end": 39.02,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "point",
+   "start": 39.18,
+   "end": 39.34,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "two",
+   "start": 39.5,
+   "end": 39.58,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "million",
+   "start": 39.82,
+   "end": 40.06,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "dollars.",
+   "start": 40.14,
+   "end": 40.62,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "Deal!",
+   "start": 41.1,
+   "end": 41.78,
+   "scene": "sale_1867",
+   "style": "line",
+   "speaker": "seward",
+   "speaker_country": "united_states",
+   "pitch": -1
+  },
+  {
+   "word": "About",
+   "start": 41.98,
+   "end": 42.22,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "two",
+   "start": 42.3,
+   "end": 42.46,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "cents",
+   "start": 42.54,
+   "end": 42.7,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "an",
+   "start": 42.78,
+   "end": 42.86,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "acre.",
+   "start": 43.02,
+   "end": 43.26,
+   "scene": "sale_1867"
+  },
+  {
+   "word": "Back",
+   "start": 43.74,
+   "end": 43.98,
+   "scene": "folly"
+  },
+  {
+   "word": "home,",
+   "start": 44.06,
+   "end": 44.46,
+   "scene": "folly"
+  },
+  {
+   "word": "critics",
+   "start": 44.54,
+   "end": 44.86,
+   "scene": "folly"
+  },
+  {
+   "word": "laughed.",
+   "start": 44.94,
+   "end": 45.42,
+   "scene": "folly"
+  },
+  {
+   "word": "They",
+   "start": 45.82,
+   "end": 45.9,
+   "scene": "folly"
+  },
+  {
+   "word": "called",
+   "start": 45.98,
+   "end": 46.14,
+   "scene": "folly"
+  },
+  {
+   "word": "it",
+   "start": 46.22,
+   "end": 46.3,
+   "scene": "folly"
+  },
+  {
+   "word": "Seward's",
+   "start": 46.46,
+   "end": 46.86,
+   "scene": "folly"
+  },
+  {
+   "word": "Folly,",
+   "start": 46.94,
+   "end": 47.74,
+   "scene": "folly"
+  },
+  {
+   "word": "a",
+   "start": 47.78,
+   "end": 47.82,
+   "scene": "folly"
+  },
+  {
+   "word": "giant",
+   "start": 47.98,
+   "end": 48.3,
+   "scene": "folly"
+  },
+  {
+   "word": "icebox",
+   "start": 48.38,
+   "end": 48.94,
+   "scene": "folly"
+  },
+  {
+   "word": "full",
+   "start": 49.02,
+   "end": 49.1,
+   "scene": "folly"
+  },
+  {
+   "word": "of",
+   "start": 49.14,
+   "end": 49.18,
+   "scene": "folly"
+  },
+  {
+   "word": "snow",
+   "start": 49.34,
+   "end": 49.58,
+   "scene": "folly"
+  },
+  {
+   "word": "and",
+   "start": 49.62,
+   "end": 49.66,
+   "scene": "folly"
+  },
+  {
+   "word": "polar",
+   "start": 49.82,
+   "end": 49.98,
+   "scene": "folly"
+  },
+  {
+   "word": "bears.",
+   "start": 50.06,
+   "end": 50.46,
+   "scene": "folly"
+  },
+  {
+   "word": "Who",
+   "start": 50.86,
+   "end": 50.94,
+   "scene": "folly",
+   "style": "line",
+   "speaker": "critic",
+   "speaker_country": "united_states",
+   "pitch": 4
+  },
+  {
+   "word": "buys",
+   "start": 51.02,
+   "end": 51.26,
+   "scene": "folly",
+   "style": "line",
+   "speaker": "critic",
+   "speaker_country": "united_states",
+   "pitch": 4
+  },
+  {
+   "word": "a",
+   "start": 51.3,
+   "end": 51.34,
+   "scene": "folly",
+   "style": "line",
+   "speaker": "critic",
+   "speaker_country": "united_states",
+   "pitch": 4
+  },
+  {
+   "word": "fridge?",
+   "start": 51.5,
+   "end": 51.98,
+   "scene": "folly",
+   "style": "line",
+   "speaker": "critic",
+   "speaker_country": "united_states",
+   "pitch": 4
+  },
+  {
+   "word": "Then",
+   "start": 52.54,
+   "end": 52.7,
+   "scene": "jackpot"
+  },
+  {
+   "word": "Alaska",
+   "start": 52.78,
+   "end": 53.26,
+   "scene": "jackpot"
+  },
+  {
+   "word": "struck",
+   "start": 53.34,
+   "end": 53.58,
+   "scene": "jackpot"
+  },
+  {
+   "word": "gold",
+   "start": 53.66,
+   "end": 53.98,
+   "scene": "jackpot"
+  },
+  {
+   "word": "at",
+   "start": 54.06,
+   "end": 54.14,
+   "scene": "jackpot"
+  },
+  {
+   "word": "Juneau",
+   "start": 54.22,
+   "end": 54.54,
+   "scene": "jackpot"
+  },
+  {
+   "word": "and",
+   "start": 54.58,
+   "end": 54.62,
+   "scene": "jackpot"
+  },
+  {
+   "word": "Nome,",
+   "start": 54.7,
+   "end": 55.42,
+   "scene": "jackpot"
+  },
+  {
+   "word": "then",
+   "start": 55.5,
+   "end": 55.66,
+   "scene": "jackpot"
+  },
+  {
+   "word": "salmon,",
+   "start": 55.82,
+   "end": 56.7,
+   "scene": "jackpot"
+  },
+  {
+   "word": "then",
+   "start": 56.78,
+   "end": 56.86,
+   "scene": "jackpot"
+  },
+  {
+   "word": "in",
+   "start": 56.94,
+   "end": 57.02,
+   "scene": "jackpot"
+  },
+  {
+   "word": "1968,",
+   "start": 57.1,
+   "end": 58.38,
+   "scene": "jackpot"
+  },
+  {
+   "word": "North",
+   "start": 58.5,
+   "end": 58.62,
+   "scene": "jackpot"
+  },
+  {
+   "word": "America's",
+   "start": 58.7,
+   "end": 59.18,
+   "scene": "jackpot"
+  },
+  {
+   "word": "biggest",
+   "start": 59.42,
+   "end": 59.66,
+   "scene": "jackpot"
+  },
+  {
+   "word": "oil",
+   "start": 59.74,
+   "end": 59.9,
+   "scene": "jackpot"
+  },
+  {
+   "word": "field.",
+   "start": 59.98,
+   "end": 60.38,
+   "scene": "jackpot"
+  },
+  {
+   "word": "That",
+   "start": 60.94,
+   "end": 61.1,
+   "scene": "jackpot"
+  },
+  {
+   "word": "icebox",
+   "start": 61.18,
+   "end": 61.66,
+   "scene": "jackpot"
+  },
+  {
+   "word": "paid",
+   "start": 61.74,
+   "end": 61.9,
+   "scene": "jackpot"
+  },
+  {
+   "word": "for",
+   "start": 61.98,
+   "end": 62.02,
+   "scene": "jackpot"
+  },
+  {
+   "word": "itself",
+   "start": 62.06,
+   "end": 62.46,
+   "scene": "jackpot"
+  },
+  {
+   "word": "many",
+   "start": 62.62,
+   "end": 62.78,
+   "scene": "jackpot"
+  },
+  {
+   "word": "times",
+   "start": 62.86,
+   "end": 63.18,
+   "scene": "jackpot"
+  },
+  {
+   "word": "over.",
+   "start": 63.3,
+   "end": 63.5,
+   "scene": "jackpot"
+  },
+  {
+   "word": "In",
+   "start": 64.06,
+   "end": 64.22,
+   "scene": "finale"
+  },
+  {
+   "word": "1959,",
+   "start": 64.3,
+   "end": 65.66,
+   "scene": "finale"
+  },
+  {
+   "word": "Alaska",
+   "start": 65.74,
+   "end": 66.14,
+   "scene": "finale"
+  },
+  {
+   "word": "became",
+   "start": 66.22,
+   "end": 66.54,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 66.62,
+   "end": 66.7,
+   "scene": "finale"
+  },
+  {
+   "word": "forty",
+   "start": 66.78,
+   "end": 66.94,
+   "scene": "finale"
+  },
+  {
+   "word": "ninth",
+   "start": 67.02,
+   "end": 67.18,
+   "scene": "finale"
+  },
+  {
+   "word": "state.",
+   "start": 67.26,
+   "end": 67.74,
+   "scene": "finale"
+  },
+  {
+   "word": "Two",
+   "start": 68.22,
+   "end": 68.38,
+   "scene": "finale"
+  },
+  {
+   "word": "cents",
+   "start": 68.46,
+   "end": 68.7,
+   "scene": "finale"
+  },
+  {
+   "word": "an",
+   "start": 68.74,
+   "end": 68.78,
+   "scene": "finale"
+  },
+  {
+   "word": "acre,",
+   "start": 68.86,
+   "end": 69.5,
+   "scene": "finale"
+  },
+  {
+   "word": "for",
+   "start": 69.58,
+   "end": 69.66,
+   "scene": "finale"
+  },
+  {
+   "word": "land",
+   "start": 69.74,
+   "end": 69.98,
+   "scene": "finale"
+  },
+  {
+   "word": "over",
+   "start": 70.06,
+   "end": 70.14,
+   "scene": "finale"
+  },
+  {
+   "word": "twice",
+   "start": 70.3,
+   "end": 70.62,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 70.66,
+   "end": 70.7,
+   "scene": "finale"
+  },
+  {
+   "word": "size",
+   "start": 70.78,
+   "end": 71.02,
+   "scene": "finale"
+  },
+  {
+   "word": "of",
+   "start": 71.06,
+   "end": 71.1,
+   "scene": "finale"
+  },
+  {
+   "word": "Texas.",
+   "start": 71.18,
+   "end": 71.74,
+   "scene": "finale"
+  },
+  {
+   "word": "Russia",
+   "start": 72.22,
+   "end": 72.54,
+   "scene": "finale"
+  },
+  {
+   "word": "might",
+   "start": 72.62,
+   "end": 72.7,
+   "scene": "finale"
+  },
+  {
+   "word": "want",
+   "start": 72.78,
+   "end": 72.86,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 72.94,
+   "end": 72.98,
+   "scene": "finale"
+  },
+  {
+   "word": "refund.",
+   "start": 73.02,
+   "end": 73.82,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "pop_marimba",
+   "t": 3.74,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "paper_slide",
+   "t": 7.66,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 7.76,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 9.42,
+   "gain_db": -10.0,
+   "scene": "hook",
+   "source": "FlagFight.charge"
+  },
+  {
+   "name": "sword_clash",
+   "t": 9.82,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 10.14,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 10.46,
+   "gain_db": -8.0,
+   "scene": "hook",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "paper_slide",
+   "t": 10.78,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "FlagFight.brawl"
+  },
+  {
+   "name": "whip_pan",
+   "t": 11.22,
+   "gain_db": -4.0,
+   "scene": "russian_america",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 11.3,
+   "gain_db": -6.0,
+   "scene": "russian_america",
+   "source": "DateStamp"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 14.3,
+   "gain_db": -6.0,
+   "scene": "russian_america",
+   "source": "TravelArc"
+  },
+  {
+   "name": "paper_slide",
+   "t": 14.86,
+   "gain_db": -6.0,
+   "scene": "russian_america",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 17.66,
+   "gain_db": -5.0,
+   "scene": "russian_america",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 17.66,
+   "gain_db": -6.0,
+   "scene": "russian_america",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 19.66,
+   "gain_db": -4.0,
+   "scene": "russian_america",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 19.66,
+   "gain_db": -6.0,
+   "scene": "russian_america",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 21.3,
+   "gain_db": -4.0,
+   "scene": "broke_1856",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 21.3,
+   "gain_db": -6.0,
+   "scene": "broke_1856",
+   "source": "StrategyHud"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 23.82,
+   "gain_db": -6.0,
+   "scene": "broke_1856",
+   "source": "HealthBar.change"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 25.82,
+   "gain_db": -6.0,
+   "scene": "broke_1856",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "chat_pop",
+   "t": 28.46,
+   "gain_db": -6.0,
+   "scene": "broke_1856",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 29.02,
+   "gain_db": -6.0,
+   "scene": "broke_1856",
+   "source": "TravelArc"
+  },
+  {
+   "name": "chat_pop",
+   "t": 29.26,
+   "gain_db": -6.0,
+   "scene": "broke_1856",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 30.09,
+   "gain_db": -6.0,
+   "scene": "broke_1856",
+   "source": "StrategyChat.zoom"
+  },
+  {
+   "name": "chat_pop",
+   "t": 30.14,
+   "gain_db": -6.0,
+   "scene": "broke_1856",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 31.78,
+   "gain_db": -4.0,
+   "scene": "sale_1867",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 31.86,
+   "gain_db": -6.0,
+   "scene": "sale_1867",
+   "source": "DateStamp"
+  },
+  {
+   "name": "border_flip",
+   "t": 34.39,
+   "gain_db": -6.0,
+   "scene": "sale_1867",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 35.14,
+   "gain_db": -10.0,
+   "scene": "sale_1867",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "whip_pan",
+   "t": 36.7,
+   "gain_db": -5.0,
+   "scene": "sale_1867",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 36.7,
+   "gain_db": -6.0,
+   "scene": "sale_1867",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 38.86,
+   "gain_db": -6.0,
+   "scene": "sale_1867",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 41.1,
+   "gain_db": -4.0,
+   "scene": "sale_1867",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 41.1,
+   "gain_db": -6.0,
+   "scene": "sale_1867",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 42.29,
+   "gain_db": -6.0,
+   "scene": "sale_1867",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whip_pan",
+   "t": 43.62,
+   "gain_db": -4.0,
+   "scene": "folly",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 44.54,
+   "gain_db": -6.0,
+   "scene": "folly",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "paper_slide",
+   "t": 46.94,
+   "gain_db": -6.0,
+   "scene": "folly",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 48.38,
+   "gain_db": -4.0,
+   "scene": "folly",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "whip_pan",
+   "t": 50.86,
+   "gain_db": -4.0,
+   "scene": "folly",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "fire_crackle",
+   "t": 52.42,
+   "gain_db": -4.0,
+   "scene": "jackpot",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 54.22,
+   "gain_db": -6.0,
+   "scene": "jackpot",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 55.82,
+   "gain_db": -6.0,
+   "scene": "jackpot",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 59.74,
+   "gain_db": -6.0,
+   "scene": "jackpot",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 61.18,
+   "gain_db": -6.0,
+   "scene": "jackpot",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "morale_chime",
+   "t": 61.74,
+   "gain_db": -6.0,
+   "scene": "jackpot",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "whip_pan",
+   "t": 63.94,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 66.78,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "paper_slide",
+   "t": 68.22,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "RpgStatCard"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 68.57,
+   "gain_db": -8.0,
+   "scene": "finale",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 68.92,
+   "gain_db": -8.0,
+   "scene": "finale",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 69.27,
+   "gain_db": -8.0,
+   "scene": "finale",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 73.02,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "QuestionMarks"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.4,
+  "target_lufs": -15,
+  "story_style": "history-comedy",
+  "music_bed": "epic_playful_history"
+ }
+}

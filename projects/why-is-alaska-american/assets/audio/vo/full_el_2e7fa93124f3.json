@@ -1,0 +1,952 @@
+[
+ {
+  "word": "Alaska",
+  "start": 0.0,
+  "end": 0.54
+ },
+ {
+  "word": "is",
+  "start": 0.64,
+  "end": 0.76
+ },
+ {
+  "word": "America's",
+  "start": 0.8,
+  "end": 1.36
+ },
+ {
+  "word": "biggest",
+  "start": 1.6,
+  "end": 1.84
+ },
+ {
+  "word": "state,",
+  "start": 1.92,
+  "end": 2.64
+ },
+ {
+  "word": "yet",
+  "start": 2.72,
+  "end": 2.8
+ },
+ {
+  "word": "it",
+  "start": 2.88,
+  "end": 2.96
+ },
+ {
+  "word": "doesn't",
+  "start": 3.04,
+  "end": 3.28
+ },
+ {
+  "word": "even",
+  "start": 3.36,
+  "end": 3.52
+ },
+ {
+  "word": "touch",
+  "start": 3.68,
+  "end": 3.92
+ },
+ {
+  "word": "the",
+  "start": 4.0,
+  "end": 4.04
+ },
+ {
+  "word": "rest",
+  "start": 4.08,
+  "end": 4.32
+ },
+ {
+  "word": "of",
+  "start": 4.36,
+  "end": 4.4
+ },
+ {
+  "word": "the",
+  "start": 4.44,
+  "end": 4.48
+ },
+ {
+  "word": "USA.",
+  "start": 4.56,
+  "end": 5.12
+ },
+ {
+  "word": "Its",
+  "start": 5.68,
+  "end": 5.84
+ },
+ {
+  "word": "closest",
+  "start": 5.92,
+  "end": 6.4
+ },
+ {
+  "word": "neighbour",
+  "start": 6.48,
+  "end": 6.72
+ },
+ {
+  "word": "is",
+  "start": 6.8,
+  "end": 6.88
+ },
+ {
+  "word": "Russia,",
+  "start": 7.04,
+  "end": 7.68
+ },
+ {
+  "word": "just",
+  "start": 7.76,
+  "end": 7.92
+ },
+ {
+  "word": "four",
+  "start": 8.08,
+  "end": 8.24
+ },
+ {
+  "word": "kilometres",
+  "start": 8.32,
+  "end": 8.8
+ },
+ {
+  "word": "away.",
+  "start": 8.88,
+  "end": 9.28
+ },
+ {
+  "word": "So",
+  "start": 9.84,
+  "end": 10.0
+ },
+ {
+  "word": "how",
+  "start": 10.08,
+  "end": 10.24
+ },
+ {
+  "word": "did",
+  "start": 10.32,
+  "end": 10.4
+ },
+ {
+  "word": "America",
+  "start": 10.6,
+  "end": 10.8
+ },
+ {
+  "word": "get",
+  "start": 10.88,
+  "end": 11.04
+ },
+ {
+  "word": "it?",
+  "start": 11.12,
+  "end": 11.28
+ },
+ {
+  "word": "Rewind",
+  "start": 11.92,
+  "end": 12.4
+ },
+ {
+  "word": "to",
+  "start": 12.48,
+  "end": 12.56
+ },
+ {
+  "word": "1741.",
+  "start": 12.64,
+  "end": 14.08
+ },
+ {
+  "word": "Russian",
+  "start": 14.4,
+  "end": 14.72
+ },
+ {
+  "word": "explorers",
+  "start": 14.88,
+  "end": 15.36
+ },
+ {
+  "word": "sailed",
+  "start": 15.4,
+  "end": 15.68
+ },
+ {
+  "word": "east,",
+  "start": 15.76,
+  "end": 16.4
+ },
+ {
+  "word": "landed",
+  "start": 16.48,
+  "end": 16.8
+ },
+ {
+  "word": "in",
+  "start": 16.84,
+  "end": 16.88
+ },
+ {
+  "word": "Alaska,",
+  "start": 16.96,
+  "end": 17.76
+ },
+ {
+  "word": "and",
+  "start": 17.84,
+  "end": 17.92
+ },
+ {
+  "word": "fur",
+  "start": 18.08,
+  "end": 18.24
+ },
+ {
+  "word": "hunters",
+  "start": 18.32,
+  "end": 18.64
+ },
+ {
+  "word": "followed,",
+  "start": 18.72,
+  "end": 19.44
+ },
+ {
+  "word": "chasing",
+  "start": 19.52,
+  "end": 19.92
+ },
+ {
+  "word": "sea",
+  "start": 20.0,
+  "end": 20.24
+ },
+ {
+  "word": "otter",
+  "start": 20.32,
+  "end": 20.48
+ },
+ {
+  "word": "pelts",
+  "start": 20.56,
+  "end": 20.88
+ },
+ {
+  "word": "worth",
+  "start": 21.0,
+  "end": 21.12
+ },
+ {
+  "word": "a",
+  "start": 21.16,
+  "end": 21.2
+ },
+ {
+  "word": "fortune.",
+  "start": 21.36,
+  "end": 22.12
+ },
+ {
+  "word": "Soft",
+  "start": 22.4,
+  "end": 22.72
+ },
+ {
+  "word": "gold,",
+  "start": 22.8,
+  "end": 23.16
+ },
+ {
+  "word": "brothers!",
+  "start": 23.2,
+  "end": 23.96
+ },
+ {
+  "word": "But",
+  "start": 24.24,
+  "end": 24.32
+ },
+ {
+  "word": "by",
+  "start": 24.4,
+  "end": 24.56
+ },
+ {
+  "word": "1856,",
+  "start": 24.68,
+  "end": 26.08
+ },
+ {
+  "word": "Russia",
+  "start": 26.16,
+  "end": 26.4
+ },
+ {
+  "word": "was",
+  "start": 26.48,
+  "end": 26.56
+ },
+ {
+  "word": "broke.",
+  "start": 26.64,
+  "end": 27.28
+ },
+ {
+  "word": "It",
+  "start": 27.52,
+  "end": 27.68
+ },
+ {
+  "word": "had",
+  "start": 27.8,
+  "end": 27.92
+ },
+ {
+  "word": "just",
+  "start": 28.0,
+  "end": 28.16
+ },
+ {
+  "word": "lost",
+  "start": 28.24,
+  "end": 28.48
+ },
+ {
+  "word": "the",
+  "start": 28.56,
+  "end": 28.64
+ },
+ {
+  "word": "Crimean",
+  "start": 28.8,
+  "end": 29.12
+ },
+ {
+  "word": "War",
+  "start": 29.2,
+  "end": 29.28
+ },
+ {
+  "word": "to",
+  "start": 29.36,
+  "end": 29.44
+ },
+ {
+  "word": "Britain,",
+  "start": 29.64,
+  "end": 30.16
+ },
+ {
+  "word": "and",
+  "start": 30.24,
+  "end": 30.32
+ },
+ {
+  "word": "British",
+  "start": 30.4,
+  "end": 30.72
+ },
+ {
+  "word": "Canada",
+  "start": 30.8,
+  "end": 31.2
+ },
+ {
+  "word": "sat",
+  "start": 31.28,
+  "end": 31.52
+ },
+ {
+  "word": "right",
+  "start": 31.6,
+  "end": 31.76
+ },
+ {
+  "word": "next",
+  "start": 31.84,
+  "end": 32.0
+ },
+ {
+  "word": "door.",
+  "start": 32.08,
+  "end": 32.4
+ },
+ {
+  "word": "Sell",
+  "start": 32.96,
+  "end": 33.12
+ },
+ {
+  "word": "it",
+  "start": 33.2,
+  "end": 33.28
+ },
+ {
+  "word": "before",
+  "start": 33.4,
+  "end": 33.52
+ },
+ {
+  "word": "they",
+  "start": 33.6,
+  "end": 33.76
+ },
+ {
+  "word": "take",
+  "start": 33.88,
+  "end": 34.0
+ },
+ {
+  "word": "it!",
+  "start": 34.08,
+  "end": 34.24
+ },
+ {
+  "word": "So",
+  "start": 34.72,
+  "end": 34.88
+ },
+ {
+  "word": "in",
+  "start": 34.96,
+  "end": 35.04
+ },
+ {
+  "word": "1867,",
+  "start": 35.16,
+  "end": 36.64
+ },
+ {
+  "word": "Russia",
+  "start": 36.72,
+  "end": 37.04
+ },
+ {
+  "word": "offered",
+  "start": 37.12,
+  "end": 37.36
+ },
+ {
+  "word": "Alaska",
+  "start": 37.44,
+  "end": 37.84
+ },
+ {
+  "word": "to",
+  "start": 37.92,
+  "end": 38.0
+ },
+ {
+  "word": "the",
+  "start": 38.08,
+  "end": 38.12
+ },
+ {
+  "word": "United",
+  "start": 38.16,
+  "end": 38.48
+ },
+ {
+  "word": "States.",
+  "start": 38.56,
+  "end": 39.24
+ },
+ {
+  "word": "Secretary",
+  "start": 39.52,
+  "end": 40.08
+ },
+ {
+  "word": "of",
+  "start": 40.12,
+  "end": 40.16
+ },
+ {
+  "word": "State",
+  "start": 40.24,
+  "end": 40.48
+ },
+ {
+  "word": "William",
+  "start": 40.56,
+  "end": 40.88
+ },
+ {
+  "word": "Seward",
+  "start": 40.96,
+  "end": 41.36
+ },
+ {
+  "word": "bought",
+  "start": 41.44,
+  "end": 41.52
+ },
+ {
+  "word": "it",
+  "start": 41.6,
+  "end": 41.68
+ },
+ {
+  "word": "for",
+  "start": 41.76,
+  "end": 41.84
+ },
+ {
+  "word": "seven",
+  "start": 42.0,
+  "end": 42.16
+ },
+ {
+  "word": "point",
+  "start": 42.32,
+  "end": 42.64
+ },
+ {
+  "word": "two",
+  "start": 42.68,
+  "end": 42.72
+ },
+ {
+  "word": "million",
+  "start": 42.88,
+  "end": 43.12
+ },
+ {
+  "word": "dollars.",
+  "start": 43.2,
+  "end": 43.88
+ },
+ {
+  "word": "Deal!",
+  "start": 44.16,
+  "end": 44.64
+ },
+ {
+  "word": "That's",
+  "start": 45.04,
+  "end": 45.24
+ },
+ {
+  "word": "about",
+  "start": 45.28,
+  "end": 45.52
+ },
+ {
+  "word": "two",
+  "start": 45.6,
+  "end": 45.68
+ },
+ {
+  "word": "cents",
+  "start": 45.76,
+  "end": 46.0
+ },
+ {
+  "word": "an",
+  "start": 46.08,
+  "end": 46.16
+ },
+ {
+  "word": "acre.",
+  "start": 46.32,
+  "end": 46.8
+ },
+ {
+  "word": "Back",
+  "start": 47.12,
+  "end": 47.36
+ },
+ {
+  "word": "home,",
+  "start": 47.44,
+  "end": 47.84
+ },
+ {
+  "word": "critics",
+  "start": 47.92,
+  "end": 48.24
+ },
+ {
+  "word": "laughed.",
+  "start": 48.32,
+  "end": 48.8
+ },
+ {
+  "word": "They",
+  "start": 49.12,
+  "end": 49.28
+ },
+ {
+  "word": "called",
+  "start": 49.4,
+  "end": 49.52
+ },
+ {
+  "word": "it",
+  "start": 49.56,
+  "end": 49.6
+ },
+ {
+  "word": "Seward's",
+  "start": 49.76,
+  "end": 50.16
+ },
+ {
+  "word": "Folly,",
+  "start": 50.24,
+  "end": 50.96
+ },
+ {
+  "word": "a",
+  "start": 51.0,
+  "end": 51.04
+ },
+ {
+  "word": "giant",
+  "start": 51.2,
+  "end": 51.52
+ },
+ {
+  "word": "icebox",
+  "start": 51.68,
+  "end": 52.16
+ },
+ {
+  "word": "full",
+  "start": 52.24,
+  "end": 52.4
+ },
+ {
+  "word": "of",
+  "start": 52.44,
+  "end": 52.48
+ },
+ {
+  "word": "snow",
+  "start": 52.64,
+  "end": 52.88
+ },
+ {
+  "word": "and",
+  "start": 52.92,
+  "end": 52.96
+ },
+ {
+  "word": "polar",
+  "start": 53.12,
+  "end": 53.28
+ },
+ {
+  "word": "bears.",
+  "start": 53.36,
+  "end": 53.76
+ },
+ {
+  "word": "Who",
+  "start": 54.16,
+  "end": 54.32
+ },
+ {
+  "word": "buys",
+  "start": 54.36,
+  "end": 54.56
+ },
+ {
+  "word": "a",
+  "start": 54.6,
+  "end": 54.64
+ },
+ {
+  "word": "fridge?",
+  "start": 54.8,
+  "end": 55.6
+ },
+ {
+  "word": "Then",
+  "start": 55.92,
+  "end": 56.08
+ },
+ {
+  "word": "Alaska",
+  "start": 56.16,
+  "end": 56.64
+ },
+ {
+  "word": "struck",
+  "start": 56.72,
+  "end": 56.96
+ },
+ {
+  "word": "gold",
+  "start": 57.04,
+  "end": 57.36
+ },
+ {
+  "word": "at",
+  "start": 57.44,
+  "end": 57.52
+ },
+ {
+  "word": "Juneau",
+  "start": 57.6,
+  "end": 57.92
+ },
+ {
+  "word": "and",
+  "start": 57.96,
+  "end": 58.0
+ },
+ {
+  "word": "Nome.",
+  "start": 58.08,
+  "end": 58.48
+ },
+ {
+  "word": "Later",
+  "start": 58.96,
+  "end": 59.2
+ },
+ {
+  "word": "came",
+  "start": 59.28,
+  "end": 59.44
+ },
+ {
+  "word": "salmon,",
+  "start": 59.6,
+  "end": 60.24
+ },
+ {
+  "word": "and",
+  "start": 60.28,
+  "end": 60.32
+ },
+ {
+  "word": "in",
+  "start": 60.4,
+  "end": 60.48
+ },
+ {
+  "word": "1968,",
+  "start": 60.56,
+  "end": 61.92
+ },
+ {
+  "word": "the",
+  "start": 61.96,
+  "end": 62.0
+ },
+ {
+  "word": "biggest",
+  "start": 62.16,
+  "end": 62.48
+ },
+ {
+  "word": "oil",
+  "start": 62.56,
+  "end": 62.72
+ },
+ {
+  "word": "field",
+  "start": 62.88,
+  "end": 63.04
+ },
+ {
+  "word": "in",
+  "start": 63.08,
+  "end": 63.12
+ },
+ {
+  "word": "North",
+  "start": 63.2,
+  "end": 63.36
+ },
+ {
+  "word": "America.",
+  "start": 63.44,
+  "end": 64.12
+ },
+ {
+  "word": "That",
+  "start": 64.4,
+  "end": 64.56
+ },
+ {
+  "word": "icebox",
+  "start": 64.64,
+  "end": 65.12
+ },
+ {
+  "word": "paid",
+  "start": 65.2,
+  "end": 65.44
+ },
+ {
+  "word": "for",
+  "start": 65.52,
+  "end": 65.56
+ },
+ {
+  "word": "itself",
+  "start": 65.6,
+  "end": 66.0
+ },
+ {
+  "word": "many",
+  "start": 66.24,
+  "end": 66.4
+ },
+ {
+  "word": "times",
+  "start": 66.48,
+  "end": 66.8
+ },
+ {
+  "word": "over.",
+  "start": 66.96,
+  "end": 67.44
+ },
+ {
+  "word": "In",
+  "start": 67.76,
+  "end": 67.92
+ },
+ {
+  "word": "1959,",
+  "start": 68.0,
+  "end": 69.28
+ },
+ {
+  "word": "Alaska",
+  "start": 69.36,
+  "end": 69.76
+ },
+ {
+  "word": "became",
+  "start": 69.84,
+  "end": 70.16
+ },
+ {
+  "word": "the",
+  "start": 70.24,
+  "end": 70.32
+ },
+ {
+  "word": "forty",
+  "start": 70.4,
+  "end": 70.56
+ },
+ {
+  "word": "ninth",
+  "start": 70.64,
+  "end": 70.8
+ },
+ {
+  "word": "state.",
+  "start": 70.88,
+  "end": 71.36
+ },
+ {
+  "word": "Two",
+  "start": 71.84,
+  "end": 72.0
+ },
+ {
+  "word": "cents",
+  "start": 72.16,
+  "end": 72.4
+ },
+ {
+  "word": "an",
+  "start": 72.44,
+  "end": 72.48
+ },
+ {
+  "word": "acre,",
+  "start": 72.56,
+  "end": 73.2
+ },
+ {
+  "word": "for",
+  "start": 73.28,
+  "end": 73.36
+ },
+ {
+  "word": "a",
+  "start": 73.4,
+  "end": 73.44
+ },
+ {
+  "word": "land",
+  "start": 73.52,
+  "end": 73.76
+ },
+ {
+  "word": "more",
+  "start": 73.84,
+  "end": 73.92
+ },
+ {
+  "word": "than",
+  "start": 74.0,
+  "end": 74.16
+ },
+ {
+  "word": "twice",
+  "start": 74.28,
+  "end": 74.56
+ },
+ {
+  "word": "the",
+  "start": 74.64,
+  "end": 74.68
+ },
+ {
+  "word": "size",
+  "start": 74.72,
+  "end": 74.96
+ },
+ {
+  "word": "of",
+  "start": 75.04,
+  "end": 75.12
+ },
+ {
+  "word": "Texas.",
+  "start": 75.2,
+  "end": 76.0
+ },
+ {
+  "word": "Russia",
+  "start": 76.32,
+  "end": 76.56
+ },
+ {
+  "word": "might",
+  "start": 76.64,
+  "end": 76.8
+ },
+ {
+  "word": "want",
+  "start": 76.88,
+  "end": 76.96
+ },
+ {
+  "word": "a",
+  "start": 77.0,
+  "end": 77.04
+ },
+ {
+  "word": "refund.",
+  "start": 77.12,
+  "end": 77.92
+ }
+]
