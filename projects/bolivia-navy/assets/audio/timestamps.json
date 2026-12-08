@@ -1,0 +1,1355 @@
+{
+ "fps": 30,
+ "total_s": 61.989,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 8.18,
+   "vo_start": 0.3,
+   "vo_end": 7.74
+  },
+  {
+   "id": "coast_1879",
+   "start": 8.18,
+   "end": 17.7,
+   "vo_start": 8.3,
+   "vo_end": 17.5
+  },
+  {
+   "id": "war",
+   "start": 17.7,
+   "end": 26.18,
+   "vo_start": 17.82,
+   "vo_end": 25.82
+  },
+  {
+   "id": "conquest",
+   "start": 26.18,
+   "end": 35.7,
+   "vo_start": 26.3,
+   "vo_end": 35.5
+  },
+  {
+   "id": "titicaca",
+   "start": 35.7,
+   "end": 45.7,
+   "vo_start": 35.82,
+   "vo_end": 45.5
+  },
+  {
+   "id": "day_of_sea",
+   "start": 45.7,
+   "end": 52.74,
+   "vo_start": 45.82,
+   "vo_end": 52.54
+  },
+  {
+   "id": "finale",
+   "start": 52.74,
+   "end": 61.989,
+   "vo_start": 52.86,
+   "vo_end": 61.58
+  }
+ ],
+ "words": [
+  {
+   "word": "Bolivia",
+   "start": 0.3,
+   "end": 0.78,
+   "scene": "hook"
+  },
+  {
+   "word": "has",
+   "start": 0.86,
+   "end": 1.047,
+   "scene": "hook"
+  },
+  {
+   "word": "no",
+   "start": 1.1,
+   "end": 1.34,
+   "scene": "hook"
+  },
+  {
+   "word": "coastline.",
+   "start": 1.42,
+   "end": 2.14,
+   "scene": "hook"
+  },
+  {
+   "word": "Not",
+   "start": 2.46,
+   "end": 2.62,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 2.7,
+   "end": 2.86,
+   "scene": "hook"
+  },
+  {
+   "word": "single",
+   "start": 2.94,
+   "end": 3.18,
+   "scene": "hook"
+  },
+  {
+   "word": "beach.",
+   "start": 3.34,
+   "end": 3.98,
+   "scene": "hook"
+  },
+  {
+   "word": "And",
+   "start": 4.22,
+   "end": 4.38,
+   "scene": "hook"
+  },
+  {
+   "word": "yet",
+   "start": 4.46,
+   "end": 4.54,
+   "scene": "hook"
+  },
+  {
+   "word": "it",
+   "start": 4.58,
+   "end": 4.62,
+   "scene": "hook"
+  },
+  {
+   "word": "runs",
+   "start": 4.7,
+   "end": 4.86,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 4.94,
+   "end": 5.1,
+   "scene": "hook"
+  },
+  {
+   "word": "full",
+   "start": 5.22,
+   "end": 5.34,
+   "scene": "hook"
+  },
+  {
+   "word": "navy,",
+   "start": 5.42,
+   "end": 5.98,
+   "scene": "hook"
+  },
+  {
+   "word": "with",
+   "start": 6.06,
+   "end": 6.14,
+   "scene": "hook"
+  },
+  {
+   "word": "about",
+   "start": 6.26,
+   "end": 6.38,
+   "scene": "hook"
+  },
+  {
+   "word": "five",
+   "start": 6.54,
+   "end": 6.7,
+   "scene": "hook"
+  },
+  {
+   "word": "thousand",
+   "start": 6.86,
+   "end": 7.18,
+   "scene": "hook"
+  },
+  {
+   "word": "sailors.",
+   "start": 7.22,
+   "end": 7.74,
+   "scene": "hook"
+  },
+  {
+   "word": "But",
+   "start": 8.3,
+   "end": 8.38,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "rewind",
+   "start": 8.46,
+   "end": 8.86,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "to",
+   "start": 8.94,
+   "end": 9.02,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "1879,",
+   "start": 9.14,
+   "end": 10.46,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "and",
+   "start": 10.54,
+   "end": 10.62,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "Bolivia",
+   "start": 10.7,
+   "end": 11.1,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "had",
+   "start": 11.18,
+   "end": 11.26,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "its",
+   "start": 11.38,
+   "end": 11.5,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "own",
+   "start": 11.58,
+   "end": 11.74,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "Pacific",
+   "start": 11.82,
+   "end": 12.22,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "coast,",
+   "start": 12.3,
+   "end": 13.02,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "packed",
+   "start": 13.1,
+   "end": 13.34,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "with",
+   "start": 13.42,
+   "end": 13.58,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "nitrate,",
+   "start": 13.66,
+   "end": 14.54,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "the",
+   "start": 14.62,
+   "end": 14.7,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "white",
+   "start": 14.78,
+   "end": 15.02,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "gold",
+   "start": 15.1,
+   "end": 15.34,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "behind",
+   "start": 15.42,
+   "end": 15.66,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "fertilizer",
+   "start": 15.74,
+   "end": 16.3,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "and",
+   "start": 16.46,
+   "end": 16.54,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "gunpowder.",
+   "start": 16.62,
+   "end": 17.5,
+   "scene": "coast_1879"
+  },
+  {
+   "word": "Then",
+   "start": 17.82,
+   "end": 18.06,
+   "scene": "war"
+  },
+  {
+   "word": "Bolivia",
+   "start": 18.1,
+   "end": 18.54,
+   "scene": "war"
+  },
+  {
+   "word": "raised",
+   "start": 18.62,
+   "end": 18.86,
+   "scene": "war"
+  },
+  {
+   "word": "taxes",
+   "start": 18.94,
+   "end": 19.42,
+   "scene": "war"
+  },
+  {
+   "word": "on",
+   "start": 19.46,
+   "end": 19.5,
+   "scene": "war"
+  },
+  {
+   "word": "a",
+   "start": 19.58,
+   "end": 19.62,
+   "scene": "war"
+  },
+  {
+   "word": "Chilean",
+   "start": 19.66,
+   "end": 20.06,
+   "scene": "war"
+  },
+  {
+   "word": "mining",
+   "start": 20.14,
+   "end": 20.38,
+   "scene": "war"
+  },
+  {
+   "word": "company,",
+   "start": 20.46,
+   "end": 21.18,
+   "scene": "war"
+  },
+  {
+   "word": "so",
+   "start": 21.26,
+   "end": 21.42,
+   "scene": "war"
+  },
+  {
+   "word": "Chile",
+   "start": 21.5,
+   "end": 21.82,
+   "scene": "war"
+  },
+  {
+   "word": "invaded.",
+   "start": 21.94,
+   "end": 22.38,
+   "scene": "war"
+  },
+  {
+   "word": "Hey,",
+   "start": 22.86,
+   "end": 23.34,
+   "scene": "war",
+   "style": "line",
+   "speaker": "bolivia_pres",
+   "speaker_country": "bolivia",
+   "pitch": 3
+  },
+  {
+   "word": "that's",
+   "start": 23.42,
+   "end": 23.66,
+   "scene": "war",
+   "style": "line",
+   "speaker": "bolivia_pres",
+   "speaker_country": "bolivia",
+   "pitch": 3
+  },
+  {
+   "word": "our",
+   "start": 23.74,
+   "end": 23.9,
+   "scene": "war",
+   "style": "line",
+   "speaker": "bolivia_pres",
+   "speaker_country": "bolivia",
+   "pitch": 3
+  },
+  {
+   "word": "coast!",
+   "start": 23.98,
+   "end": 24.46,
+   "scene": "war",
+   "style": "line",
+   "speaker": "bolivia_pres",
+   "speaker_country": "bolivia",
+   "pitch": 3
+  },
+  {
+   "word": "Not",
+   "start": 25.02,
+   "end": 25.18,
+   "scene": "war",
+   "style": "line",
+   "speaker": "chile_gen",
+   "speaker_country": "chile",
+   "pitch": -3
+  },
+  {
+   "word": "anymore.",
+   "start": 25.26,
+   "end": 25.82,
+   "scene": "war",
+   "style": "line",
+   "speaker": "chile_gen",
+   "speaker_country": "chile",
+   "pitch": -3
+  },
+  {
+   "word": "Peru",
+   "start": 26.3,
+   "end": 26.62,
+   "scene": "conquest"
+  },
+  {
+   "word": "jumped",
+   "start": 26.7,
+   "end": 26.94,
+   "scene": "conquest"
+  },
+  {
+   "word": "in",
+   "start": 26.98,
+   "end": 27.02,
+   "scene": "conquest"
+  },
+  {
+   "word": "to",
+   "start": 27.1,
+   "end": 27.18,
+   "scene": "conquest"
+  },
+  {
+   "word": "help,",
+   "start": 27.34,
+   "end": 27.74,
+   "scene": "conquest"
+  },
+  {
+   "word": "and",
+   "start": 27.82,
+   "end": 27.9,
+   "scene": "conquest"
+  },
+  {
+   "word": "both",
+   "start": 27.98,
+   "end": 28.14,
+   "scene": "conquest"
+  },
+  {
+   "word": "of",
+   "start": 28.22,
+   "end": 28.26,
+   "scene": "conquest"
+  },
+  {
+   "word": "them",
+   "start": 28.3,
+   "end": 28.46,
+   "scene": "conquest"
+  },
+  {
+   "word": "lost.",
+   "start": 28.66,
+   "end": 28.94,
+   "scene": "conquest"
+  },
+  {
+   "word": "By",
+   "start": 29.42,
+   "end": 29.58,
+   "scene": "conquest"
+  },
+  {
+   "word": "1884,",
+   "start": 29.66,
+   "end": 30.86,
+   "scene": "conquest"
+  },
+  {
+   "word": "Chile",
+   "start": 30.94,
+   "end": 31.26,
+   "scene": "conquest"
+  },
+  {
+   "word": "held",
+   "start": 31.34,
+   "end": 31.5,
+   "scene": "conquest"
+  },
+  {
+   "word": "the",
+   "start": 31.54,
+   "end": 31.58,
+   "scene": "conquest"
+  },
+  {
+   "word": "entire",
+   "start": 31.66,
+   "end": 32.06,
+   "scene": "conquest"
+  },
+  {
+   "word": "coast.",
+   "start": 32.22,
+   "end": 32.62,
+   "scene": "conquest"
+  },
+  {
+   "word": "Can",
+   "start": 33.18,
+   "end": 33.34,
+   "scene": "conquest",
+   "style": "line",
+   "speaker": "bolivia_player",
+   "speaker_country": "bolivia",
+   "pitch": 3
+  },
+  {
+   "word": "we",
+   "start": 33.38,
+   "end": 33.42,
+   "scene": "conquest",
+   "style": "line",
+   "speaker": "bolivia_player",
+   "speaker_country": "bolivia",
+   "pitch": 3
+  },
+  {
+   "word": "have",
+   "start": 33.5,
+   "end": 33.58,
+   "scene": "conquest",
+   "style": "line",
+   "speaker": "bolivia_player",
+   "speaker_country": "bolivia",
+   "pitch": 3
+  },
+  {
+   "word": "the",
+   "start": 33.66,
+   "end": 33.74,
+   "scene": "conquest",
+   "style": "line",
+   "speaker": "bolivia_player",
+   "speaker_country": "bolivia",
+   "pitch": 3
+  },
+  {
+   "word": "sea",
+   "start": 33.82,
+   "end": 33.98,
+   "scene": "conquest",
+   "style": "line",
+   "speaker": "bolivia_player",
+   "speaker_country": "bolivia",
+   "pitch": 3
+  },
+  {
+   "word": "back?",
+   "start": 34.14,
+   "end": 34.62,
+   "scene": "conquest",
+   "style": "line",
+   "speaker": "bolivia_player",
+   "speaker_country": "bolivia",
+   "pitch": 3
+  },
+  {
+   "word": "No.",
+   "start": 34.94,
+   "end": 35.5,
+   "scene": "conquest",
+   "style": "line",
+   "speaker": "chile_player",
+   "speaker_country": "chile",
+   "pitch": -3
+  },
+  {
+   "word": "So",
+   "start": 35.82,
+   "end": 35.98,
+   "scene": "titicaca"
+  },
+  {
+   "word": "where",
+   "start": 36.06,
+   "end": 36.14,
+   "scene": "titicaca"
+  },
+  {
+   "word": "does",
+   "start": 36.22,
+   "end": 36.3,
+   "scene": "titicaca"
+  },
+  {
+   "word": "the",
+   "start": 36.38,
+   "end": 36.46,
+   "scene": "titicaca"
+  },
+  {
+   "word": "navy",
+   "start": 36.58,
+   "end": 36.78,
+   "scene": "titicaca"
+  },
+  {
+   "word": "sail?",
+   "start": 36.86,
+   "end": 37.18,
+   "scene": "titicaca"
+  },
+  {
+   "word": "On",
+   "start": 37.74,
+   "end": 37.9,
+   "scene": "titicaca"
+  },
+  {
+   "word": "Lake",
+   "start": 37.98,
+   "end": 38.14,
+   "scene": "titicaca"
+  },
+  {
+   "word": "Titicaca,",
+   "start": 38.22,
+   "end": 39.18,
+   "scene": "titicaca"
+  },
+  {
+   "word": "the",
+   "start": 39.22,
+   "end": 39.26,
+   "scene": "titicaca"
+  },
+  {
+   "word": "highest",
+   "start": 39.42,
+   "end": 39.74,
+   "scene": "titicaca"
+  },
+  {
+   "word": "navigable",
+   "start": 39.82,
+   "end": 40.3,
+   "scene": "titicaca"
+  },
+  {
+   "word": "lake",
+   "start": 40.38,
+   "end": 40.54,
+   "scene": "titicaca"
+  },
+  {
+   "word": "on",
+   "start": 40.62,
+   "end": 40.7,
+   "scene": "titicaca"
+  },
+  {
+   "word": "Earth,",
+   "start": 40.78,
+   "end": 41.34,
+   "scene": "titicaca"
+  },
+  {
+   "word": "nearly",
+   "start": 41.38,
+   "end": 41.74,
+   "scene": "titicaca"
+  },
+  {
+   "word": "four",
+   "start": 41.82,
+   "end": 41.98,
+   "scene": "titicaca"
+  },
+  {
+   "word": "kilometers",
+   "start": 42.06,
+   "end": 42.54,
+   "scene": "titicaca"
+  },
+  {
+   "word": "up,",
+   "start": 42.62,
+   "end": 43.26,
+   "scene": "titicaca"
+  },
+  {
+   "word": "and",
+   "start": 43.34,
+   "end": 43.42,
+   "scene": "titicaca"
+  },
+  {
+   "word": "on",
+   "start": 43.5,
+   "end": 43.58,
+   "scene": "titicaca"
+  },
+  {
+   "word": "rivers",
+   "start": 43.66,
+   "end": 44.06,
+   "scene": "titicaca"
+  },
+  {
+   "word": "deep",
+   "start": 44.22,
+   "end": 44.38,
+   "scene": "titicaca"
+  },
+  {
+   "word": "in",
+   "start": 44.46,
+   "end": 44.5,
+   "scene": "titicaca"
+  },
+  {
+   "word": "the",
+   "start": 44.54,
+   "end": 44.62,
+   "scene": "titicaca"
+  },
+  {
+   "word": "Amazon.",
+   "start": 44.9,
+   "end": 45.5,
+   "scene": "titicaca"
+  },
+  {
+   "word": "Every",
+   "start": 45.82,
+   "end": 46.06,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "March",
+   "start": 46.14,
+   "end": 46.38,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "twenty",
+   "start": 46.46,
+   "end": 46.62,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "third,",
+   "start": 46.78,
+   "end": 47.34,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "Bolivia",
+   "start": 47.38,
+   "end": 47.82,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "marks",
+   "start": 47.9,
+   "end": 48.14,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "the",
+   "start": 48.18,
+   "end": 48.22,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "Day",
+   "start": 48.3,
+   "end": 48.46,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "of",
+   "start": 48.5,
+   "end": 48.54,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "the",
+   "start": 48.58,
+   "end": 48.62,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "Sea,",
+   "start": 48.78,
+   "end": 49.42,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "and",
+   "start": 49.5,
+   "end": 49.58,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "its",
+   "start": 49.66,
+   "end": 49.74,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "sailors",
+   "start": 49.82,
+   "end": 50.22,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "still",
+   "start": 50.3,
+   "end": 50.54,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "salute",
+   "start": 50.62,
+   "end": 50.94,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "an",
+   "start": 50.98,
+   "end": 51.02,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "ocean",
+   "start": 51.1,
+   "end": 51.42,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "they",
+   "start": 51.5,
+   "end": 51.58,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "want",
+   "start": 51.7,
+   "end": 51.82,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "back.",
+   "start": 51.9,
+   "end": 52.54,
+   "scene": "day_of_sea"
+  },
+  {
+   "word": "In",
+   "start": 52.86,
+   "end": 53.02,
+   "scene": "finale"
+  },
+  {
+   "word": "2018,",
+   "start": 53.1,
+   "end": 54.14,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 54.22,
+   "end": 54.3,
+   "scene": "finale"
+  },
+  {
+   "word": "world",
+   "start": 54.46,
+   "end": 54.62,
+   "scene": "finale"
+  },
+  {
+   "word": "court",
+   "start": 54.74,
+   "end": 54.86,
+   "scene": "finale"
+  },
+  {
+   "word": "ruled",
+   "start": 54.94,
+   "end": 55.26,
+   "scene": "finale"
+  },
+  {
+   "word": "Chile",
+   "start": 55.42,
+   "end": 55.82,
+   "scene": "finale"
+  },
+  {
+   "word": "owes",
+   "start": 55.9,
+   "end": 56.06,
+   "scene": "finale"
+  },
+  {
+   "word": "Bolivia",
+   "start": 56.14,
+   "end": 56.54,
+   "scene": "finale"
+  },
+  {
+   "word": "nothing.",
+   "start": 56.7,
+   "end": 57.38,
+   "scene": "finale"
+  },
+  {
+   "word": "So",
+   "start": 57.66,
+   "end": 57.74,
+   "scene": "finale"
+  },
+  {
+   "word": "for",
+   "start": 57.82,
+   "end": 57.9,
+   "scene": "finale"
+  },
+  {
+   "word": "now,",
+   "start": 57.98,
+   "end": 58.54,
+   "scene": "finale"
+  },
+  {
+   "word": "the",
+   "start": 58.62,
+   "end": 58.7,
+   "scene": "finale"
+  },
+  {
+   "word": "navy",
+   "start": 58.78,
+   "end": 59.02,
+   "scene": "finale"
+  },
+  {
+   "word": "with",
+   "start": 59.1,
+   "end": 59.18,
+   "scene": "finale"
+  },
+  {
+   "word": "no",
+   "start": 59.34,
+   "end": 59.42,
+   "scene": "finale"
+  },
+  {
+   "word": "coast",
+   "start": 59.58,
+   "end": 59.98,
+   "scene": "finale"
+  },
+  {
+   "word": "keeps",
+   "start": 60.14,
+   "end": 60.38,
+   "scene": "finale"
+  },
+  {
+   "word": "sailing",
+   "start": 60.46,
+   "end": 60.78,
+   "scene": "finale"
+  },
+  {
+   "word": "on",
+   "start": 60.82,
+   "end": 60.86,
+   "scene": "finale"
+  },
+  {
+   "word": "a",
+   "start": 60.94,
+   "end": 60.98,
+   "scene": "finale"
+  },
+  {
+   "word": "lake.",
+   "start": 61.02,
+   "end": 61.58,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 3.34,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 5.42,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 6.54,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 8.18,
+   "gain_db": -4.0,
+   "scene": "coast_1879",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 8.26,
+   "gain_db": -6.0,
+   "scene": "coast_1879",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 12.3,
+   "gain_db": -6.0,
+   "scene": "coast_1879",
+   "source": "EraLabel"
+  },
+  {
+   "name": "paper_slide",
+   "t": 13.66,
+   "gain_db": -6.0,
+   "scene": "coast_1879",
+   "source": "RpgStatCard"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 14.01,
+   "gain_db": -8.0,
+   "scene": "coast_1879",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 14.31,
+   "gain_db": -8.0,
+   "scene": "coast_1879",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 14.61,
+   "gain_db": -8.0,
+   "scene": "coast_1879",
+   "source": "RpgStatCard.stat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 17.7,
+   "gain_db": -4.0,
+   "scene": "war",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 18.94,
+   "gain_db": -6.0,
+   "scene": "war",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 21.94,
+   "gain_db": -6.0,
+   "scene": "war",
+   "source": "TravelArc"
+  },
+  {
+   "name": "sword_clash",
+   "t": 22.34,
+   "gain_db": -6.0,
+   "scene": "war",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "sword_clash",
+   "t": 22.64,
+   "gain_db": -8.0,
+   "scene": "war",
+   "source": "FlagFight.clash"
+  },
+  {
+   "name": "whip_pan",
+   "t": 22.86,
+   "gain_db": -5.0,
+   "scene": "war",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 22.86,
+   "gain_db": -6.0,
+   "scene": "war",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "paper_slide",
+   "t": 22.94,
+   "gain_db": -6.0,
+   "scene": "war",
+   "source": "FlagFight.brawl"
+  },
+  {
+   "name": "whip_pan",
+   "t": 25.02,
+   "gain_db": -4.0,
+   "scene": "war",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 25.02,
+   "gain_db": -6.0,
+   "scene": "war",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 26.18,
+   "gain_db": -4.0,
+   "scene": "conquest",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 26.18,
+   "gain_db": -6.0,
+   "scene": "conquest",
+   "source": "StrategyHud"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 26.3,
+   "gain_db": -6.0,
+   "scene": "conquest",
+   "source": "NotificationToast"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 29.66,
+   "gain_db": -6.0,
+   "scene": "conquest",
+   "source": "HealthBar.change"
+  },
+  {
+   "name": "border_flip",
+   "t": 29.76,
+   "gain_db": -6.0,
+   "scene": "conquest",
+   "source": "Conquest.start"
+  },
+  {
+   "name": "paper_slide",
+   "t": 30.46,
+   "gain_db": -10.0,
+   "scene": "conquest",
+   "source": "Conquest.sweep"
+  },
+  {
+   "name": "chat_pop",
+   "t": 33.18,
+   "gain_db": -6.0,
+   "scene": "conquest",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "chat_pop",
+   "t": 33.82,
+   "gain_db": -6.0,
+   "scene": "conquest",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "whip_pan",
+   "t": 34.89,
+   "gain_db": -6.0,
+   "scene": "conquest",
+   "source": "StrategyChat.zoom"
+  },
+  {
+   "name": "chat_pop",
+   "t": 34.94,
+   "gain_db": -6.0,
+   "scene": "conquest",
+   "source": "StrategyChat.msg"
+  },
+  {
+   "name": "fire_crackle",
+   "t": 35.7,
+   "gain_db": -4.0,
+   "scene": "titicaca",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 38.22,
+   "gain_db": -6.0,
+   "scene": "titicaca",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 39.42,
+   "gain_db": -6.0,
+   "scene": "titicaca",
+   "source": "StatBadge"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 43.66,
+   "gain_db": -6.0,
+   "scene": "titicaca",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 44.9,
+   "gain_db": -6.0,
+   "scene": "titicaca",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whip_pan",
+   "t": 45.7,
+   "gain_db": -4.0,
+   "scene": "day_of_sea",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 45.8,
+   "gain_db": -6.0,
+   "scene": "day_of_sea",
+   "source": "DateStamp"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 47.38,
+   "gain_db": -6.0,
+   "scene": "day_of_sea",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "paper_slide",
+   "t": 48.3,
+   "gain_db": -6.0,
+   "scene": "day_of_sea",
+   "source": "EraLabel"
+  },
+  {
+   "name": "morale_chime",
+   "t": 50.62,
+   "gain_db": -6.0,
+   "scene": "day_of_sea",
+   "source": "MoralePulse"
+  },
+  {
+   "name": "whip_pan",
+   "t": 52.74,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 54.74,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "EraLabel"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 58.78,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 61.02,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HotspotPin"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.4,
+  "target_lufs": -15,
+  "story_style": "history-comedy",
+  "music_bed": "epic_playful_history"
+ }
+}

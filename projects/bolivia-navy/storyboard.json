@@ -1,0 +1,993 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "bolivia-navy",
+    "title": "The Country That Has No Coastline but Has a Navy",
+    "story_style": "history-comedy",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 13,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.4,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+6%"
+    },
+    "music": {
+      "enabled": true,
+      "bed": "epic_playful_history",
+      "bpm": 104,
+      "bed_db": -24,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 80
+    },
+    "colors": {
+      "priority": [
+        "bolivia",
+        "chile",
+        "peru"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "BOL",
+      "CHL",
+      "PER",
+      "ARG",
+      "BRA",
+      "PRY",
+      "URY",
+      "ECU",
+      "COL",
+      "VEN",
+      "GUY",
+      "SUR"
+    ],
+    "features": [
+      {
+        "id": "bolivia",
+        "source": "natural_earth",
+        "adm0_a3": "BOL",
+        "label": [
+          -64.5,
+          -16.8
+        ]
+      },
+      {
+        "id": "chile",
+        "source": "natural_earth",
+        "adm0_a3": "CHL",
+        "label": [
+          -70.9,
+          -30.5
+        ]
+      },
+      {
+        "id": "peru",
+        "source": "natural_earth",
+        "adm0_a3": "PER",
+        "label": [
+          -75.0,
+          -9.5
+        ]
+      },
+      {
+        "id": "bolivian_litoral",
+        "source": "inline",
+        "country": "bolivia",
+        "clip_to": [
+          "CHL"
+        ],
+        "name": "Bolivian Litoral (to 1879)",
+        "label": [
+          -69.3,
+          -22.9
+        ],
+        "_note": "Rough extent of Bolivia's Litoral department: Loa River (~21.4 S) to the 24th parallel, coast to the Andes; clipped to Chile's modern land.",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -71.2,
+              -21.35
+            ],
+            [
+              -68.45,
+              -21.35
+            ],
+            [
+              -68.1,
+              -21.9
+            ],
+            [
+              -67.85,
+              -22.6
+            ],
+            [
+              -67.2,
+              -22.85
+            ],
+            [
+              -67.35,
+              -23.6
+            ],
+            [
+              -67.6,
+              -24.0
+            ],
+            [
+              -71.2,
+              -24.0
+            ],
+            [
+              -71.2,
+              -21.35
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "narration": "Bolivia has no coastline. Not a single beach. And yet it runs a full navy, with about five thousand sailors.",
+      "tail_s": 0.2,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -62.0,
+            -20.0
+          ],
+          "zoom": 3.45,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "beach",
+          "center": [
+            -65.2,
+            -17.6
+          ],
+          "zoom": 4.85,
+          "pitch": 18,
+          "bearing": -3,
+          "easing": "easeOutQuart"
+        },
+        {
+          "t": 9.0,
+          "center": [
+            -65.0,
+            -17.2
+          ],
+          "zoom": 5.05,
+          "pitch": 22,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "bolivia",
+          "style": "highlight",
+          "at_word": "Bolivia",
+          "width": 5
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "t": 0.1,
+          "accent": "No Coastline,",
+          "text": "but a Navy?",
+          "y_pct": 14,
+          "size": 80,
+          "until_word": "yet"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -64.6,
+            -16.6
+          ],
+          "text": "Bolivia",
+          "size": 58,
+          "at_word": "Bolivia",
+          "until_word": "five",
+          "sfx": null
+        },
+        {
+          "type": "QuestionMarks",
+          "at": [
+            -64.6,
+            -16.8
+          ],
+          "at_word": "beach",
+          "until_word": "five",
+          "count": 3,
+          "radius": 150,
+          "size": 100,
+          "sfx": "pop_marimba"
+        },
+        {
+          "type": "HookBigStat",
+          "value": 5000,
+          "suffix": "",
+          "text": "sailors",
+          "at_word": "five",
+          "y_pct": 15,
+          "size": 190,
+          "count_s": 0.8
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "bolivia",
+          "at_pct": [
+            72,
+            66
+          ],
+          "scale": 1.35,
+          "headwear": "modern_suit",
+          "expression": "smug",
+          "pose": "wave",
+          "prop": "banner",
+          "enter": "pop",
+          "at_word": "navy"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.0,
+          "gain_db": -2
+        }
+      ],
+      "transition_sfx": null
+    },
+    {
+      "id": "coast_1879",
+      "mode": "parchment",
+      "narration": "But rewind to 1879, and Bolivia had its own Pacific coast, packed with nitrate, the white gold behind fertilizer and gunpowder.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -65.5,
+            -18.5
+          ],
+          "zoom": 4.6,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "Pacific",
+          "center": [
+            -68.6,
+            -21.6
+          ],
+          "zoom": 5.5,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "t": 9.5,
+          "center": [
+            -69.0,
+            -22.4
+          ],
+          "zoom": 5.85,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "bolivia",
+          "t": 0
+        },
+        {
+          "feature": "bolivian_litoral",
+          "at_word": "Pacific"
+        }
+      ],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "1879",
+          "t": 0.08,
+          "until_word": "Pacific",
+          "y_pct": 13
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -64.6,
+            -16.6
+          ],
+          "text": "Bolivia",
+          "date": "1879",
+          "at_word": "Bolivia",
+          "size": 56,
+          "sfx": null
+        },
+        {
+          "type": "EraLabel",
+          "at": [
+            -70.4,
+            -23.65
+          ],
+          "text": "Antofagasta",
+          "date": "1879",
+          "pin": true,
+          "at_word": "coast",
+          "size": 50
+        },
+        {
+          "type": "Label",
+          "at": [
+            -72.6,
+            -20.6
+          ],
+          "text": "Pacific Ocean",
+          "size": 44,
+          "at_word": "Pacific",
+          "sfx": null
+        },
+        {
+          "type": "RpgStatCard",
+          "title": "BOLIVIA (1879)",
+          "subtitle": "Coastal province",
+          "country": "bolivia",
+          "at_pct": [
+            50,
+            20
+          ],
+          "at_word": "nitrate",
+          "width": 860,
+          "stats": [
+            {
+              "icon": "coin",
+              "label": "Nitrate",
+              "value": 100,
+              "suffix": "%"
+            },
+            {
+              "icon": "shield",
+              "label": "Coastline",
+              "value": 400,
+              "suffix": " km"
+            },
+            {
+              "icon": "star",
+              "label": "Ports",
+              "value": 4
+            }
+          ],
+          "stat_step_s": 0.3
+        }
+      ]
+    },
+    {
+      "id": "war",
+      "mode": "parchment",
+      "mode_at": [
+        {
+          "at_word": "Hey",
+          "mode": "cutaway"
+        }
+      ],
+      "narration": "Then Bolivia raised taxes on a Chilean mining company, so Chile invaded. Hey, that's our coast! Not anymore.",
+      "dialogue": [
+        {
+          "text": "Hey, that's our coast!",
+          "speaker": "bolivia_pres",
+          "country": "bolivia",
+          "pitch": 3
+        },
+        {
+          "text": "Not anymore.",
+          "speaker": "chile_gen",
+          "country": "chile",
+          "pitch": -3
+        }
+      ],
+      "cutaway": {
+        "backdrop": "battlefield",
+        "panels": 2,
+        "start_panel": 0,
+        "time_of_day": "day",
+        "drift": 3,
+        "pans": [
+          {
+            "at_word": "Not",
+            "panel": 1,
+            "duration_s": 0.3
+          }
+        ]
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -69.5,
+            -25.5
+          ],
+          "zoom": 4.75,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "at_word": "invaded",
+          "center": [
+            -69.8,
+            -26.5
+          ],
+          "zoom": 4.55,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "bolivia",
+          "t": 0
+        },
+        {
+          "feature": "bolivian_litoral",
+          "t": 0
+        },
+        {
+          "feature": "chile",
+          "at_word": "Chilean"
+        }
+      ],
+      "elements": [
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "10 Cent Tax",
+          "date": "1878",
+          "tone": "gold",
+          "at_word": "taxes",
+          "until_word": "invaded",
+          "size": 54
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [
+            -70.65,
+            -33.45
+          ],
+          "to": [
+            -70.4,
+            -23.65
+          ],
+          "color": "chile",
+          "height": 0.25,
+          "draw_s": 0.8,
+          "at_word": "invaded",
+          "until_word": "Hey"
+        },
+        {
+          "type": "FlagFight",
+          "left": "chile",
+          "right": "bolivia",
+          "at_pct": [
+            50,
+            60
+          ],
+          "scale": 1.35,
+          "gap": 150,
+          "clashes": 2,
+          "clash_period_s": 0.3,
+          "brawl": true,
+          "at_word": "invaded",
+          "until_word": "Hey"
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "bolivia_pres",
+          "speaker": "bolivia_pres",
+          "country": "bolivia",
+          "panel": 0,
+          "at_pct": [
+            50,
+            75
+          ],
+          "scale": 1.5,
+          "headwear": "modern_suit",
+          "beard": true,
+          "expression": "angry",
+          "pose": "point",
+          "bubble": "That's our coast!",
+          "at_word": "Hey"
+        },
+        {
+          "type": "CharacterPuppet",
+          "id": "chile_gen",
+          "speaker": "chile_gen",
+          "country": "chile",
+          "panel": 1,
+          "at_pct": [
+            50,
+            75
+          ],
+          "scale": 1.5,
+          "facing": "left",
+          "headwear": "knight_helmet",
+          "expression": "smug",
+          "pose": "hold",
+          "prop": "banner",
+          "bubble": "Not anymore.",
+          "at_word": "Not"
+        }
+      ]
+    },
+    {
+      "id": "conquest",
+      "mode": "strategy_hud",
+      "narration": "Peru jumped in to help, and both of them lost. By 1884, Chile held the entire coast. Can we have the sea back? No.",
+      "dialogue": [
+        {
+          "text": "Can we have the sea back?",
+          "speaker": "bolivia_player",
+          "country": "bolivia",
+          "pitch": 3
+        },
+        {
+          "text": "No.",
+          "speaker": "chile_player",
+          "country": "chile",
+          "pitch": -3
+        }
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -68.0,
+            -20.5
+          ],
+          "zoom": 4.95,
+          "pitch": 0,
+          "bearing": 0
+        },
+        {
+          "t": 10.0,
+          "center": [
+            -68.4,
+            -21.4
+          ],
+          "zoom": 5.15,
+          "pitch": 0,
+          "bearing": 0,
+          "easing": "linear"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "bolivia",
+          "t": 0
+        },
+        {
+          "feature": "chile",
+          "t": 0
+        },
+        {
+          "feature": "bolivian_litoral",
+          "t": 0
+        },
+        {
+          "feature": "peru",
+          "at_word": "Peru"
+        }
+      ],
+      "elements": [
+        {
+          "type": "StrategyHud",
+          "player": "bolivia",
+          "date": [
+            1879,
+            4,
+            5
+          ],
+          "days_per_s": 220,
+          "resources": {
+            "gold": 120,
+            "men": 12000,
+            "prestige": 8
+          },
+          "minimap": {
+            "center": [
+              -63.0,
+              -20.0
+            ],
+            "zoom": 2.6
+          },
+          "t": 0
+        },
+        {
+          "type": "NotificationToast",
+          "country": "peru",
+          "title": "WAR OF THE PACIFIC",
+          "text": "Peru joined the war on Bolivia's side",
+          "tone": "bad",
+          "at_word": "Peru",
+          "until_word": "Can",
+          "y_pct": 14
+        },
+        {
+          "type": "TerritoryConquestWipe",
+          "feature": "bolivian_litoral",
+          "from": "bolivia",
+          "to": "chile",
+          "at_word": "1884",
+          "delay_s": 0.1,
+          "duration_s": 1.4,
+          "direction_deg": 270
+        },
+        {
+          "type": "NationHealthBar",
+          "y_pct": 52,
+          "width": 660,
+          "at_word": "lost",
+          "until_word": "Can",
+          "bars": [
+            {
+              "country": "bolivia",
+              "label": "Bolivian Coastline",
+              "value": 100,
+              "to": 0,
+              "at_word": "1884",
+              "duration_s": 1.5
+            }
+          ]
+        },
+        {
+          "type": "StrategyChat",
+          "at_word": "Can",
+          "zoom_at_word": "No",
+          "zoom_offset": -0.05,
+          "messages": [
+            {
+              "from": "BOLIVIA",
+              "country": "bolivia",
+              "text": "can we have the sea back?",
+              "at_word": "Can"
+            },
+            {
+              "from": "PERU",
+              "country": "peru",
+              "text": "don't look at me",
+              "at_word": "sea"
+            },
+            {
+              "from": "CHILE",
+              "country": "chile",
+              "text": "no.",
+              "at_word": "No"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titicaca",
+      "mode": "satellite",
+      "transition": "fire_burn",
+      "narration": "So where does the navy sail? On Lake Titicaca, the highest navigable lake on Earth, nearly four kilometers up, and on rivers deep in the Amazon.",
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -65.0,
+            -16.5
+          ],
+          "zoom": 5.0,
+          "pitch": 10,
+          "bearing": 0
+        },
+        {
+          "at_word": "Titicaca",
+          "center": [
+            -69.3,
+            -15.95
+          ],
+          "zoom": 8.35,
+          "pitch": 26,
+          "bearing": -6,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "at_word": "rivers",
+          "center": [
+            -65.6,
+            -13.6
+          ],
+          "zoom": 5.6,
+          "pitch": 16,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "bolivia",
+          "style": "tint",
+          "t": 0
+        },
+        {
+          "feature": "peru",
+          "style": "tint",
+          "at_word": "Titicaca",
+          "until_word": "rivers"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at": [
+            -69.05,
+            -16.05
+          ],
+          "label": "Lake Titicaca",
+          "size": 0.85,
+          "label_size": 44,
+          "at_word": "Titicaca",
+          "until_word": "rivers"
+        },
+        {
+          "type": "StatBadge",
+          "value": 3812,
+          "suffix": " m",
+          "label": "above sea level",
+          "at_pct": [
+            50,
+            18
+          ],
+          "size": 64,
+          "at_word": "highest",
+          "until_word": "rivers"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -66.06,
+            -11.0
+          ],
+          "label": "Amazon rivers",
+          "size": 0.8,
+          "label_size": 42,
+          "at_word": "Amazon"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "trade",
+          "from": [
+            -64.9,
+            -14.8
+          ],
+          "to": [
+            -66.0,
+            -11.1
+          ],
+          "height": 0.12,
+          "draw_s": 0.9,
+          "color": "highlight",
+          "at_word": "rivers"
+        }
+      ]
+    },
+    {
+      "id": "day_of_sea",
+      "mode": "cutaway",
+      "narration": "Every March twenty third, Bolivia marks the Day of the Sea, and its sailors still salute an ocean they want back.",
+      "dialogue": [],
+      "cutaway": {
+        "backdrop": "fleet",
+        "panels": 1,
+        "start_panel": 0,
+        "time_of_day": "dusk",
+        "drift": 4
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -65.0,
+            -16.5
+          ],
+          "zoom": 5.0,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ],
+      "layers": [],
+      "elements": [
+        {
+          "type": "DateStamp",
+          "text": "23 March",
+          "t": 0.1,
+          "until_word": "Day",
+          "y_pct": 13
+        },
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            22
+          ],
+          "text": "Día del Mar",
+          "date": "Day of the Sea",
+          "tone": "gold",
+          "at_word": "Day",
+          "until_word": "sailors",
+          "size": 58
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "bolivia",
+          "at_pct": [
+            32,
+            76
+          ],
+          "scale": 1.4,
+          "headwear": "modern_suit",
+          "expression": "determined",
+          "pose": "raise",
+          "prop": "banner",
+          "at_word": "Bolivia"
+        },
+        {
+          "type": "CharacterPuppet",
+          "country": "bolivia",
+          "at_pct": [
+            68,
+            76
+          ],
+          "scale": 1.4,
+          "facing": "left",
+          "headwear": "modern_suit",
+          "beard": true,
+          "expression": "determined",
+          "pose": "raise",
+          "at_word": "sailors",
+          "bubble": "One day!",
+          "sfx": null
+        },
+        {
+          "type": "MoralePulse",
+          "country": "bolivia",
+          "at_pct": [
+            50,
+            40
+          ],
+          "text": "+100",
+          "rings": 3,
+          "popups": 3,
+          "at_word": "salute"
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "mode": "satellite",
+      "transition": "dip",
+      "narration": "In 2018, the world court ruled Chile owes Bolivia nothing. So for now, the navy with no coast keeps sailing on a lake.",
+      "tail_s": 0.6,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -68.5,
+            -21.5
+          ],
+          "zoom": 5.4,
+          "pitch": 14,
+          "bearing": 0
+        },
+        {
+          "at_word": "navy",
+          "center": [
+            -69.2,
+            -16.0
+          ],
+          "zoom": 7.6,
+          "pitch": 24,
+          "bearing": -4,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "bolivia",
+          "style": "tint",
+          "t": 0
+        },
+        {
+          "feature": "chile",
+          "style": "tint",
+          "t": 0,
+          "until_word": "navy"
+        },
+        {
+          "feature": "bolivian_litoral",
+          "style": "highlight",
+          "color": "chile",
+          "t": 0.1,
+          "until_word": "navy",
+          "width": 4
+        }
+      ],
+      "elements": [
+        {
+          "type": "EraLabel",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "World Court Ruling",
+          "date": "2018",
+          "tone": "white",
+          "at_word": "court",
+          "until_word": "navy",
+          "size": 54
+        },
+        {
+          "type": "Label",
+          "at": [
+            -69.6,
+            -22.7
+          ],
+          "text": "Lost coast",
+          "size": 46,
+          "at_word": "ruled",
+          "until_word": "navy",
+          "sfx": null
+        },
+        {
+          "type": "HookBigStat",
+          "from": 400,
+          "value": 0,
+          "suffix": " km",
+          "text": "of coastline",
+          "at_word": "navy",
+          "y_pct": 14,
+          "size": 190,
+          "count_s": 0.9
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -68.86,
+            -16.21
+          ],
+          "label": "Tiquina Naval Base",
+          "size": 0.8,
+          "label_size": 42,
+          "at_word": "lake"
+        }
+      ]
+    }
+  ]
+}
