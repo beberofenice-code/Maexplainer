@@ -1,0 +1,111 @@
+{
+ "video": "/home/user/Maexplainer/projects/baarle-border/out/baarle-border.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "51.66s (timeline 0.00->51.66s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.0 LUFS (target -15), true peak -1.1 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.1 dBFS"
+  },
+  {
+   "check": "color hook/baarle_nassau (tint over imagery)",
+   "ok": true,
+   "detail": "#A65D07 hue Δ3° vs locked #FF7F00 (probe 3)"
+  },
+  {
+   "check": "color hook/zondereigen (tint over imagery)",
+   "ok": true,
+   "detail": "#AB9B45 hue Δ0° vs locked #F8D61D (probe 3)"
+  },
+  {
+   "check": "color simple/be_simple (tint over imagery)",
+   "ok": true,
+   "detail": "#A18F2D hue Δ0° vs locked #F8D61D (probe 2)"
+  },
+  {
+   "check": "color simple/nl_simple (tint over imagery)",
+   "ok": true,
+   "detail": "#A75C05 hue Δ2° vs locked #FF7F00 (probe 1)"
+  },
+  {
+   "check": "color exclaves/hertog_exclaves (hatch)",
+   "ok": true,
+   "detail": "got #F6D41C vs locked #F8D61D (ΔRGB 3, probe 3)"
+  },
+  {
+   "check": "color counter/dutch_counter (flat)",
+   "ok": true,
+   "detail": "got #FE7F00 vs locked #FF7F00 (ΔRGB 1, probe 2)"
+  },
+  {
+   "check": "color history/baarle_nassau (fill over parchment)",
+   "ok": true,
+   "detail": "#F1861B hue Δ0° vs locked #FF7F00 (probe 2)"
+  },
+  {
+   "check": "color history/zondereigen (fill over parchment)",
+   "ok": true,
+   "detail": "#EBCD33 hue Δ0° vs locked #F8D61D (probe 4)"
+  },
+  {
+   "check": "color history/hertog_exclaves (fill over parchment)",
+   "ok": true,
+   "detail": "#EBCD33 hue Δ0° vs locked #F8D61D (probe 3)"
+  },
+  {
+   "check": "color history/dutch_counter (fill over parchment)",
+   "ok": true,
+   "detail": "#F3881B hue Δ0° vs locked #FF7F00 (probe 2)"
+  },
+  {
+   "check": "color finale/baarle_nassau (tint over imagery)",
+   "ok": true,
+   "detail": "#C17718 hue Δ4° vs locked #FF7F00 (probe 0)"
+  },
+  {
+   "check": "color finale/zondereigen (tint over imagery)",
+   "ok": true,
+   "detail": "#C6AF33 hue Δ0° vs locked #F8D61D (probe 4)"
+  },
+  {
+   "check": "color finale/hertog_exclaves (tint over imagery)",
+   "ok": true,
+   "detail": "#C2AA23 hue Δ0° vs locked #F8D61D (probe 3)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [89, 103, 122, 152, 75, 136, 87]"
+  }
+ ]
+}

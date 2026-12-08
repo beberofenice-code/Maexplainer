@@ -32,6 +32,7 @@ AUTO_SFX = {
     "StatBadge": "chime_reveal",
     "HotspotPin": "pop_marimba",
     "GlowingBorderBar": "chime_reveal",
+    "BorderMarkers": "pop_marimba",
     "Counter": "pop_marimba",
     # story toolkit (presets may override via style-presets.json -> auto_sfx)
     "FlagFight": "sword_clash",

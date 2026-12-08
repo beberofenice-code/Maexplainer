@@ -1,0 +1,999 @@
+{
+ "fps": 30,
+ "total_s": 51.66,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 6.02,
+   "vo_start": 0.3,
+   "vo_end": 5.58
+  },
+  {
+   "id": "simple",
+   "start": 6.02,
+   "end": 11.86,
+   "vo_start": 6.14,
+   "vo_end": 11.58
+  },
+  {
+   "id": "exclaves",
+   "start": 11.86,
+   "end": 17.54,
+   "vo_start": 11.98,
+   "vo_end": 17.18
+  },
+  {
+   "id": "counter",
+   "start": 17.54,
+   "end": 24.34,
+   "vo_start": 17.66,
+   "vo_end": 24.22
+  },
+  {
+   "id": "houses",
+   "start": 24.34,
+   "end": 31.22,
+   "vo_start": 24.46,
+   "vo_end": 31.06
+  },
+  {
+   "id": "history",
+   "start": 31.22,
+   "end": 42.42,
+   "vo_start": 31.34,
+   "vo_end": 42.46
+  },
+  {
+   "id": "finale",
+   "start": 42.42,
+   "end": 51.66,
+   "vo_start": 42.54,
+   "vo_end": 50.46
+  }
+ ],
+ "words": [
+  {
+   "word": "This",
+   "start": 0.3,
+   "end": 0.54,
+   "scene": "hook"
+  },
+  {
+   "word": "tiny",
+   "start": 0.7,
+   "end": 1.02,
+   "scene": "hook"
+  },
+  {
+   "word": "village",
+   "start": 1.1,
+   "end": 1.5,
+   "scene": "hook"
+  },
+  {
+   "word": "has",
+   "start": 1.58,
+   "end": 1.66,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 1.74,
+   "end": 1.78,
+   "scene": "hook"
+  },
+  {
+   "word": "most",
+   "start": 1.82,
+   "end": 2.14,
+   "scene": "hook"
+  },
+  {
+   "word": "complicated",
+   "start": 2.26,
+   "end": 2.78,
+   "scene": "hook"
+  },
+  {
+   "word": "border",
+   "start": 2.86,
+   "end": 3.18,
+   "scene": "hook"
+  },
+  {
+   "word": "on",
+   "start": 3.22,
+   "end": 3.26,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 3.34,
+   "end": 3.42,
+   "scene": "hook"
+  },
+  {
+   "word": "planet.",
+   "start": 3.5,
+   "end": 4.26,
+   "scene": "hook"
+  },
+  {
+   "word": "Welcome",
+   "start": 4.54,
+   "end": 4.86,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 4.94,
+   "end": 5.02,
+   "scene": "hook"
+  },
+  {
+   "word": "Baarle.",
+   "start": 5.1,
+   "end": 5.58,
+   "scene": "hook"
+  },
+  {
+   "word": "Belgium",
+   "start": 6.14,
+   "end": 6.54,
+   "scene": "simple"
+  },
+  {
+   "word": "is",
+   "start": 6.62,
+   "end": 6.7,
+   "scene": "simple"
+  },
+  {
+   "word": "south,",
+   "start": 6.9,
+   "end": 7.42,
+   "scene": "simple"
+  },
+  {
+   "word": "the",
+   "start": 7.46,
+   "end": 7.5,
+   "scene": "simple"
+  },
+  {
+   "word": "Netherlands",
+   "start": 7.58,
+   "end": 8.06,
+   "scene": "simple"
+  },
+  {
+   "word": "is",
+   "start": 8.1,
+   "end": 8.14,
+   "scene": "simple"
+  },
+  {
+   "word": "north.",
+   "start": 8.22,
+   "end": 8.74,
+   "scene": "simple"
+  },
+  {
+   "word": "Simple,",
+   "start": 8.94,
+   "end": 9.22,
+   "scene": "simple"
+  },
+  {
+   "word": "right?",
+   "start": 9.26,
+   "end": 9.58,
+   "scene": "simple"
+  },
+  {
+   "word": "Well,",
+   "start": 10.14,
+   "end": 10.7,
+   "scene": "simple"
+  },
+  {
+   "word": "not",
+   "start": 10.78,
+   "end": 10.94,
+   "scene": "simple"
+  },
+  {
+   "word": "quite.",
+   "start": 11.1,
+   "end": 11.58,
+   "scene": "simple"
+  },
+  {
+   "word": "Belgium",
+   "start": 11.98,
+   "end": 12.38,
+   "scene": "exclaves"
+  },
+  {
+   "word": "is",
+   "start": 12.46,
+   "end": 12.62,
+   "scene": "exclaves"
+  },
+  {
+   "word": "shattered",
+   "start": 12.66,
+   "end": 13.02,
+   "scene": "exclaves"
+  },
+  {
+   "word": "into",
+   "start": 13.14,
+   "end": 13.26,
+   "scene": "exclaves"
+  },
+  {
+   "word": "twenty-two",
+   "start": 13.34,
+   "end": 13.9,
+   "scene": "exclaves"
+  },
+  {
+   "word": "separate",
+   "start": 13.98,
+   "end": 14.3,
+   "scene": "exclaves"
+  },
+  {
+   "word": "scraps,",
+   "start": 14.38,
+   "end": 15.34,
+   "scene": "exclaves"
+  },
+  {
+   "word": "all",
+   "start": 15.46,
+   "end": 15.58,
+   "scene": "exclaves"
+  },
+  {
+   "word": "stranded",
+   "start": 15.66,
+   "end": 16.06,
+   "scene": "exclaves"
+  },
+  {
+   "word": "inside",
+   "start": 16.14,
+   "end": 16.46,
+   "scene": "exclaves"
+  },
+  {
+   "word": "the",
+   "start": 16.54,
+   "end": 16.58,
+   "scene": "exclaves"
+  },
+  {
+   "word": "Netherlands.",
+   "start": 16.62,
+   "end": 17.18,
+   "scene": "exclaves"
+  },
+  {
+   "word": "And",
+   "start": 17.66,
+   "end": 17.82,
+   "scene": "counter"
+  },
+  {
+   "word": "inside",
+   "start": 17.9,
+   "end": 18.38,
+   "scene": "counter"
+  },
+  {
+   "word": "those",
+   "start": 18.46,
+   "end": 18.54,
+   "scene": "counter"
+  },
+  {
+   "word": "Belgian",
+   "start": 18.7,
+   "end": 19.02,
+   "scene": "counter"
+  },
+  {
+   "word": "scraps",
+   "start": 19.1,
+   "end": 19.58,
+   "scene": "counter"
+  },
+  {
+   "word": "sit",
+   "start": 19.74,
+   "end": 19.98,
+   "scene": "counter"
+  },
+  {
+   "word": "eight",
+   "start": 20.06,
+   "end": 20.22,
+   "scene": "counter"
+  },
+  {
+   "word": "little",
+   "start": 20.3,
+   "end": 20.46,
+   "scene": "counter"
+  },
+  {
+   "word": "pockets",
+   "start": 20.54,
+   "end": 20.94,
+   "scene": "counter"
+  },
+  {
+   "word": "of",
+   "start": 20.98,
+   "end": 21.02,
+   "scene": "counter"
+  },
+  {
+   "word": "the",
+   "start": 21.06,
+   "end": 21.1,
+   "scene": "counter"
+  },
+  {
+   "word": "Netherlands.",
+   "start": 21.18,
+   "end": 21.74,
+   "scene": "counter"
+  },
+  {
+   "word": "Enclaves",
+   "start": 22.14,
+   "end": 22.78,
+   "scene": "counter"
+  },
+  {
+   "word": "inside",
+   "start": 22.86,
+   "end": 23.26,
+   "scene": "counter"
+  },
+  {
+   "word": "enclaves!",
+   "start": 23.34,
+   "end": 24.22,
+   "scene": "counter"
+  },
+  {
+   "word": "The",
+   "start": 24.46,
+   "end": 24.62,
+   "scene": "houses"
+  },
+  {
+   "word": "border",
+   "start": 24.78,
+   "end": 24.94,
+   "scene": "houses"
+  },
+  {
+   "word": "even",
+   "start": 25.02,
+   "end": 25.26,
+   "scene": "houses"
+  },
+  {
+   "word": "slices",
+   "start": 25.34,
+   "end": 25.82,
+   "scene": "houses"
+  },
+  {
+   "word": "through",
+   "start": 25.94,
+   "end": 26.06,
+   "scene": "houses"
+  },
+  {
+   "word": "streets,",
+   "start": 26.18,
+   "end": 26.86,
+   "scene": "houses"
+  },
+  {
+   "word": "shops",
+   "start": 27.02,
+   "end": 27.18,
+   "scene": "houses"
+  },
+  {
+   "word": "and",
+   "start": 27.26,
+   "end": 27.34,
+   "scene": "houses"
+  },
+  {
+   "word": "houses,",
+   "start": 27.42,
+   "end": 28.3,
+   "scene": "houses"
+  },
+  {
+   "word": "and",
+   "start": 28.38,
+   "end": 28.46,
+   "scene": "houses"
+  },
+  {
+   "word": "your",
+   "start": 28.54,
+   "end": 28.7,
+   "scene": "houses"
+  },
+  {
+   "word": "country",
+   "start": 28.78,
+   "end": 29.1,
+   "scene": "houses"
+  },
+  {
+   "word": "depends",
+   "start": 29.18,
+   "end": 29.5,
+   "scene": "houses"
+  },
+  {
+   "word": "on",
+   "start": 29.58,
+   "end": 29.66,
+   "scene": "houses"
+  },
+  {
+   "word": "where",
+   "start": 29.74,
+   "end": 29.82,
+   "scene": "houses"
+  },
+  {
+   "word": "your",
+   "start": 29.9,
+   "end": 29.98,
+   "scene": "houses"
+  },
+  {
+   "word": "front",
+   "start": 30.06,
+   "end": 30.22,
+   "scene": "houses"
+  },
+  {
+   "word": "door",
+   "start": 30.3,
+   "end": 30.46,
+   "scene": "houses"
+  },
+  {
+   "word": "is.",
+   "start": 30.54,
+   "end": 31.06,
+   "scene": "houses"
+  },
+  {
+   "word": "Why?",
+   "start": 31.34,
+   "end": 31.82,
+   "scene": "history"
+  },
+  {
+   "word": "Back",
+   "start": 32.38,
+   "end": 32.54,
+   "scene": "history"
+  },
+  {
+   "word": "in",
+   "start": 32.62,
+   "end": 32.7,
+   "scene": "history"
+  },
+  {
+   "word": "eleven",
+   "start": 32.82,
+   "end": 33.02,
+   "scene": "history"
+  },
+  {
+   "word": "ninety-eight,",
+   "start": 33.1,
+   "end": 33.98,
+   "scene": "history"
+  },
+  {
+   "word": "medieval",
+   "start": 34.06,
+   "end": 34.38,
+   "scene": "history"
+  },
+  {
+   "word": "lords",
+   "start": 34.46,
+   "end": 34.86,
+   "scene": "history"
+  },
+  {
+   "word": "carved",
+   "start": 34.94,
+   "end": 35.18,
+   "scene": "history"
+  },
+  {
+   "word": "Baarle",
+   "start": 35.22,
+   "end": 35.5,
+   "scene": "history"
+  },
+  {
+   "word": "up",
+   "start": 35.58,
+   "end": 35.82,
+   "scene": "history"
+  },
+  {
+   "word": "field",
+   "start": 35.9,
+   "end": 36.14,
+   "scene": "history"
+  },
+  {
+   "word": "by",
+   "start": 36.22,
+   "end": 36.3,
+   "scene": "history"
+  },
+  {
+   "word": "field.",
+   "start": 36.46,
+   "end": 37.02,
+   "scene": "history"
+  },
+  {
+   "word": "This",
+   "start": 37.26,
+   "end": 37.5,
+   "scene": "history",
+   "style": "line",
+   "speaker": "duke",
+   "speaker_country": "belgium",
+   "pitch": -3
+  },
+  {
+   "word": "field",
+   "start": 37.58,
+   "end": 37.74,
+   "scene": "history",
+   "style": "line",
+   "speaker": "duke",
+   "speaker_country": "belgium",
+   "pitch": -3
+  },
+  {
+   "word": "is",
+   "start": 37.82,
+   "end": 37.9,
+   "scene": "history",
+   "style": "line",
+   "speaker": "duke",
+   "speaker_country": "belgium",
+   "pitch": -3
+  },
+  {
+   "word": "mine!",
+   "start": 37.98,
+   "end": 38.62,
+   "scene": "history",
+   "style": "line",
+   "speaker": "duke",
+   "speaker_country": "belgium",
+   "pitch": -3
+  },
+  {
+   "word": "Then",
+   "start": 38.78,
+   "end": 38.94,
+   "scene": "history",
+   "style": "line",
+   "speaker": "lord",
+   "speaker_country": "netherlands",
+   "pitch": 4
+  },
+  {
+   "word": "that",
+   "start": 39.02,
+   "end": 39.1,
+   "scene": "history",
+   "style": "line",
+   "speaker": "lord",
+   "speaker_country": "netherlands",
+   "pitch": 4
+  },
+  {
+   "word": "one",
+   "start": 39.18,
+   "end": 39.26,
+   "scene": "history",
+   "style": "line",
+   "speaker": "lord",
+   "speaker_country": "netherlands",
+   "pitch": 4
+  },
+  {
+   "word": "is",
+   "start": 39.34,
+   "end": 39.42,
+   "scene": "history",
+   "style": "line",
+   "speaker": "lord",
+   "speaker_country": "netherlands",
+   "pitch": 4
+  },
+  {
+   "word": "mine!",
+   "start": 39.5,
+   "end": 39.9,
+   "scene": "history",
+   "style": "line",
+   "speaker": "lord",
+   "speaker_country": "netherlands",
+   "pitch": 4
+  },
+  {
+   "word": "And",
+   "start": 40.3,
+   "end": 40.46,
+   "scene": "history"
+  },
+  {
+   "word": "nobody",
+   "start": 40.54,
+   "end": 41.02,
+   "scene": "history"
+  },
+  {
+   "word": "ever",
+   "start": 41.1,
+   "end": 41.34,
+   "scene": "history"
+  },
+  {
+   "word": "untangled",
+   "start": 41.5,
+   "end": 41.9,
+   "scene": "history"
+  },
+  {
+   "word": "it.",
+   "start": 41.98,
+   "end": 42.46,
+   "scene": "history"
+  },
+  {
+   "word": "It",
+   "start": 42.54,
+   "end": 42.62,
+   "scene": "finale"
+  },
+  {
+   "word": "was",
+   "start": 42.74,
+   "end": 42.86,
+   "scene": "finale"
+  },
+  {
+   "word": "only",
+   "start": 42.94,
+   "end": 43.18,
+   "scene": "finale"
+  },
+  {
+   "word": "fully",
+   "start": 43.34,
+   "end": 43.5,
+   "scene": "finale"
+  },
+  {
+   "word": "settled",
+   "start": 43.66,
+   "end": 43.9,
+   "scene": "finale"
+  },
+  {
+   "word": "in",
+   "start": 43.98,
+   "end": 44.06,
+   "scene": "finale"
+  },
+  {
+   "word": "nineteen",
+   "start": 44.14,
+   "end": 44.46,
+   "scene": "finale"
+  },
+  {
+   "word": "ninety-five.",
+   "start": 44.54,
+   "end": 45.74,
+   "scene": "finale"
+  },
+  {
+   "word": "Thirty",
+   "start": 45.82,
+   "end": 46.06,
+   "scene": "finale"
+  },
+  {
+   "word": "enclaves,",
+   "start": 46.14,
+   "end": 47.1,
+   "scene": "finale"
+  },
+  {
+   "word": "two",
+   "start": 47.18,
+   "end": 47.26,
+   "scene": "finale"
+  },
+  {
+   "word": "countries,",
+   "start": 47.34,
+   "end": 48.22,
+   "scene": "finale"
+  },
+  {
+   "word": "one",
+   "start": 48.3,
+   "end": 48.54,
+   "scene": "finale"
+  },
+  {
+   "word": "wonderfully",
+   "start": 48.7,
+   "end": 49.18,
+   "scene": "finale"
+  },
+  {
+   "word": "confused",
+   "start": 49.26,
+   "end": 49.66,
+   "scene": "finale"
+  },
+  {
+   "word": "village.",
+   "start": 49.74,
+   "end": 50.46,
+   "scene": "finale"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.0,
+   "gain_db": -2,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 3.5,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 5.1,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "Label"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 6.02,
+   "gain_db": -4.0,
+   "scene": "simple",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 6.14,
+   "gain_db": -6.0,
+   "scene": "simple",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 7.58,
+   "gain_db": -6.0,
+   "scene": "simple",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 11.1,
+   "gain_db": -6.0,
+   "scene": "simple",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 11.86,
+   "gain_db": -4.0,
+   "scene": "exclaves",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 13.34,
+   "gain_db": -6.0,
+   "scene": "exclaves",
+   "source": "StatBadge"
+  },
+  {
+   "name": "paper_slide",
+   "t": 14.63,
+   "gain_db": -6.0,
+   "scene": "exclaves",
+   "source": "CalloutArrow"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 17.54,
+   "gain_db": -4.0,
+   "scene": "counter",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 20.06,
+   "gain_db": -6.0,
+   "scene": "counter",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 22.44,
+   "gain_db": -6.0,
+   "scene": "counter",
+   "source": "Label"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 22.86,
+   "gain_db": -6.0,
+   "scene": "counter",
+   "source": "QuestionMarks"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 24.34,
+   "gain_db": -4.0,
+   "scene": "houses",
+   "source": "transition"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 25.34,
+   "gain_db": -6.0,
+   "scene": "houses",
+   "source": "BorderMarkers"
+  },
+  {
+   "name": "tug_stretch",
+   "t": 28.78,
+   "gain_db": -6.0,
+   "scene": "houses",
+   "source": "FlagWithTugArms"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 30.06,
+   "gain_db": -6.0,
+   "scene": "houses",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 31.22,
+   "gain_db": -4.0,
+   "scene": "history",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 32.82,
+   "gain_db": -6.0,
+   "scene": "history",
+   "source": "DateStamp"
+  },
+  {
+   "name": "paper_slide",
+   "t": 34.46,
+   "gain_db": -6.0,
+   "scene": "history",
+   "source": "EraLabel"
+  },
+  {
+   "name": "whip_pan",
+   "t": 37.26,
+   "gain_db": -5.0,
+   "scene": "history",
+   "source": "mode_cut"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 37.26,
+   "gain_db": -6.0,
+   "scene": "history",
+   "source": "CharacterPuppet"
+  },
+  {
+   "name": "whip_pan",
+   "t": 38.78,
+   "gain_db": -4.0,
+   "scene": "history",
+   "source": "cutaway.pan"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 40.54,
+   "gain_db": -5.0,
+   "scene": "history",
+   "source": "mode_cut"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 42.42,
+   "gain_db": -4.0,
+   "scene": "finale",
+   "source": "transition"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 44.14,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "StatBadge"
+  },
+  {
+   "name": "chime_reveal",
+   "t": 45.82,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "pop_marimba",
+   "t": 49.26,
+   "gain_db": -6.0,
+   "scene": "finale",
+   "source": "QuestionMarks"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "modern-geography",
+  "music_bed": null
+ }
+}

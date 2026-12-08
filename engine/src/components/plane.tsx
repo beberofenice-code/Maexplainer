@@ -205,3 +205,61 @@ export const TerritoryConquestWipe: React.FC<ElementProps> = ({ spec, ctx, start
     </g>
   );
 };
+
+/**
+ * Painted pavement border markers (Baarle-style): a dotted white line along `coordinates`
+ * with white "+" crosses every `count` steps and country letters (`left`/`right`, e.g. "NL" | "B")
+ * painted on either side. Lives in the map plane, so it sits on the street under pitch.
+ */
+export const BorderMarkers: React.FC<ElementProps> = ({ spec, ctx, startF, endF }) => {
+  const coords = (spec.coordinates as LngLat[]) ?? [];
+  if (coords.length < 2) return null;
+  const pts = coords.map((ll) => ctx.vp.plane(ll));
+  const p = presence(ctx.frame, startF, endF, 4, 10);
+  const stagger = (spec.stagger_s as number) ?? 0.12;
+  const size = (spec.size as number) ?? 34;
+  const count = Math.max(2, (spec.count as number) ?? 5);
+  const leftTxt = (spec.left as string) ?? "NL";
+  const rightTxt = (spec.right as string) ?? "B";
+  // cumulative length → evenly spaced stations
+  const seg: number[] = [0];
+  for (let i = 1; i < pts.length; i++) seg.push(seg[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+  const total = seg[seg.length - 1] || 1;
+  const at = (u: number) => {
+    const L = u * total;
+    let i = 1;
+    while (i < seg.length - 1 && seg[i] < L) i++;
+    const a = pts[i - 1], b = pts[i];
+    const k = (L - seg[i - 1]) / Math.max(1e-6, seg[i] - seg[i - 1]);
+    const ang = Math.atan2(b[1] - a[1], b[0] - a[0]);
+    return { x: a[0] + (b[0] - a[0]) * k, y: a[1] + (b[1] - a[1]) * k, ang };
+  };
+  const d = "M" + pts.map((q) => `${q[0]},${q[1]}`).join(" L");
+  const draw = clamp01((ctx.frame - startF) / Math.round(ctx.fps * ((spec.draw_s as number) ?? 0.8)));
+  const paint = "#F4F4F0";
+  return (
+    <g opacity={p}>
+      <path d={d} pathLength={1} strokeDasharray={`${draw} 1`} fill="none" stroke="rgba(0,0,0,0.35)" strokeWidth={size * 0.32} strokeLinecap="round" />
+      <path d={d} fill="none" stroke={paint} strokeWidth={size * 0.16} strokeDasharray={`${size * 0.35} ${size * 0.35}`} opacity={draw} />
+      {Array.from({ length: count }, (_, i) => {
+        const u = (i + 0.5) / count;
+        const s = at(u);
+        const local = ctx.frame - startF - Math.round(i * stagger * ctx.fps);
+        const k = local <= 0 ? 0 : Math.min(1, 1 - Math.pow(1 - Math.min(1, local / 8), 3)) * (1 + 0.25 * Math.sin(Math.min(1, local / 8) * Math.PI));
+        if (k <= 0) return null;
+        const deg = (s.ang * 180) / Math.PI;
+        const arm = size * 0.5, w = size * 0.2, off = size * 1.05;
+        return (
+          <g key={i} transform={`translate(${s.x},${s.y}) rotate(${deg}) scale(${k})`}>
+            <g style={{ filter: "drop-shadow(0 2px 3px rgba(0,0,0,0.6))" }}>
+              <rect x={-arm} y={-w / 2} width={arm * 2} height={w} fill={paint} />
+              <rect x={-w / 2} y={-arm} width={w} height={arm * 2} fill={paint} />
+              <text x={0} y={-off} textAnchor="middle" dominantBaseline="central" fontFamily="'Montserrat', sans-serif" fontWeight={900} fontSize={size * 0.62} fill={paint}>{leftTxt}</text>
+              <text x={0} y={off} textAnchor="middle" dominantBaseline="central" fontFamily="'Montserrat', sans-serif" fontWeight={900} fontSize={size * 0.62} fill={paint}>{rightTxt}</text>
+            </g>
+          </g>
+        );
+      })}
+    </g>
+  );
+};

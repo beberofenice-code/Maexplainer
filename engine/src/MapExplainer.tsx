@@ -10,7 +10,7 @@ import { ContextLayer, FeatureLayer, PlaneDefs } from "./layers/GeoLayer";
 import { Subtitles } from "./components/Subtitles";
 import { CalloutArrow, Counter, DistanceRuler, HookTitle, HotspotPin, Label, QuestionMarks, StatBadge, TravelArc } from "./components/screen";
 import { FlagWithTugArms } from "./components/FlagWithTugArms";
-import { GlowingBorderBar, ShiftingBorderSpline, TerritoryConquestWipe, TrueScaleCityCompare } from "./components/plane";
+import { BorderMarkers, GlowingBorderBar, ShiftingBorderSpline, TerritoryConquestWipe, TrueScaleCityCompare } from "./components/plane";
 import { CharacterPuppet } from "./components/CharacterPuppet";
 import { FlagFight, FlagFighter } from "./components/FlagFighter";
 import { SceneCutaway, stageAt } from "./components/SceneCutaway";
@@ -52,6 +52,7 @@ export const TOP_ELEMENTS: Record<string, React.FC<ElementProps>> = { FireBurnTr
 const STAGE_ELEMENTS = new Set(["CharacterPuppet", "FlagFighter", "FlagFight"]);
 export const PLANE_ELEMENTS: Record<string, React.FC<ElementProps>> = {
   GlowingBorderBar,
+  BorderMarkers,
   ShiftingBorderSpline,
   TrueScaleCityCompare,
   TerritoryConquestWipe,
