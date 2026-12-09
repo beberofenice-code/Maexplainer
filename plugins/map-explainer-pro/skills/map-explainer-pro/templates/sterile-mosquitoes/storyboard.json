@@ -117,7 +117,8 @@
     {
      "feature": "california",
      "style": "tint",
-     "at_word": "California"
+     "at_word": "California",
+     "color": "#8FD3FF"
     }
    ],
    "elements": [
@@ -132,7 +133,9 @@
      "radius_px": 300,
      "from": "center",
      "size": 58,
-     "at_word": "releasing"
+     "at_word": "releasing",
+     "until_word": "purpose",
+     "until_offset": -0.2
     },
     {
      "type": "HookBigStat",
@@ -195,7 +198,8 @@
    "layers": [
     {
      "feature": "california",
-     "style": "tint"
+     "style": "tint",
+     "color": "#8FD3FF"
     }
    ],
    "elements": [
@@ -226,8 +230,7 @@
      "color": "orange",
      "chip": "WIPE OUT",
      "at_word": "Wipe",
-     "until_word": "sick",
-     "until_offset": 0.4
+     "until_word": "make"
     }
    ]
   },
@@ -780,12 +783,14 @@
     {
      "feature": "california",
      "style": "tint",
-     "at_word": "California"
+     "at_word": "California",
+     "color": "#8FD3FF"
     },
     {
      "feature": "florida",
      "style": "tint",
-     "at_word": "Florida"
+     "at_word": "Florida",
+     "color": "#8FD3FF"
     }
    ],
    "elements": [
@@ -802,7 +807,8 @@
      "radius_px": 90,
      "from": "center",
      "size": 40,
-     "at_word": "California"
+     "at_word": "California",
+     "until_word": "Florida"
     },
     {
      "type": "Label",
@@ -830,11 +836,6 @@
      "at_word": "Florida",
      "stagger_s": 0.12,
      "points": [
-      [
-       -81.5,
-       27.6,
-       280
-      ],
       [
        -90.1,
        30.4,
