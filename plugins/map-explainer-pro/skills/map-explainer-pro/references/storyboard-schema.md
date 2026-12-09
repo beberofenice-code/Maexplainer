@@ -128,3 +128,36 @@ Every element accepts `color` (palette key), `sfx` (name or `null`), `sfx_gain_d
 | `StrategyChat` | `messages: [{from, country, text, at_word}]`, `zoom_at_word` / `zoom_t`, `zoom_offset` |
 | `AlertBanner` | `tag`, `text`, `color`, `y_pct` |
 | `TravelArc` | + `variant`: `travel` / `trade` (marching dashes) / `military` (arrowhead) |
+
+---
+
+# v2 additions (science-explainer)
+
+```jsonc
+{
+  "meta": { "story_style": "science-explainer" },
+  "scenes": [{
+    "mode": "blueprint",                         // flat blue blueprint-grid lab set, no map
+    "blueprint": { "drift": [-16, 0], "zoom_per_s": 0.012, "grid": 96 },
+    "transition": "zoom",                        // + dip | whip_pan | cut | fire_burn
+    "elements": [
+      { "type": "IconSwarm", "icon": "mosquito", "count": 40, "area_pct": [6, 22, 94, 60], "from": "left", "at_word": "kinds" },
+      { "type": "LensCallout", "icon": "mosquito", "label": "Aedes aegypti", "at_pct": [50, 44], "color": "orange", "at_word": "Aedes" }
+    ]
+  }]
+}
+```
+
+Colours for the elements below: a blueprint tone (`good`, `danger`, `orange`, `male`, `female`, `yellow`, `line`), `accent`, a hex, or any country / palette key.
+Icons (`icon`): `mosquito bug virus bacteria cell dna flask syringe microscope machine swatter shield skull person drop egg leaf factory chip satellite globe ship plane shark snake house bolt check cross nobite dot`.
+
+## Science elements
+| type | key fields |
+|---|---|
+| `IconSwarm` | `icon`, `count` (24), `size` (64), `variant` (`line` / `badge` / `dot`), `color`, `area_pct` [x0,y0,x1,y1] **or** `at` / `at_pct` + `radius_km` / `radius_px` (+`squash`), `from` (`left` `right` `top` `bottom` `center`), `stagger_s`, `fly_s` (0.7), `wander` (12 px), `seed` |
+| `LensCallout` | `at`/`at_pct`, `icon`, `icon_rot`, `radius` (200), `label` (italic), `label_size`, `color` (label + badge), `ring_color`, `badge_value` (+`badge_prefix`, `badge_suffix`, counts up) or `badge`, `badge_label` |
+| `IconRow` | `items: [{icon, label, color, at_word / t}]`, `y_pct` (60), `size`, `label_size`, `step_s` (0.3), `highlight` (index), `highlight_word` / `highlight_t` |
+| `LinkedBadges` | `nodes: [{id, text or icon, sub, color, radius, text_size, at / at_pct, at_word / t}]`, `links: [[id, id]]`, `radius` (104), `step_s` (0.45), `dashed`, `link_color` |
+| `HeroIcon` | `icon` (`swatter`), `at`/`at_pct`, `size` (480), `color` (fill), `ink`, `enter` (`swing` / `pop` / `drop`), `exit` (`whip` / `fade`), `chip`, `chip_color`, `chip_size` |
+| `HeatSpots` | (map plane) `points: [[lng, lat, radius_km]]`, `color` (`danger`), `opacity` (0.62), `stagger_s` (0.16), `grow_s` (0.8), `pulse` |
+| `LineChartPanel` | `series: [{label, color, values}]`, `x_labels`, `title`, `subtitle`, `headline`, `at_pct`, `width` (880), `height` (560), `y_min`/`y_max`, `y_prefix`/`y_suffix`, `draw_s` (1.4), `series_step_s` (0.35); shrinks away over its last 10 frames |

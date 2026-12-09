@@ -49,6 +49,14 @@ AUTO_SFX = {
     "EraLabel": "paper_slide",
     "DateStamp": "paper_slide",
     "AlertBanner": "ui_alert_ping",
+    # science-explainer toolkit
+    "IconSwarm": "pop_soft",
+    "LensCallout": "ding",
+    "IconRow": "pop_soft",
+    "LinkedBadges": "pop_soft",
+    "LineChartPanel": "click_ui",
+    "HeroIcon": "whip_pan",
+    "HeatSpots": "pop_soft",
 }
 
 

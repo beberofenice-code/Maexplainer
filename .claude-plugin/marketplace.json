@@ -7,7 +7,7 @@
       "name": "map-explainer-pro",
       "source": "./plugins/map-explainer-pro",
       "description": "End-to-end vertical map explainer videos: storyboard, geo, flag colors, voiceover, music, Remotion render, QA.",
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ]
 }

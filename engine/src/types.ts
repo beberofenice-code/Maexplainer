@@ -76,8 +76,18 @@ export interface SfxCue extends TimeSpec {
  *  strategy_hud   grand-strategy game map + HUD chrome         (history-comedy)
  *  dark_tactical  navy tactical map, cyan grid, glowing edges  (geopolitics-modern)
  *  cutaway        2.5D illustrated parallax scene, no map     (history-comedy; see SceneCutaway)
+ *  blueprint      flat blue blueprint-grid "lab" set, no map  (science-explainer; see sciencefx)
  */
-export type MapMode = "satellite" | "dark_cutaway" | "parchment" | "strategy_hud" | "dark_tactical" | "cutaway";
+export type MapMode = "satellite" | "dark_cutaway" | "parchment" | "strategy_hud" | "dark_tactical" | "cutaway" | "blueprint";
+
+export interface BlueprintSpec {
+  /** grid drift in px/s, default [-14, 0] (elements drift at half speed for parallax) */
+  drift?: [number, number];
+  /** slow push-in of the elements, fraction per second (default 0.012) */
+  zoom_per_s?: number;
+  /** major grid cell in px (default 96) */
+  grid?: number;
+}
 
 export interface CutawaySpec {
   backdrop: "battlefield" | "village" | "court" | "parliament" | "fleet";
@@ -97,8 +107,9 @@ export interface SceneSpec {
   /** optional hard cuts between modes inside a scene, e.g. [{ at_word: "Peñón", mode: "satellite" }] */
   mode_at?: (TimeSpec & { mode: MapMode })[];
   cutaway?: CutawaySpec;
-  /** how this scene enters: dip (default) | whip_pan | cut | fire_burn */
-  transition?: "dip" | "whip_pan" | "cut" | "fire_burn";
+  blueprint?: BlueprintSpec;
+  /** how this scene enters: dip (default) | whip_pan | cut | fire_burn | zoom */
+  transition?: "dip" | "whip_pan" | "cut" | "fire_burn" | "zoom";
   /** short character lines inside the narration, voiced with pitch variation by sound_engine.py */
   dialogue?: { text: string; speaker?: string; pitch?: number; gain_db?: number }[];
   narration: string;
@@ -143,7 +154,7 @@ export interface Storyboard {
     voice?: Record<string, any>;
     music?: Record<string, any>;
     subtitles?: { max_words?: number; y_pct?: number };
-    /** modern-geography | history-comedy | geopolitics-modern (references/style-presets.json) */
+    /** modern-geography | history-comedy | geopolitics-modern | science-explainer (references/style-presets.json) */
     story_style?: string;
     colors?: Record<string, any>;
   };
@@ -212,7 +223,7 @@ export interface StyleSpec {
   accent: string;
   subtitle_case?: "upper" | "none";
   /** default scene entrance for this story style */
-  transition?: "dip" | "whip_pan" | "cut" | "fire_burn";
+  transition?: "dip" | "whip_pan" | "cut" | "fire_burn" | "zoom";
   mode_palettes?: Record<string, Record<string, string>>;
 }
 

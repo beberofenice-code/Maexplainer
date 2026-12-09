@@ -5,7 +5,9 @@
   "mode_palettes": {
     "parchment":     { "ocean": "#7D93A1", "ocean_deep": "#6A8293", "land": "#C9B99B", "border": "#7A6548", "ink": "#3B2F22", "paper": "#E8DCC0", "halo": "#EFE4CC" },
     "strategy_hud":  { "ocean": "#1E3448", "ocean_deep": "#152636", "land": "#5C6B57", "border": "#1A2026", "ui": "#1C1A17", "ui_edge": "#B08D57", "text": "#F3E9D2" },
-    "dark_tactical": { "background": "#060B14", "land": "#0F1B2B", "border": "#1F3A55", "grid": "#0E2A3F", "glow": "#35D0FF", "text": "#BFEFFF", "alert": "#FF3B3B" }
+    "dark_tactical": { "background": "#060B14", "land": "#0F1B2B", "border": "#1F3A55", "grid": "#0E2A3F", "glow": "#35D0FF", "text": "#BFEFFF", "alert": "#FF3B3B" },
+    "blueprint":     { "ground": "#034587", "ground_light": "#0A5DAA", "ground_deep": "#022F63", "grid": "#1A6FC0", "grid_minor": "#0E5AA3", "line": "#E4F0F5",
+                       "orange": "#EB932A", "danger": "#DA1A1C", "good": "#1BB85F", "male": "#379EF2", "female": "#B28CE0", "yellow": "#FFD23F" }
   },
   "presets": {
     "modern-geography": {
@@ -66,6 +68,33 @@
       "transition_sfx": "whoosh_deep",
       "auto_sfx": { "AlertBanner": "ui_alert_ping", "NotificationToast": "ui_alert_ping", "TravelArc": "whoosh_deep" },
       "toolkit": ["AlertBanner", "TravelArc (variant trade|military)", "StatBadge", "HotspotPin", "Label", "CalloutArrow", "DistanceRuler", "GlowingBorderBar", "NotificationToast", "Counter"]
+    },
+    "science-explainer": {
+      "label": "Science & tech explainer (satellite flights + blueprint lab)",
+      "best_for": ["science", "biology", "technology", "tech company", "project", "experiment", "invention", "research", "disease", "virus", "mosquito", "insect", "animal", "health", "energy", "climate", "space", "satellite", "how it works", "startup", "breakthrough"],
+      "map_modes": ["satellite", "blueprint"],
+      "look": "Continuous satellite-globe flights between real places (zoom transitions) cut against a flat blue blueprint-grid 'lab' set for the mechanism. Every abstract idea becomes a concrete line-art icon: swarms, magnifier lenses with count badges, linked org-chart badges, a hero prop visual pun, soft danger heat-spots on the map, a translucent line chart for the proof.",
+      "fonts": {
+        "title": "Montserrat", "body": "Montserrat", "era": "Montserrat", "ui": "Montserrat",
+        "files": [{ "family": "Montserrat", "weight": 700 }, { "family": "Montserrat", "weight": 900 }]
+      },
+      "accent": "#FFD23F",
+      "subtitle_case": "upper",
+      "subtitles": { "max_words": 3, "y_pct": 78 },
+      "music": { "bed": "bright_lab_pulse", "bpm": 100, "enabled": true, "bed_db": -27, "duck_db": -6 },
+      "transition": "zoom",
+      "transition_sfx": "ding",
+      "auto_sfx": {
+        "IconSwarm": "pop_soft", "LensCallout": "ding", "IconRow": "pop_soft", "LinkedBadges": "pop_soft", "LineChartPanel": "click_ui",
+        "HeroIcon": "whip_pan", "HeatSpots": "pop_soft", "StatBadge": "ding", "Counter": "ding", "HookBigStat": "ding", "HotspotPin": "pop_soft",
+        "Label": "pop_soft", "CalloutArrow": "click_ui", "HookTitle": "pop_soft"
+      },
+      "pacing": {
+        "_source": "measured from a 68 s reference breakdown (references/reference-breakdowns.md)",
+        "avg_shot_s": 4.3, "new_beat_every_s": [1, 3], "transitions_per_min": 11, "voice_coverage": 0.68,
+        "sfx_hits_per_min": 29, "sfx_mix": { "pop": 0.6, "ding": 0.35, "click": 0.05 }
+      },
+      "toolkit": ["IconSwarm", "LensCallout", "IconRow", "LinkedBadges", "HeroIcon", "HeatSpots", "LineChartPanel", "HookBigStat", "Label", "HotspotPin", "StatBadge", "Counter", "TravelArc", "CalloutArrow"]
     }
   }
 }

@@ -12,6 +12,7 @@ colors**, voice it, score it, render it CPU-only, and QA the result.
 | `modern-geography` | borders, enclaves, true size, "strangest…" | Esri satellite + dark hatched cutaway, Montserrat ExtraBold, rulers / enclaves / size comparisons / counters | `curious_marimba` 112 BPM (off by default) |
 | `history-comedy` | wars, empires, kings, revolutions | satellite hook → **parchment** vintage maps → **strategy HUD** (resource bar, health bars, toasts, mini-map, multiplayer chat gag) → **2.5D cutaways** (battlefield, village, court, parliament, fleet) with whip-pans; Cinzel era labels `ORLÉANS (1429)`; chibi **CharacterPuppets** and helmeted **FlagFighters**; RPG stat cards, morale pulses, conquest wipes, fire-burn transitions; italic pitched character lines | `epic_playful_history` 104 BPM |
 | `geopolitics-modern` | trade, sanctions, straits, alliances | satellite + **dark tactical** map (navy, cyan grid), Rajdhani type, trade / military arcs, alert banners | `tense_geopolitics` 92 BPM |
+| `science-explainer` | science, tech, health, company projects told across real places | **satellite-globe flights** with **zoom** transitions cut against a flat **blueprint** lab set; line-art **icon swarms**, magnifier **lenses** with count badges, **linked badges** (org charts, A vs B), **hero-prop** visual puns, danger **heat-spots** on the map, a translucent **line chart** for the proof | `bright_lab_pulse` 100 BPM + pop / ding / click hits |
 
 Set `meta.story_style` (or `init_project.py --style …`); blend hybrids with `meta.style_overrides`.
 Presets live in `.claude/skills/map-explainer-pro/references/style-presets.json`.
@@ -37,7 +38,7 @@ dependencies inherit their parent; conquest swaps (England red → France blue) 
 
 ```bash
 python3 .claude/skills/map-explainer-pro/scripts/color_resolver.py --pair philippines china japan
-python3 -m unittest discover -s .claude/skills/map-explainer-pro/scripts/tests -v   # 21 tests
+python3 -m unittest discover -s .claude/skills/map-explainer-pro/scripts/tests -v   # 24 tests
 ```
 Storyboards without `story_style` (the original Spain/Caspian/Mosi videos) keep the legacy locked palette.
 
@@ -48,12 +49,14 @@ Storyboards without `story_style` (the original Spain/Caspian/Mosi videos) keep 
 ```
 .claude/skills/map-explainer-pro/     the skill (auto-loaded by Claude Code in this repo)
 ├── SKILL.md                          6-stage pipeline + story-style selection
-├── references/style-presets.json     modern-geography · history-comedy · geopolitics-modern
+├── references/style-presets.json     modern-geography · history-comedy · geopolitics-modern · science-explainer
+├── references/reference-breakdowns.md  turning a reference-video breakdown report into storyboard decisions
 ├── references/flag-colors-world.json flag colors for every country + historical empires/kingdoms
 ├── references/country-colors.json    legacy LOCKED palette (v1 storyboards)
 ├── references/storyboard-schema.md   storyboard.json reference (v1 + v2 story elements)
 ├── templates/spain-borders/          7-scene "Spain's Strangest Borders" (modern-geography)
 ├── templates/hundred-years-war/      8-scene "Hundred Years' War" (history-comedy)
+├── templates/sterile-mosquitoes/     8-scene "Why Scientists Release Millions of Mosquitoes" (science-explainer)
 └── scripts/
     ├── init_project.py               1  workspace setup (--template, --style)
     ├── fetch_geo_and_tiles.py        3  Natural Earth 10m + OSM geometry (+ clip_to), Esri tiles, preset fonts, palette
