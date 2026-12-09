@@ -1,0 +1,1164 @@
+{
+ "fps": 30,
+ "total_s": 53.297,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.06,
+   "vo_start": 0.3,
+   "vo_end": 4.94
+  },
+  {
+   "id": "goal",
+   "start": 5.06,
+   "end": 8.58,
+   "vo_start": 5.18,
+   "vo_end": 8.42
+  },
+  {
+   "id": "species",
+   "start": 8.58,
+   "end": 17.78,
+   "vo_start": 8.7,
+   "vo_end": 17.34
+  },
+  {
+   "id": "deadliest",
+   "start": 17.78,
+   "end": 24.18,
+   "vo_start": 17.9,
+   "vo_end": 23.94
+  },
+  {
+   "id": "lab",
+   "start": 24.18,
+   "end": 31.94,
+   "vo_start": 24.3,
+   "vo_end": 31.74
+  },
+  {
+   "id": "release",
+   "start": 31.94,
+   "end": 38.82,
+   "vo_start": 32.06,
+   "vo_end": 38.66
+  },
+  {
+   "id": "proof",
+   "start": 38.82,
+   "end": 47.62,
+   "vo_start": 38.94,
+   "vo_end": 47.66
+  },
+  {
+   "id": "home",
+   "start": 47.62,
+   "end": 53.297,
+   "vo_start": 47.74,
+   "vo_end": 52.62
+  }
+ ],
+ "words": [
+  {
+   "word": "Scientists",
+   "start": 0.3,
+   "end": 0.94,
+   "scene": "hook"
+  },
+  {
+   "word": "are",
+   "start": 0.98,
+   "end": 1.02,
+   "scene": "hook"
+  },
+  {
+   "word": "releasing",
+   "start": 1.1,
+   "end": 1.58,
+   "scene": "hook"
+  },
+  {
+   "word": "millions",
+   "start": 1.74,
+   "end": 2.06,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 2.14,
+   "end": 2.22,
+   "scene": "hook"
+  },
+  {
+   "word": "mosquitoes",
+   "start": 2.3,
+   "end": 2.78,
+   "scene": "hook"
+  },
+  {
+   "word": "in",
+   "start": 2.82,
+   "end": 2.86,
+   "scene": "hook"
+  },
+  {
+   "word": "California,",
+   "start": 2.94,
+   "end": 3.9,
+   "scene": "hook"
+  },
+  {
+   "word": "on",
+   "start": 3.98,
+   "end": 4.06,
+   "scene": "hook"
+  },
+  {
+   "word": "purpose.",
+   "start": 4.22,
+   "end": 4.94,
+   "scene": "hook"
+  },
+  {
+   "word": "The",
+   "start": 5.18,
+   "end": 5.26,
+   "scene": "goal"
+  },
+  {
+   "word": "goal?",
+   "start": 5.34,
+   "end": 5.94,
+   "scene": "goal"
+  },
+  {
+   "word": "Wipe",
+   "start": 6.22,
+   "end": 6.46,
+   "scene": "goal"
+  },
+  {
+   "word": "out",
+   "start": 6.54,
+   "end": 6.62,
+   "scene": "goal"
+  },
+  {
+   "word": "the",
+   "start": 6.66,
+   "end": 6.7,
+   "scene": "goal"
+  },
+  {
+   "word": "mosquitoes",
+   "start": 6.78,
+   "end": 7.26,
+   "scene": "goal"
+  },
+  {
+   "word": "that",
+   "start": 7.34,
+   "end": 7.42,
+   "scene": "goal"
+  },
+  {
+   "word": "make",
+   "start": 7.5,
+   "end": 7.66,
+   "scene": "goal"
+  },
+  {
+   "word": "us",
+   "start": 7.74,
+   "end": 7.82,
+   "scene": "goal"
+  },
+  {
+   "word": "sick.",
+   "start": 7.86,
+   "end": 8.42,
+   "scene": "goal"
+  },
+  {
+   "word": "There",
+   "start": 8.7,
+   "end": 8.86,
+   "scene": "species"
+  },
+  {
+   "word": "are",
+   "start": 8.94,
+   "end": 9.02,
+   "scene": "species"
+  },
+  {
+   "word": "about",
+   "start": 9.1,
+   "end": 9.42,
+   "scene": "species"
+  },
+  {
+   "word": "three",
+   "start": 9.5,
+   "end": 9.66,
+   "scene": "species"
+  },
+  {
+   "word": "thousand",
+   "start": 9.82,
+   "end": 10.14,
+   "scene": "species"
+  },
+  {
+   "word": "five",
+   "start": 10.38,
+   "end": 10.54,
+   "scene": "species"
+  },
+  {
+   "word": "hundred",
+   "start": 10.62,
+   "end": 10.78,
+   "scene": "species"
+  },
+  {
+   "word": "kinds",
+   "start": 10.94,
+   "end": 11.18,
+   "scene": "species"
+  },
+  {
+   "word": "of",
+   "start": 11.22,
+   "end": 11.26,
+   "scene": "species"
+  },
+  {
+   "word": "mosquito,",
+   "start": 11.34,
+   "end": 12.3,
+   "scene": "species"
+  },
+  {
+   "word": "but",
+   "start": 12.38,
+   "end": 12.54,
+   "scene": "species"
+  },
+  {
+   "word": "one,",
+   "start": 12.62,
+   "end": 13.26,
+   "scene": "species"
+  },
+  {
+   "word": "Aedes",
+   "start": 13.3,
+   "end": 13.58,
+   "scene": "species"
+  },
+  {
+   "word": "aegypti,",
+   "start": 13.66,
+   "end": 14.38,
+   "scene": "species"
+  },
+  {
+   "word": "spreads",
+   "start": 14.54,
+   "end": 14.86,
+   "scene": "species"
+  },
+  {
+   "word": "dengue,",
+   "start": 14.94,
+   "end": 15.74,
+   "scene": "species"
+  },
+  {
+   "word": "Zika",
+   "start": 15.82,
+   "end": 16.22,
+   "scene": "species"
+  },
+  {
+   "word": "and",
+   "start": 16.46,
+   "end": 16.54,
+   "scene": "species"
+  },
+  {
+   "word": "chikungunya.",
+   "start": 16.62,
+   "end": 17.34,
+   "scene": "species"
+  },
+  {
+   "word": "That",
+   "start": 17.9,
+   "end": 18.06,
+   "scene": "deadliest"
+  },
+  {
+   "word": "makes",
+   "start": 18.14,
+   "end": 18.3,
+   "scene": "deadliest"
+  },
+  {
+   "word": "the",
+   "start": 18.38,
+   "end": 18.42,
+   "scene": "deadliest"
+  },
+  {
+   "word": "mosquito",
+   "start": 18.46,
+   "end": 18.86,
+   "scene": "deadliest"
+  },
+  {
+   "word": "the",
+   "start": 18.94,
+   "end": 19.1,
+   "scene": "deadliest"
+  },
+  {
+   "word": "deadliest",
+   "start": 19.18,
+   "end": 19.66,
+   "scene": "deadliest"
+  },
+  {
+   "word": "animal",
+   "start": 19.74,
+   "end": 19.98,
+   "scene": "deadliest"
+  },
+  {
+   "word": "on",
+   "start": 20.06,
+   "end": 20.14,
+   "scene": "deadliest"
+  },
+  {
+   "word": "Earth,",
+   "start": 20.22,
+   "end": 20.86,
+   "scene": "deadliest"
+  },
+  {
+   "word": "linked",
+   "start": 20.94,
+   "end": 21.1,
+   "scene": "deadliest"
+  },
+  {
+   "word": "to",
+   "start": 21.18,
+   "end": 21.34,
+   "scene": "deadliest"
+  },
+  {
+   "word": "hundreds",
+   "start": 21.42,
+   "end": 21.74,
+   "scene": "deadliest"
+  },
+  {
+   "word": "of",
+   "start": 21.82,
+   "end": 21.9,
+   "scene": "deadliest"
+  },
+  {
+   "word": "thousands",
+   "start": 21.98,
+   "end": 22.46,
+   "scene": "deadliest"
+  },
+  {
+   "word": "of",
+   "start": 22.5,
+   "end": 22.54,
+   "scene": "deadliest"
+  },
+  {
+   "word": "deaths",
+   "start": 22.62,
+   "end": 23.02,
+   "scene": "deadliest"
+  },
+  {
+   "word": "every",
+   "start": 23.14,
+   "end": 23.26,
+   "scene": "deadliest"
+  },
+  {
+   "word": "year.",
+   "start": 23.34,
+   "end": 23.94,
+   "scene": "deadliest"
+  },
+  {
+   "word": "So",
+   "start": 24.3,
+   "end": 24.46,
+   "scene": "lab"
+  },
+  {
+   "word": "labs",
+   "start": 24.54,
+   "end": 24.86,
+   "scene": "lab"
+  },
+  {
+   "word": "raise",
+   "start": 24.94,
+   "end": 25.18,
+   "scene": "lab"
+  },
+  {
+   "word": "millions",
+   "start": 25.34,
+   "end": 25.66,
+   "scene": "lab"
+  },
+  {
+   "word": "of",
+   "start": 25.74,
+   "end": 25.82,
+   "scene": "lab"
+  },
+  {
+   "word": "them,",
+   "start": 25.9,
+   "end": 26.38,
+   "scene": "lab"
+  },
+  {
+   "word": "pick",
+   "start": 26.46,
+   "end": 26.54,
+   "scene": "lab"
+  },
+  {
+   "word": "out",
+   "start": 26.62,
+   "end": 26.7,
+   "scene": "lab"
+  },
+  {
+   "word": "the",
+   "start": 26.78,
+   "end": 26.82,
+   "scene": "lab"
+  },
+  {
+   "word": "males,",
+   "start": 26.86,
+   "end": 27.42,
+   "scene": "lab"
+  },
+  {
+   "word": "which",
+   "start": 27.5,
+   "end": 27.58,
+   "scene": "lab"
+  },
+  {
+   "word": "don't",
+   "start": 27.66,
+   "end": 27.9,
+   "scene": "lab"
+  },
+  {
+   "word": "bite,",
+   "start": 28.06,
+   "end": 28.62,
+   "scene": "lab"
+  },
+  {
+   "word": "and",
+   "start": 28.7,
+   "end": 28.78,
+   "scene": "lab"
+  },
+  {
+   "word": "infect",
+   "start": 28.9,
+   "end": 29.26,
+   "scene": "lab"
+  },
+  {
+   "word": "them",
+   "start": 29.34,
+   "end": 29.42,
+   "scene": "lab"
+  },
+  {
+   "word": "with",
+   "start": 29.5,
+   "end": 29.58,
+   "scene": "lab"
+  },
+  {
+   "word": "a",
+   "start": 29.62,
+   "end": 29.66,
+   "scene": "lab"
+  },
+  {
+   "word": "bacterium",
+   "start": 29.74,
+   "end": 30.38,
+   "scene": "lab"
+  },
+  {
+   "word": "called",
+   "start": 30.46,
+   "end": 30.7,
+   "scene": "lab"
+  },
+  {
+   "word": "Wolbachia.",
+   "start": 30.78,
+   "end": 31.74,
+   "scene": "lab"
+  },
+  {
+   "word": "Released",
+   "start": 32.06,
+   "end": 32.46,
+   "scene": "release"
+  },
+  {
+   "word": "into",
+   "start": 32.58,
+   "end": 32.7,
+   "scene": "release"
+  },
+  {
+   "word": "the",
+   "start": 32.74,
+   "end": 32.78,
+   "scene": "release"
+  },
+  {
+   "word": "wild,",
+   "start": 32.86,
+   "end": 33.42,
+   "scene": "release"
+  },
+  {
+   "word": "they",
+   "start": 33.5,
+   "end": 33.58,
+   "scene": "release"
+  },
+  {
+   "word": "mate",
+   "start": 33.66,
+   "end": 33.82,
+   "scene": "release"
+  },
+  {
+   "word": "with",
+   "start": 33.9,
+   "end": 33.98,
+   "scene": "release"
+  },
+  {
+   "word": "females,",
+   "start": 34.06,
+   "end": 34.86,
+   "scene": "release"
+  },
+  {
+   "word": "but",
+   "start": 34.94,
+   "end": 35.02,
+   "scene": "release"
+  },
+  {
+   "word": "the",
+   "start": 35.06,
+   "end": 35.1,
+   "scene": "release"
+  },
+  {
+   "word": "eggs",
+   "start": 35.26,
+   "end": 35.5,
+   "scene": "release"
+  },
+  {
+   "word": "never",
+   "start": 35.58,
+   "end": 35.74,
+   "scene": "release"
+  },
+  {
+   "word": "hatch,",
+   "start": 35.82,
+   "end": 36.62,
+   "scene": "release"
+  },
+  {
+   "word": "so",
+   "start": 36.7,
+   "end": 36.78,
+   "scene": "release"
+  },
+  {
+   "word": "the",
+   "start": 36.86,
+   "end": 36.94,
+   "scene": "release"
+  },
+  {
+   "word": "next",
+   "start": 37.02,
+   "end": 37.18,
+   "scene": "release"
+  },
+  {
+   "word": "generation",
+   "start": 37.26,
+   "end": 37.82,
+   "scene": "release"
+  },
+  {
+   "word": "shrinks.",
+   "start": 37.9,
+   "end": 38.66,
+   "scene": "release"
+  },
+  {
+   "word": "In",
+   "start": 38.94,
+   "end": 39.1,
+   "scene": "proof"
+  },
+  {
+   "word": "Singapore,",
+   "start": 39.18,
+   "end": 40.06,
+   "scene": "proof"
+  },
+  {
+   "word": "millions",
+   "start": 40.22,
+   "end": 40.54,
+   "scene": "proof"
+  },
+  {
+   "word": "of",
+   "start": 40.62,
+   "end": 40.7,
+   "scene": "proof"
+  },
+  {
+   "word": "these",
+   "start": 40.78,
+   "end": 40.86,
+   "scene": "proof"
+  },
+  {
+   "word": "males",
+   "start": 40.94,
+   "end": 41.26,
+   "scene": "proof"
+  },
+  {
+   "word": "are",
+   "start": 41.3,
+   "end": 41.34,
+   "scene": "proof"
+  },
+  {
+   "word": "released",
+   "start": 41.42,
+   "end": 41.74,
+   "scene": "proof"
+  },
+  {
+   "word": "every",
+   "start": 41.9,
+   "end": 42.06,
+   "scene": "proof"
+  },
+  {
+   "word": "week,",
+   "start": 42.14,
+   "end": 42.86,
+   "scene": "proof"
+  },
+  {
+   "word": "and",
+   "start": 42.94,
+   "end": 43.02,
+   "scene": "proof"
+  },
+  {
+   "word": "in",
+   "start": 43.1,
+   "end": 43.18,
+   "scene": "proof"
+  },
+  {
+   "word": "those",
+   "start": 43.3,
+   "end": 43.42,
+   "scene": "proof"
+  },
+  {
+   "word": "neighbourhoods",
+   "start": 43.5,
+   "end": 44.14,
+   "scene": "proof"
+  },
+  {
+   "word": "dengue",
+   "start": 44.3,
+   "end": 44.62,
+   "scene": "proof"
+  },
+  {
+   "word": "cases",
+   "start": 44.7,
+   "end": 45.1,
+   "scene": "proof"
+  },
+  {
+   "word": "fell",
+   "start": 45.18,
+   "end": 45.34,
+   "scene": "proof"
+  },
+  {
+   "word": "by",
+   "start": 45.42,
+   "end": 45.5,
+   "scene": "proof"
+  },
+  {
+   "word": "up",
+   "start": 45.58,
+   "end": 45.66,
+   "scene": "proof"
+  },
+  {
+   "word": "to",
+   "start": 45.78,
+   "end": 45.9,
+   "scene": "proof"
+  },
+  {
+   "word": "seventy-seven",
+   "start": 45.98,
+   "end": 46.54,
+   "scene": "proof"
+  },
+  {
+   "word": "percent.",
+   "start": 46.7,
+   "end": 47.66,
+   "scene": "proof"
+  },
+  {
+   "word": "And",
+   "start": 47.74,
+   "end": 47.82,
+   "scene": "home"
+  },
+  {
+   "word": "now",
+   "start": 47.9,
+   "end": 48.06,
+   "scene": "home"
+  },
+  {
+   "word": "the",
+   "start": 48.14,
+   "end": 48.22,
+   "scene": "home"
+  },
+  {
+   "word": "same",
+   "start": 48.3,
+   "end": 48.54,
+   "scene": "home"
+  },
+  {
+   "word": "idea",
+   "start": 48.62,
+   "end": 48.94,
+   "scene": "home"
+  },
+  {
+   "word": "is",
+   "start": 49.02,
+   "end": 49.1,
+   "scene": "home"
+  },
+  {
+   "word": "spreading",
+   "start": 49.18,
+   "end": 49.42,
+   "scene": "home"
+  },
+  {
+   "word": "across",
+   "start": 49.5,
+   "end": 49.82,
+   "scene": "home"
+  },
+  {
+   "word": "America,",
+   "start": 49.9,
+   "end": 50.7,
+   "scene": "home"
+  },
+  {
+   "word": "from",
+   "start": 50.78,
+   "end": 50.86,
+   "scene": "home"
+  },
+  {
+   "word": "California",
+   "start": 50.94,
+   "end": 51.58,
+   "scene": "home"
+  },
+  {
+   "word": "to",
+   "start": 51.74,
+   "end": 51.82,
+   "scene": "home"
+  },
+  {
+   "word": "Florida.",
+   "start": 51.9,
+   "end": 52.62,
+   "scene": "home"
+  }
+ ],
+ "provider": "elevenlabs",
+ "model": "eleven_v4",
+ "sfx": [
+  {
+   "name": "ding",
+   "t": 0.05,
+   "gain_db": -4,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_soft",
+   "t": 1.1,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "IconSwarm.in"
+  },
+  {
+   "name": "ding",
+   "t": 1.74,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "pop_soft",
+   "t": 2.94,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "Label"
+  },
+  {
+   "name": "ding",
+   "t": 5.06,
+   "gain_db": -4.0,
+   "scene": "goal",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 5.06,
+   "gain_db": -6.0,
+   "scene": "goal",
+   "source": "IconSwarm.in"
+  },
+  {
+   "name": "whip_pan",
+   "t": 6.22,
+   "gain_db": -6.0,
+   "scene": "goal",
+   "source": "HeroIcon.in"
+  },
+  {
+   "name": "pop_soft",
+   "t": 6.6,
+   "gain_db": -6.0,
+   "scene": "goal",
+   "source": "HeroIcon.chip"
+  },
+  {
+   "name": "whip_pan",
+   "t": 7.2,
+   "gain_db": -8.0,
+   "scene": "goal",
+   "source": "HeroIcon.out"
+  },
+  {
+   "name": "whip_pan",
+   "t": 8.58,
+   "gain_db": -4.0,
+   "scene": "species",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 8.63,
+   "gain_db": -6.0,
+   "scene": "species",
+   "source": "IconSwarm.in"
+  },
+  {
+   "name": "pop_soft",
+   "t": 9.23,
+   "gain_db": -10.0,
+   "scene": "species",
+   "source": "IconSwarm.mid"
+  },
+  {
+   "name": "ding",
+   "t": 9.5,
+   "gain_db": -6.0,
+   "scene": "species",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "ding",
+   "t": 13.3,
+   "gain_db": -6.0,
+   "scene": "species",
+   "source": "LensCallout"
+  },
+  {
+   "name": "pop_soft",
+   "t": 14.94,
+   "gain_db": -6.0,
+   "scene": "species",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "pop_soft",
+   "t": 15.82,
+   "gain_db": -10.0,
+   "scene": "species",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "pop_soft",
+   "t": 16.62,
+   "gain_db": -10.0,
+   "scene": "species",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "ding",
+   "t": 17.78,
+   "gain_db": -4.0,
+   "scene": "deadliest",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 17.98,
+   "gain_db": -6.0,
+   "scene": "deadliest",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "pop_soft",
+   "t": 18.23,
+   "gain_db": -10.0,
+   "scene": "deadliest",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "pop_soft",
+   "t": 18.48,
+   "gain_db": -10.0,
+   "scene": "deadliest",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "pop_soft",
+   "t": 18.73,
+   "gain_db": -10.0,
+   "scene": "deadliest",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "pop_soft",
+   "t": 19.18,
+   "gain_db": -6.0,
+   "scene": "deadliest",
+   "source": "Label"
+  },
+  {
+   "name": "ding",
+   "t": 19.18,
+   "gain_db": -6.0,
+   "scene": "deadliest",
+   "source": "IconRow.highlight"
+  },
+  {
+   "name": "pop_soft",
+   "t": 20.94,
+   "gain_db": -6.0,
+   "scene": "deadliest",
+   "source": "HeatSpots"
+  },
+  {
+   "name": "whip_pan",
+   "t": 24.18,
+   "gain_db": -4.0,
+   "scene": "lab",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 24.94,
+   "gain_db": -6.0,
+   "scene": "lab",
+   "source": "IconSwarm.in"
+  },
+  {
+   "name": "pop_soft",
+   "t": 26.86,
+   "gain_db": -6.0,
+   "scene": "lab",
+   "source": "LinkedBadges.node"
+  },
+  {
+   "name": "pop_soft",
+   "t": 28.06,
+   "gain_db": -6.0,
+   "scene": "lab",
+   "source": "LinkedBadges.node"
+  },
+  {
+   "name": "ding",
+   "t": 28.9,
+   "gain_db": -6.0,
+   "scene": "lab",
+   "source": "LensCallout"
+  },
+  {
+   "name": "pop_soft",
+   "t": 30.78,
+   "gain_db": -6.0,
+   "scene": "lab",
+   "source": "IconSwarm.in"
+  },
+  {
+   "name": "ding",
+   "t": 31.94,
+   "gain_db": -4.0,
+   "scene": "release",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 32.04,
+   "gain_db": -6.0,
+   "scene": "release",
+   "source": "IconSwarm.in"
+  },
+  {
+   "name": "pop_soft",
+   "t": 35.26,
+   "gain_db": -6.0,
+   "scene": "release",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "pop_soft",
+   "t": 35.82,
+   "gain_db": -10.0,
+   "scene": "release",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "ding",
+   "t": 38.82,
+   "gain_db": -4.0,
+   "scene": "proof",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 40.22,
+   "gain_db": -6.0,
+   "scene": "proof",
+   "source": "IconSwarm.in"
+  },
+  {
+   "name": "ding",
+   "t": 40.22,
+   "gain_db": -6.0,
+   "scene": "proof",
+   "source": "StatBadge"
+  },
+  {
+   "name": "click_ui",
+   "t": 44.3,
+   "gain_db": -6.0,
+   "scene": "proof",
+   "source": "LineChart.open"
+  },
+  {
+   "name": "ding",
+   "t": 45.97,
+   "gain_db": -6.0,
+   "scene": "proof",
+   "source": "LineChart.done"
+  },
+  {
+   "name": "ding",
+   "t": 47.62,
+   "gain_db": -4.0,
+   "scene": "home",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 50.94,
+   "gain_db": -6.0,
+   "scene": "home",
+   "source": "IconSwarm.in"
+  },
+  {
+   "name": "pop_soft",
+   "t": 51.9,
+   "gain_db": -6.0,
+   "scene": "home",
+   "source": "Label"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "science-explainer",
+  "music_bed": "bright_lab_pulse"
+ }
+}

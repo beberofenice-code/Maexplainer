@@ -1,0 +1,864 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "slug": "sterile-mosquitoes",
+  "title": "Why Scientists Release Millions of Mosquitoes",
+  "story_style": "science-explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lufs": -15,
+  "max_tile_zoom": 13,
+  "voice": {
+   "provider": "auto",
+   "continuous": true,
+   "elevenlabs_voice": "Brian",
+   "elevenlabs_model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "edge_voice": "en-US-AndrewNeural",
+   "edge_rate": "+8%"
+  },
+  "music": {
+   "enabled": true,
+   "bed": "bright_lab_pulse",
+   "bpm": 100,
+   "bed_db": -27,
+   "duck_db": -6
+  },
+  "subtitles": {
+   "max_words": 3,
+   "y_pct": 78
+  },
+  "colors": {
+   "priority": [
+    "united_states",
+    "singapore"
+   ]
+  },
+  "_verify": "Template facts are kept deliberately general. Before publishing, re-check the Singapore dengue figure (scene 'proof': 'up to seventy-seven percent', NEA Project Wolbachia) and the chart values, which are an illustrative index, not published data."
+ },
+ "geo": {
+  "context": [
+   "USA",
+   "MEX",
+   "CAN",
+   "SGP",
+   "MYS",
+   "IDN"
+  ],
+  "features": [
+   {
+    "id": "united_states",
+    "source": "natural_earth",
+    "adm0_a3": "USA"
+   },
+   {
+    "id": "california",
+    "source": "osm",
+    "osm": "R165475",
+    "nominatim": "California, United States",
+    "parent": "united_states",
+    "label": [
+     -119.6,
+     37.2
+    ]
+   },
+   {
+    "id": "florida",
+    "source": "osm",
+    "osm": "R162050",
+    "nominatim": "Florida, United States",
+    "parent": "united_states",
+    "label": [
+     -81.6,
+     28.3
+    ]
+   },
+   {
+    "id": "singapore",
+    "source": "natural_earth",
+    "adm0_a3": "SGP"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "mode": "satellite",
+   "_job": "1 grab attention: counter-intuitive claim in the first sentence, fast pull-out from street to state",
+   "narration": "Scientists are releasing millions of mosquitoes in California, on purpose.",
+   "tail_s": 0.2,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -119.79,
+      36.74
+     ],
+     "zoom": 10.6,
+     "pitch": 32,
+     "bearing": -12
+    },
+    {
+     "at_word": "California",
+     "center": [
+      -119.4,
+      37.0
+     ],
+     "zoom": 5.7,
+     "pitch": 18,
+     "bearing": 0,
+     "easing": "easeOutQuart"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "california",
+     "style": "tint",
+     "at_word": "California",
+     "color": "#8FD3FF"
+    }
+   ],
+   "elements": [
+    {
+     "type": "IconSwarm",
+     "icon": "mosquito",
+     "count": 30,
+     "at": [
+      -119.79,
+      36.74
+     ],
+     "radius_px": 300,
+     "from": "center",
+     "size": 58,
+     "at_word": "releasing",
+     "until_word": "purpose",
+     "until_offset": -0.2
+    },
+    {
+     "type": "HookBigStat",
+     "big": "MILLIONS",
+     "text": "of mosquitoes, on purpose",
+     "y_pct": 20,
+     "size": 170,
+     "at_word": "millions"
+    },
+    {
+     "type": "Label",
+     "at": [
+      -119.6,
+      37.6
+     ],
+     "text": "California",
+     "size": 58,
+     "at_word": "California"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "t": 0.05,
+     "gain_db": -4
+    }
+   ],
+   "transition_sfx": null
+  },
+  {
+   "id": "goal",
+   "mode": "satellite",
+   "_job": "2 set the scene + 3 name it: one visual pun (hero prop) for the project's goal",
+   "narration": "The goal? Wipe out the mosquitoes that make us sick.",
+   "tail_s": 0.2,
+   "transition": "cut",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -119.4,
+      37.0
+     ],
+     "zoom": 5.7,
+     "pitch": 18,
+     "bearing": 0
+    },
+    {
+     "t": 4,
+     "center": [
+      -119.6,
+      37.1
+     ],
+     "zoom": 5.9,
+     "pitch": 20,
+     "bearing": 2,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "california",
+     "style": "tint",
+     "color": "#8FD3FF"
+    }
+   ],
+   "elements": [
+    {
+     "type": "IconSwarm",
+     "icon": "mosquito",
+     "count": 22,
+     "area_pct": [
+      18,
+      30,
+      86,
+      62
+     ],
+     "from": "right",
+     "size": 54,
+     "t": 0,
+     "until_word": "Wipe",
+     "until_offset": 0.25
+    },
+    {
+     "type": "HeroIcon",
+     "icon": "swatter",
+     "at_pct": [
+      56,
+      44
+     ],
+     "size": 560,
+     "color": "orange",
+     "chip": "WIPE OUT",
+     "at_word": "Wipe",
+     "until_word": "make"
+    }
+   ]
+  },
+  {
+   "id": "species",
+   "mode": "blueprint",
+   "transition": "whip_pan",
+   "_job": "4 bridge into the lab set + 5 add information: big count, then zoom onto the one that matters",
+   "narration": "There are about three thousand five hundred kinds of mosquito, but one, Aedes aegypti, spreads dengue, Zika and chikungunya.",
+   "blueprint": {
+    "drift": [
+     -18,
+     0
+    ],
+    "zoom_per_s": 0.01
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      0,
+      0
+     ],
+     "zoom": 2,
+     "pitch": 0,
+     "bearing": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "IconSwarm",
+     "icon": "mosquito",
+     "count": 44,
+     "area_pct": [
+      6,
+      22,
+      94,
+      60
+     ],
+     "from": "left",
+     "size": 60,
+     "t": 0.05,
+     "until_word": "Aedes"
+    },
+    {
+     "type": "HookBigStat",
+     "value": 3500,
+     "text": "mosquito species",
+     "text_color": "#EB932A",
+     "y_pct": 66,
+     "size": 190,
+     "at_word": "three",
+     "until_word": "Aedes"
+    },
+    {
+     "type": "LensCallout",
+     "icon": "mosquito",
+     "label": "Aedes aegypti",
+     "at_pct": [
+      50,
+      44
+     ],
+     "radius": 210,
+     "color": "orange",
+     "at_word": "Aedes"
+    },
+    {
+     "type": "IconRow",
+     "y_pct": 17,
+     "size": 150,
+     "label_size": 30,
+     "at_word": "dengue",
+     "items": [
+      {
+       "icon": "virus",
+       "label": "Dengue",
+       "color": "danger",
+       "at_word": "dengue"
+      },
+      {
+       "icon": "virus",
+       "label": "Zika",
+       "color": "danger",
+       "at_word": "Zika"
+      },
+      {
+       "icon": "virus",
+       "label": "Chikungunya",
+       "color": "danger",
+       "at_word": "chikungunya"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deadliest",
+   "mode": "satellite",
+   "_job": "6 show evidence: stakes on a real map (danger zones bloom) + comparison row",
+   "narration": "That makes the mosquito the deadliest animal on Earth, linked to hundreds of thousands of deaths every year.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      25,
+      4
+     ],
+     "zoom": 2.5,
+     "pitch": 12,
+     "bearing": 0
+    },
+    {
+     "at_word": "hundreds",
+     "center": [
+      22,
+      2
+     ],
+     "zoom": 2.9,
+     "pitch": 18,
+     "bearing": -3,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "elements": [
+    {
+     "type": "Label",
+     "at_pct": [
+      50,
+      15
+     ],
+     "text": "Deadliest animal",
+     "text_color": "#FFD23F",
+     "size": 74,
+     "at_word": "deadliest"
+    },
+    {
+     "type": "HeatSpots",
+     "color": "danger",
+     "pulse": true,
+     "at_word": "linked",
+     "points": [
+      [
+       -5,
+       10,
+       900
+      ],
+      [
+       20,
+       3,
+       1000
+      ],
+      [
+       35,
+       -4,
+       800
+      ],
+      [
+       78,
+       18,
+       800
+      ],
+      [
+       104,
+       12,
+       800
+      ],
+      [
+       -55,
+       -8,
+       1100
+      ],
+      [
+       -88,
+       15,
+       500
+      ],
+      [
+       46,
+       -19,
+       400
+      ]
+     ]
+    },
+    {
+     "type": "IconRow",
+     "y_pct": 62,
+     "size": 170,
+     "t": 0.2,
+     "step_s": 0.25,
+     "highlight": 3,
+     "highlight_word": "deadliest",
+     "items": [
+      {
+       "icon": "shark",
+       "label": "Sharks"
+      },
+      {
+       "icon": "snake",
+       "label": "Snakes"
+      },
+      {
+       "icon": "person",
+       "label": "Humans"
+      },
+      {
+       "icon": "mosquito",
+       "label": "Mosquitoes",
+       "color": "danger"
+      }
+     ],
+     "until_word": "linked"
+    }
+   ]
+  },
+  {
+   "id": "lab",
+   "mode": "blueprint",
+   "transition": "whip_pan",
+   "_job": "7 mechanism in the lab set: rear -> sort -> infect, one icon beat per clause",
+   "narration": "So labs raise millions of them, pick out the males, which don't bite, and infect them with a bacterium called Wolbachia.",
+   "blueprint": {
+    "drift": [
+     -16,
+     0
+    ],
+    "zoom_per_s": 0.012
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      0,
+      0
+     ],
+     "zoom": 2,
+     "pitch": 0,
+     "bearing": 0
+    }
+   ],
+   "elements": [
+    {
+     "type": "HeroIcon",
+     "icon": "machine",
+     "enter": "pop",
+     "exit": "fade",
+     "ink": "#FFFFFF",
+     "color": "#0A5DAA",
+     "at_pct": [
+      22,
+      40
+     ],
+     "size": 340,
+     "t": 0,
+     "until_word": "males"
+    },
+    {
+     "type": "IconSwarm",
+     "icon": "mosquito",
+     "count": 28,
+     "area_pct": [
+      40,
+      28,
+      94,
+      56
+     ],
+     "from": "left",
+     "size": 50,
+     "at_word": "raise",
+     "until_word": "males"
+    },
+    {
+     "type": "LinkedBadges",
+     "radius": 120,
+     "at_word": "males",
+     "until_word": "infect",
+     "links": [
+      [
+       "m",
+       "f"
+      ]
+     ],
+     "dashed": true,
+     "nodes": [
+      {
+       "id": "m",
+       "icon": "mosquito",
+       "color": "male",
+       "sub": "Males: no bite",
+       "at_pct": [
+        30,
+        40
+       ],
+       "at_word": "males"
+      },
+      {
+       "id": "f",
+       "icon": "mosquito",
+       "color": "female",
+       "sub": "Females bite",
+       "at_pct": [
+        70,
+        40
+       ],
+       "at_word": "bite"
+      }
+     ]
+    },
+    {
+     "type": "LensCallout",
+     "icon": "syringe",
+     "label": "Wolbachia",
+     "at_pct": [
+      50,
+      42
+     ],
+     "radius": 200,
+     "color": "good",
+     "at_word": "infect"
+    },
+    {
+     "type": "IconSwarm",
+     "icon": "mosquito",
+     "variant": "badge",
+     "color": "good",
+     "count": 18,
+     "area_pct": [
+      14,
+      62,
+      86,
+      72
+     ],
+     "from": "bottom",
+     "size": 66,
+     "at_word": "Wolbachia"
+    }
+   ]
+  },
+  {
+   "id": "release",
+   "mode": "satellite",
+   "_job": "8a show evidence: back on the real map, good bugs released, outcome as two icon beats",
+   "narration": "Released into the wild, they mate with females, but the eggs never hatch, so the next generation shrinks.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -119.79,
+      36.74
+     ],
+     "zoom": 11.2,
+     "pitch": 30,
+     "bearing": 8
+    },
+    {
+     "at_word": "shrinks",
+     "center": [
+      -119.79,
+      36.74
+     ],
+     "zoom": 9.6,
+     "pitch": 24,
+     "bearing": 0,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "elements": [
+    {
+     "type": "IconSwarm",
+     "icon": "mosquito",
+     "variant": "badge",
+     "color": "good",
+     "count": 26,
+     "at": [
+      -119.79,
+      36.74
+     ],
+     "radius_px": 330,
+     "from": "center",
+     "size": 60,
+     "t": 0.1
+    },
+    {
+     "type": "Label",
+     "at_pct": [
+      50,
+      16
+     ],
+     "text": "Good bugs",
+     "text_color": "#1BB85F",
+     "size": 70,
+     "at_word": "Released",
+     "until_word": "eggs"
+    },
+    {
+     "type": "IconRow",
+     "y_pct": 64,
+     "size": 180,
+     "at_word": "eggs",
+     "items": [
+      {
+       "icon": "egg",
+       "label": "Eggs",
+       "at_word": "eggs"
+      },
+      {
+       "icon": "cross",
+       "label": "Never hatch",
+       "color": "danger",
+       "at_word": "hatch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "proof",
+   "mode": "satellite",
+   "_job": "8b proof with a number and a chart: fly to the place it already works",
+   "narration": "In Singapore, millions of these males are released every week, and in those neighbourhoods dengue cases fell by up to seventy-seven percent.",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      103.8,
+      6
+     ],
+     "zoom": 4.2,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "Singapore",
+     "center": [
+      103.82,
+      1.35
+     ],
+     "zoom": 10.4,
+     "pitch": 26,
+     "bearing": -6,
+     "easing": "easeInOutCubic"
+    },
+    {
+     "at_word": "dengue",
+     "center": [
+      103.83,
+      1.33
+     ],
+     "zoom": 10.8,
+     "pitch": 28,
+     "bearing": -4,
+     "easing": "linear"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "singapore",
+     "style": "tint",
+     "at_word": "Singapore"
+    }
+   ],
+   "elements": [
+    {
+     "type": "IconSwarm",
+     "icon": "mosquito",
+     "variant": "badge",
+     "color": "good",
+     "count": 30,
+     "at": [
+      103.82,
+      1.35
+     ],
+     "radius_px": 260,
+     "from": "center",
+     "size": 52,
+     "at_word": "millions",
+     "until_word": "dengue"
+    },
+    {
+     "type": "StatBadge",
+     "at_pct": [
+      50,
+      18
+     ],
+     "text": "Millions",
+     "label": "released every week",
+     "at_word": "millions",
+     "until_word": "dengue"
+    },
+    {
+     "type": "LineChartPanel",
+     "title": "Dengue in release areas",
+     "subtitle": "index, before = 100 (illustrative)",
+     "at_pct": [
+      50,
+      38
+     ],
+     "headline": "-77%",
+     "at_word": "dengue",
+     "series": [
+      {
+       "label": "Dengue",
+       "color": "danger",
+       "values": [
+        100,
+        97,
+        78,
+        49,
+        23
+       ]
+      }
+     ],
+     "x_labels": [
+      "Before",
+      "Year 1",
+      "Year 2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "mode": "satellite",
+   "_job": "9 deliver the conclusion: bring it back home, name the places the viewer knows",
+   "narration": "And now the same idea is spreading across America, from California to Florida.",
+   "tail_s": 0.9,
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -101,
+      37
+     ],
+     "zoom": 3.3,
+     "pitch": 10,
+     "bearing": 0
+    },
+    {
+     "at_word": "Florida",
+     "center": [
+      -100,
+      34
+     ],
+     "zoom": 3.65,
+     "pitch": 16,
+     "bearing": 2,
+     "easing": "easeInOutCubic"
+    }
+   ],
+   "layers": [
+    {
+     "feature": "california",
+     "style": "tint",
+     "at_word": "California",
+     "color": "#8FD3FF"
+    },
+    {
+     "feature": "florida",
+     "style": "tint",
+     "at_word": "Florida",
+     "color": "#8FD3FF"
+    }
+   ],
+   "elements": [
+    {
+     "type": "IconSwarm",
+     "icon": "mosquito",
+     "variant": "badge",
+     "color": "good",
+     "count": 12,
+     "at": [
+      -119.6,
+      36.9
+     ],
+     "radius_px": 90,
+     "from": "center",
+     "size": 40,
+     "at_word": "California",
+     "until_word": "Florida"
+    },
+    {
+     "type": "Label",
+     "at": [
+      -119.6,
+      38.4
+     ],
+     "text": "California",
+     "size": 54,
+     "at_word": "California"
+    },
+    {
+     "type": "Label",
+     "at": [
+      -81.6,
+      29.6
+     ],
+     "text": "Florida",
+     "size": 54,
+     "at_word": "Florida"
+    },
+    {
+     "type": "HeatSpots",
+     "color": "danger",
+     "at_word": "Florida",
+     "stagger_s": 0.12,
+     "points": [
+      [
+       -90.1,
+       30.4,
+       230
+      ],
+      [
+       -95.4,
+       29.8,
+       230
+      ],
+      [
+       -98.3,
+       26.5,
+       200
+      ],
+      [
+       -86.8,
+       33.5,
+       180
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

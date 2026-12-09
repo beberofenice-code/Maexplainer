@@ -16,6 +16,7 @@ import { FlagFight, FlagFighter } from "./components/FlagFighter";
 import { SceneCutaway, stageAt } from "./components/SceneCutaway";
 import { AlertBanner, DateStamp, EraLabel, FIRE_DEFAULT_S, FireBurnTransition, HookBigStat, MoralePulse, RpgStatCard } from "./components/storyfx";
 import { NationHealthBar, NotificationToast, StrategyChat, StrategyHud } from "./components/StrategyHud";
+import { BlueprintStage, HeatSpots, HeroIcon, IconRow, IconSwarm, LensCallout, LineChartPanel, LinkedBadges } from "./components/sciencefx";
 import { flagOf, type ElementProps } from "./components/ctx";
 import { palette } from "./lib/style";
 import type { MapMode, ProjectData, SceneSpec, SceneTiming } from "./types";
@@ -45,6 +46,13 @@ export const SCREEN_ELEMENTS: Record<string, React.FC<ElementProps>> = {
   NationHealthBar,
   NotificationToast,
   StrategyChat,
+  // science-explainer toolkit
+  IconSwarm,
+  LensCallout,
+  IconRow,
+  LinkedBadges,
+  LineChartPanel,
+  HeroIcon,
 };
 /** Drawn last, above subtitles-level UI (full-screen transitions). */
 export const TOP_ELEMENTS: Record<string, React.FC<ElementProps>> = { FireBurnTransition };
@@ -55,6 +63,7 @@ export const PLANE_ELEMENTS: Record<string, React.FC<ElementProps>> = {
   ShiftingBorderSpline,
   TrueScaleCityCompare,
   TerritoryConquestWipe,
+  HeatSpots,
 };
 
 /** Mode at scene-local time t: scene.mode, then mode_at cuts, then FireBurnTransition midpoints. */
@@ -85,14 +94,23 @@ const Scene: React.FC<{ scene: SceneSpec; timing: SceneTiming; data: ProjectData
   const cam = cameraAt(scene.camera, clock, t);
   const tr = scene.transition ?? assets.style.transition ?? "dip";
   // scene-in: dip from black + zoom settle (default), whip-pan (fast slide + horizontal blur), or hard cut
-  const inP = index === 0 || tr === "cut" ? 1 : Math.min(1, frame / (tr === "whip_pan" ? 9 : 8));
-  const punch = tr === "dip" ? 1 + (1 - inP) * 0.06 : 1;
+  const inP = index === 0 || tr === "cut" ? 1 : Math.min(1, frame / (tr === "whip_pan" ? 9 : tr === "zoom" ? 10 : 8));
+  // zoom: the new picture punches in from 1.5x with a blur + brightness flash (map "zoom transition")
+  const zoomK = tr === "zoom" && index > 0 ? Math.pow(1 - inP, 2) : 0;
+  const punch = tr === "dip" ? 1 + (1 - inP) * 0.06 : 1 + zoomK * 0.5;
+  const zoomFilter = zoomK > 0.01 ? `blur(${(zoomK * 16).toFixed(1)}px) brightness(${(1 + zoomK * 0.7).toFixed(2)})` : undefined;
   const whipX = tr === "whip_pan" && index > 0 ? Math.pow(1 - inP, 2.2) * W * 0.9 : 0;
   const whipBlur = tr === "whip_pan" && index > 0 ? Math.round((1 - inP) * 40) : 0;
   const vp = makeViewport(W, H, cam);
   const dc = assets.colors.defaults.dark_cutaway;
   const mode = modeAt(scene, clock, t);
   const stage = mode === "cutaway" ? stageAt(scene.cutaway, clock, t, W, fps) : { x: 0, v: 0 };
+  // blueprint "lab" set: slow camera breathing (drift px/s + zoom %/s) applied to grid and elements
+  const bp = scene.blueprint ?? {};
+  const bpDrift = bp.drift ?? [-14, 0];
+  const bpZoom = mode === "blueprint" ? 1 + ((bp.zoom_per_s ?? 0.012) * t) : 1;
+  const bpX = mode === "blueprint" ? bpDrift[0] * t : 0;
+  const bpY = mode === "blueprint" ? bpDrift[1] * t : 0;
   const ctx = { vp, assets, clock, frame, fps, mode, stageX: stage.x, stageV: stage.v };
   const elements = scene.elements ?? [];
   const timed = (el: any) => {
@@ -102,7 +120,7 @@ const Scene: React.FC<{ scene: SceneSpec; timing: SceneTiming; data: ProjectData
   };
   const pp = palette(assets.style, mode);
   const bg =
-    mode === "dark_cutaway" ? dc.background : mode === "parchment" ? pp.ocean : mode === "strategy_hud" ? pp.ocean : mode === "dark_tactical" ? pp.background : "#05070A";
+    mode === "dark_cutaway" ? dc.background : mode === "parchment" ? pp.ocean : mode === "strategy_hud" ? pp.ocean : mode === "dark_tactical" ? pp.background : mode === "blueprint" ? pp.ground : "#05070A";
   const renderScreen = (filter: (type: string) => boolean, reg: Record<string, React.FC<ElementProps>>) =>
     elements.map((el, i) => {
       const C = reg[el.type];
@@ -122,9 +140,11 @@ const Scene: React.FC<{ scene: SceneSpec; timing: SceneTiming; data: ProjectData
           <feGaussianBlur stdDeviation={`${Math.max(whipBlur, stageBlur)} 0`} />
         </filter>
       </svg>
-      <AbsoluteFill style={{ transform: `translateX(${whipX}px) scale(${punch})`, filter: whipBlur > 1 ? `url(#scene-whip-${index})` : undefined }}>
+      <AbsoluteFill style={{ transform: `translateX(${whipX}px) scale(${punch})`, filter: whipBlur > 1 ? `url(#scene-whip-${index})` : zoomFilter }}>
         {mode === "cutaway" && scene.cutaway ? (
           <SceneCutaway spec={scene.cutaway} stageX={stage.x} stageV={stage.v} t={t} W={W} H={H} accent={accent} />
+        ) : mode === "blueprint" ? (
+          <BlueprintStage pal={pp} W={W} H={H} dx={bpX} dy={bpY} grid={bp.grid} />
         ) : (
           <AbsoluteFill style={{ perspective: `${PERSPECTIVE}px`, perspectiveOrigin: "50% 50%" }}>
             {mode === "dark_tactical" ? (
@@ -182,7 +202,11 @@ const Scene: React.FC<{ scene: SceneSpec; timing: SceneTiming; data: ProjectData
         ) : (
           renderScreen((ty) => STAGE_ELEMENTS.has(ty), SCREEN_ELEMENTS)
         )}
-        {renderScreen((ty) => !STAGE_ELEMENTS.has(ty), SCREEN_ELEMENTS)}
+        {mode === "blueprint" ? (
+          <AbsoluteFill style={{ transform: `translate(${bpX * 0.5}px, ${bpY * 0.5}px) scale(${bpZoom})` }}>{renderScreen((ty) => !STAGE_ELEMENTS.has(ty), SCREEN_ELEMENTS)}</AbsoluteFill>
+        ) : (
+          renderScreen((ty) => !STAGE_ELEMENTS.has(ty), SCREEN_ELEMENTS)
+        )}
       </AbsoluteFill>
       {index > 0 && tr === "dip" ? <AbsoluteFill style={{ backgroundColor: "#000", opacity: (1 - inP) * 0.55, pointerEvents: "none" }} /> : null}
       {renderScreen(() => true, TOP_ELEMENTS)}

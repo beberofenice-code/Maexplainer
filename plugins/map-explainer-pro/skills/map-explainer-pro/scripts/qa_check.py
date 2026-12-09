@@ -57,6 +57,8 @@ def hue_deg(rgb):
 
 
 def resolve_fill(key, colors):
+    if isinstance(key, str) and key.startswith("#"):
+        return key.upper()
     for _ in range(6):
         for group in ("countries", "overlays"):
             if key in colors[group]:
@@ -129,8 +131,8 @@ def main():
         cam = mx.camera_at(sc["camera"], clock, tl)
         frame = grab(video, t_glob - a.start, W, H).astype(float)
         lumas.append(frame.mean())
-        if mode == "cutaway":
-            check(f"scene {sc['id']}", True, "cutaway stage at probe time: no map layers to color-check")
+        if mode in ("cutaway", "blueprint"):
+            check(f"scene {sc['id']}", True, f"{mode} stage at probe time: no map layers to color-check")
             continue
         for layer in sc.get("layers", []):
             f = feats.get(layer["feature"])

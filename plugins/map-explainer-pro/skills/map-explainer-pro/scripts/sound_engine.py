@@ -6,11 +6,13 @@ Outputs (in <project>/assets/audio/):
   timestamps.json    scene timing + word-level timestamps (+ resolved SFX cues) -> drives the engine
   sfx/*.wav          stereo micro-SFX (synthesized, no samples needed): whoosh_deep, whip_pan,
                      pop_marimba, paper_slide, sword_clash, bow_release, ui_alert_ping, chat_pop,
-                     morale_chime, fire_crackle, tug_stretch, border_flip, chime_reveal
+                     morale_chime, fire_crackle, tug_stretch, border_flip, chime_reveal,
+                     ding, pop_soft, click_ui
   bed.wav            story-style music bed (meta.music.bed or the preset's):
                        curious_marimba        112 BPM marimba + plucked pulse   (modern-geography)
                        epic_playful_history   104 BPM pizzicato + timpani + brass stabs (history-comedy)
                        tense_geopolitics       92 BPM synth pulse + drone + ticking hats (geopolitics-modern)
+                       bright_lab_pulse       100 BPM pluck arps + round sub + soft kick (science-explainer)
   mix.wav            VO + SFX + side-chain ducked bed (-6 dB under VO by default), two-pass
                      loudness-normalized to meta.lufs (-15 LUFS)
 
@@ -54,6 +56,7 @@ SR = 48000
 SFX_NAMES = [
     "whoosh_deep", "whip_pan", "pop_marimba", "paper_slide", "sword_clash", "bow_release", "ui_alert_ping",
     "chat_pop", "morale_chime", "fire_crackle", "tug_stretch", "border_flip", "chime_reveal",
+    "ding", "pop_soft", "click_ui",
 ]
 RNG = np.random.default_rng(1729)  # deterministic synthesis
 
@@ -457,7 +460,40 @@ def sfx_fire_crackle():
     return fade(norm_peak(st, -1), 0.005, 0.3)
 
 
+def sfx_ding():
+    """Single clean bell 'ding' (science-explainer cuts, lenses, stats): bright fundamental + soft inharmonic partials."""
+    n = int(0.9 * SR)
+    t = np.arange(n) / SR
+    f0 = 1760.0
+    x = sum(a * np.sin(2 * np.pi * f0 * r * t) * np.exp(-t / (0.42 / r ** 0.6)) for r, a in [(1, 1.0), (2.0, 0.22), (2.76, 0.16), (5.4, 0.05)])
+    x *= np.clip(t / 0.0015, 0, 1)
+    st = np.stack([x, np.concatenate([np.zeros(30), x[:-30]])], axis=1)
+    return fade(norm_peak(st, -1), 0.001, 0.15)
+
+
+def sfx_pop_soft():
+    """Round bubble/mouth pop: fast downward sine sweep + tiny transient (icons popping in)."""
+    n = int(0.14 * SR)
+    t = np.arange(n) / SR
+    f = 280 + 900 * np.exp(-t / 0.018)
+    body = np.sin(2 * np.pi * np.cumsum(f) / SR) * env_exp(n, 0.035, 0.0015)
+    tick = sosfilt(butter(2, 2500, "highpass", fs=SR, output="sos"), RNG.standard_normal(n)) * env_exp(n, 0.003, 0.0003) * 0.25
+    return fade(norm_peak(pan(body + tick, 0.1), -1), 0.0005, 0.02)
+
+
+def sfx_click_ui():
+    """Crisp UI click (chart panels, arrows): short filtered noise tick + 3.2 kHz blip."""
+    n = int(0.07 * SR)
+    t = np.arange(n) / SR
+    tick = sosfilt(butter(2, [2000, 9000], "bandpass", fs=SR, output="sos"), RNG.standard_normal(n)) * env_exp(n, 0.004, 0.0002)
+    blip = np.sin(2 * np.pi * 3200 * t) * env_exp(n, 0.012, 0.0005) * 0.5
+    return fade(norm_peak(pan(tick + blip, -0.1), -1), 0.0002, 0.01)
+
+
 SFX_BUILDERS = {
+    "ding": sfx_ding,
+    "pop_soft": sfx_pop_soft,
+    "click_ui": sfx_click_ui,
     "whoosh_deep": sfx_whoosh_deep,
     "whip_pan": sfx_whip_pan,
     "sword_clash": sfx_sword_clash,
@@ -701,7 +737,57 @@ def bed_curious_marimba(total_s, bpm=112):
     return _env_fade(out[: int(total_s * SR)])
 
 
+def bed_bright_lab_pulse(total_s, bpm=100):
+    """Bright, curious tech/science bed: C-major-7 pluck arpeggios in 16ths, round sub bass on the
+    beats, soft kick on 1 & 3, rim tick on 2 & 4, airy filtered pad. Light enough to sit under VO."""
+    beat = 60.0 / bpm
+    n = int((total_s + 2) * SR)
+    out = np.zeros((n, 2))
+    place = _placer(out)
+    chords = [("C", ["C", "E", "G", "B"]), ("A", ["A", "C", "E", "G"]), ("F", ["F", "A", "C", "E"]), ("G", ["G", "B", "D", "E"])]
+    arp = [0, 1, 2, 3, 2, 1, 2, 3, 0, 2, 1, 3, 2, 3, 1, 2]
+    cache = {}
+
+    def pl(f, dur=0.5, bright=0.55):
+        k = (round(f, 2), dur, bright)
+        if k not in cache:
+            cache[k] = pluck(f, dur, 0.992, bright)
+        return cache[k]
+
+    kick_n = int(0.3 * SR)
+    kt = np.arange(kick_n) / SR
+    kick = np.sin(2 * np.pi * np.cumsum(50 + 70 * np.exp(-kt / 0.03)) / SR) * env_exp(kick_n, 0.12, 0.001)
+    rim_n = int(0.05 * SR)
+    rim = sosfilt(butter(2, [1500, 6000], "bandpass", fs=SR, output="sos"), RNG.standard_normal(rim_n)) * env_exp(rim_n, 0.008, 0.0004)
+    bars = int(total_s / (4 * beat)) + 2
+    for b in range(bars):
+        root, tones = chords[b % 4]
+        t0 = b * 4 * beat
+        for k in range(16):
+            if k in (6, 14) and b % 2 == 1:
+                continue
+            name = tones[arp[k]]
+            place(pl(midi(name, 5 if arp[k] < 2 else 6), 0.45, 0.6), t0 + k * beat / 4, 0.09 * (1.0 if k % 4 == 0 else 0.65), [-0.4, 0.4][k % 2])
+        for q in range(4):
+            sub_n = int(beat * 0.9 * SR)
+            st_ = np.arange(sub_n) / SR
+            sub = np.sin(2 * np.pi * midi(root, 2) * st_) * env_exp(sub_n, 0.22, 0.004)
+            place(sub, t0 + q * beat, 0.32 if q % 2 == 0 else 0.22, 0)
+        place(kick, t0, 0.5, 0)
+        place(kick, t0 + 2 * beat, 0.4, 0)
+        place(rim, t0 + beat, 0.12, 0.25)
+        place(rim, t0 + 3 * beat, 0.12, 0.25)
+        pad_n = int(4 * beat * SR)
+        pad_ = sum(_saw(midi(nm, 4), pad_n, d) for nm in tones[:3] for d in (-0.003, 0.004))
+        pad_ = sosfilt(butter(2, 900, "lowpass", fs=SR, output="sos"), pad_)
+        pt_ = np.arange(pad_n) / SR
+        pad_ *= np.clip(pt_ / 0.5, 0, 1) * np.clip((4 * beat - pt_) / 0.5, 0, 1)
+        place(norm_peak(pad_, -1), t0, 0.05, 0)
+    return _env_fade(out[: int(total_s * SR)])
+
+
 MUSIC_BEDS = {
+    "bright_lab_pulse": bed_bright_lab_pulse,
     "curious_marimba": bed_curious_marimba,
     "epic_playful_history": bed_epic_playful_history,
     "tense_geopolitics": bed_tense_geopolitics,
@@ -832,6 +918,34 @@ def resolve_cues(sb, ts):
                 for b in el.get("bars", []) or []:
                     if b.get("to") is not None:
                         add(name, clock.at(b) if (b.get("at_word") or b.get("t") is not None) else start, g, "HealthBar.change")
+            elif ty == "IconSwarm":
+                cnt = el.get("count", 24)
+                stg = el.get("stagger_s", min(0.06, 1.2 / max(1, cnt)))
+                add(name, start, g, "IconSwarm.in")
+                if cnt >= 40:  # only big swarms get a second, quieter pop
+                    add(name, start + min(0.6, cnt * stg * 0.5), g - 4, "IconSwarm.mid")
+            elif ty == "IconRow":
+                for k, it in enumerate(el.get("items", []) or []):
+                    t_it = clock.at(it) if (it.get("at_word") or it.get("t") is not None) else start + k * el.get("step_s", 0.3)
+                    add(name, t_it, g - (0 if k == 0 else 4), "IconRow.item")
+                if el.get("highlight") is not None:
+                    hw = {"at_word": el.get("highlight_word"), "t": el.get("highlight_t")}
+                    t_hi = clock.at(hw) if (hw["at_word"] or hw["t"] is not None) else start + len(el.get("items", [])) * el.get("step_s", 0.3) + 0.3
+                    add("ding", t_hi, -6.0, "IconRow.highlight")
+            elif ty == "LinkedBadges":
+                for k, nd in enumerate(el.get("nodes", []) or []):
+                    t_nd = clock.at(nd) if (nd.get("at_word") or nd.get("t") is not None) else start + k * el.get("step_s", 0.45)
+                    add(name, t_nd, g, "LinkedBadges.node")
+            elif ty == "LineChartPanel":
+                add(name, start, g, "LineChart.open")
+                n_series = len(el.get("series", []) or [])
+                add("ding", start + 0.27 + el.get("draw_s", 1.4) + el.get("series_step_s", 0.35) * max(0, n_series - 1), -6.0, "LineChart.done")
+            elif ty == "HeroIcon":
+                add(name, start, g, "HeroIcon.in")
+                if el.get("exit", "whip") == "whip":
+                    add(name, clock.until(el) - 0.3, g - 2, "HeroIcon.out")
+                if el.get("chip"):
+                    add("pop_soft", start + 0.38, -6.0, "HeroIcon.chip")
             elif ty == "CharacterPuppet" and el.get("prop") == "bow" and el.get("pose", "draw_bow") == "draw_bow":
                 add(name, start, g, ty)
                 add("bow_release", start + el.get("release_s", 0.8), -5.0, "CharacterPuppet.bow")

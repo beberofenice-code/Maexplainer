@@ -1,7 +1,7 @@
 {
   "name": "map-explainer-pro",
-  "version": "1.0.0",
-  "description": "End-to-end vertical map explainer videos (geography, history comedy, geopolitics): storyboard, geo + tiles, flag colors, voiceover, SFX/music, Remotion render, QA.",
+  "version": "1.1.0",
+  "description": "End-to-end vertical map explainer videos (geography, history comedy, geopolitics, science & tech): storyboard, geo + tiles, flag colors, voiceover, SFX/music, Remotion render, QA.",
   "author": { "name": "beberofenice-code" },
   "homepage": "https://github.com/beberofenice-code/Maexplainer",
   "repository": "https://github.com/beberofenice-code/Maexplainer",
