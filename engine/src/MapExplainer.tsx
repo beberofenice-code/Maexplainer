@@ -16,7 +16,7 @@ import { FlagFight, FlagFighter } from "./components/FlagFighter";
 import { SceneCutaway, stageAt } from "./components/SceneCutaway";
 import { AlertBanner, DateStamp, EraLabel, FIRE_DEFAULT_S, FireBurnTransition, HookBigStat, MoralePulse, RpgStatCard } from "./components/storyfx";
 import { NationHealthBar, NotificationToast, StrategyChat, StrategyHud } from "./components/StrategyHud";
-import { BlueprintStage, HeatSpots, HeroIcon, IconRow, IconSwarm, LensCallout, LineChartPanel, LinkedBadges } from "./components/sciencefx";
+import { BlueprintStage, EarthCutaway, HeatSpots, HeroIcon, IconRow, IconSwarm, LensCallout, LineChartPanel, LinkedBadges } from "./components/sciencefx";
 import { flagOf, type ElementProps } from "./components/ctx";
 import { palette } from "./lib/style";
 import type { MapMode, ProjectData, SceneSpec, SceneTiming } from "./types";
@@ -53,6 +53,7 @@ export const SCREEN_ELEMENTS: Record<string, React.FC<ElementProps>> = {
   LinkedBadges,
   LineChartPanel,
   HeroIcon,
+  EarthCutaway,
 };
 /** Drawn last, above subtitles-level UI (full-screen transitions). */
 export const TOP_ELEMENTS: Record<string, React.FC<ElementProps>> = { FireBurnTransition };

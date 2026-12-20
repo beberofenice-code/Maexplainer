@@ -57,6 +57,7 @@ AUTO_SFX = {
     "LineChartPanel": "click_ui",
     "HeroIcon": "whip_pan",
     "HeatSpots": "pop_soft",
+    "EarthCutaway": "ding",
 }
 
 

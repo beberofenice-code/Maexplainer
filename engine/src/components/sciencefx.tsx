@@ -3,7 +3,7 @@ import { AbsoluteFill, random } from "remotion";
 import { clamp01, lerp, presence } from "../lib/anim";
 import { resolveColor } from "../lib/colors";
 import { palette } from "../lib/style";
-import { easeIn, GLASS_EDGE, inkOn, KICKER, settle, SOFT_TEXT_SHADOW } from "../lib/ui";
+import { easeIn, GLASS_BG, GLASS_EDGE, GLASS_SHADOW, inkOn, KICKER, settle, SOFT_TEXT_SHADOW } from "../lib/ui";
 import { fonts, point, type ElementCtx, type ElementProps } from "./ctx";
 import type { LngLat } from "../types";
 
@@ -222,6 +222,35 @@ export const GLYPHS: Record<string, Glyph> = {
     <g stroke={c} {...sw} strokeWidth={5}>
       <circle r={36} />
       <path d="M-25,-25 L25,25" />
+    </g>
+  ),
+  drill: (c, f) => (
+    <g stroke={c} {...sw} strokeWidth={3.4}>
+      <rect x={-26} y={-44} width={52} height={14} rx={5} fill={f} fillOpacity={f === c ? 0.3 : 0.95} />
+      <rect x={-16} y={-30} width={32} height={14} rx={3} fill={f} fillOpacity={f === c ? 0.22 : 0.85} />
+      <path d="M-13,-16 L13,-16 L8,30 L0,46 L-8,30 Z" fill={f} fillOpacity={f === c ? 0.22 : 0.92} />
+      <path d="M-12,-6 L11,4 M-10,8 L9,18 M-8,22 L7,30" strokeWidth={3.2} />
+    </g>
+  ),
+  wave: (c) => (
+    <g stroke={c} {...sw} strokeWidth={3.6}>
+      <path d="M-42,0 L-26,0 L-18,-24 L-8,28 L2,-34 L12,24 L20,-12 L28,0 L42,0" />
+      <path d="M-26,-34 A42,42 0 0 1 26,-34" strokeWidth={2.4} opacity={0.55} />
+      <path d="M-26,34 A42,42 0 0 0 26,34" strokeWidth={2.4} opacity={0.55} />
+    </g>
+  ),
+  magnet: (c) => (
+    <g stroke={c} {...sw} strokeWidth={3.4}>
+      <path d="M-28,-32 L-28,6 A28,28 0 0 0 28,6 L28,-32 L12,-32 L12,6 A12,12 0 0 1 -12,6 L-12,-32 Z" fill={c} fillOpacity={0.22} />
+      <line x1={-28} y1={-18} x2={-12} y2={-18} />
+      <line x1={12} y1={-18} x2={28} y2={-18} />
+      <path d="M-38,-22 C-46,-2 -42,26 -24,40 M38,-22 C46,-2 42,26 24,40" strokeWidth={2.2} strokeDasharray="4 5" opacity={0.75} />
+    </g>
+  ),
+  flame: (c, f) => (
+    <g stroke={c} {...sw} strokeWidth={3.2}>
+      <path d="M2,-44 C18,-24 32,-6 30,14 C28,32 14,44 0,44 C-16,44 -30,30 -30,12 C-30,-4 -20,-16 -12,-24 C-12,-12 -6,-6 -2,-12 C-4,-26 -2,-36 2,-44 Z" fill={f} fillOpacity={f === c ? 0.24 : 0.9} />
+      <path d="M2,-8 C10,2 14,12 12,24 C10,32 4,36 0,36 C-6,36 -12,30 -12,22 C-12,12 -4,4 2,-8 Z" fill={c} fillOpacity={0.4} />
     </g>
   ),
   dot: (c) => <circle r={30} fill={c} />,
@@ -824,3 +853,276 @@ export const HeatSpots: React.FC<ElementProps> = ({ spec, ctx, startF, endF }) =
     </g>
   );
 };
+
+/* ------------------------------------------------------------------ EarthCutaway */
+/**
+ * Animated 2.5D concentric planetary cross-section for interior-of-Earth explainers.
+ * Slices open an exterior Earth sphere to reveal concentric interior shells (Crust, Mantle,
+ * Liquid Outer Core with swirling dynamo currents, and a glowing 3D Solid Inner Core sphere),
+ * or zooms in (`variant: "closeup"`) to show tilted iron crystal lattices in the Innermost Core.
+ * Each layer lights up with an elbow leader line + frosted-glass card on its spoken word.
+ */
+interface CutawayLayerSpec {
+  id?: string;
+  label: string;
+  sub?: string;
+  color?: string;
+  r_frac: number;
+  angle_deg?: number;
+  at_word?: string;
+  t?: number;
+}
+
+const DEFAULT_EARTH_LAYERS: CutawayLayerSpec[] = [
+  { id: "crust", label: "Crust", sub: "5–70 km · Solid Rock", color: "#B08968", r_frac: 1.0, angle_deg: -44 },
+  { id: "mantle", label: "Mantle", sub: "2,900 km · Hot Silicate", color: "#D14925", r_frac: 0.93, angle_deg: -14 },
+  { id: "outer_core", label: "Outer Core", sub: "2,260 km · Liquid Iron", color: "#FF9F1C", r_frac: 0.56, angle_deg: 20 },
+  { id: "inner_core", label: "Inner Core", sub: "1,220 km · Solid Metal", color: "#FFD23F", r_frac: 0.25, angle_deg: 46 },
+];
+
+const CLOSEUP_CORE_LAYERS: CutawayLayerSpec[] = [
+  { id: "outer_core", label: "Outer Core", sub: "Molten Iron · Swirling", color: "#FF9F1C", r_frac: 1.0, angle_deg: -36 },
+  { id: "inner_core", label: "Inner Core", sub: "1,220 km · N–S Crystals", color: "#FFD23F", r_frac: 0.66, angle_deg: 4 },
+  { id: "innermost", label: "Innermost Core", sub: "650 km · Tilted Fossil", color: "#5CE1E6", r_frac: 0.35, angle_deg: 40 },
+];
+
+export const EarthCutaway: React.FC<ElementProps> = ({ spec, ctx, startF, endF }) => {
+  const variant = (spec.variant as string) ?? "full";
+  const layers = ((spec.layers as CutawayLayerSpec[]) ?? (variant === "closeup" ? CLOSEUP_CORE_LAYERS : DEFAULT_EARTH_LAYERS)).map((ly, i, arr) => ({
+    ...ly,
+    inner_frac: i + 1 < arr.length ? arr[i + 1].r_frac : 0,
+  }));
+  const pt = point(spec, ctx) ?? [ctx.vp.W * 0.325, ctx.vp.H * 0.42];
+  const [cx, cy] = pt;
+  const R = (spec.radius as number) ?? 246;
+  const p = presence(ctx.frame, startF, endF, 6, 10);
+  const popS = settle(ctx.frame, startF, 16);
+  const openK = ease3((ctx.frame - startF - 4) / Math.round(0.65 * ctx.fps));
+  const startDeg = -72;
+  const sweepDeg = Math.max(0.5, 224 * openK);
+  const a0 = (startDeg * Math.PI) / 180;
+  const a1 = ((startDeg + sweepDeg) * Math.PI) / 180;
+  const Rr = R * 1.05;
+  const wedgeD =
+    openK <= 0.01
+      ? "M0,0 Z"
+      : `M0,0 L${(Math.cos(a0) * Rr).toFixed(1)},${(Math.sin(a0) * Rr).toFixed(1)} A${Rr},${Rr} 0 ${sweepDeg > 180 ? 1 : 0} 1 ${(Math.cos(a1) * Rr).toFixed(1)},${(Math.sin(a1) * Rr).toFixed(1)} Z`;
+
+  const uid = `ec-${startF}-${variant}`;
+  const f = fonts(ctx);
+  const cardX = (((spec.card_x_pct as number) ?? 59.5) / 100) * ctx.vp.W;
+  const cardW = (spec.card_width as number) ?? 384;
+  const cardGap = layers.length >= 4 ? 148 : 176;
+  const stackTop = cy - ((layers.length - 1) * cardGap) / 2;
+  const spin = (ctx.frame - startF) * 0.85;
+  const corePulse = 1 + 0.035 * Math.sin((ctx.frame - startF) / 7);
+  const centerLayer = layers[layers.length - 1];
+  const centerR = R * centerLayer.r_frac;
+  const centerCol = tone(centerLayer.color, ctx, "#FFD23F");
+
+  return (
+    <div style={{ position: "absolute", inset: 0, opacity: p }}>
+      <svg width={ctx.vp.W} height={ctx.vp.H} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <defs>
+          <clipPath id={`${uid}-wedge`}>
+            <path d={wedgeD} />
+          </clipPath>
+          <clipPath id={`${uid}-globe`}>
+            <circle r={R} />
+          </clipPath>
+          <clipPath id={`${uid}-inner-sphere`}>
+            <circle r={centerR} />
+          </clipPath>
+          <radialGradient id={`${uid}-ocean`} cx="35%" cy="32%" r="72%">
+            <stop offset="0%" stopColor="#2FA4E7" />
+            <stop offset="60%" stopColor="#145DA0" />
+            <stop offset="100%" stopColor="#08294F" />
+          </radialGradient>
+          <radialGradient id={`${uid}-core3d`} cx="34%" cy="32%" r="68%">
+            <stop offset="0%" stopColor="#FFFFFF" />
+            <stop offset="38%" stopColor={centerCol} />
+            <stop offset="82%" stopColor={variant === "closeup" ? "#219EBC" : "#F77F00"} />
+            <stop offset="100%" stopColor={variant === "closeup" ? "#0B4F6C" : "#9E2A2B"} />
+          </radialGradient>
+        </defs>
+
+        <g transform={`translate(${cx},${cy}) scale(${popS})`}>
+          {/* Outer atmospheric / thermal aura */}
+          <circle r={R + 18} fill="none" stroke={variant === "closeup" ? "#FF9F1C" : "#5FA8FF"} strokeWidth={14} opacity={0.18} />
+          <circle r={R + 6} fill="rgba(0,0,0,0.38)" transform="translate(0, 14)" />
+
+          {/* Exterior planet hemisphere (or molten outer shell in closeup) */}
+          {variant === "closeup" ? (
+            <g clipPath={`url(#${uid}-globe)`}>
+              <circle r={R} fill="#C84B11" />
+              <circle r={R * 0.92} fill="#E85D04" opacity={0.55} />
+            </g>
+          ) : (
+            <g clipPath={`url(#${uid}-globe)`}>
+              <circle r={R} fill={`url(#${uid}-ocean)`} />
+              {/* Stylized continent silhouettes on the uncut left hemisphere */}
+              <path
+                d={`M${-R * 0.72},${-R * 0.42} C${-R * 0.5},${-R * 0.65} ${-R * 0.18},${-R * 0.56} ${-R * 0.14},${-R * 0.28} C${-R * 0.1},${-R * 0.06} ${-R * 0.36},${R * 0.04} ${-R * 0.48},${-R * 0.08} Z`}
+                fill="#2EC4B6"
+                fillOpacity={0.55}
+              />
+              <path
+                d={`M${-R * 0.58},${R * 0.12} C${-R * 0.36},${R * 0.06} ${-R * 0.22},${R * 0.28} ${-R * 0.3},${R * 0.62} C${-R * 0.44},${R * 0.74} ${-R * 0.64},${R * 0.46} ${-R * 0.58},${R * 0.12} Z`}
+                fill="#2EC4B6"
+                fillOpacity={0.48}
+              />
+              {/* Subtle graticule arcs */}
+              {[-0.5, 0, 0.5].map((k) => (
+                <line key={`lat${k}`} x1={-R} x2={R} y1={R * k} y2={R * k} stroke="#FFFFFF" strokeOpacity={0.14} strokeWidth={1.5} />
+              ))}
+              <ellipse rx={R * 0.52} ry={R} fill="none" stroke="#FFFFFF" strokeOpacity={0.14} strokeWidth={1.5} />
+            </g>
+          )}
+          <circle r={R} fill="none" stroke="#FFFFFF" strokeWidth={4} strokeOpacity={0.85} />
+
+          {/* Sliced-open interior wedge */}
+          <g clipPath={`url(#${uid}-wedge)`}>
+            {layers.slice(0, -1).map((ly, i) => {
+              const col = tone(ly.color, ctx, "#FF9F1C");
+              const rOut = R * ly.r_frac;
+              const rIn = R * ly.inner_frac;
+              const isLiquid = (ly.id ?? "").includes("outer");
+              const isCrystalShell = variant === "closeup" && (ly.id ?? "").includes("inner_core");
+              return (
+                <g key={i}>
+                  <circle r={rOut} fill={col} />
+                  <circle r={rOut} fill="none" stroke="rgba(255,255,255,0.45)" strokeWidth={2.5} />
+                  {isLiquid ? (
+                    <g transform={`rotate(${spin})`} opacity={0.55}>
+                      {[0, 120, 240].map((ang) => (
+                        <circle
+                          key={ang}
+                          r={(rOut + rIn) * 0.5}
+                          fill="none"
+                          stroke="#FFF3B0"
+                          strokeWidth={4}
+                          strokeDasharray="24 38"
+                          transform={`rotate(${ang})`}
+                        />
+                      ))}
+                    </g>
+                  ) : null}
+                  {isCrystalShell ? (
+                    <g transform="rotate(28)" opacity={0.38}>
+                      {[-120, -80, -40, 0, 40, 80, 120].map((off) => (
+                        <line key={off} x1={-rOut} x2={rOut} y1={off} y2={off} stroke="#FFFFFF" strokeWidth={3} strokeDasharray="12 10" />
+                      ))}
+                    </g>
+                  ) : null}
+                </g>
+              );
+            })}
+          </g>
+
+          {/* Radial cut-face lips for 2.5D depth */}
+          {openK > 0.03 ? (
+            <>
+              <line x1={0} y1={0} x2={Math.cos(a0) * R} y2={Math.sin(a0) * R} stroke="rgba(255,255,255,0.75)" strokeWidth={3.5} />
+              <line x1={0} y1={0} x2={Math.cos(a1) * R} y2={Math.sin(a1) * R} stroke="rgba(0,0,0,0.45)" strokeWidth={4} />
+            </>
+          ) : null}
+
+          {/* Exposed 3D innermost solid sphere right at the center */}
+          {openK > 0.15 ? (
+            <g transform={`scale(${ease3((openK - 0.15) / 0.85) * corePulse})`}>
+              <circle r={centerR + 14} fill={centerCol} opacity={0.26} />
+              <circle r={centerR + 4} fill="rgba(0,0,0,0.35)" transform="translate(3, 6)" />
+              <circle r={centerR} fill={`url(#${uid}-core3d)`} stroke="#FFFFFF" strokeWidth={3.5} />
+              {variant === "closeup" ? (
+                <g clipPath={`url(#${uid}-inner-sphere)`} opacity={0.55}>
+                  <g transform="rotate(-48)">
+                    {[-70, -42, -14, 14, 42, 70].map((off) => (
+                      <line key={off} x1={-centerR} x2={centerR} y1={off} y2={off} stroke="#FFFFFF" strokeWidth={3.2} />
+                    ))}
+                  </g>
+                </g>
+              ) : null}
+            </g>
+          ) : null}
+
+          {/* Per-layer activation highlight rings */}
+          {layers.map((ly, i) => {
+            const s0 = childStartF(ly, ctx, startF + 8, i, (spec.step_s as number) ?? 0.55);
+            if (ctx.frame < s0) return null;
+            const flash = 1 - clamp01((ctx.frame - s0) / Math.round(0.7 * ctx.fps));
+            if (flash <= 0.01) return null;
+            return <circle key={`fl-${i}`} r={R * ly.r_frac} fill="none" stroke="#FFFFFF" strokeWidth={4 + flash * 8} opacity={flash * 0.9} />;
+          })}
+        </g>
+
+        {/* Elbow leader lines from each shell to its right-column card */}
+        {layers.map((ly, i) => {
+          const s0 = childStartF(ly, ctx, startF + 8, i, (spec.step_s as number) ?? 0.55);
+          if (ctx.frame < s0) return null;
+          const k = ease3((ctx.frame - s0) / 14);
+          const col = tone(ly.color, ctx, "#FFD23F");
+          const rMid = i === layers.length - 1 ? R * ly.r_frac * 0.55 : R * ((ly.r_frac + ly.inner_frac) * 0.5);
+          const ang = ((ly.angle_deg ?? -40 + i * 28) * Math.PI) / 180;
+          const sx = cx + Math.cos(ang) * rMid * popS;
+          const sy = cy + Math.sin(ang) * rMid * popS;
+          const ty = stackTop + i * cardGap;
+          const mx = cardX - 32;
+          const d = `M${sx.toFixed(1)},${sy.toFixed(1)} L${mx.toFixed(1)},${ty.toFixed(1)} L${cardX.toFixed(1)},${ty.toFixed(1)}`;
+          return (
+            <g key={`ln-${i}`}>
+              <path d={d} fill="none" stroke="rgba(0,0,0,0.45)" strokeWidth={8} pathLength={1} strokeDasharray={`${k} 1`} strokeLinecap="round" strokeLinejoin="round" />
+              <path d={d} fill="none" stroke={col} strokeWidth={4} pathLength={1} strokeDasharray={`${k} 1`} strokeLinecap="round" strokeLinejoin="round" />
+              <circle cx={sx} cy={sy} r={7 * k} fill={col} stroke="#FFFFFF" strokeWidth={3} />
+            </g>
+          );
+        })}
+      </svg>
+
+      {/* Stacked frosted-glass layer callout cards in the right column */}
+      {layers.map((ly, i) => {
+        const s0 = childStartF(ly, ctx, startF + 8, i, (spec.step_s as number) ?? 0.55);
+        if (ctx.frame < s0) return null;
+        const e = easeIn(ctx.frame, s0, 14);
+        const s = settle(ctx.frame, s0, 14);
+        const col = tone(ly.color, ctx, "#FFD23F");
+        const ty = stackTop + i * cardGap;
+        return (
+          <div
+            key={`card-${i}`}
+            style={{
+              position: "absolute",
+              left: cardX,
+              top: ty,
+              width: cardW,
+              transform: `translate(0, -50%) translateX(${(1 - e) * 26}px) scale(${s})`,
+              transformOrigin: "0% 50%",
+              opacity: e,
+              display: "flex",
+              alignItems: "stretch",
+              gap: 16,
+              background: GLASS_BG,
+              border: `2px solid ${GLASS_EDGE}`,
+              borderRadius: 22,
+              padding: "16px 22px 16px 16px",
+              boxShadow: `${GLASS_SHADOW}, 0 0 28px ${col}33`,
+              fontFamily: f.ui,
+            }}
+          >
+            <div style={{ width: 8, borderRadius: 99, background: col, boxShadow: `0 0 14px ${col}` }} />
+            <div style={{ display: "flex", flexDirection: "column", justifyContent: "center", minWidth: 0 }}>
+              <div style={{ fontFamily: f.title, fontWeight: 900, fontSize: 34, lineHeight: 1.05, color: "#FFFFFF", letterSpacing: "-0.01em" }}>
+                {ly.label}
+              </div>
+              {ly.sub ? (
+                <div style={{ ...KICKER, fontSize: 20, color: col, marginTop: 6, letterSpacing: "0.1em", whiteSpace: "nowrap" }}>
+                  {ly.sub}
+                </div>
+              ) : null}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+

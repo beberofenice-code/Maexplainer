@@ -1,0 +1,1203 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "what-lies-at-the-center-of-earth",
+    "title": "What Lies at the Center of Earth?",
+    "story_style": "science-explainer",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 13,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.5,
+      "similarity_boost": 0.8,
+      "style": 0.35,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+8%"
+    },
+    "music": {
+      "enabled": true,
+      "bed": "bright_lab_pulse",
+      "bpm": 100,
+      "bed_db": -27,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 78
+    },
+    "colors": {
+      "priority": [
+        "russia",
+        "united_states",
+        "japan",
+        "iceland",
+        "norway"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "RUS",
+      "NOR",
+      "FIN",
+      "SWE",
+      "EST",
+      "LVA",
+      "LTU",
+      "BLR",
+      "UKR",
+      "POL",
+      "DEU",
+      "FRA",
+      "GBR",
+      "IRL",
+      "ISL",
+      "ESP",
+      "PRT",
+      "ITA",
+      "CHE",
+      "BEL",
+      "NLD",
+      "DNK",
+      "USA",
+      "CAN",
+      "MEX",
+      "GRL",
+      "JPN",
+      "KOR",
+      "CHN",
+      "PHL",
+      "IDN",
+      "PNG",
+      "AUS",
+      "NZL"
+    ],
+    "features": [
+      {
+        "id": "russia",
+        "source": "natural_earth",
+        "adm0_a3": "RUS",
+        "label": [
+          39.5,
+          61.5
+        ]
+      },
+      {
+        "id": "united_states",
+        "source": "natural_earth",
+        "adm0_a3": "USA",
+        "label": [
+          -98.5,
+          39.5
+        ]
+      },
+      {
+        "id": "japan",
+        "source": "natural_earth",
+        "adm0_a3": "JPN",
+        "label": [
+          138.5,
+          36.2
+        ]
+      },
+      {
+        "id": "iceland",
+        "source": "natural_earth",
+        "adm0_a3": "ISL",
+        "label": [
+          -18.8,
+          64.9
+        ]
+      },
+      {
+        "id": "norway",
+        "source": "natural_earth",
+        "adm0_a3": "NOR",
+        "label": [
+          9.8,
+          61.2
+        ]
+      },
+      {
+        "id": "inner_core_footprint",
+        "source": "inline",
+        "color": "#FF9F1C",
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -94.5,
+              49.9717
+            ],
+            [
+              -92.8401,
+              49.9083
+            ],
+            [
+              -91.2077,
+              49.7192
+            ],
+            [
+              -89.6292,
+              49.4076
+            ],
+            [
+              -88.1287,
+              48.9789
+            ],
+            [
+              -86.7275,
+              48.44
+            ],
+            [
+              -85.4432,
+              47.7996
+            ],
+            [
+              -84.2897,
+              47.0672
+            ],
+            [
+              -83.277,
+              46.2534
+            ],
+            [
+              -82.4118,
+              45.3693
+            ],
+            [
+              -81.6976,
+              44.4263
+            ],
+            [
+              -81.135,
+              43.4358
+            ],
+            [
+              -80.7227,
+              42.4091
+            ],
+            [
+              -80.4574,
+              41.3573
+            ],
+            [
+              -80.3345,
+              40.2912
+            ],
+            [
+              -80.3484,
+              39.2211
+            ],
+            [
+              -80.4928,
+              38.1569
+            ],
+            [
+              -80.7608,
+              37.108
+            ],
+            [
+              -81.1454,
+              36.0833
+            ],
+            [
+              -81.639,
+              35.0913
+            ],
+            [
+              -82.2342,
+              34.1398
+            ],
+            [
+              -82.9234,
+              33.2363
+            ],
+            [
+              -83.6989,
+              32.3875
+            ],
+            [
+              -84.5532,
+              31.5999
+            ],
+            [
+              -85.4784,
+              30.8792
+            ],
+            [
+              -86.4669,
+              30.2306
+            ],
+            [
+              -87.5109,
+              29.6589
+            ],
+            [
+              -88.6026,
+              29.168
+            ],
+            [
+              -89.7341,
+              28.7616
+            ],
+            [
+              -90.8976,
+              28.4425
+            ],
+            [
+              -92.085,
+              28.2129
+            ],
+            [
+              -93.2885,
+              28.0745
+            ],
+            [
+              -94.5,
+              28.0283
+            ],
+            [
+              -95.7115,
+              28.0745
+            ],
+            [
+              -96.915,
+              28.2129
+            ],
+            [
+              -98.1024,
+              28.4425
+            ],
+            [
+              -99.2659,
+              28.7616
+            ],
+            [
+              -100.3974,
+              29.168
+            ],
+            [
+              -101.4891,
+              29.6589
+            ],
+            [
+              -102.5331,
+              30.2306
+            ],
+            [
+              -103.5216,
+              30.8792
+            ],
+            [
+              -104.4468,
+              31.5999
+            ],
+            [
+              -105.3011,
+              32.3875
+            ],
+            [
+              -106.0766,
+              33.2363
+            ],
+            [
+              -106.7658,
+              34.1398
+            ],
+            [
+              -107.361,
+              35.0913
+            ],
+            [
+              -107.8546,
+              36.0833
+            ],
+            [
+              -108.2392,
+              37.108
+            ],
+            [
+              -108.5072,
+              38.1569
+            ],
+            [
+              -108.6516,
+              39.2211
+            ],
+            [
+              -108.6655,
+              40.2912
+            ],
+            [
+              -108.5426,
+              41.3573
+            ],
+            [
+              -108.2773,
+              42.4091
+            ],
+            [
+              -107.865,
+              43.4358
+            ],
+            [
+              -107.3024,
+              44.4263
+            ],
+            [
+              -106.5882,
+              45.3693
+            ],
+            [
+              -105.723,
+              46.2534
+            ],
+            [
+              -104.7103,
+              47.0672
+            ],
+            [
+              -103.5568,
+              47.7996
+            ],
+            [
+              -102.2725,
+              48.44
+            ],
+            [
+              -100.8713,
+              48.9789
+            ],
+            [
+              -99.3708,
+              49.4076
+            ],
+            [
+              -97.7923,
+              49.7192
+            ],
+            [
+              -96.1599,
+              49.9083
+            ],
+            [
+              -94.5,
+              49.9717
+            ]
+          ]
+        ],
+        "label": [
+          -94.5,
+          33.5
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "_job": "1 grab attention: counter-intuitive Kola Borehole hook, fast pull-out from drill site to northern Russia",
+      "narration": "The deepest hole humans ever drilled is in northern Russia, twelve kilometers down, and it barely scratched zero point two percent of the way to Earth's center.",
+      "tail_s": 0.2,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            30.6,
+            69.4
+          ],
+          "zoom": 10.6,
+          "pitch": 30,
+          "bearing": -10
+        },
+        {
+          "at_word": "Russia",
+          "center": [
+            34.5,
+            64.2
+          ],
+          "zoom": 4.25,
+          "pitch": 16,
+          "bearing": 0,
+          "easing": "easeOutQuart"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "russia",
+          "style": "tint",
+          "at_word": "Russia"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at": [
+            30.6,
+            69.4
+          ],
+          "label": "Kola Borehole",
+          "t": 0.05,
+          "until_word": "zero"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            19
+          ],
+          "text": "12.2 km",
+          "label": "deepest human drill",
+          "at_word": "twelve",
+          "until_word": "zero"
+        },
+        {
+          "type": "HookBigStat",
+          "big": "0.2%",
+          "text": "of the way to the center",
+          "y_pct": 21,
+          "size": 195,
+          "at_word": "zero"
+        },
+        {
+          "type": "Label",
+          "at": [
+            40.0,
+            63.2
+          ],
+          "text": "Russia",
+          "size": 56,
+          "at_word": "Russia",
+          "until_word": "zero"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "ding",
+          "t": 0.05,
+          "gain_db": -4
+        }
+      ],
+      "transition_sfx": null
+    },
+    {
+      "id": "depth_scale",
+      "mode": "satellite",
+      "transition": "zoom",
+      "_job": "2+3 set the scale + visual pun: HeroIcon drill hits the wall, then 6,371 km mapped across the Atlantic",
+      "narration": "To reach the actual middle, you would have to drop six thousand three hundred and seventy-one kilometers straight down, as far as flying from New York to Berlin.",
+      "tail_s": 0.2,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -31.0,
+            35.5
+          ],
+          "zoom": 2.48,
+          "pitch": 10,
+          "bearing": 0
+        },
+        {
+          "at_word": "flying",
+          "center": [
+            -30.0,
+            38.5
+          ],
+          "zoom": 2.55,
+          "pitch": 16,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "accent": "6,371 KM",
+          "text": "straight beneath your feet",
+          "y_pct": 16,
+          "size": 60,
+          "at_word": "six",
+          "until_word": "flying"
+        },
+        {
+          "type": "HeroIcon",
+          "icon": "drill",
+          "at_pct": [
+            52,
+            44
+          ],
+          "size": 470,
+          "color": "orange",
+          "chip": "180°C LIMIT",
+          "at_word": "drop",
+          "until_word": "flying",
+          "until_offset": -0.15
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            -74.006,
+            40.7128
+          ],
+          "to": [
+            13.405,
+            52.52
+          ],
+          "height": 0.34,
+          "draw_s": 1.3,
+          "label": "6,371 km (3,959 mi)",
+          "at_word": "flying"
+        },
+        {
+          "type": "Label",
+          "at": [
+            -74.0,
+            36.2
+          ],
+          "text": "New York",
+          "size": 42,
+          "at_word": "New"
+        },
+        {
+          "type": "Label",
+          "at": [
+            13.4,
+            56.8
+          ],
+          "text": "Berlin",
+          "size": 42,
+          "at_word": "Berlin"
+        }
+      ]
+    },
+    {
+      "id": "seismic",
+      "mode": "satellite",
+      "transition": "zoom",
+      "_job": "6 early evidence on real map: earthquakes along the Ring of Fire act as a planetary X-ray",
+      "narration": "Since no drill survives that heat, scientists listen to earthquakes instead, tracking shockwaves that race through the planet and bend or vanish when they hit liquid.",
+      "tail_s": 0.2,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            136.0,
+            20.0
+          ],
+          "zoom": 2.62,
+          "pitch": 12,
+          "bearing": 0
+        },
+        {
+          "at_word": "shockwaves",
+          "center": [
+            128.0,
+            13.5
+          ],
+          "zoom": 2.48,
+          "pitch": 18,
+          "bearing": -2,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "japan",
+          "style": "tint",
+          "at_word": "earthquakes",
+          "until_word": "bend"
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "Seismic X-Ray",
+          "text_color": "#FFD23F",
+          "size": 70,
+          "at_word": "earthquakes"
+        },
+        {
+          "type": "HeatSpots",
+          "color": "danger",
+          "pulse": true,
+          "at_word": "earthquakes",
+          "points": [
+            [
+              141.5,
+              38.0,
+              620
+            ],
+            [
+              125.5,
+              11.5,
+              560
+            ],
+            [
+              105.0,
+              -6.2,
+              680
+            ],
+            [
+              148.0,
+              -6.0,
+              580
+            ],
+            [
+              176.0,
+              -38.5,
+              560
+            ],
+            [
+              158.0,
+              53.0,
+              580
+            ]
+          ]
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            141.5,
+            38.0
+          ],
+          "to": [
+            115.8,
+            -31.9
+          ],
+          "draw_s": 1.1,
+          "height": 0.24,
+          "color": "#FFD23F",
+          "at_word": "shockwaves"
+        },
+        {
+          "type": "TravelArc",
+          "from": [
+            141.5,
+            38.0
+          ],
+          "to": [
+            77.2,
+            28.6
+          ],
+          "draw_s": 1.1,
+          "height": 0.28,
+          "color": "#FFD23F",
+          "sfx": null,
+          "at_word": "race"
+        },
+        {
+          "type": "IconRow",
+          "y_pct": 63,
+          "size": 168,
+          "at_word": "bend",
+          "items": [
+            {
+              "icon": "wave",
+              "label": "P-Waves Bend",
+              "color": "good",
+              "at_word": "bend"
+            },
+            {
+              "icon": "cross",
+              "label": "S-Waves Stop",
+              "color": "danger",
+              "at_word": "vanish"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "layers",
+      "mode": "blueprint",
+      "transition": "whip_pan",
+      "_job": "4+5 bridge into blueprint lab + peel back Earth's 4 interior shells one spoken word at a time",
+      "narration": "Those waves reveal four giant shells: a paper-thin rocky crust, a two thousand nine hundred kilometer mantle, an ocean of liquid iron, and a solid metal ball inside.",
+      "blueprint": {
+        "drift": [
+          -6,
+          0
+        ],
+        "zoom_per_s": 0.005
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            0,
+            0
+          ],
+          "zoom": 2,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at_pct": [
+            50,
+            14
+          ],
+          "text": "Inside Earth",
+          "text_color": "#FFD23F",
+          "size": 68,
+          "t": 0.05
+        },
+        {
+          "type": "EarthCutaway",
+          "variant": "full",
+          "at_pct": [
+            31.5,
+            43
+          ],
+          "radius": 240,
+          "card_x_pct": 58.5,
+          "card_width": 386,
+          "t": 0.05,
+          "layers": [
+            {
+              "id": "crust",
+              "label": "Crust",
+              "sub": "5–70 km · Rocky Skin",
+              "color": "#B08968",
+              "r_frac": 1.0,
+              "angle_deg": -44,
+              "at_word": "crust"
+            },
+            {
+              "id": "mantle",
+              "label": "Mantle",
+              "sub": "2,900 km · Hot Silicate",
+              "color": "#D14925",
+              "r_frac": 0.93,
+              "angle_deg": -14,
+              "at_word": "mantle"
+            },
+            {
+              "id": "outer_core",
+              "label": "Outer Core",
+              "sub": "2,260 km · Liquid Iron",
+              "color": "#FF9F1C",
+              "r_frac": 0.56,
+              "angle_deg": 18,
+              "at_word": "liquid"
+            },
+            {
+              "id": "inner_core",
+              "label": "Inner Core",
+              "sub": "1,220 km · Solid Metal",
+              "color": "#FFD23F",
+              "r_frac": 0.25,
+              "angle_deg": 46,
+              "at_word": "solid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paradox",
+      "mode": "blueprint",
+      "transition": "zoom",
+      "_job": "7a mechanism & physics paradox: 5,200 C Sun-surface heat vs 3.6 million atmospheres crushing iron solid",
+      "narration": "That inner core burns at five thousand two hundred degrees Celsius, as hot as the surface of the Sun, yet three point six million atmospheres crush it solid.",
+      "blueprint": {
+        "drift": [
+          -12,
+          0
+        ],
+        "zoom_per_s": 0.008
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            0,
+            0
+          ],
+          "zoom": 2,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "LineChartPanel",
+          "title": "Core Temperature",
+          "subtitle": "surface to center (°C)",
+          "at_pct": [
+            50,
+            39
+          ],
+          "headline": "5,200°C",
+          "y_suffix": "°",
+          "at_word": "burns",
+          "until_word": "yet",
+          "until_offset": -0.1,
+          "series": [
+            {
+              "label": "Core Temp",
+              "color": "orange",
+              "values": [
+                20,
+                1400,
+                3600,
+                4700,
+                5200
+              ]
+            }
+          ],
+          "x_labels": [
+            "Crust",
+            "Mantle",
+            "Center"
+          ],
+          "y_max": 6500
+        },
+        {
+          "type": "LensCallout",
+          "icon": "flame",
+          "label": "Solid Iron-Nickel",
+          "at_pct": [
+            52,
+            43
+          ],
+          "radius": 195,
+          "color": "yellow",
+          "badge": "3.6M",
+          "badge_label": "atmospheres",
+          "at_word": "yet"
+        },
+        {
+          "type": "IconSwarm",
+          "icon": "bolt",
+          "count": 18,
+          "at_pct": [
+            52,
+            43
+          ],
+          "radius_px": 310,
+          "from": "top",
+          "size": 52,
+          "color": "orange",
+          "at_word": "million"
+        }
+      ]
+    },
+    {
+      "id": "innermost",
+      "mode": "blueprint",
+      "transition": "zoom",
+      "_job": "7b modern discovery: a 5th layer (innermost core) with tilted iron crystals",
+      "narration": "And recent seismic echoes uncovered a surprise hidden inside it: an innermost core where iron crystals tilt a different way, a fossil from Earth's birth.",
+      "blueprint": {
+        "drift": [
+          -6,
+          0
+        ],
+        "zoom_per_s": 0.005
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            0,
+            0
+          ],
+          "zoom": 2,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            15
+          ],
+          "text": "5th Layer",
+          "label": "650 km innermost core",
+          "size": 56,
+          "at_word": "surprise"
+        },
+        {
+          "type": "EarthCutaway",
+          "variant": "closeup",
+          "at_pct": [
+            31.5,
+            44
+          ],
+          "radius": 236,
+          "card_x_pct": 58.5,
+          "card_width": 386,
+          "t": 0.05,
+          "layers": [
+            {
+              "id": "outer_core",
+              "label": "Outer Core",
+              "sub": "Liquid Iron · Swirling",
+              "color": "#FF9F1C",
+              "r_frac": 1.0,
+              "angle_deg": -36,
+              "t": 0.2
+            },
+            {
+              "id": "inner_core",
+              "label": "Inner Core",
+              "sub": "1,220 km · N–S Crystals",
+              "color": "#FFD23F",
+              "r_frac": 0.66,
+              "angle_deg": 4,
+              "at_word": "hidden"
+            },
+            {
+              "id": "innermost",
+              "label": "Innermost Core",
+              "sub": "650 km · Tilted Crystals",
+              "color": "#5CE1E6",
+              "r_frac": 0.35,
+              "angle_deg": 40,
+              "at_word": "innermost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core_size",
+      "mode": "satellite",
+      "transition": "zoom",
+      "_job": "8 proof & true-scale comparison on a real map: the 2,440 km solid inner core overlaid across the US",
+      "narration": "Even that solid center measures two thousand four hundred and forty kilometers across, seventy percent as wide as the Moon, stretching nearly from Denver to Washington.",
+      "tail_s": 0.25,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -95.5,
+            38.8
+          ],
+          "zoom": 3.1,
+          "pitch": 10,
+          "bearing": 0
+        },
+        {
+          "at_word": "Denver",
+          "center": [
+            -94.5,
+            38.5
+          ],
+          "zoom": 3.42,
+          "pitch": 18,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_states",
+          "style": "outline",
+          "t": 0
+        },
+        {
+          "feature": "inner_core_footprint",
+          "style": "highlight",
+          "color": "#FF9F1C",
+          "t": 0.15
+        }
+      ],
+      "elements": [
+        {
+          "type": "StatBadge",
+          "at_pct": [
+            50,
+            16
+          ],
+          "value": 70,
+          "suffix": "%",
+          "label": "as wide as the Moon",
+          "at_word": "seventy"
+        },
+        {
+          "type": "DistanceRuler",
+          "from": [
+            -108.6655,
+            39.0
+          ],
+          "to": [
+            -80.3345,
+            39.0
+          ],
+          "label": "2,440 km across",
+          "label_offset": -72,
+          "badge_color": "#FF9F1C",
+          "at_word": "two"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -104.99,
+            39.74
+          ],
+          "label": "Denver",
+          "size": 0.85,
+          "at_word": "Denver"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [
+            -77.04,
+            38.91
+          ],
+          "label": "Washington",
+          "size": 0.85,
+          "at_word": "Washington"
+        }
+      ]
+    },
+    {
+      "id": "dynamo_home",
+      "mode": "satellite",
+      "transition": "zoom",
+      "_job": "9 conclusion: the growing inner core drives the magnetic field, lighting up the auroras and shielding life",
+      "narration": "As it slowly freezes, it churns the liquid iron around it into a planetary magnetic shield, lighting up the auroras and protecting all life above.",
+      "tail_s": 0.9,
+      "camera": [
+        {
+          "t": 0,
+          "center": [
+            -5.0,
+            57.5
+          ],
+          "zoom": 3.18,
+          "pitch": 14,
+          "bearing": 0
+        },
+        {
+          "at_word": "auroras",
+          "center": [
+            -2.0,
+            59.0
+          ],
+          "zoom": 3.36,
+          "pitch": 20,
+          "bearing": 2,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "iceland",
+          "style": "tint",
+          "t": 0.2
+        },
+        {
+          "feature": "norway",
+          "style": "tint",
+          "t": 0.35
+        }
+      ],
+      "elements": [
+        {
+          "type": "HookTitle",
+          "accent": "MAGNETIC SHIELD",
+          "text": "powered from 6,371 km below",
+          "y_pct": 16,
+          "size": 56,
+          "at_word": "magnetic"
+        },
+        {
+          "type": "HeatSpots",
+          "color": "good",
+          "opacity": 0.56,
+          "pulse": true,
+          "at_word": "auroras",
+          "points": [
+            [
+              -46.0,
+              67.5,
+              520
+            ],
+            [
+              -26.0,
+              69.0,
+              480
+            ],
+            [
+              -4.0,
+              69.5,
+              480
+            ],
+            [
+              19.0,
+              69.8,
+              500
+            ],
+            [
+              42.0,
+              68.5,
+              520
+            ]
+          ]
+        },
+        {
+          "type": "IconRow",
+          "y_pct": 63,
+          "size": 165,
+          "at_word": "magnetic",
+          "until_word": "protecting",
+          "until_offset": 0.4,
+          "items": [
+            {
+              "icon": "magnet",
+              "label": "Core Dynamo",
+              "color": "orange",
+              "at_word": "magnetic"
+            },
+            {
+              "icon": "shield",
+              "label": "Blocks Solar Wind",
+              "color": "good",
+              "at_word": "shield"
+            }
+          ]
+        },
+        {
+          "type": "Label",
+          "at": [
+            -19.0,
+            62.2
+          ],
+          "text": "Iceland",
+          "size": 44,
+          "at_word": "auroras"
+        },
+        {
+          "type": "Label",
+          "at": [
+            11.2,
+            58.4
+          ],
+          "text": "Norway",
+          "size": 44,
+          "at_word": "auroras"
+        }
+      ]
+    }
+  ]
+}

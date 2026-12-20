@@ -129,6 +129,13 @@ class ElevenLabs:
             body["next_text"] = nxt
         url = f"{self.API}/text-to-speech/{self.voice_id}/with-timestamps"
         r = self.rq.post(url, params={"output_format": "mp3_44100_128"}, json=body, timeout=300)
+        if r.status_code == 402 and "library voices" in r.text.lower():
+            fallback_id = self._find_voice(self.cfg.get("elevenlabs_voice", "Brian"))
+            if fallback_id != self.voice_id:
+                log("library voice requires paid plan -> retrying with premade voice")
+                self.voice_id = fallback_id
+                url = f"{self.API}/text-to-speech/{self.voice_id}/with-timestamps"
+                r = self.rq.post(url, params={"output_format": "mp3_44100_128"}, json=body, timeout=300)
         if r.status_code == 400 and ("voice_settings" in r.text or "stability" in r.text or "previous_text" in r.text):
             log(f"model {self.model} rejected optional settings -> retrying with defaults")
             body.pop("voice_settings", None)
@@ -209,8 +216,25 @@ def reattach_punctuation(text, words):
     return out
 
 
+def _parse_elevenlabs_env(voice_cfg):
+    raw = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    vid = os.environ.get("ELEVENLABS_VOICE_ID", "").strip()
+    key = raw
+    if "\n" in raw or "=" in raw:
+        for line in raw.splitlines():
+            line = line.strip()
+            if line.startswith("ELEVENLABS_API_KEY="):
+                key = line.split("=", 1)[1].strip().strip("\"'")
+            elif line.startswith("ELEVENLABS_VOICE_ID=") and not vid:
+                vid = line.split("=", 1)[1].strip().strip("\"'")
+    cfg = dict(voice_cfg)
+    if vid and not cfg.get("elevenlabs_voice_id") and not cfg.get("elevenlabs_voice"):
+        cfg["elevenlabs_voice_id"] = vid
+    return key, cfg
+
+
 def make_tts(provider, voice_cfg):
-    key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    key, el_cfg = _parse_elevenlabs_env(voice_cfg)
     order = {"auto": ["elevenlabs", "edge"], "elevenlabs": ["elevenlabs"], "edge": ["edge"], "silent": []}[provider]
     for p in order:
         try:
@@ -218,11 +242,12 @@ def make_tts(provider, voice_cfg):
                 if not key:
                     log("ELEVENLABS_API_KEY not set -> trying free edge-tts")
                     continue
-                return ElevenLabs(key, voice_cfg)
+                return ElevenLabs(key, el_cfg)
             if p == "edge":
                 return EdgeTTS(voice_cfg)
         except Exception as e:  # noqa: BLE001
-            log(f"{p} unavailable: {type(e).__name__}: {e}")
+            msg = re.sub(r"sk_[A-Za-z0-9_]+", "sk_***", str(e))
+            log(f"{p} unavailable: {type(e).__name__}: {msg}")
     return None
 
 
@@ -936,6 +961,11 @@ def resolve_cues(sb, ts):
                 for k, nd in enumerate(el.get("nodes", []) or []):
                     t_nd = clock.at(nd) if (nd.get("at_word") or nd.get("t") is not None) else start + k * el.get("step_s", 0.45)
                     add(name, t_nd, g, "LinkedBadges.node")
+            elif ty == "EarthCutaway":
+                add(name, start, g, "EarthCutaway.open")
+                for k, ly in enumerate(el.get("layers", []) or []):
+                    t_ly = clock.at(ly) if (ly.get("at_word") or ly.get("t") is not None) else start + 0.35 + k * el.get("step_s", 0.5)
+                    add("ding" if k == len(el.get("layers", [])) - 1 else "pop_soft", t_ly, g - 1, "EarthCutaway.layer")
             elif ty == "LineChartPanel":
                 add(name, start, g, "LineChart.open")
                 n_series = len(el.get("series", []) or [])
@@ -1061,9 +1091,25 @@ def main():
         mp3, wav, wj = adir / "vo" / f"full_{key}.mp3", adir / "vo" / f"full_{key}.wav", adir / "vo" / f"full_{key}.json"
         if not wj.exists():
             log(f"TTS [{type(tts).__name__} {getattr(tts, 'model', '')}] continuous narration: {len(full)} chars, {len(sb['scenes'])} scenes")
-            words = tts.synth(full, None, None, mp3)
-            ffmpeg_decode(mp3, wav)
-            mx.save_json(wj, words, indent=1)
+            try:
+                words = tts.synth(full, None, None, mp3)
+            except Exception as e:  # noqa: BLE001
+                if provider == "auto" and isinstance(tts, ElevenLabs):
+                    log(f"ElevenLabs synth failed ({e}) -> falling back to free edge-tts")
+                    tts = make_tts("edge", voice_cfg)
+                    if tts is None:
+                        raise
+                    key = tts.key(full, None, None)
+                    mp3, wav, wj = adir / "vo" / f"full_{key}.mp3", adir / "vo" / f"full_{key}.wav", adir / "vo" / f"full_{key}.json"
+                    if not wj.exists():
+                        words = tts.synth(full, None, None, mp3)
+                        ffmpeg_decode(mp3, wav)
+                        mx.save_json(wj, words, indent=1)
+                else:
+                    raise
+            else:
+                ffmpeg_decode(mp3, wav)
+                mx.save_json(wj, words, indent=1)
         else:
             log(f"TTS cache hit: {wj.name}")
         used_provider = "elevenlabs" if key.startswith("el_") else "edge"

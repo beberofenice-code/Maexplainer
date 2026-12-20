@@ -1,0 +1,1656 @@
+{
+ "fps": 30,
+ "total_s": 66.553,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 7.938,
+   "vo_start": 0.4,
+   "vo_end": 7.726
+  },
+  {
+   "id": "depth_scale",
+   "start": 7.938,
+   "end": 15.705,
+   "vo_start": 8.058,
+   "vo_end": 15.489
+  },
+  {
+   "id": "seismic",
+   "start": 15.705,
+   "end": 24.061,
+   "vo_start": 15.825,
+   "vo_end": 23.845
+  },
+  {
+   "id": "layers",
+   "start": 24.061,
+   "end": 33.251,
+   "vo_start": 24.181,
+   "vo_end": 33.035
+  },
+  {
+   "id": "paradox",
+   "start": 33.251,
+   "end": 41.445,
+   "vo_start": 33.371,
+   "vo_end": 41.23
+  },
+  {
+   "id": "innermost",
+   "start": 41.445,
+   "end": 49.663,
+   "vo_start": 41.565,
+   "vo_end": 49.447
+  },
+  {
+   "id": "core_size",
+   "start": 49.663,
+   "end": 58.019,
+   "vo_start": 49.783,
+   "vo_end": 57.804
+  },
+  {
+   "id": "dynamo_home",
+   "start": 58.019,
+   "end": 66.553,
+   "vo_start": 58.139,
+   "vo_end": 65.547
+  }
+ ],
+ "words": [
+  {
+   "word": "The",
+   "start": 0.4,
+   "end": 0.574,
+   "scene": "hook"
+  },
+  {
+   "word": "deepest",
+   "start": 0.585,
+   "end": 0.909,
+   "scene": "hook"
+  },
+  {
+   "word": "hole",
+   "start": 0.921,
+   "end": 1.118,
+   "scene": "hook"
+  },
+  {
+   "word": "humans",
+   "start": 1.129,
+   "end": 1.511,
+   "scene": "hook"
+  },
+  {
+   "word": "ever",
+   "start": 1.523,
+   "end": 1.673,
+   "scene": "hook"
+  },
+  {
+   "word": "drilled",
+   "start": 1.685,
+   "end": 2.032,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 2.067,
+   "end": 2.171,
+   "scene": "hook"
+  },
+  {
+   "word": "in",
+   "start": 2.182,
+   "end": 2.275,
+   "scene": "hook"
+  },
+  {
+   "word": "northern",
+   "start": 2.287,
+   "end": 2.657,
+   "scene": "hook"
+  },
+  {
+   "word": "Russia,",
+   "start": 2.668,
+   "end": 3.039,
+   "scene": "hook"
+  },
+  {
+   "word": "twelve",
+   "start": 3.282,
+   "end": 3.502,
+   "scene": "hook"
+  },
+  {
+   "word": "kilometers",
+   "start": 3.513,
+   "end": 4.023,
+   "scene": "hook"
+  },
+  {
+   "word": "down,",
+   "start": 4.034,
+   "end": 4.381,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 4.752,
+   "end": 4.833,
+   "scene": "hook"
+  },
+  {
+   "word": "it",
+   "start": 4.844,
+   "end": 4.96,
+   "scene": "hook"
+  },
+  {
+   "word": "barely",
+   "start": 4.972,
+   "end": 5.261,
+   "scene": "hook"
+  },
+  {
+   "word": "scratched",
+   "start": 5.273,
+   "end": 5.655,
+   "scene": "hook"
+  },
+  {
+   "word": "zero",
+   "start": 5.666,
+   "end": 5.944,
+   "scene": "hook"
+  },
+  {
+   "word": "point",
+   "start": 5.956,
+   "end": 6.268,
+   "scene": "hook"
+  },
+  {
+   "word": "two",
+   "start": 6.28,
+   "end": 6.453,
+   "scene": "hook"
+  },
+  {
+   "word": "percent",
+   "start": 6.465,
+   "end": 6.789,
+   "scene": "hook"
+  },
+  {
+   "word": "of",
+   "start": 6.8,
+   "end": 6.858,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 6.87,
+   "end": 6.951,
+   "scene": "hook"
+  },
+  {
+   "word": "way",
+   "start": 6.962,
+   "end": 7.09,
+   "scene": "hook"
+  },
+  {
+   "word": "to",
+   "start": 7.101,
+   "end": 7.182,
+   "scene": "hook"
+  },
+  {
+   "word": "Earth's",
+   "start": 7.194,
+   "end": 7.425,
+   "scene": "hook"
+  },
+  {
+   "word": "center.",
+   "start": 7.437,
+   "end": 7.726,
+   "scene": "hook"
+  },
+  {
+   "word": "To",
+   "start": 8.058,
+   "end": 8.209,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "reach",
+   "start": 8.22,
+   "end": 8.429,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "the",
+   "start": 8.44,
+   "end": 8.533,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "actual",
+   "start": 8.544,
+   "end": 8.95,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "middle,",
+   "start": 8.961,
+   "end": 9.227,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "you",
+   "start": 9.482,
+   "end": 9.54,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "would",
+   "start": 9.551,
+   "end": 9.644,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "have",
+   "start": 9.656,
+   "end": 9.818,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "to",
+   "start": 9.829,
+   "end": 9.899,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "drop",
+   "start": 9.91,
+   "end": 10.199,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "six",
+   "start": 10.211,
+   "end": 10.512,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "thousand",
+   "start": 10.524,
+   "end": 10.871,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "three",
+   "start": 10.882,
+   "end": 11.068,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "hundred",
+   "start": 11.079,
+   "end": 11.38,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "and",
+   "start": 11.392,
+   "end": 11.473,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "seventy-one",
+   "start": 11.484,
+   "end": 12.063,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "kilometers",
+   "start": 12.075,
+   "end": 12.595,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "straight",
+   "start": 12.607,
+   "end": 12.908,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "down,",
+   "start": 12.919,
+   "end": 13.29,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "as",
+   "start": 13.591,
+   "end": 13.695,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "far",
+   "start": 13.707,
+   "end": 13.961,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "as",
+   "start": 13.973,
+   "end": 14.065,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "flying",
+   "start": 14.077,
+   "end": 14.401,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "from",
+   "start": 14.413,
+   "end": 14.54,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "New",
+   "start": 14.551,
+   "end": 14.702,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "York",
+   "start": 14.713,
+   "end": 14.968,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "to",
+   "start": 14.98,
+   "end": 15.037,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "Berlin.",
+   "start": 15.049,
+   "end": 15.489,
+   "scene": "depth_scale"
+  },
+  {
+   "word": "Since",
+   "start": 15.825,
+   "end": 16.125,
+   "scene": "seismic"
+  },
+  {
+   "word": "no",
+   "start": 16.137,
+   "end": 16.287,
+   "scene": "seismic"
+  },
+  {
+   "word": "drill",
+   "start": 16.299,
+   "end": 16.507,
+   "scene": "seismic"
+  },
+  {
+   "word": "survives",
+   "start": 16.519,
+   "end": 16.97,
+   "scene": "seismic"
+  },
+  {
+   "word": "that",
+   "start": 16.982,
+   "end": 17.098,
+   "scene": "seismic"
+  },
+  {
+   "word": "heat,",
+   "start": 17.109,
+   "end": 17.41,
+   "scene": "seismic"
+  },
+  {
+   "word": "scientists",
+   "start": 17.746,
+   "end": 18.243,
+   "scene": "seismic"
+  },
+  {
+   "word": "listen",
+   "start": 18.255,
+   "end": 18.544,
+   "scene": "seismic"
+  },
+  {
+   "word": "to",
+   "start": 18.556,
+   "end": 18.649,
+   "scene": "seismic"
+  },
+  {
+   "word": "earthquakes",
+   "start": 18.672,
+   "end": 19.135,
+   "scene": "seismic"
+  },
+  {
+   "word": "instead,",
+   "start": 19.146,
+   "end": 19.632,
+   "scene": "seismic"
+  },
+  {
+   "word": "tracking",
+   "start": 19.91,
+   "end": 20.269,
+   "scene": "seismic"
+  },
+  {
+   "word": "shockwaves",
+   "start": 20.281,
+   "end": 20.848,
+   "scene": "seismic"
+  },
+  {
+   "word": "that",
+   "start": 20.859,
+   "end": 21.056,
+   "scene": "seismic"
+  },
+  {
+   "word": "race",
+   "start": 21.068,
+   "end": 21.345,
+   "scene": "seismic"
+  },
+  {
+   "word": "through",
+   "start": 21.357,
+   "end": 21.461,
+   "scene": "seismic"
+  },
+  {
+   "word": "the",
+   "start": 21.473,
+   "end": 21.554,
+   "scene": "seismic"
+  },
+  {
+   "word": "planet",
+   "start": 21.565,
+   "end": 21.982,
+   "scene": "seismic"
+  },
+  {
+   "word": "and",
+   "start": 22.075,
+   "end": 22.167,
+   "scene": "seismic"
+  },
+  {
+   "word": "bend",
+   "start": 22.19,
+   "end": 22.561,
+   "scene": "seismic"
+  },
+  {
+   "word": "or",
+   "start": 22.595,
+   "end": 22.746,
+   "scene": "seismic"
+  },
+  {
+   "word": "vanish",
+   "start": 22.757,
+   "end": 23.105,
+   "scene": "seismic"
+  },
+  {
+   "word": "when",
+   "start": 23.116,
+   "end": 23.232,
+   "scene": "seismic"
+  },
+  {
+   "word": "they",
+   "start": 23.244,
+   "end": 23.313,
+   "scene": "seismic"
+  },
+  {
+   "word": "hit",
+   "start": 23.325,
+   "end": 23.498,
+   "scene": "seismic"
+  },
+  {
+   "word": "liquid.",
+   "start": 23.51,
+   "end": 23.845,
+   "scene": "seismic"
+  },
+  {
+   "word": "Those",
+   "start": 24.181,
+   "end": 24.436,
+   "scene": "layers"
+  },
+  {
+   "word": "waves",
+   "start": 24.447,
+   "end": 24.679,
+   "scene": "layers"
+  },
+  {
+   "word": "reveal",
+   "start": 24.69,
+   "end": 25.003,
+   "scene": "layers"
+  },
+  {
+   "word": "four",
+   "start": 25.014,
+   "end": 25.292,
+   "scene": "layers"
+  },
+  {
+   "word": "giant",
+   "start": 25.304,
+   "end": 25.605,
+   "scene": "layers"
+  },
+  {
+   "word": "shells:",
+   "start": 25.616,
+   "end": 26.021,
+   "scene": "layers"
+  },
+  {
+   "word": "a",
+   "start": 26.276,
+   "end": 26.322,
+   "scene": "layers"
+  },
+  {
+   "word": "paper-thin",
+   "start": 26.334,
+   "end": 26.855,
+   "scene": "layers"
+  },
+  {
+   "word": "rocky",
+   "start": 26.866,
+   "end": 27.167,
+   "scene": "layers"
+  },
+  {
+   "word": "crust,",
+   "start": 27.179,
+   "end": 27.549,
+   "scene": "layers"
+  },
+  {
+   "word": "a",
+   "start": 27.769,
+   "end": 27.815,
+   "scene": "layers"
+  },
+  {
+   "word": "two",
+   "start": 27.827,
+   "end": 28.024,
+   "scene": "layers"
+  },
+  {
+   "word": "thousand",
+   "start": 28.035,
+   "end": 28.406,
+   "scene": "layers"
+  },
+  {
+   "word": "nine",
+   "start": 28.417,
+   "end": 28.625,
+   "scene": "layers"
+  },
+  {
+   "word": "hundred",
+   "start": 28.637,
+   "end": 28.95,
+   "scene": "layers"
+  },
+  {
+   "word": "kilometer",
+   "start": 28.961,
+   "end": 29.401,
+   "scene": "layers"
+  },
+  {
+   "word": "mantle,",
+   "start": 29.413,
+   "end": 29.771,
+   "scene": "layers"
+  },
+  {
+   "word": "an",
+   "start": 30.061,
+   "end": 30.165,
+   "scene": "layers"
+  },
+  {
+   "word": "ocean",
+   "start": 30.176,
+   "end": 30.454,
+   "scene": "layers"
+  },
+  {
+   "word": "of",
+   "start": 30.466,
+   "end": 30.57,
+   "scene": "layers"
+  },
+  {
+   "word": "liquid",
+   "start": 30.582,
+   "end": 30.871,
+   "scene": "layers"
+  },
+  {
+   "word": "iron,",
+   "start": 30.882,
+   "end": 31.241,
+   "scene": "layers"
+  },
+  {
+   "word": "and",
+   "start": 31.554,
+   "end": 31.635,
+   "scene": "layers"
+  },
+  {
+   "word": "a",
+   "start": 31.646,
+   "end": 31.693,
+   "scene": "layers"
+  },
+  {
+   "word": "solid",
+   "start": 31.704,
+   "end": 32.075,
+   "scene": "layers"
+  },
+  {
+   "word": "metal",
+   "start": 32.086,
+   "end": 32.329,
+   "scene": "layers"
+  },
+  {
+   "word": "ball",
+   "start": 32.341,
+   "end": 32.561,
+   "scene": "layers"
+  },
+  {
+   "word": "inside.",
+   "start": 32.572,
+   "end": 33.035,
+   "scene": "layers"
+  },
+  {
+   "word": "That",
+   "start": 33.371,
+   "end": 33.591,
+   "scene": "paradox"
+  },
+  {
+   "word": "inner",
+   "start": 33.602,
+   "end": 33.799,
+   "scene": "paradox"
+  },
+  {
+   "word": "core",
+   "start": 33.811,
+   "end": 34.054,
+   "scene": "paradox"
+  },
+  {
+   "word": "burns",
+   "start": 34.065,
+   "end": 34.355,
+   "scene": "paradox"
+  },
+  {
+   "word": "at",
+   "start": 34.366,
+   "end": 34.436,
+   "scene": "paradox"
+  },
+  {
+   "word": "five",
+   "start": 34.447,
+   "end": 34.76,
+   "scene": "paradox"
+  },
+  {
+   "word": "thousand",
+   "start": 34.771,
+   "end": 35.165,
+   "scene": "paradox"
+  },
+  {
+   "word": "two",
+   "start": 35.176,
+   "end": 35.338,
+   "scene": "paradox"
+  },
+  {
+   "word": "hundred",
+   "start": 35.35,
+   "end": 35.639,
+   "scene": "paradox"
+  },
+  {
+   "word": "degrees",
+   "start": 35.651,
+   "end": 35.998,
+   "scene": "paradox"
+  },
+  {
+   "word": "Celsius,",
+   "start": 36.01,
+   "end": 36.577,
+   "scene": "paradox"
+  },
+  {
+   "word": "as",
+   "start": 36.739,
+   "end": 36.82,
+   "scene": "paradox"
+  },
+  {
+   "word": "hot",
+   "start": 36.831,
+   "end": 37.063,
+   "scene": "paradox"
+  },
+  {
+   "word": "as",
+   "start": 37.075,
+   "end": 37.132,
+   "scene": "paradox"
+  },
+  {
+   "word": "the",
+   "start": 37.144,
+   "end": 37.225,
+   "scene": "paradox"
+  },
+  {
+   "word": "surface",
+   "start": 37.237,
+   "end": 37.63,
+   "scene": "paradox"
+  },
+  {
+   "word": "of",
+   "start": 37.642,
+   "end": 37.711,
+   "scene": "paradox"
+  },
+  {
+   "word": "the",
+   "start": 37.723,
+   "end": 37.781,
+   "scene": "paradox"
+  },
+  {
+   "word": "Sun,",
+   "start": 37.792,
+   "end": 38.116,
+   "scene": "paradox"
+  },
+  {
+   "word": "yet",
+   "start": 38.475,
+   "end": 38.625,
+   "scene": "paradox"
+  },
+  {
+   "word": "three",
+   "start": 38.637,
+   "end": 38.915,
+   "scene": "paradox"
+  },
+  {
+   "word": "point",
+   "start": 38.926,
+   "end": 39.227,
+   "scene": "paradox"
+  },
+  {
+   "word": "six",
+   "start": 39.239,
+   "end": 39.505,
+   "scene": "paradox"
+  },
+  {
+   "word": "million",
+   "start": 39.517,
+   "end": 39.864,
+   "scene": "paradox"
+  },
+  {
+   "word": "atmospheres",
+   "start": 39.875,
+   "end": 40.477,
+   "scene": "paradox"
+  },
+  {
+   "word": "crush",
+   "start": 40.489,
+   "end": 40.732,
+   "scene": "paradox"
+  },
+  {
+   "word": "it",
+   "start": 40.743,
+   "end": 40.801,
+   "scene": "paradox"
+  },
+  {
+   "word": "solid.",
+   "start": 40.813,
+   "end": 41.23,
+   "scene": "paradox"
+  },
+  {
+   "word": "And",
+   "start": 41.565,
+   "end": 41.762,
+   "scene": "innermost"
+  },
+  {
+   "word": "recent",
+   "start": 41.774,
+   "end": 42.098,
+   "scene": "innermost"
+  },
+  {
+   "word": "seismic",
+   "start": 42.109,
+   "end": 42.561,
+   "scene": "innermost"
+  },
+  {
+   "word": "echoes",
+   "start": 42.618,
+   "end": 42.966,
+   "scene": "innermost"
+  },
+  {
+   "word": "uncovered",
+   "start": 42.977,
+   "end": 43.429,
+   "scene": "innermost"
+  },
+  {
+   "word": "a",
+   "start": 43.44,
+   "end": 43.487,
+   "scene": "innermost"
+  },
+  {
+   "word": "surprise",
+   "start": 43.498,
+   "end": 43.984,
+   "scene": "innermost"
+  },
+  {
+   "word": "hidden",
+   "start": 43.996,
+   "end": 44.239,
+   "scene": "innermost"
+  },
+  {
+   "word": "inside",
+   "start": 44.25,
+   "end": 44.667,
+   "scene": "innermost"
+  },
+  {
+   "word": "it:",
+   "start": 44.679,
+   "end": 44.771,
+   "scene": "innermost"
+  },
+  {
+   "word": "an",
+   "start": 45.142,
+   "end": 45.223,
+   "scene": "innermost"
+  },
+  {
+   "word": "innermost",
+   "start": 45.292,
+   "end": 45.709,
+   "scene": "innermost"
+  },
+  {
+   "word": "core",
+   "start": 45.72,
+   "end": 45.963,
+   "scene": "innermost"
+  },
+  {
+   "word": "where",
+   "start": 45.975,
+   "end": 46.149,
+   "scene": "innermost"
+  },
+  {
+   "word": "iron",
+   "start": 46.16,
+   "end": 46.484,
+   "scene": "innermost"
+  },
+  {
+   "word": "crystals",
+   "start": 46.496,
+   "end": 46.982,
+   "scene": "innermost"
+  },
+  {
+   "word": "tilt",
+   "start": 46.993,
+   "end": 47.179,
+   "scene": "innermost"
+  },
+  {
+   "word": "a",
+   "start": 47.19,
+   "end": 47.237,
+   "scene": "innermost"
+  },
+  {
+   "word": "different",
+   "start": 47.248,
+   "end": 47.572,
+   "scene": "innermost"
+  },
+  {
+   "word": "way,",
+   "start": 47.584,
+   "end": 47.862,
+   "scene": "innermost"
+  },
+  {
+   "word": "a",
+   "start": 48.151,
+   "end": 48.186,
+   "scene": "innermost"
+  },
+  {
+   "word": "fossil",
+   "start": 48.197,
+   "end": 48.625,
+   "scene": "innermost"
+  },
+  {
+   "word": "from",
+   "start": 48.637,
+   "end": 48.799,
+   "scene": "innermost"
+  },
+  {
+   "word": "Earth's",
+   "start": 48.834,
+   "end": 49.077,
+   "scene": "innermost"
+  },
+  {
+   "word": "birth.",
+   "start": 49.088,
+   "end": 49.447,
+   "scene": "innermost"
+  },
+  {
+   "word": "Even",
+   "start": 49.783,
+   "end": 50.037,
+   "scene": "core_size"
+  },
+  {
+   "word": "that",
+   "start": 50.049,
+   "end": 50.153,
+   "scene": "core_size"
+  },
+  {
+   "word": "solid",
+   "start": 50.165,
+   "end": 50.535,
+   "scene": "core_size"
+  },
+  {
+   "word": "center",
+   "start": 50.547,
+   "end": 50.813,
+   "scene": "core_size"
+  },
+  {
+   "word": "measures",
+   "start": 50.825,
+   "end": 51.183,
+   "scene": "core_size"
+  },
+  {
+   "word": "two",
+   "start": 51.195,
+   "end": 51.426,
+   "scene": "core_size"
+  },
+  {
+   "word": "thousand",
+   "start": 51.438,
+   "end": 51.808,
+   "scene": "core_size"
+  },
+  {
+   "word": "four",
+   "start": 51.82,
+   "end": 52.086,
+   "scene": "core_size"
+  },
+  {
+   "word": "hundred",
+   "start": 52.098,
+   "end": 52.387,
+   "scene": "core_size"
+  },
+  {
+   "word": "and",
+   "start": 52.399,
+   "end": 52.468,
+   "scene": "core_size"
+  },
+  {
+   "word": "forty",
+   "start": 52.48,
+   "end": 52.792,
+   "scene": "core_size"
+  },
+  {
+   "word": "kilometers",
+   "start": 52.804,
+   "end": 53.301,
+   "scene": "core_size"
+  },
+  {
+   "word": "across,",
+   "start": 53.313,
+   "end": 53.822,
+   "scene": "core_size"
+  },
+  {
+   "word": "seventy",
+   "start": 54.123,
+   "end": 54.424,
+   "scene": "core_size"
+  },
+  {
+   "word": "percent",
+   "start": 54.436,
+   "end": 54.818,
+   "scene": "core_size"
+  },
+  {
+   "word": "as",
+   "start": 54.829,
+   "end": 54.91,
+   "scene": "core_size"
+  },
+  {
+   "word": "wide",
+   "start": 54.922,
+   "end": 55.246,
+   "scene": "core_size"
+  },
+  {
+   "word": "as",
+   "start": 55.257,
+   "end": 55.35,
+   "scene": "core_size"
+  },
+  {
+   "word": "the",
+   "start": 55.362,
+   "end": 55.431,
+   "scene": "core_size"
+  },
+  {
+   "word": "Moon,",
+   "start": 55.443,
+   "end": 55.778,
+   "scene": "core_size"
+  },
+  {
+   "word": "stretching",
+   "start": 56.068,
+   "end": 56.438,
+   "scene": "core_size"
+  },
+  {
+   "word": "nearly",
+   "start": 56.45,
+   "end": 56.727,
+   "scene": "core_size"
+  },
+  {
+   "word": "from",
+   "start": 56.739,
+   "end": 56.889,
+   "scene": "core_size"
+  },
+  {
+   "word": "Denver",
+   "start": 56.901,
+   "end": 57.156,
+   "scene": "core_size"
+  },
+  {
+   "word": "to",
+   "start": 57.167,
+   "end": 57.248,
+   "scene": "core_size"
+  },
+  {
+   "word": "Washington.",
+   "start": 57.26,
+   "end": 57.804,
+   "scene": "core_size"
+  },
+  {
+   "word": "As",
+   "start": 58.139,
+   "end": 58.348,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "it",
+   "start": 58.359,
+   "end": 58.429,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "slowly",
+   "start": 58.44,
+   "end": 58.822,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "freezes,",
+   "start": 58.834,
+   "end": 59.401,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "it",
+   "start": 59.493,
+   "end": 59.563,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "churns",
+   "start": 59.575,
+   "end": 59.864,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "the",
+   "start": 59.875,
+   "end": 59.956,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "liquid",
+   "start": 59.968,
+   "end": 60.246,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "iron",
+   "start": 60.257,
+   "end": 60.558,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "around",
+   "start": 60.581,
+   "end": 60.894,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "it",
+   "start": 60.906,
+   "end": 60.975,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "into",
+   "start": 60.987,
+   "end": 61.206,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "a",
+   "start": 61.218,
+   "end": 61.287,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "planetary",
+   "start": 61.299,
+   "end": 61.912,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "magnetic",
+   "start": 61.924,
+   "end": 62.456,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "shield,",
+   "start": 62.468,
+   "end": 62.838,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "lighting",
+   "start": 63.139,
+   "end": 63.394,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "up",
+   "start": 63.406,
+   "end": 63.498,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "the",
+   "start": 63.51,
+   "end": 63.591,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "auroras",
+   "start": 63.602,
+   "end": 64.123,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "and",
+   "start": 64.135,
+   "end": 64.204,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "protecting",
+   "start": 64.216,
+   "end": 64.679,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "all",
+   "start": 64.69,
+   "end": 64.91,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "life",
+   "start": 64.922,
+   "end": 65.165,
+   "scene": "dynamo_home"
+  },
+  {
+   "word": "above.",
+   "start": 65.176,
+   "end": 65.547,
+   "scene": "dynamo_home"
+  }
+ ],
+ "provider": "edge",
+ "model": null,
+ "sfx": [
+  {
+   "name": "ding",
+   "t": 0.05,
+   "gain_db": -4,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_soft",
+   "t": 0.05,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_soft",
+   "t": 2.668,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "Label"
+  },
+  {
+   "name": "ding",
+   "t": 3.282,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "StatBadge"
+  },
+  {
+   "name": "ding",
+   "t": 5.666,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "ding",
+   "t": 7.938,
+   "gain_db": -4.0,
+   "scene": "depth_scale",
+   "source": "transition"
+  },
+  {
+   "name": "whip_pan",
+   "t": 9.91,
+   "gain_db": -6.0,
+   "scene": "depth_scale",
+   "source": "HeroIcon.in"
+  },
+  {
+   "name": "pop_soft",
+   "t": 10.211,
+   "gain_db": -6.0,
+   "scene": "depth_scale",
+   "source": "HookTitle"
+  },
+  {
+   "name": "whip_pan",
+   "t": 13.627,
+   "gain_db": -8.0,
+   "scene": "depth_scale",
+   "source": "HeroIcon.out"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 14.077,
+   "gain_db": -6.0,
+   "scene": "depth_scale",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_soft",
+   "t": 14.551,
+   "gain_db": -6.0,
+   "scene": "depth_scale",
+   "source": "Label"
+  },
+  {
+   "name": "pop_soft",
+   "t": 15.049,
+   "gain_db": -6.0,
+   "scene": "depth_scale",
+   "source": "Label"
+  },
+  {
+   "name": "ding",
+   "t": 15.705,
+   "gain_db": -4.0,
+   "scene": "seismic",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 18.672,
+   "gain_db": -6.0,
+   "scene": "seismic",
+   "source": "Label"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 20.281,
+   "gain_db": -6.0,
+   "scene": "seismic",
+   "source": "TravelArc"
+  },
+  {
+   "name": "pop_soft",
+   "t": 22.19,
+   "gain_db": -6.0,
+   "scene": "seismic",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "pop_soft",
+   "t": 22.757,
+   "gain_db": -10.0,
+   "scene": "seismic",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "whip_pan",
+   "t": 24.061,
+   "gain_db": -4.0,
+   "scene": "layers",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 24.111,
+   "gain_db": -6.0,
+   "scene": "layers",
+   "source": "Label"
+  },
+  {
+   "name": "ding",
+   "t": 24.111,
+   "gain_db": -6.0,
+   "scene": "layers",
+   "source": "EarthCutaway.open"
+  },
+  {
+   "name": "pop_soft",
+   "t": 27.179,
+   "gain_db": -7.0,
+   "scene": "layers",
+   "source": "EarthCutaway.layer"
+  },
+  {
+   "name": "pop_soft",
+   "t": 29.413,
+   "gain_db": -7.0,
+   "scene": "layers",
+   "source": "EarthCutaway.layer"
+  },
+  {
+   "name": "pop_soft",
+   "t": 30.582,
+   "gain_db": -7.0,
+   "scene": "layers",
+   "source": "EarthCutaway.layer"
+  },
+  {
+   "name": "ding",
+   "t": 31.704,
+   "gain_db": -7.0,
+   "scene": "layers",
+   "source": "EarthCutaway.layer"
+  },
+  {
+   "name": "ding",
+   "t": 33.251,
+   "gain_db": -4.0,
+   "scene": "paradox",
+   "source": "transition"
+  },
+  {
+   "name": "click_ui",
+   "t": 34.065,
+   "gain_db": -6.0,
+   "scene": "paradox",
+   "source": "LineChart.open"
+  },
+  {
+   "name": "ding",
+   "t": 35.735,
+   "gain_db": -6.0,
+   "scene": "paradox",
+   "source": "LineChart.done"
+  },
+  {
+   "name": "ding",
+   "t": 38.475,
+   "gain_db": -6.0,
+   "scene": "paradox",
+   "source": "LensCallout"
+  },
+  {
+   "name": "pop_soft",
+   "t": 39.517,
+   "gain_db": -6.0,
+   "scene": "paradox",
+   "source": "IconSwarm.in"
+  },
+  {
+   "name": "ding",
+   "t": 41.445,
+   "gain_db": -4.0,
+   "scene": "innermost",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 41.645,
+   "gain_db": -7.0,
+   "scene": "innermost",
+   "source": "EarthCutaway.layer"
+  },
+  {
+   "name": "ding",
+   "t": 43.498,
+   "gain_db": -6.0,
+   "scene": "innermost",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_soft",
+   "t": 43.996,
+   "gain_db": -7.0,
+   "scene": "innermost",
+   "source": "EarthCutaway.layer"
+  },
+  {
+   "name": "ding",
+   "t": 45.292,
+   "gain_db": -7.0,
+   "scene": "innermost",
+   "source": "EarthCutaway.layer"
+  },
+  {
+   "name": "ding",
+   "t": 49.663,
+   "gain_db": -4.0,
+   "scene": "core_size",
+   "source": "transition"
+  },
+  {
+   "name": "paper_slide",
+   "t": 51.195,
+   "gain_db": -6.0,
+   "scene": "core_size",
+   "source": "DistanceRuler"
+  },
+  {
+   "name": "ding",
+   "t": 54.123,
+   "gain_db": -6.0,
+   "scene": "core_size",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_soft",
+   "t": 56.901,
+   "gain_db": -6.0,
+   "scene": "core_size",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_soft",
+   "t": 57.26,
+   "gain_db": -6.0,
+   "scene": "core_size",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "ding",
+   "t": 58.019,
+   "gain_db": -4.0,
+   "scene": "dynamo_home",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 61.924,
+   "gain_db": -6.0,
+   "scene": "dynamo_home",
+   "source": "HookTitle"
+  },
+  {
+   "name": "pop_soft",
+   "t": 62.468,
+   "gain_db": -10.0,
+   "scene": "dynamo_home",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "pop_soft",
+   "t": 63.602,
+   "gain_db": -6.0,
+   "scene": "dynamo_home",
+   "source": "HeatSpots"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "science-explainer",
+  "music_bed": "bright_lab_pulse"
+ }
+}

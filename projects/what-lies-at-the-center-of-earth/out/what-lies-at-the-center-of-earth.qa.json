@@ -1,0 +1,81 @@
+{
+ "video": "/home/antigravity/beberofenice-code/Maexplainer/projects/what-lies-at-the-center-of-earth/out/what-lies-at-the-center-of-earth.mp4",
+ "passed": true,
+ "results": [
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.000 fps"
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": "aac 2ch 48000Hz"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "66.55s (timeline 0.00->66.55s)"
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "detail": "-15.0 LUFS (target -15), true peak -1.5 dBFS"
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "detail": "-1.5 dBFS"
+  },
+  {
+   "check": "color hook/russia (tint over imagery)",
+   "ok": true,
+   "detail": "#113B64 hue Δ10° vs locked #0039A6 (probe 2)"
+  },
+  {
+   "check": "scene layers",
+   "ok": true,
+   "detail": "blueprint stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "scene paradox",
+   "ok": true,
+   "detail": "blueprint stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "scene innermost",
+   "ok": true,
+   "detail": "blueprint stage at probe time: no map layers to color-check"
+  },
+  {
+   "check": "color core_size/inner_core_footprint (tint over imagery)",
+   "ok": true,
+   "detail": "#C6892D hue Δ1° vs locked #FF9F1C (probe 2)"
+  },
+  {
+   "check": "color dynamo_home/iceland (tint over imagery)",
+   "ok": true,
+   "detail": "#385D7B hue Δ2° vs locked #02529C (probe 1)"
+  },
+  {
+   "check": "color dynamo_home/norway (tint over imagery)",
+   "ok": true,
+   "detail": "#D3A2AB hue Δ1° vs locked #BA0C2F (probe 4)"
+  },
+  {
+   "check": "frames not black",
+   "ok": true,
+   "detail": "mean luma per probe [81, 84, 71, 70, 73, 71, 73, 102]"
+  }
+ ]
+}
