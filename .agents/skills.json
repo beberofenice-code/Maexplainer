@@ -1,0 +1,11 @@
+{
+  "entries": [
+    {
+      "path": "plugins/map-explainer-pro/skills"
+    },
+    {
+      "path": ".claude/skills",
+      "include_only": ["magexplainer"]
+    }
+  ]
+}
