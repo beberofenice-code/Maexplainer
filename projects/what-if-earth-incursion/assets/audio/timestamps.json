@@ -1,0 +1,1410 @@
+{
+ "fps": 30,
+ "total_s": 63.093,
+ "continuous": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 8.587,
+   "vo_start": 0.4,
+   "vo_end": 8.371
+  },
+  {
+   "id": "roche_lab",
+   "start": 8.587,
+   "end": 17.337,
+   "vo_start": 8.707,
+   "vo_end": 17.121
+  },
+  {
+   "id": "mega_tides",
+   "start": 17.337,
+   "end": 26.295,
+   "vo_start": 17.457,
+   "vo_end": 26.079
+  },
+  {
+   "id": "orbital_quakes",
+   "start": 26.295,
+   "end": 36.295,
+   "vo_start": 26.415,
+   "vo_end": 36.079
+  },
+  {
+   "id": "sky_ignition",
+   "start": 36.295,
+   "end": 45.369,
+   "vo_start": 36.415,
+   "vo_end": 45.153
+  },
+  {
+   "id": "impossible_choice",
+   "start": 45.369,
+   "end": 53.783,
+   "vo_start": 45.489,
+   "vo_end": 53.568
+  },
+  {
+   "id": "impact_finale",
+   "start": 53.783,
+   "end": 63.093,
+   "vo_start": 53.903,
+   "vo_end": 62.086
+  }
+ ],
+ "words": [
+  {
+   "word": "Imagine",
+   "start": 0.4,
+   "end": 0.875,
+   "scene": "hook"
+  },
+  {
+   "word": "stepping",
+   "start": 0.886,
+   "end": 1.268,
+   "scene": "hook"
+  },
+  {
+   "word": "outside",
+   "start": 1.28,
+   "end": 1.696,
+   "scene": "hook"
+  },
+  {
+   "word": "in",
+   "start": 1.708,
+   "end": 1.789,
+   "scene": "hook"
+  },
+  {
+   "word": "New",
+   "start": 1.8,
+   "end": 1.962,
+   "scene": "hook"
+  },
+  {
+   "word": "York",
+   "start": 1.974,
+   "end": 2.321,
+   "scene": "hook"
+  },
+  {
+   "word": "and",
+   "start": 2.368,
+   "end": 2.449,
+   "scene": "hook"
+  },
+  {
+   "word": "seeing",
+   "start": 2.46,
+   "end": 2.738,
+   "scene": "hook"
+  },
+  {
+   "word": "a",
+   "start": 2.75,
+   "end": 2.796,
+   "scene": "hook"
+  },
+  {
+   "word": "second",
+   "start": 2.807,
+   "end": 3.224,
+   "scene": "hook"
+  },
+  {
+   "word": "Earth",
+   "start": 3.247,
+   "end": 3.444,
+   "scene": "hook"
+  },
+  {
+   "word": "fill",
+   "start": 3.456,
+   "end": 3.652,
+   "scene": "hook"
+  },
+  {
+   "word": "the",
+   "start": 3.664,
+   "end": 3.722,
+   "scene": "hook"
+  },
+  {
+   "word": "sky.",
+   "start": 3.733,
+   "end": 4.115,
+   "scene": "hook"
+  },
+  {
+   "word": "That",
+   "start": 4.447,
+   "end": 4.632,
+   "scene": "hook"
+  },
+  {
+   "word": "is",
+   "start": 4.644,
+   "end": 4.725,
+   "scene": "hook"
+  },
+  {
+   "word": "an",
+   "start": 4.737,
+   "end": 4.794,
+   "scene": "hook"
+  },
+  {
+   "word": "incursion:",
+   "start": 4.806,
+   "end": 5.315,
+   "scene": "hook"
+  },
+  {
+   "word": "two",
+   "start": 5.651,
+   "end": 5.778,
+   "scene": "hook"
+  },
+  {
+   "word": "universes",
+   "start": 5.79,
+   "end": 6.334,
+   "scene": "hook"
+  },
+  {
+   "word": "colliding,",
+   "start": 6.345,
+   "end": 6.82,
+   "scene": "hook"
+  },
+  {
+   "word": "leaving",
+   "start": 7.144,
+   "end": 7.352,
+   "scene": "hook"
+  },
+  {
+   "word": "just",
+   "start": 7.364,
+   "end": 7.572,
+   "scene": "hook"
+  },
+  {
+   "word": "eight",
+   "start": 7.619,
+   "end": 7.769,
+   "scene": "hook"
+  },
+  {
+   "word": "hours",
+   "start": 7.781,
+   "end": 8.047,
+   "scene": "hook"
+  },
+  {
+   "word": "left.",
+   "start": 8.058,
+   "end": 8.371,
+   "scene": "hook"
+  },
+  {
+   "word": "Two",
+   "start": 8.707,
+   "end": 8.926,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "twin",
+   "start": 8.938,
+   "end": 9.146,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "planets",
+   "start": 9.158,
+   "end": 9.528,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "do",
+   "start": 9.54,
+   "end": 9.632,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "not",
+   "start": 9.644,
+   "end": 9.876,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "wait",
+   "start": 9.887,
+   "end": 10.049,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "for",
+   "start": 10.061,
+   "end": 10.2,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "impact",
+   "start": 10.211,
+   "end": 10.628,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "to",
+   "start": 10.639,
+   "end": 10.697,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "strike.",
+   "start": 10.709,
+   "end": 11.149,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "Once",
+   "start": 11.484,
+   "end": 11.762,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "the",
+   "start": 11.774,
+   "end": 11.855,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "mirror",
+   "start": 11.866,
+   "end": 12.156,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "Earth",
+   "start": 12.167,
+   "end": 12.375,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "crosses",
+   "start": 12.387,
+   "end": 12.908,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "eighteen",
+   "start": 12.943,
+   "end": 13.371,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "thousand",
+   "start": 13.382,
+   "end": 13.753,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "kilometers,",
+   "start": 13.764,
+   "end": 14.401,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "it",
+   "start": 14.621,
+   "end": 14.667,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "hits",
+   "start": 14.679,
+   "end": 14.887,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "the",
+   "start": 14.899,
+   "end": 14.98,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "Roche",
+   "start": 14.991,
+   "end": 15.257,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "limit,",
+   "start": 15.269,
+   "end": 15.558,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "tearing",
+   "start": 15.906,
+   "end": 16.183,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "both",
+   "start": 16.195,
+   "end": 16.461,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "crusts",
+   "start": 16.473,
+   "end": 16.762,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "apart.",
+   "start": 16.774,
+   "end": 17.121,
+   "scene": "roche_lab"
+  },
+  {
+   "word": "Within",
+   "start": 17.457,
+   "end": 17.804,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "three",
+   "start": 17.815,
+   "end": 18.058,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "hours,",
+   "start": 18.07,
+   "end": 18.452,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "rival",
+   "start": 18.602,
+   "end": 18.903,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "gravity",
+   "start": 18.915,
+   "end": 19.297,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "drags",
+   "start": 19.308,
+   "end": 19.667,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "Earth's",
+   "start": 19.725,
+   "end": 19.991,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "oceans",
+   "start": 20.014,
+   "end": 20.362,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "into",
+   "start": 20.373,
+   "end": 20.558,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "kilometer-high",
+   "start": 20.57,
+   "end": 21.276,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "walls",
+   "start": 21.288,
+   "end": 21.646,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "of",
+   "start": 21.658,
+   "end": 21.739,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "water,",
+   "start": 21.75,
+   "end": 22.121,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "drowning",
+   "start": 22.41,
+   "end": 22.769,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "coastal",
+   "start": 22.781,
+   "end": 23.197,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "hubs",
+   "start": 23.209,
+   "end": 23.487,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "from",
+   "start": 23.498,
+   "end": 23.649,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "Tokyo",
+   "start": 23.66,
+   "end": 24.181,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "and",
+   "start": 24.343,
+   "end": 24.447,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "Manila",
+   "start": 24.459,
+   "end": 24.852,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "to",
+   "start": 24.864,
+   "end": 24.956,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "London",
+   "start": 24.968,
+   "end": 25.362,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "and",
+   "start": 25.443,
+   "end": 25.558,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "New",
+   "start": 25.57,
+   "end": 25.709,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "York.",
+   "start": 25.72,
+   "end": 26.079,
+   "scene": "mega_tides"
+  },
+  {
+   "word": "By",
+   "start": 26.415,
+   "end": 26.635,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "hour",
+   "start": 26.646,
+   "end": 26.901,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "four,",
+   "start": 26.913,
+   "end": 27.213,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "gravity",
+   "start": 27.387,
+   "end": 27.746,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "flings",
+   "start": 27.757,
+   "end": 28.139,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "GPS",
+   "start": 28.151,
+   "end": 28.764,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "satellites",
+   "start": 28.776,
+   "end": 29.331,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "out",
+   "start": 29.343,
+   "end": 29.482,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "of",
+   "start": 29.494,
+   "end": 29.586,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "orbit,",
+   "start": 29.598,
+   "end": 29.91,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "killing",
+   "start": 30.281,
+   "end": 30.547,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "global",
+   "start": 30.558,
+   "end": 30.917,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "communications",
+   "start": 30.929,
+   "end": 31.669,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "while",
+   "start": 31.681,
+   "end": 31.82,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "tidal",
+   "start": 31.832,
+   "end": 32.19,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "stress",
+   "start": 32.202,
+   "end": 32.561,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "unleashes",
+   "start": 32.584,
+   "end": 33.058,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "magnitude",
+   "start": 33.07,
+   "end": 33.695,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "ten",
+   "start": 33.706,
+   "end": 33.95,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "megaquakes",
+   "start": 33.961,
+   "end": 34.563,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "along",
+   "start": 34.586,
+   "end": 34.841,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "the",
+   "start": 34.852,
+   "end": 34.922,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "Pacific",
+   "start": 34.933,
+   "end": 35.373,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "Ring",
+   "start": 35.385,
+   "end": 35.558,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "of",
+   "start": 35.57,
+   "end": 35.639,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "Fire.",
+   "start": 35.651,
+   "end": 36.079,
+   "scene": "orbital_quakes"
+  },
+  {
+   "word": "At",
+   "start": 36.415,
+   "end": 36.612,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "hour",
+   "start": 36.623,
+   "end": 36.831,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "six,",
+   "start": 36.843,
+   "end": 37.294,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "both",
+   "start": 37.422,
+   "end": 37.653,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "atmospheres",
+   "start": 37.665,
+   "end": 38.209,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "collide",
+   "start": 38.22,
+   "end": 38.66,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "at",
+   "start": 38.672,
+   "end": 38.753,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "supersonic",
+   "start": 38.764,
+   "end": 39.366,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "speed.",
+   "start": 39.378,
+   "end": 39.737,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "Friction",
+   "start": 40.072,
+   "end": 40.477,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "ignites",
+   "start": 40.489,
+   "end": 40.825,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "the",
+   "start": 40.836,
+   "end": 40.917,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "sky",
+   "start": 40.929,
+   "end": 41.195,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "above",
+   "start": 41.206,
+   "end": 41.473,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "two",
+   "start": 41.484,
+   "end": 41.727,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "thousand",
+   "start": 41.739,
+   "end": 42.086,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "degrees",
+   "start": 42.098,
+   "end": 42.422,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "Celsius,",
+   "start": 42.433,
+   "end": 43.012,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "stripping",
+   "start": 43.197,
+   "end": 43.544,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "breathable",
+   "start": 43.556,
+   "end": 43.996,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "air",
+   "start": 44.007,
+   "end": 44.158,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "straight",
+   "start": 44.169,
+   "end": 44.459,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "into",
+   "start": 44.47,
+   "end": 44.609,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "space.",
+   "start": 44.621,
+   "end": 45.153,
+   "scene": "sky_ignition"
+  },
+  {
+   "word": "With",
+   "start": 45.489,
+   "end": 45.674,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "one",
+   "start": 45.686,
+   "end": 45.836,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "hour",
+   "start": 45.848,
+   "end": 46.068,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "left,",
+   "start": 46.079,
+   "end": 46.38,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "world",
+   "start": 46.669,
+   "end": 46.947,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "powers",
+   "start": 46.959,
+   "end": 47.329,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "face",
+   "start": 47.341,
+   "end": 47.584,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "an",
+   "start": 47.595,
+   "end": 47.676,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "impossible",
+   "start": 47.688,
+   "end": 48.278,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "choice:",
+   "start": 48.29,
+   "end": 48.811,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "fire",
+   "start": 49.158,
+   "end": 49.494,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "everything",
+   "start": 49.505,
+   "end": 49.852,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "to",
+   "start": 49.864,
+   "end": 49.91,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "shatter",
+   "start": 49.922,
+   "end": 50.281,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "the",
+   "start": 50.292,
+   "end": 50.35,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "mirror",
+   "start": 50.362,
+   "end": 50.709,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "Earth,",
+   "start": 50.72,
+   "end": 50.987,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "knowing",
+   "start": 51.276,
+   "end": 51.6,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "eight",
+   "start": 51.623,
+   "end": 51.797,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "billion",
+   "start": 51.82,
+   "end": 52.144,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "people",
+   "start": 52.156,
+   "end": 52.526,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "are",
+   "start": 52.537,
+   "end": 52.618,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "staring",
+   "start": 52.63,
+   "end": 53.024,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "right",
+   "start": 53.035,
+   "end": 53.22,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "back.",
+   "start": 53.232,
+   "end": 53.568,
+   "scene": "impossible_choice"
+  },
+  {
+   "word": "At",
+   "start": 53.903,
+   "end": 54.1,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "hour",
+   "start": 54.112,
+   "end": 54.378,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "eight,",
+   "start": 54.389,
+   "end": 54.551,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "if",
+   "start": 54.806,
+   "end": 54.899,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "neither",
+   "start": 54.91,
+   "end": 55.153,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "world",
+   "start": 55.165,
+   "end": 55.431,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "falls,",
+   "start": 55.443,
+   "end": 55.906,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "both",
+   "start": 56.137,
+   "end": 56.357,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "planets",
+   "start": 56.368,
+   "end": 56.774,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "fuse",
+   "start": 56.785,
+   "end": 57.04,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "in",
+   "start": 57.051,
+   "end": 57.109,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "molten",
+   "start": 57.121,
+   "end": 57.422,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "fire,",
+   "start": 57.433,
+   "end": 57.815,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "erasing",
+   "start": 58.105,
+   "end": 58.487,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "both",
+   "start": 58.498,
+   "end": 58.764,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "universes.",
+   "start": 58.776,
+   "end": 59.412,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "Only",
+   "start": 59.748,
+   "end": 60.049,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "one",
+   "start": 60.061,
+   "end": 60.257,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "Earth",
+   "start": 60.269,
+   "end": 60.489,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "can",
+   "start": 60.5,
+   "end": 60.628,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "survive—would",
+   "start": 60.639,
+   "end": 61.114,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "would",
+   "start": 61.23,
+   "end": 61.322,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "you",
+   "start": 61.334,
+   "end": 61.38,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "press",
+   "start": 61.392,
+   "end": 61.635,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "the",
+   "start": 61.646,
+   "end": 61.739,
+   "scene": "impact_finale"
+  },
+  {
+   "word": "button",
+   "start": 61.75,
+   "end": 62.086,
+   "scene": "impact_finale"
+  }
+ ],
+ "provider": "edge",
+ "model": null,
+ "sfx": [
+  {
+   "name": "whoosh_deep",
+   "t": 0.05,
+   "gain_db": -5,
+   "scene": "hook",
+   "source": "scene.sfx"
+  },
+  {
+   "name": "pop_soft",
+   "t": 0.05,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 2.807,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "ding",
+   "t": 7.619,
+   "gain_db": -6.0,
+   "scene": "hook",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "whip_pan",
+   "t": 8.587,
+   "gain_db": -4.0,
+   "scene": "roche_lab",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 8.637,
+   "gain_db": -6.0,
+   "scene": "roche_lab",
+   "source": "Label"
+  },
+  {
+   "name": "pop_soft",
+   "t": 9.158,
+   "gain_db": -6.0,
+   "scene": "roche_lab",
+   "source": "LinkedBadges.node"
+  },
+  {
+   "name": "pop_soft",
+   "t": 11.866,
+   "gain_db": -6.0,
+   "scene": "roche_lab",
+   "source": "LinkedBadges.node"
+  },
+  {
+   "name": "ding",
+   "t": 14.991,
+   "gain_db": -6.0,
+   "scene": "roche_lab",
+   "source": "LensCallout"
+  },
+  {
+   "name": "pop_soft",
+   "t": 15.906,
+   "gain_db": -6.0,
+   "scene": "roche_lab",
+   "source": "IconSwarm.in"
+  },
+  {
+   "name": "ding",
+   "t": 17.337,
+   "gain_db": -4.0,
+   "scene": "mega_tides",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 20.014,
+   "gain_db": -6.0,
+   "scene": "mega_tides",
+   "source": "HeatSpots"
+  },
+  {
+   "name": "ding",
+   "t": 20.57,
+   "gain_db": -6.0,
+   "scene": "mega_tides",
+   "source": "StatBadge"
+  },
+  {
+   "name": "pop_soft",
+   "t": 23.66,
+   "gain_db": -6.0,
+   "scene": "mega_tides",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_soft",
+   "t": 24.459,
+   "gain_db": -6.0,
+   "scene": "mega_tides",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_soft",
+   "t": 24.768,
+   "gain_db": -6.0,
+   "scene": "mega_tides",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "pop_soft",
+   "t": 25.57,
+   "gain_db": -6.0,
+   "scene": "mega_tides",
+   "source": "HotspotPin"
+  },
+  {
+   "name": "ding",
+   "t": 26.295,
+   "gain_db": -4.0,
+   "scene": "orbital_quakes",
+   "source": "transition"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 26.646,
+   "gain_db": -6.0,
+   "scene": "orbital_quakes",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "pop_soft",
+   "t": 28.776,
+   "gain_db": -6.0,
+   "scene": "orbital_quakes",
+   "source": "IconSwarm.in"
+  },
+  {
+   "name": "pop_soft",
+   "t": 30.281,
+   "gain_db": -6.0,
+   "scene": "orbital_quakes",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "pop_soft",
+   "t": 33.961,
+   "gain_db": -6.0,
+   "scene": "orbital_quakes",
+   "source": "HeatSpots"
+  },
+  {
+   "name": "pop_soft",
+   "t": 35.651,
+   "gain_db": -10.0,
+   "scene": "orbital_quakes",
+   "source": "IconRow.item"
+  },
+  {
+   "name": "whip_pan",
+   "t": 36.295,
+   "gain_db": -4.0,
+   "scene": "sky_ignition",
+   "source": "transition"
+  },
+  {
+   "name": "click_ui",
+   "t": 37.665,
+   "gain_db": -6.0,
+   "scene": "sky_ignition",
+   "source": "LineChart.open"
+  },
+  {
+   "name": "ding",
+   "t": 39.335,
+   "gain_db": -6.0,
+   "scene": "sky_ignition",
+   "source": "LineChart.done"
+  },
+  {
+   "name": "ding",
+   "t": 43.197,
+   "gain_db": -6.0,
+   "scene": "sky_ignition",
+   "source": "LensCallout"
+  },
+  {
+   "name": "pop_soft",
+   "t": 44.621,
+   "gain_db": -6.0,
+   "scene": "sky_ignition",
+   "source": "IconSwarm.in"
+  },
+  {
+   "name": "ding",
+   "t": 45.369,
+   "gain_db": -4.0,
+   "scene": "impossible_choice",
+   "source": "transition"
+  },
+  {
+   "name": "ui_alert_ping",
+   "t": 45.848,
+   "gain_db": -6.0,
+   "scene": "impossible_choice",
+   "source": "AlertBanner"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 49.158,
+   "gain_db": -6.0,
+   "scene": "impossible_choice",
+   "source": "TravelArc"
+  },
+  {
+   "name": "ding",
+   "t": 51.623,
+   "gain_db": -6.0,
+   "scene": "impossible_choice",
+   "source": "StatBadge"
+  },
+  {
+   "name": "ding",
+   "t": 53.783,
+   "gain_db": -4.0,
+   "scene": "impact_finale",
+   "source": "transition"
+  },
+  {
+   "name": "pop_soft",
+   "t": 56.785,
+   "gain_db": -6.0,
+   "scene": "impact_finale",
+   "source": "HeatSpots"
+  },
+  {
+   "name": "fire_crackle",
+   "t": 57.433,
+   "gain_db": -6.0,
+   "scene": "impact_finale",
+   "source": "FireBurn.ignite"
+  },
+  {
+   "name": "whoosh_deep",
+   "t": 58.133,
+   "gain_db": -6.0,
+   "scene": "impact_finale",
+   "source": "FireBurn.switch"
+  },
+  {
+   "name": "ding",
+   "t": 59.748,
+   "gain_db": -6.0,
+   "scene": "impact_finale",
+   "source": "HookBigStat"
+  },
+  {
+   "name": "pop_soft",
+   "t": 61.23,
+   "gain_db": -6.0,
+   "scene": "impact_finale",
+   "source": "HookTitle"
+  }
+ ],
+ "audio": {
+  "mix": "assets/audio/mix.wav",
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "target_lufs": -15,
+  "story_style": "science-explainer",
+  "music_bed": "tense_geopolitics"
+ }
+}

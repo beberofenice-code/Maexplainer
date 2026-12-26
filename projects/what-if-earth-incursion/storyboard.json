@@ -1,0 +1,685 @@
+{
+  "schema_version": 2,
+  "meta": {
+    "slug": "what-if-earth-incursion",
+    "title": "What If the World Experienced an Incursion?",
+    "story_style": "science-explainer",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "lufs": -15,
+    "max_tile_zoom": 13,
+    "voice": {
+      "provider": "auto",
+      "continuous": true,
+      "elevenlabs_voice": "Brian",
+      "elevenlabs_model": "eleven_v4",
+      "stability": 0.5,
+      "similarity_boost": 0.8,
+      "style": 0.35,
+      "edge_voice": "en-US-AndrewNeural",
+      "edge_rate": "+8%"
+    },
+    "music": {
+      "enabled": true,
+      "bed": "tense_geopolitics",
+      "bpm": 96,
+      "bed_db": -25,
+      "duck_db": -6
+    },
+    "subtitles": {
+      "max_words": 3,
+      "y_pct": 78
+    },
+    "colors": {
+      "priority": [
+        "united_states",
+        "united_kingdom",
+        "japan",
+        "philippines",
+        "indonesia",
+        "russia",
+        "china",
+        "india"
+      ]
+    }
+  },
+  "geo": {
+    "context": [
+      "USA", "CAN", "MEX", "CUB", "GTM", "HND", "NIC", "CRI", "PAN", "GRL",
+      "COL", "VEN", "ECU", "PER", "BRA", "BOL", "PRY", "URY", "ARG", "CHL", "GUY", "SUR",
+      "GBR", "IRL", "FRA", "ESP", "PRT", "DEU", "ITA", "POL", "UKR", "BLR", "ROU", "BGR", "GRC", "TUR",
+      "NOR", "SWE", "FIN", "ISL", "CZE", "AUT", "HUN", "SRB", "NLD", "BEL", "CHE", "DNK", "EST", "LVA", "LTU",
+      "RUS", "KAZ", "UZB", "TKM", "KGZ", "TJK", "MNG", "CHN", "PRK", "KOR", "JPN", "TWN",
+      "IND", "PAK", "AFG", "IRN", "IRQ", "SYR", "JOR", "SAU", "YEM", "OMN", "ARE", "BGD", "NPL", "LKA",
+      "MMR", "THA", "LAO", "KHM", "VNM", "MYS", "IDN", "PHL", "PNG", "AUS", "NZL",
+      "MAR", "DZA", "TUN", "LBY", "EGY", "MRT", "MLI", "NER", "TCD", "SDN", "SSD", "ETH", "ERI", "SOM",
+      "SEN", "GIN", "CIV", "GHA", "NGA", "CMR", "CAF", "GAB", "COG", "COD", "UGA", "KEN", "TZA",
+      "AGO", "ZMB", "ZWE", "MOZ", "MWI", "MDG", "NAM", "BWA", "ZAF"
+    ],
+    "features": [
+      {
+        "id": "united_states",
+        "source": "natural_earth",
+        "adm0_a3": "USA",
+        "label": [-90.5, 38.5]
+      },
+      {
+        "id": "japan",
+        "source": "natural_earth",
+        "adm0_a3": "JPN",
+        "label": [138.2, 36.2]
+      },
+      {
+        "id": "philippines",
+        "source": "natural_earth",
+        "adm0_a3": "PHL",
+        "label": [121.3, 16.5]
+      },
+      {
+        "id": "united_kingdom",
+        "source": "natural_earth",
+        "adm0_a3": "GBR",
+        "label": [-4.2, 57.1]
+      },
+      {
+        "id": "indonesia",
+        "source": "natural_earth",
+        "adm0_a3": "IDN",
+        "label": [116.5, 1.5]
+      },
+      {
+        "id": "russia",
+        "source": "natural_earth",
+        "adm0_a3": "RUS",
+        "label": [62.0, 62.0]
+      },
+      {
+        "id": "china",
+        "source": "natural_earth",
+        "adm0_a3": "CHN",
+        "label": [104.0, 35.0]
+      },
+      {
+        "id": "india",
+        "source": "natural_earth",
+        "adm0_a3": "IND",
+        "label": [79.0, 22.0]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mode": "satellite",
+      "_job": "1 hook: second Earth in the sky over New York, 8-hour incursion countdown",
+      "narration": "Imagine stepping outside in New York and seeing a second Earth fill the sky. That is an incursion: two universes colliding, leaving just eight hours left.",
+      "tail_s": 0.25,
+      "camera": [
+        {
+          "t": 0,
+          "center": [-74.006, 40.7128],
+          "zoom": 10.4,
+          "pitch": 28,
+          "bearing": -10
+        },
+        {
+          "at_word": "incursion",
+          "center": [-84.0, 39.2],
+          "zoom": 3.55,
+          "pitch": 16,
+          "bearing": 0,
+          "easing": "easeOutQuart"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "united_states",
+          "style": "tint",
+          "at_word": "incursion"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HotspotPin",
+          "at": [-74.006, 40.7128],
+          "label": "New York",
+          "t": 0.05,
+          "until_word": "incursion"
+        },
+        {
+          "type": "AlertBanner",
+          "tag": "⚠ INCURSION",
+          "text": "SECOND EARTH IN SKY",
+          "color": "#FF3B3B",
+          "y_pct": 11,
+          "at_word": "second",
+          "until_word": "eight",
+          "until_offset": -0.05
+        },
+        {
+          "type": "HookBigStat",
+          "big": "8 HOURS",
+          "text": "until planetary collision",
+          "y_pct": 21,
+          "size": 185,
+          "text_color": "#FFD23F",
+          "at_word": "eight"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_deep",
+          "t": 0.05,
+          "gain_db": -5
+        }
+      ],
+      "transition_sfx": null
+    },
+    {
+      "id": "roche_lab",
+      "mode": "blueprint",
+      "transition": "whip_pan",
+      "_job": "2 mechanism in blueprint lab: twin worlds crossing the 18,000 km Roche limit",
+      "narration": "Two twin planets do not wait for impact to strike. Once the mirror Earth crosses eighteen thousand kilometers, it hits the Roche limit, tearing both crusts apart.",
+      "tail_s": 0.2,
+      "blueprint": {
+        "drift": [-14, 0],
+        "zoom_per_s": 0.01
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [0, 0],
+          "zoom": 2,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "Label",
+          "at_pct": [50, 14],
+          "text": "GRAVITY LOCK",
+          "text_color": "#FFD23F",
+          "size": 68,
+          "t": 0.05
+        },
+        {
+          "type": "LinkedBadges",
+          "at_word": "planets",
+          "until_word": "Roche",
+          "until_offset": -0.1,
+          "radius": 112,
+          "dashed": true,
+          "link_color": "#FFD23F",
+          "nodes": [
+            {
+              "id": "earth_a",
+              "icon": "globe",
+              "sub": "Earth-A · Ours",
+              "color": "male",
+              "at_pct": [27, 44]
+            },
+            {
+              "id": "earth_b",
+              "icon": "globe",
+              "sub": "Earth-B · Mirror",
+              "color": "danger",
+              "at_pct": [73, 44],
+              "at_word": "mirror"
+            }
+          ],
+          "links": [
+            ["earth_a", "earth_b"]
+          ]
+        },
+        {
+          "type": "LensCallout",
+          "icon": "globe",
+          "label": "Roche Limit",
+          "at_pct": [50, 44],
+          "radius": 200,
+          "color": "orange",
+          "badge": "18,000",
+          "badge_label": "km threshold",
+          "at_word": "Roche"
+        },
+        {
+          "type": "IconSwarm",
+          "icon": "bolt",
+          "count": 20,
+          "at_pct": [50, 44],
+          "radius_px": 320,
+          "from": "right",
+          "size": 48,
+          "color": "danger",
+          "at_word": "tearing"
+        }
+      ]
+    },
+    {
+      "id": "mega_tides",
+      "mode": "satellite",
+      "transition": "zoom",
+      "_job": "3 hours 1-3: kilometer-high tidal walls drown coastal hubs across Pacific and Atlantic",
+      "narration": "Within three hours, rival gravity drags Earth's oceans into kilometer-high walls of water, drowning coastal hubs from Tokyo and Manila to London and New York.",
+      "tail_s": 0.55,
+      "camera": [
+        {
+          "t": 0,
+          "center": [131.0, 26.0],
+          "zoom": 2.9,
+          "pitch": 14,
+          "bearing": 0
+        },
+        {
+          "at_word": "Manila",
+          "center": [131.0, 25.0],
+          "zoom": 2.95,
+          "pitch": 16,
+          "bearing": 0,
+          "easing": "linear"
+        },
+        {
+          "at_word": "London",
+          "center": [-35.0, 43.0],
+          "zoom": 2.75,
+          "pitch": 16,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "japan",
+          "style": "tint",
+          "at_word": "Tokyo",
+          "until_word": "London"
+        },
+        {
+          "feature": "philippines",
+          "style": "tint",
+          "at_word": "Manila",
+          "until_word": "London"
+        },
+        {
+          "feature": "united_kingdom",
+          "style": "tint",
+          "at_word": "London",
+          "offset": -0.35
+        }
+      ],
+      "elements": [
+        {
+          "type": "StatBadge",
+          "at_pct": [50, 16],
+          "text": "1,000m+ TIDES",
+          "label": "hour 1–3 · ocean surge",
+          "at_word": "kilometer"
+        },
+        {
+          "type": "HeatSpots",
+          "color": "male",
+          "opacity": 0.62,
+          "pulse": true,
+          "at_word": "oceans",
+          "points": [
+            [139.7, 35.7, 460],
+            [121.0, 14.6, 420],
+            [121.5, 31.2, 440],
+            [-0.1, 51.3, 180],
+            [-74.0, 40.7, 460]
+          ]
+        },
+        {
+          "type": "HotspotPin",
+          "at": [139.7, 35.7],
+          "label": "Tokyo",
+          "at_word": "Tokyo",
+          "until_word": "London"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [121.0, 14.6],
+          "label": "Manila",
+          "at_word": "Manila",
+          "until_word": "London"
+        },
+        {
+          "type": "HotspotPin",
+          "at": [-0.1, 51.5],
+          "label": "London",
+          "size": 0.72,
+          "label_dy": 175,
+          "at_word": "London",
+          "offset": -0.2
+        },
+        {
+          "type": "HotspotPin",
+          "at": [-74.0, 40.7],
+          "label": "New York",
+          "at_word": "New"
+        }
+      ]
+    },
+    {
+      "id": "orbital_quakes",
+      "mode": "dark_tactical",
+      "transition": "zoom",
+      "_job": "4 hour 4: GPS satellites flung away, comms dead, magnitude 10 megaquakes on Ring of Fire",
+      "narration": "By hour four, gravity flings GPS satellites out of orbit, killing global communications while tidal stress unleashes magnitude ten megaquakes along the Pacific Ring of Fire.",
+      "tail_s": 0.4,
+      "camera": [
+        {
+          "t": 0,
+          "center": [136.0, 4.0],
+          "zoom": 2.55,
+          "pitch": 14,
+          "bearing": 0
+        },
+        {
+          "at_word": "megaquakes",
+          "center": [133.0, 2.0],
+          "zoom": 2.68,
+          "pitch": 18,
+          "bearing": -2,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "indonesia",
+          "style": "tactical",
+          "at_word": "megaquakes"
+        }
+      ],
+      "elements": [
+        {
+          "type": "AlertBanner",
+          "tag": "⚠ HOUR 4",
+          "text": "ORBITAL & QUAKE CRISIS",
+          "color": "#FF3B3B",
+          "y_pct": 10,
+          "at_word": "hour"
+        },
+        {
+          "type": "IconSwarm",
+          "icon": "satellite",
+          "count": 14,
+          "area_pct": [10, 23, 90, 42],
+          "from": "center",
+          "size": 56,
+          "color": "#35D0FF",
+          "at_word": "satellites",
+          "until_word": "tidal"
+        },
+        {
+          "type": "HeatSpots",
+          "color": "danger",
+          "opacity": 0.65,
+          "pulse": true,
+          "at_word": "megaquakes",
+          "points": [
+            [141.5, 38.0, 520],
+            [125.5, 11.5, 480],
+            [104.0, -6.5, 400],
+            [148.0, -6.0, 480],
+            [176.0, -38.5, 500]
+          ]
+        },
+        {
+          "type": "IconRow",
+          "y_pct": 66,
+          "size": 142,
+          "at_word": "killing",
+          "items": [
+            {
+              "icon": "satellite",
+              "label": "Comms Dead",
+              "color": "#35D0FF",
+              "at_word": "killing"
+            },
+            {
+              "icon": "wave",
+              "label": "Mag 10+ Quakes",
+              "color": "danger",
+              "at_word": "megaquakes"
+            },
+            {
+              "icon": "bolt",
+              "label": "Grid Down",
+              "color": "yellow",
+              "at_word": "Fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sky_ignition",
+      "mode": "blueprint",
+      "transition": "whip_pan",
+      "_job": "5 hour 6: atmospheric shock-heating line chart + air stripped into space",
+      "narration": "At hour six, both atmospheres collide at supersonic speed. Friction ignites the sky above two thousand degrees Celsius, stripping breathable air straight into space.",
+      "tail_s": 0.25,
+      "blueprint": {
+        "drift": [-10, 0],
+        "zoom_per_s": 0.008
+      },
+      "camera": [
+        {
+          "t": 0,
+          "center": [0, 0],
+          "zoom": 2,
+          "pitch": 0,
+          "bearing": 0
+        }
+      ],
+      "elements": [
+        {
+          "type": "LineChartPanel",
+          "title": "Sky Heating",
+          "subtitle": "collision temp (°C)",
+          "at_pct": [50, 39],
+          "headline": "+2,400°C",
+          "y_suffix": "°",
+          "y_min": 0,
+          "y_max": 2800,
+          "x_labels": ["Hr 0", "Hr 3", "Hr 6", "Hr 7"],
+          "at_word": "atmospheres",
+          "until_word": "stripping",
+          "until_offset": -0.1,
+          "series": [
+            {
+              "label": "Sky Temp",
+              "color": "danger",
+              "values": [15, 140, 1250, 2400]
+            }
+          ]
+        },
+        {
+          "type": "LensCallout",
+          "icon": "flame",
+          "label": "Atmosphere Stripped",
+          "at_pct": [50, 44],
+          "radius": 200,
+          "color": "orange",
+          "badge": "0%",
+          "badge_label": "breathable air",
+          "at_word": "stripping"
+        },
+        {
+          "type": "IconSwarm",
+          "icon": "flame",
+          "count": 18,
+          "at_pct": [50, 44],
+          "radius_px": 310,
+          "from": "bottom",
+          "size": 52,
+          "color": "yellow",
+          "at_word": "space"
+        }
+      ]
+    },
+    {
+      "id": "impossible_choice",
+      "mode": "dark_tactical",
+      "transition": "zoom",
+      "_job": "6 hour 7: nuclear powers face impossible dilemma against 8 billion mirror humans",
+      "narration": "With one hour left, world powers face an impossible choice: fire everything to shatter the mirror Earth, knowing eight billion people are staring right back.",
+      "tail_s": 0.35,
+      "camera": [
+        {
+          "t": 0,
+          "center": [66.0, 46.0],
+          "zoom": 2.28,
+          "pitch": 14,
+          "bearing": 0
+        },
+        {
+          "at_word": "eight",
+          "center": [68.0, 47.0],
+          "zoom": 2.38,
+          "pitch": 18,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "layers": [
+        {
+          "feature": "russia",
+          "style": "tactical",
+          "at_word": "world"
+        },
+        {
+          "feature": "china",
+          "style": "tactical",
+          "at_word": "powers"
+        },
+        {
+          "feature": "india",
+          "style": "tactical",
+          "at_word": "choice"
+        }
+      ],
+      "elements": [
+        {
+          "type": "AlertBanner",
+          "tag": "⚠ HOUR 7",
+          "text": "DEFCON 1 · MIRROR EARTH",
+          "color": "#FF3B3B",
+          "y_pct": 10,
+          "at_word": "hour"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [37.6, 55.75],
+          "to": [68.0, 72.0],
+          "height": 0.28,
+          "draw_s": 1.0,
+          "color": "#FF3B3B",
+          "at_word": "fire"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [116.4, 39.9],
+          "to": [68.0, 72.0],
+          "height": 0.3,
+          "draw_s": 1.0,
+          "color": "#FF3B3B",
+          "sfx": null,
+          "at_word": "everything"
+        },
+        {
+          "type": "TravelArc",
+          "variant": "military",
+          "from": [77.2, 28.6],
+          "to": [68.0, 72.0],
+          "height": 0.26,
+          "draw_s": 1.0,
+          "color": "#FF3B3B",
+          "sfx": null,
+          "at_word": "shatter"
+        },
+        {
+          "type": "StatBadge",
+          "at_pct": [50, 22],
+          "value": 8,
+          "suffix": " BILLION",
+          "label": "lives on each Earth",
+          "at_word": "eight"
+        }
+      ]
+    },
+    {
+      "id": "impact_finale",
+      "mode": "satellite",
+      "transition": "zoom",
+      "_job": "7 hour 8 finale: planetary fusion, fire burn into scorched aftermath, moral question",
+      "narration": "At hour eight, if neither world falls, both planets fuse in molten fire, erasing both universes. Only one Earth can survive—would you press the button?",
+      "tail_s": 0.9,
+      "camera": [
+        {
+          "t": 0,
+          "center": [-18.0, 24.0],
+          "zoom": 2.38,
+          "pitch": 12,
+          "bearing": 0
+        },
+        {
+          "at_word": "Only",
+          "center": [-14.0, 26.0],
+          "zoom": 2.52,
+          "pitch": 18,
+          "bearing": 0,
+          "easing": "easeInOutCubic"
+        }
+      ],
+      "elements": [
+        {
+          "type": "HeatSpots",
+          "color": "orange",
+          "opacity": 0.68,
+          "pulse": true,
+          "at_word": "fuse",
+          "until_word": "Only",
+          "points": [
+            [-74.0, 40.7, 900],
+            [-0.1, 51.5, 900],
+            [31.2, 30.0, 900],
+            [-46.6, -23.5, 900],
+            [3.4, 6.5, 900]
+          ]
+        },
+        {
+          "type": "FireBurnTransition",
+          "duration_s": 1.4,
+          "switch_to": "dark_tactical",
+          "at_word": "fire"
+        },
+        {
+          "type": "HookBigStat",
+          "big": "1 EARTH",
+          "text": "can survive an incursion",
+          "y_pct": 28,
+          "size": 185,
+          "text_color": "#FFD23F",
+          "at_word": "Only",
+          "until_word": "would",
+          "until_offset": -0.1
+        },
+        {
+          "type": "HookTitle",
+          "accent": "YOUR CHOICE",
+          "text": "would you press the button?",
+          "y_pct": 36,
+          "size": 62,
+          "at_word": "would"
+        }
+      ]
+    }
+  ]
+}
